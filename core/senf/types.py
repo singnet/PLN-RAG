@@ -1056,15 +1056,20 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
         for frame in frames:
             if frame.predicate_head != "IsA":
                 continue
-            if not (
-                len(frame.roles) == 2
-                and isinstance(frame.roles[0].filler, EntityRef)
-                and isinstance(frame.roles[1].filler, KindRef)
-            ):
+            if len(frame.roles) != 2 or not isinstance(frame.roles[1].filler, KindRef):
+                raise ValueError("malformed IsA frame")
+            subject = frame.roles[0].filler
+            if (frame.clause_role in ("premise", "conclusion")
+                    and isinstance(subject, ValueRef) and subject.value_type == "variable"
+                    and len(subject.value) > 1 and subject.value.startswith(("$", "?"))
+                    and not any(c.isspace() or c in "()" for c in subject.value)):
+                # Rule variables have no entity ID and imply no grounded kind assertion.
+                continue
+            if not isinstance(subject, EntityRef):
                 raise ValueError("malformed IsA frame")
             expected = (
                 frame.frame_id,
-                frame.roles[0].filler.entity_id,
+                subject.entity_id,
                 frame.roles[1].filler.canonical_symbol,
                 frame.polarity,
             )

@@ -196,6 +196,27 @@ def test_v5_rejects_isa_frame_without_kind_assertion():
     assert senf_from_payload(payload) is None
 
 
+def test_rule_variable_memberships_round_trip_with_grounded_fact():
+    record = extract_senf("s1", "Koro is a mouse. Every mouse is a mammal.", [
+        "(: k (IsA koro mouse) (STV 1 1))",
+        "(: r (Implication (Premises (IsA $x mouse)) (Conclusions (IsA $x mammal))) (STV 1 1))",
+    ])
+    payload = senf_to_payload(record)
+    restored = senf_from_payload(payload)
+    assert restored is not None
+    assert senf_to_payload(restored) == payload
+    assert len(restored.kind_assertions) == 1
+    rules = [f for f in restored.frames if f.source_atom_id == "r"]
+    assert [f.clause_role for f in rules] == ["premise", "conclusion"]
+    assert all(f.roles[0].filler == ValueRef("$x", "variable") for f in rules)
+    rule = next(f for f in payload["frames"] if f["source_atom_id"] == "r")
+    rule["clause_role"] = "fact"
+    assert senf_from_payload(payload) is None
+    rule["clause_role"] = "premise"
+    rule["roles"][0]["filler"]["value"] = "koro"
+    assert senf_from_payload(payload) is None
+
+
 def test_v5_rejects_surface_that_does_not_match_its_span():
     payload = senf_to_payload(_sample())
     mention = next(item for item in payload["mentions"] if item["char_span"])
