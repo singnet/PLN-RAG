@@ -13,7 +13,7 @@ from core.senf.exemplars import score_exemplars
 from core.senf.feature_binding import apply_feature_bindings, bind_features
 from core.senf.feature_provider import create_feature_provider, provide_features
 from core.senf.features import CoreferenceEvidence, ExactSpan, FeatureBatch, SpanFeature
-from core.senf.extractor import extract_senf
+from core.senf.extractor import SENFExtractor
 from core.senf.identity import resolve_identity
 from core.senf.types import (
     ACTUAL_BRANCH_ID,
@@ -65,13 +65,13 @@ def _is_semantic_atom(atom: str) -> bool:
     return bool(match and match.group(1) not in _SENF_SKIP_HEADS)
 
 
-def _senf_inputs(text: str, statements: list[str], queries: list[str]) -> list[str]:
+def _senf_inputs(extractor: SENFExtractor, text: str, statements: list[str], queries: list[str]) -> list[str]:
     """Admit grounded facts and query-relevant atoms, excluding generated links."""
     kept: list[str] = []
     for index, atom in enumerate(statements):
         if not _is_semantic_atom(atom):
             continue
-        probe = extract_senf(f"admit:{index}", text, [atom])
+        probe = extractor.extract(f"admit:{index}", text, [atom])
         if any(mention.char_span is not None for mention in probe.mentions):
             kept.append(atom)
     kept.extend(atom for atom in queries if _is_semantic_atom(atom))
@@ -219,6 +219,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         self._context_top_k = cfg.senf_context_top_k
         self._max_frames = cfg.senf_session_max_frames
         self._use_vector_context = cfg.senf_use_vector_context
+        self._extractor = SENFExtractor(role_registry=cfg.senf_role_registry)
         self._exemplar_enabled = cfg.senf_exemplar_enabled
         self._emit_bridge_atoms = cfg.senf_emit_bridge_atoms
         self._weave_top_k = cfg.senf_weave_top_k
@@ -314,7 +315,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             return None
         sentence_id, text, feature_batch = pending
         semantic_atoms = [atom for atom in accepted if _is_semantic_atom(atom)]
-        senf = extract_senf(sentence_id, text, semantic_atoms)
+        senf = self._extractor.extract(sentence_id, text, semantic_atoms)
         self._apply_features(senf, text, feature_batch)
         if self._exemplar_enabled:
             score_exemplars(senf)
@@ -375,8 +376,8 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             self._feature_diagnostics = feature_validation.rejected
             self._sentence_counter += 1
             sentence_id = f"{self._session_nonce}:s{self._sentence_counter}"
-            senf = extract_senf(
-                sentence_id, text, _senf_inputs(text, statements, queries)
+            senf = self._extractor.extract(
+                sentence_id, text, _senf_inputs(self._extractor, text, statements, queries)
             )
             if not is_query:
                 self._pending_ingest = (sentence_id, text, feature_validation.accepted)
@@ -651,7 +652,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
     ) -> tuple[SENF, object, tuple[WeaveResult, ...]]:
         query_context = self._query_contexts.get(candidate, self._query_context)
         candidate_atom = wrap_contextual_statement(candidate, query_context)
-        candidate_senf = extract_senf(
+        candidate_senf = self._extractor.extract(
             self._query_sentence_id or f"{self._session_nonce}:s{self._sentence_counter}",
             question,
             [candidate_atom],
@@ -1005,7 +1006,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             for frame in recalled.frames
         ):
             return None
-        expected = extract_senf(recalled.sentence_id, source_text, accepted)
+        expected = self._extractor.extract(recalled.sentence_id, source_text, accepted)
         if not self._reapply_audit(expected, recalled, source_text):
             return None
         if self._exemplar_enabled:

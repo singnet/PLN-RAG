@@ -310,3 +310,38 @@ def test_empty_input_yields_empty_senf():
     senf = extract_senf("s1", "", [])
     assert senf.is_empty
     assert senf.senf_id == "senf:s1"
+
+
+def test_comparison_registry_preserves_argument_binding_across_wording_and_scope_changes():
+    extractor = SENFExtractor(role_registry="comparison_v1")
+
+    def binding(text, arguments):
+        statement = f"(: comparison (HigherAverageESS {arguments}) (STV 1 1))"
+        frame_set = extractor.extract("s", text, [statement])
+        return {r.name: _symbol(frame_set, r.filler) for r in frame_set.frames[0].roles}
+
+    original = binding("In A, short sleepers scored higher than normal sleepers.", "a short normal")
+    assert original == {"Study": "a", "ComparedGroup": "short", "ReferenceGroup": "normal"}
+    assert binding("Normal sleepers in A scored lower than short sleepers.", "a short normal") == original
+    assert binding("In A, normal sleepers scored higher than short sleepers.", "a normal short") == {
+        **original, "ComparedGroup": "normal", "ReferenceGroup": "short",
+    }
+    assert binding("In B, short sleepers scored higher than normal sleepers.", "b short normal") == {
+        **original, "Study": "b",
+    }
+
+
+def test_comparison_registry_labels_only_exact_signatures_and_preserves_threshold_order():
+    extractor = SENFExtractor(role_registry="comparison_v1")
+    atoms = [
+        "(: below (GreaterThan 8 $hours) (STV 1 1))",
+        "(: above (GreaterThan $hours 10) (STV 1 1))",
+        "(: unscoped (HigherAverageESS short normal) (STV 1 1))",
+    ]
+    frames = extractor.extract("s", "under 8 or above 10 hours", atoms).frames
+    assert [[(r.name, r.filler.value) for r in f.roles] for f in frames[:2]] == [
+        [("LeftOperand", "8"), ("RightOperand", "$hours")],
+        [("LeftOperand", "$hours"), ("RightOperand", "10")],
+    ]
+    assert [r.name for r in frames[2].roles] == ["Arg0", "Arg1"]
+    assert [r.name for r in extract_senf("s", "", atoms[:1]).frames[0].roles] == ["Arg0", "Arg1"]
