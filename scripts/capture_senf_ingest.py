@@ -46,6 +46,23 @@ def write_json(path, data):
     tmp.replace(path)
 
 
+def generation_usage(entry):
+    """Keep billing metadata only. Missing provider measurements stay null."""
+    response = entry["response"]
+    usage = response.usage.model_dump() if response.usage is not None else {}
+    return {
+        "generation_id": response.id,
+        "model": response.model,
+        "provider": getattr(response, "provider", None),
+        "prompt_tokens": usage.get("prompt_tokens"),
+        "completion_tokens": usage.get("completion_tokens"),
+        "cached_tokens": (usage.get("prompt_tokens_details") or {}).get("cached_tokens"),
+        "reasoning_tokens": (usage.get("completion_tokens_details") or {}).get("reasoning_tokens"),
+        "provider_cost_usd": usage.get("cost"),
+        "litellm_cost_usd": entry.get("cost"),
+    }
+
+
 async def capture(row, out):
     from benchmark_replay import GenerationTape
     from config import get_settings
@@ -62,15 +79,20 @@ async def capture(row, out):
 
     class ObservedParser(CanonicalSENFPLNParser):
         def _generate(self, sentences, context):
+            lm = self._module.get_lm()
+            previous = {entry["uuid"] for entry in lm.history}
             started = time.monotonic()
             try:
                 return super()._generate(sentences, context)
             finally:
                 batches[-1]["generation_seconds"] += time.monotonic() - started
+                batches[-1]["responses"].extend(
+                    generation_usage(entry) for entry in lm.history if entry["uuid"] not in previous
+                )
 
         def parse_batch(self, texts, context):
             batch = {"text_units": list(texts), "generation_start": len(tape.calls),
-                     "generation_seconds": 0.0}
+                     "generation_seconds": 0.0, "responses": []}
             batches.append(batch)
             result = super().parse_batch(texts, context)
             batch.update(generation_stop=len(tape.calls), parser_atoms=list(result.statements))
