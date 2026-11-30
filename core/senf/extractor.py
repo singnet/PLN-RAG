@@ -2,6 +2,7 @@ import logging
 import math
 import re
 from dataclasses import replace
+from decimal import Decimal
 from typing import Optional
 
 from core.senf.types import (
@@ -65,6 +66,24 @@ _ROLE_REGISTRIES = {
         ("HigherAverageESS", 3): ("Study", "ComparedGroup", "ReferenceGroup"),
     },
 }
+# Opt-in cumulative PubMed registries. The inherited registry remains reproducible.
+_PUBMED_COUNT_BASE = {
+    **_ROLE_REGISTRY,
+    ("AdjustedFor", 2): ("AnalysisSource", "Covariate"),
+    ("SampleSize", 2): ("SampleScope", "ReportedSize"),
+}
+_ROLE_REGISTRIES.update({
+    "pubmed_count_base": _PUBMED_COUNT_BASE,
+    "pubmed_count_expanded": {
+        **_PUBMED_COUNT_BASE,
+        ("EligibleCount", 2): ("RecruitmentScope", "EligibleCount"),
+        ("IncludedCount", 2): ("RecruitmentScope", "IncludedCount"),
+        ("GroupSize", 2): ("CountedGroup", "GroupSize"),
+        ("SampleSizeDist", 2): ("SampleScope", "SizeDistribution"),
+        ("ParticipantCount", 2): ("SampleScope", "ParticipantCount"),
+        ("SelectedParticipantCount", 2): ("RecruitmentScope", "SelectedCount"),
+    },
+})
 _MODALITY_HEADS = {
     "Possible": "possible", "May": "possible",
     "Necessary": "necessary", "Must": "necessary",
@@ -621,6 +640,60 @@ def _source_unit_for_span(units: list[SourceUnit], span: Optional[SourceSpan]) -
     return units[0].source_unit_id
 
 
+_COUNT_HEADS = {
+    "EligibleCount", "IncludedCount", "GroupSize", "SampleSize", "SampleSizeDist",
+    "ParticipantCount", "SelectedParticipantCount",
+}
+_SOURCE_NUMBER = re.compile(r"(?<![\w.])[-+]?(?:\d{1,3}(?:[,\u00a0\u202f\u2009 ]\d{3})+|\d+)(?:\.\d+)?(?!\w|\.\d)")
+_ADJUSTMENT = re.compile(r"\b(?:adjust(?:ed|ment|ing)|covariates?|control(?:led|ling) for)\b", re.I)
+_COUNT_CONTEXT = re.compile(
+    r"\b(?:sample|total|individuals?|participants?|patients?|students?|controls?|"
+    r"subjects?|respondents?|included|eligible|enrolled|selected|recruited|surveyed|"
+    r"participated|analysed|analyzed|n\s*=)", re.I,
+)
+
+
+def _evidence_unit(frame, units, mentions):
+    """For count and adjustment facts, require a unique sentence with relation and filler evidence."""
+    head = frame.predicate_head
+    if len(frame.roles) == 2 and head == "AdjustedFor":
+        filler = frame.roles[1].filler
+        if not isinstance(filler, EntityRef) or filler.mention_id not in mentions:
+            return None
+        symbol = mentions[filler.mention_id].canonical_symbol
+        spellings = [symbol]
+        if symbol.endswith("y"):
+            spellings.append(symbol[:-1] + "ies")
+        matches = [u for u in units if _ADJUSTMENT.search(u.text)
+                   and any(_find_surfaces(word, u.text) for word in spellings)]
+    else:
+        filler = frame.roles[-1].filler
+        if not isinstance(filler, ValueRef):
+            return None
+        value = filler.value
+        wrapped = re.fullmatch(r"\(PointMass\s+([-+]?\d+(?:\.\d+)?)\)", value)
+        value = wrapped.group(1) if wrapped else value
+        if not _NUMERIC_RE.fullmatch(value):
+            return None
+        wanted = Decimal(value)
+        matches = []
+        for unit in units:
+            if head != "AdjustedOddsRatio" and not _COUNT_CONTEXT.search(unit.text):
+                continue
+            for number in _SOURCE_NUMBER.finditer(unit.text):
+                if Decimal(re.sub(r"[,\s]", "", number[0])) != wanted:
+                    continue
+                if re.match(r"\s*(?:%|percent\b|years?\b|months?\b|days?\b|mg\b|kg\b)", unit.text[number.end():], re.I):
+                    continue
+                if head == "AdjustedOddsRatio" and not re.search(
+                    r"(?:\bAOR|adjusted odds ratio)\s*[:=]?\s*$", unit.text[:number.start()], re.I,
+                ):
+                    continue
+                matches.append(unit)
+                break
+    return matches[0] if len(matches) == 1 else None
+
+
 def infer_frame_spans(senf: SENF) -> None:
     """Populate only spans supported by unambiguous source occurrences."""
     mentions = {mention.mention_id: mention for mention in senf.mentions}
@@ -633,6 +706,15 @@ def infer_frame_spans(senf: SENF) -> None:
         unit = units.get(frame.context.source_unit_id)
         if unit is None:
             continue
+        if ((frame.predicate_head in _COUNT_HEADS | {"AdjustedFor"} and len(frame.roles) == 2)
+                or (frame.predicate_head == "AdjustedOddsRatio" and len(frame.roles) == 3)):
+            evidence = _evidence_unit(frame, senf.source_units, mentions)
+            if evidence is None:
+                # The v7 context still needs its structural unit. An absent clause span
+                # distinguishes that fallback from a verified sentence citation.
+                continue
+            unit = evidence
+            frame.context = replace(frame.context, source_unit_id=unit.source_unit_id)
         frame.clause_span = unit.char_span
         component_spans: list[SourceSpan] = []
         complete = True

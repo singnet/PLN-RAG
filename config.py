@@ -93,7 +93,7 @@ class Settings(BaseSettings):
     senf_context_top_k: int = 10
     senf_session_max_frames: int = 200
     senf_use_vector_context: bool = True
-    senf_role_registry: Literal["baseline", "comparison_v1"] = "baseline"
+    senf_role_registry: Literal["baseline", "comparison_v1", "pubmed_count_base", "pubmed_count_expanded"] = "baseline"
     senf_exemplar_enabled: bool = True
     senf_emit_bridge_atoms: bool = False
     senf_weave_top_k: int = Field(default=3, gt=0, le=16)

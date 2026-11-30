@@ -345,3 +345,25 @@ def test_comparison_registry_labels_only_exact_signatures_and_preserves_threshol
     ]
     assert [r.name for r in frames[2].roles] == ["Arg0", "Arg1"]
     assert [r.name for r in extract_senf("s", "", atoms[:1]).frames[0].roles] == ["Arg0", "Arg1"]
+
+
+def test_count_sentence_reference_and_stage_roles_are_independent():
+    text = "The study measured height. Of 4,680 eligible students, 4,654 were included."
+    facts = ["(: eligible (EligibleCount study 4680) (STV 1 1))",
+             "(: included (IncludedCount study 4654) (STV 1 1))"]
+    from core.senf.extractor import SENFExtractor
+    a, b = [SENFExtractor(role_registry=mode).extract("s", text, facts) for mode in
+            ("pubmed_count_base", "pubmed_count_expanded")]
+    for x, y in zip(a.frames, b.frames):
+        assert [r.filler for r in x.roles] == [r.filler for r in y.roles]
+        assert x.context == y.context and x.context.source_unit_id == "s:u1"
+    assert [[r.name for r in f.roles] for f in b.frames] == [
+        ["RecruitmentScope", "EligibleCount"], ["RecruitmentScope", "IncludedCount"]]
+
+
+def test_count_sentence_evidence_abstains_on_ambiguous_or_percentage_matches():
+    from core.senf.extractor import SENFExtractor
+    fact = ["(: group (GroupSize patients (PointMass 32)) (STV 1 1))"]
+    for text in ("The sample response was 32%. The study followed patients.",
+                 "There were 32 patients. Another group included 32 patients."):
+        assert SENFExtractor().extract("s", text, fact).frames[0].clause_span is None
