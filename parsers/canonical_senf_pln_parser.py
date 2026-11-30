@@ -238,7 +238,12 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 and any(_ADJUSTMENT_CUE.search(sentence) for sentence in sentences)):
             hints.append(
                 "; Preserve each stated adjustment as (AdjustedFor analysis_source covariate), "
-                "one fact per listed covariate. Use the model's number, name or distinguishing "
+                "one fact per member explicitly used for adjustment by that owner. An explicit "
+                "reference across sentences can bind a list. If only a class is stated, keep "
+                "that class and its qualifiers. A list of study covariates, measurements, group "
+                "differences or candidate predictors alone does not assert adjustment. Require "
+                "the same evidence before adding a broader study-level adjustment. "
+                "Use the model's number, name or distinguishing "
                 "description as its analysis_source. For a contrast of adjusted and unadjusted "
                 "models use distinct stable symbols. Keep each list with its stated model. "
                 "When the passage attributes adjustment only to the study, keep the study as "
