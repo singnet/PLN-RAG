@@ -41,6 +41,11 @@ from parsers.canonical_pln_parser import CanonicalPLNParser
 
 logger = logging.getLogger(__name__)
 
+_ADJUSTMENT_CUE = re.compile(
+    r"\b(?:unadjusted|adjust(?:s|ed|ing|ments?)?|covariates?|controll?ing for|controlled for)\b",
+    re.IGNORECASE,
+)
+
 _SENF_SKIP_HEADS = frozenset(
     {"SimilarityLink", "ContextLink", "PredicateBridge", "PredicateSimilarity"}
 )
@@ -211,6 +216,36 @@ def _weave_summary(
 
 class CanonicalSENFPLNParser(CanonicalPLNParser):
     """Canonical PLN parser extended with SENF identity, exemplars, and weaves."""
+
+    def context_for_document_batch(self, document, texts, context):
+        """Make a documented adjusted/unadjusted contrast visible across a chunk boundary."""
+        if (not get_settings().senf_analysis_scope_hints
+                or not any(_ADJUSTMENT_CUE.search(sentence) for sentence in texts)):
+            return context
+        if not (re.search(r"\bunadjusted\b", document, re.I)
+                and re.search(r"\badjusted\s+(?:analys[ie]s|models?|regressions?)\b", document, re.I)):
+            return context
+        return [*context,
+                "; This document refers to both unadjusted and adjusted analyses. When the current "
+                "passage describes the covariates used in the adjusted analysis, attach them to "
+                "that analysis (adjusted_analysis), keeping it distinct from unadjusted_analysis. "
+                "A document-level contrast is a naming cue only. Preserve any more specific model "
+                "labels and do not generate a claim absent from the current passage."]
+
+    def _build_parser_inputs_batch(self, texts, context, is_query, concepts):
+        sentences, hints = super()._build_parser_inputs_batch(texts, context, is_query, concepts)
+        if (not is_query and get_settings().senf_analysis_scope_hints
+                and any(_ADJUSTMENT_CUE.search(sentence) for sentence in sentences)):
+            hints.append(
+                "; Preserve each stated adjustment as (AdjustedFor analysis_source covariate), "
+                "one fact per listed covariate. Use the model's number, name or distinguishing "
+                "description as its analysis_source. For a contrast of adjusted and unadjusted "
+                "models use distinct stable symbols. Keep each list with its stated model. "
+                "When the passage attributes adjustment only to the study, keep the study as "
+                "analysis_source. Do not invent a model, distribute a paper-wide adjustment, "
+                "or treat a measured variable, stratifier or matching factor as an adjustment."
+            )
+        return sentences, hints
 
     def __init__(self):
         super().__init__()

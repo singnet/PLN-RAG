@@ -87,12 +87,15 @@ class PLNRAGService:
                 batch_count = len(batches)
                 batch_sizes = [len(batch) for batch in batches]
                 parser_calls = batch_count
+                context_for_batch = getattr(self._parser, "context_for_document_batch", None)
                 for batch in batches:
                     batch_text = " ".join(batch)
                     context, vector = self._vector_store.retrieve_context(
                         batch_text, top_k=self._context_top_k
                     )
                     context = self._enrich_context(context)
+                    if context_for_batch is not None:
+                        context = context_for_batch(text, batch, context)
                     parse_result = self._parser.parse_batch(batch, context)
 
                     if not parse_result.statements:

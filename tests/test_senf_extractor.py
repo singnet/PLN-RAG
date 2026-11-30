@@ -367,3 +367,18 @@ def test_count_sentence_evidence_abstains_on_ambiguous_or_percentage_matches():
     for text in ("The sample response was 32%. The study followed patients.",
                  "There were 32 patients. Another group included 32 patients."):
         assert SENFExtractor().extract("s", text, fact).frames[0].clause_span is None
+
+
+def test_enrolled_eye_citation_requires_matching_number_unit_and_local_group():
+    atom = ["(: eye (EnrolledEyeCount fs_lasik_group (PointMass 41.0)) (STV 1 1))"]
+    text = ("The study enrolled 41 patients. We enrolled 41 eyes in the SMILE group "
+            "and 53 eyes in the FS-LASIK group. We enrolled 41eyes in an FS-LASIK group.")
+    frame = extract_senf("s", text, atom).frames[0]
+    assert text[slice(*frame.clause_span)] == "We enrolled 41eyes in an FS-LASIK group."
+
+
+def test_typed_count_citations_abstain_on_wrong_stage_and_ambiguous_sentences():
+    atom = ["(: n (EnrolledPatientCount study 94) (STV 1 1))"]
+    for text in ("We excluded 94 patients and enrolled 75 patients.",
+                 "We enrolled 94 patients. Another study enrolled 94 patients."):
+        assert extract_senf("s", text, atom).frames[0].clause_span is None

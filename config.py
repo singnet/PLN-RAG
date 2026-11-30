@@ -93,6 +93,7 @@ class Settings(BaseSettings):
     senf_context_top_k: int = 10
     senf_session_max_frames: int = 200
     senf_use_vector_context: bool = True
+    senf_analysis_scope_hints: bool = False
     senf_role_registry: Literal["baseline", "comparison_v1", "pubmed_count_base", "pubmed_count_expanded"] = "baseline"
     senf_exemplar_enabled: bool = True
     senf_emit_bridge_atoms: bool = False

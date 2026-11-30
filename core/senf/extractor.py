@@ -642,7 +642,7 @@ def _source_unit_for_span(units: list[SourceUnit], span: Optional[SourceSpan]) -
 
 _COUNT_HEADS = {
     "EligibleCount", "IncludedCount", "GroupSize", "SampleSize", "SampleSizeDist",
-    "ParticipantCount", "SelectedParticipantCount",
+    "ParticipantCount", "SelectedParticipantCount", "EnrolledEyeCount", "EnrolledPatientCount", "StudySubjectCount",
 }
 _SOURCE_NUMBER = re.compile(r"(?<![\w.])[-+]?(?:\d{1,3}(?:[,\u00a0\u202f\u2009 ]\d{3})+|\d+)(?:\.\d+)?(?!\w|\.\d)")
 _ADJUSTMENT = re.compile(r"\b(?:adjust(?:ed|ment|ing)|covariates?|control(?:led|ling) for)\b", re.I)
@@ -651,6 +651,45 @@ _COUNT_CONTEXT = re.compile(
     r"subjects?|respondents?|included|eligible|enrolled|selected|recruited|surveyed|"
     r"participated|analysed|analyzed|n\s*=)", re.I,
 )
+
+
+_COUNTED_UNITS = {
+    "EnrolledEyeCount": r"eyes?",
+    "EnrolledPatientCount": r"patients?",
+    "StudySubjectCount": r"(?:study\s+)?(?:subjects?|participants?|people|individuals?)",
+}
+
+
+def _supports_typed_count(text, head, wanted, group):
+    unit = _COUNTED_UNITS[head]
+    pattern = rf"(?<![\w.,])([0-9]+(?:[,\u00a0\u202f\u2009 ][0-9]{{3}})*)\s*{unit}\b"
+    if head.startswith("Enrolled") and not re.search(r"\b(?:enroll?ed|recruited|included)\b", text, re.I):
+        return False
+    for number in re.finditer(pattern, text, re.I):
+        if Decimal(re.sub(r"[,\s]", "", number[1])) != wanted:
+            continue
+        before = text[:number.start()]
+        if re.search(r"\b(?:excluded|screened|withdrew|lost)\s*$", before, re.I):
+            continue
+        if re.match(r"\s+(?:were\s+)?(?:excluded|withdrew|lost)\b", text[number.end():], re.I):
+            continue
+        if head != "EnrolledEyeCount":
+            return True
+        # For grouped eyes the same local phrase must identify the group. Never
+        # borrow a group label across the next count, conjunction or clause.
+        if not group:
+            continue
+        tokens = [part for part in group.split("_") if part not in ("group", "arm")]
+        if not tokens:
+            continue
+        group_name = r"[\s-]+".join(map(re.escape, tokens))
+        following = re.split(r"\b(?:and|or)\b|[;,.()\d]", text[number.end():], 1, flags=re.I)[0]
+        if re.match(rf"\s+(?:in|from)\s+(?:(?:a|an|the)\s+)?{group_name}\b", following, re.I):
+            return True
+        if re.search(rf"\b{group_name}(?:\s+(?:group|arm))?\s*(?:(?:included|enrolled|had)\s+|[:(]\s*)$",
+                     text[:number.start()], re.I):
+            return True
+    return False
 
 
 def _evidence_unit(frame, units, mentions):
@@ -677,6 +716,11 @@ def _evidence_unit(frame, units, mentions):
             return None
         wanted = Decimal(value)
         matches = []
+        if head in _COUNTED_UNITS:
+            scope = frame.roles[0].filler
+            group = mentions[scope.mention_id].canonical_symbol if isinstance(scope, EntityRef) and scope.mention_id in mentions else None
+            matches = [u for u in units if _supports_typed_count(u.text, head, wanted, group)]
+            return matches[0] if len(matches) == 1 else None
         for unit in units:
             if head != "AdjustedOddsRatio" and not _COUNT_CONTEXT.search(unit.text):
                 continue

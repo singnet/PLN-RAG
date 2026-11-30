@@ -1053,3 +1053,19 @@ class TestFactoryRegistration:
         monkeypatch.setattr(parsers, "get_settings", lambda: type("S", (), {"parser": "nope"})())
         with pytest.raises(ValueError, match="canonical_senf_pln"):
             parsers.get_parser()
+
+
+def test_document_scope_hint_requires_local_adjustment_and_a_documented_contrast(monkeypatch):
+    from config import get_settings
+    from parsers.canonical_senf_pln_parser import CanonicalSENFPLNParser
+    parser = object.__new__(CanonicalSENFPLNParser)
+    context = ["existing context"]
+    batch = ["Analyses were adjusted for age."]
+    doc = "In the unadjusted analysis the result was positive. In the adjusted analysis it was null."
+    monkeypatch.setattr(get_settings(), "senf_analysis_scope_hints", False)
+    assert parser.context_for_document_batch(doc, batch, context) == context
+    monkeypatch.setattr(get_settings(), "senf_analysis_scope_hints", True)
+    assert parser.context_for_document_batch(doc, ["Participants completed follow-up."], context) == context
+    assert parser.context_for_document_batch("This study adjusted for age.", batch, context) == context
+    assert parser.context_for_document_batch(doc, batch, context)[-1].startswith("; This document")
+    assert context == ["existing context"]
