@@ -84,3 +84,18 @@ python3 scripts/demo_senf_role_expansion.py restart
 ```
 
 The controlled demonstration supplies fixed upstream model outputs, including a deliberately reversed development signature. Proposal and evaluation use the configured model. To also exercise ordinary NL-to-PLN generation, run both phases with `--live-extraction` in a second fresh directory and collection. Neither mode passes a target predicate to discovery. The held-out transfer sources are the Smithsonian's Hope Diamond history and Genesis 25:34 in the King James edition. Exact passages, source URLs and synthetic controls are in `tests/fixtures/senf_roles/expansion-documents.json`.
+
+### Clean-checkout results with Kimi
+
+The text-only donation example has no predicate names or atoms. Use a fresh collection and expansion directory for this stream. Run `python3 scripts/demo_senf_role_expansion.py ingest --live-extraction --documents tests/fixtures/senf_roles/plain-donations.json`, then repeat with `restart` in place of `ingest`.
+
+| Upstream inputs | Discovered signature | Supported roles on synthetic controls | Supported roles on independently sourced documents | Decision |
+|---|---|---:|---:|---|
+| Live, text-only donations | Donated/3 | 6/6 | 6/6 | Activated |
+| Controlled custody generations | CustodyChange/3 | 6/6 | 6/6 | Activated |
+| Controlled, reversed development order | TransferRecord/3 | 1/3 | No documents scored | Withheld on first direction error |
+| Live generation on the custody passages | handed/3 | 9/9 | 7/9 | Pending on two item bindings |
+
+Both activated entries retained 6/6 previously correct Stress25 answers. No executed query or proof conclusion changed. All three tested candidate signatures had zero occurrences in accepted Stress25 inputs. A separate diagnostic replay also passed for the withheld entry. Its direction error was visible on the held-out passage. On each activation run, restarting the service revalidated seven inherited records and one newly labeled record through both vector and branch retrieval.
+
+The custody and donation evaluations shared the Hope Diamond passage. The live custody generator split one coordinated object into two atoms. The passage reader returned the complete object list, leaving the individual matches unresolved. These counts reflect LLM-assessed support on a small integration fixture. Live generations and role names can vary across repeated provider calls.

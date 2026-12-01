@@ -1,0 +1,10 @@
+[
+  {"id":"dev-1","kind":"synthetic","text":"Mira donated the radio to the archive."},
+  {"id":"dev-2","kind":"synthetic","text":"The camera was donated to Asha by Noor."},
+  {"id":"dev-3","kind":"synthetic","text":"The museum donated the lamp to Ren."},
+  {"id":"direction-1","kind":"synthetic","text":"Lin donated the book to Ada."},
+  {"id":"direction-2","kind":"synthetic","text":"Ada donated the book to Lin."},
+  {"id":"https://naturalhistory.si.edu/explore/collections/hope-diamond-history","kind":"independent","text":"In 1958, Harry Winston donated the Hope Diamond to the Smithsonian Institution."},
+  {"id":"https://airandspace.si.edu/collection-objects/beechcraft-king-air-65-90/nasm_A20000795000","kind":"independent","text":"In July of 2000, when the exhibit closed, Raytheon donated the aircraft to the Museum."},
+  {"id":"after-check","kind":"synthetic","text":"Theo donated the compass to Kai."}
+]
