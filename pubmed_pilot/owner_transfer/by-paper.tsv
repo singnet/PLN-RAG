@@ -1,0 +1,7 @@
+pmid	stratum	origin	predecessor_original_paper	predecessor_original_strict	predecessor_variant_paper	predecessor_variant_strict	predecessor_pair_success	candidate_original_paper	candidate_original_strict	candidate_variant_paper	candidate_variant_strict	candidate_pair_success
+41322081	family	emitted_persisted	supported	supported	supported	unsupported	True	supported	unresolved	supported	unsupported	False
+41032231	family	source_authored	supported	supported	supported	unsupported	True	supported	unresolved	supported	unsupported	False
+38860394	stage	emitted_persisted	supported	supported	supported	unresolved	False	supported	supported	supported	unresolved	False
+38697627	stage	source_authored	supported	unsupported	supported	unsupported	False	supported	unsupported	supported	unsupported	False
+36014915	reporting	emitted_persisted	supported	supported	supported	unsupported	True	supported	supported	supported	unsupported	True
+37284215	reporting	emitted_persisted	supported	supported	supported	unresolved	False	supported	supported	supported	unresolved	False

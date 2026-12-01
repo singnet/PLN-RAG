@@ -1,0 +1,7 @@
+pmid	all_targets	recoverable	previous_correct	repaired_correct	wrong	unresolved	gain	regression	wrong_endpoint_joins	stage_swaps	unsupported_family_assignments	added_records
+41285125	5	5	5	5	0	0	0	0	0	0	0	0
+40749780	8	8	8	8	0	0	0	0	0	0	0	0
+41148145	1	0	0	0	0	1	0	0	0	0	0	0
+33983438	2	1	0	0	0	2	0	0	0	0	0	0
+37898163	3	0	0	0	0	3	0	0	0	0	0	0
+34675015	2	2	2	2	0	0	0	0	0	0	0	0

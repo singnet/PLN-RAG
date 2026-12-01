@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-30T13:06:13.662757+00:00",
+  "files": {
+    "protocol.md": "cd847abb31ccb70b8c5f61bfd2615b8da1578e3b63216bac4592443de24d984c",
+    "experiment.py": "aa04f54e85b3422bc9ee399d3ca190bac579dab6b0fe349694e633e5e56cdcd4",
+    "checker.txt": "fdd6093dcfd36eec0392d197b8e431a4f29ca532da21ddfa290c6b730d4b9640",
+    "owners.txt": "264ca7bc561192ec81b25250c2c76a6753a174f1ace25baf97a3d17064de9a70",
+    "compare.txt": "53972baa71197099199feea3cb1d1a7e6df4ea8ee98f23cc1245512d8684d692",
+    "dev-inputs.json": "8edc9c953bd96ba960c3655f716f5162c794ff5192e23f4544bc2abd2d49f520"
+  },
+  "source": "81853e8135d2f09c6a9dd9e7ced8200fb9161f524f0317ef7a7afb3611ae50da",
+  "runner": "30c3bd9045e7c87f3c770e5b94059d86efd79b1a841c8cf2cac4a4356a9ca880",
+  "readouts": "9c2ca4d6e63ef24e1e7056af93bb44d8fdab8f24c7de5f52d6557c1913dbf5ff"
+}

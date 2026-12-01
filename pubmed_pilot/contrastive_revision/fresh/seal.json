@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-01T12:04:06.450985+00:00",
+  "commit": "80191c18702a44341848a002995c539e53bfe384",
+  "programs": {
+    "baseline": "98453b8d866ff0158c7850df7ebc30c733537d19a4b4558d3e85ef9e7047754e",
+    "previous": "bac1da48eb35258b5884f44c6b2d2515843cbae1a11954a15a5016f4ca1b1f5f",
+    "revision": "d92c2e30bd4ba9fd44e65d7e47e9e87624796bb2b0671e8967b7692343adefba"
+  },
+  "generation": {
+    "temperature": null,
+    "max_tokens": null,
+    "cache": false,
+    "num_retries": 3
+  },
+  "model": "openrouter/moonshotai/kimi-k3",
+  "image": "sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa",
+  "active_analysis_scope_hint": true,
+  "collective_hint": false,
+  "files": {
+    "development/seal.json": "48584f8fc1804723e15c077d9485e15907acb523f851d62be34fdfd362d188ea",
+    "development/prefreeze-paired-traces.json": "aaba6b68ee525d92629d5de4b818d0e58ed2a449342aca89a6ec2c1821f56244",
+    "development/report.md": "4fcaa3b5756cdca709e506aca978098a31ddfe61911d7194a514ba24344bc89f",
+    "selection-rule.json": "c2b64a9edef8e5ad4e00e6f7d5dd5d4256fcc2840d0272e1e71d5c710c3bf19a",
+    "protocol.md": "a34e69631c4698297fd8c6b09b29f1d6c4a554e0d847ccb9045a0d40996346c8",
+    "select_papers.py": "194d958ce6f0d4b3dbdbe9d733ffed5228759d9456a859f20fe3665feb13a282",
+    "inventory.py": "318282f8baf964783e9e374f816050f2d8e340b594ed7d077acacaf2a74746c6",
+    "examples.json": "ed115a36f33981a1462ec3655d1a3342dda7a2609b0f34eb4b098add349515a4",
+    "program.json": "d92c2e30bd4ba9fd44e65d7e47e9e87624796bb2b0671e8967b7692343adefba",
+    "capture.py": "e36cd3c4d53b5b4c094514596e51e0ee3cf42295e23ca945b1ebcae5d27fbd29",
+    "views.py": "a0fc4b01721dab19380b46b9569ce0e918de5fcbc5e03747b7d96455f7d2bbe6",
+    "grade.py": "f0303a1e0c386f570cbf4468335d6a45b553c1bfb7f31b76859be3acd4eca8dc",
+    "grade-instructions.txt": "a041b38e0428d4a37efe358d3984d761f959240d494db425ba09918d90d4b0fa",
+    "links.py": "e9f84101a689e20d85d6c4f8399ec25bff297a10e5bc37a6178a1e72eabd847f",
+    "link-instructions.txt": "c38e0cc08006b409d5b90cee675116af4038c8b96be31beb4ac3e10d0b010516",
+    "summarize.py": "882ed18ee941604d562456f63b390057c90985ffaf5affa7db7e91d74d6c0c3f",
+    "run.sh": "db185c63226f4a7aba2d9b827f00715b5cdd0a518ece3a2930c19d96c762dfb9",
+    "fresh/inventory.json": "8ad7517bf8bea7c02ac852c7d15a02cb1334e8f9a00e19fa698cefe668699002",
+    "fresh/corpus.jsonl": "288ccdfe9d65683a849c2db137bc08b5e03f4158a0009e64556dc3b9475508ae",
+    "fresh/screening.json": "be5ca8e650109c86b632c306ab0e7e196cae86339e63353a5c3232a69345c786",
+    "../contrastive_generation/freeze.json": "bd902e637e6cd861eab880d3489eece067c082d4540f68be8a71a16d50b36e9a",
+    "../contrastive_generation/program.json": "bac1da48eb35258b5884f44c6b2d2515843cbae1a11954a15a5016f4ca1b1f5f",
+    "pools/crude.json": "04e296b3c7cfd978c1f9a3cc59ea182cc8f34b24a21014d0773f701a535be6c3",
+    "pools/family.json": "16f39301aa772fa54e288ae94c3528a5fac3f844211d3a162fcd0410ac87e058",
+    "pools/initial.json": "19865a24db3997a27c7689a760f98a1e3e199fb798b5bc284545b806626dd1be",
+    "pools/separate.json": "53277db36a56f8c4ababab9a840734e130182094763ca058a18233720986ccc6",
+    "pools/strata.json": "565819a96d050f182ed73d5f29f1abfa273e1fbd9f4e607c69aabccc17353690"
+  }
+}

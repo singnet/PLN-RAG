@@ -1,0 +1,94 @@
+[
+  {
+    "issue": "LINK-35382779-F2.7",
+    "pmid": "35382779",
+    "stage": "sentence linker",
+    "status": "open",
+    "signature": "EnrolledEyeCount",
+    "accepted_atoms": [
+      "(: fs_lasik_eye (EnrolledEyeCount fs_lasik_group (PointMass 41.0)) (STV 1.0 1.0))"
+    ],
+    "stored_excerpt": "The mean preoperative manifest cylinder was -2.65 ± 0.77D in the FS-LASIK group and 2.51 ± 0.56D in the SMILE group (P = 0.302).",
+    "supporting_sources": [
+      {
+        "id": "T02",
+        "scope": "group",
+        "stage_or_group": "FS-LASIK with compensation of cyclotorsion group",
+        "count": "41",
+        "unit": "eyes",
+        "quote": "41eyes in an FS-LASIK with compensation of cyclotorsion group",
+        "cluster": "analysis"
+      }
+    ],
+    "regression": "The existing accepted count resolves to its source-supported count sentence with identical claim and roles."
+  },
+  {
+    "issue": "LINK-35382779-F2.8",
+    "pmid": "35382779",
+    "stage": "sentence linker",
+    "status": "open",
+    "signature": "EnrolledEyeCount",
+    "accepted_atoms": [
+      "(: smile_eye (EnrolledEyeCount smile_group (PointMass 53.0)) (STV 1.0 1.0))"
+    ],
+    "stored_excerpt": "The mean preoperative manifest cylinder was -2.65 ± 0.77D in the FS-LASIK group and 2.51 ± 0.56D in the SMILE group (P = 0.302).",
+    "supporting_sources": [
+      {
+        "id": "T03",
+        "scope": "group",
+        "stage_or_group": "SMILE with stringent head positioning control group",
+        "count": "53",
+        "unit": "eyes",
+        "quote": "53 eyes in a SMILE with stringent head positioning control group",
+        "cluster": "analysis"
+      }
+    ],
+    "regression": "The existing accepted count resolves to its source-supported count sentence with identical claim and roles."
+  },
+  {
+    "issue": "LINK-35382779-F2.6",
+    "pmid": "35382779",
+    "stage": "sentence linker",
+    "status": "open",
+    "signature": "EnrolledPatientCount",
+    "accepted_atoms": [
+      "(: enrolled_patient (EnrolledPatientCount this_study (PointMass 94.0)) (STV 1.0 1.0))"
+    ],
+    "stored_excerpt": "The results of vision and refraction were analyzed and compared between groups with the right eye.",
+    "supporting_sources": [
+      {
+        "id": "T01",
+        "scope": "study",
+        "stage_or_group": "enrolled overall sample",
+        "count": "94",
+        "unit": "patients",
+        "quote": "The study enrolled 94 patients (41eyes in an FS-LASIK with compensation of cyclotorsion group and 53 eyes in a SMILE with stringent head positioning control group.",
+        "cluster": "recruitment"
+      }
+    ],
+    "regression": "The existing accepted count resolves to its source-supported count sentence with identical claim and roles."
+  },
+  {
+    "issue": "LINK-33586840-F1.17",
+    "pmid": "33586840",
+    "stage": "sentence linker",
+    "status": "open",
+    "signature": "StudySubjectCount",
+    "accepted_atoms": [
+      "(: study_subject_count (StudySubjectCount study_1 768) (STV 1.0 1.0))"
+    ],
+    "stored_excerpt": "OBJECTIVES: Ergonomic hazards account for a substantial proportion of work-related diseases and injuries among hairdressers.",
+    "supporting_sources": [
+      {
+        "id": "T01",
+        "scope": "study",
+        "stage_or_group": "overall study subjects",
+        "count": "768",
+        "unit": "people",
+        "quote": "This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India.",
+        "cluster": "analysis"
+      }
+    ],
+    "regression": "The existing accepted count resolves to its source-supported count sentence with identical claim and roles."
+  }
+]

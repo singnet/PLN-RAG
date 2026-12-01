@@ -1,0 +1,233 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a17",
+        "a2",
+        "a20",
+        "a11"
+      ],
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Regression analysis adjusted for age across GHQ, MD adherence, and PMS estimates."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a48",
+        "a2",
+        "a20",
+        "a11"
+      ],
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Smoking listed among adjustment variables for the three adjusted estimates."
+    },
+    {
+      "id": "T03",
+      "correct": true,
+      "witness": [
+        "a37",
+        "a2",
+        "a20",
+        "a11"
+      ],
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Waist-hip ratio listed among adjustment variables."
+    },
+    {
+      "id": "T04",
+      "correct": true,
+      "witness": [
+        "a26",
+        "a2",
+        "a20",
+        "a11"
+      ],
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "BMI listed among adjustment variables."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a17"
+      ],
+      "claim": "PCOS regression analysis adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a48"
+      ],
+      "claim": "PCOS regression analysis adjusted for smoking",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a37"
+      ],
+      "claim": "PCOS regression analysis adjusted for waist-hip ratio",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a26"
+      ],
+      "claim": "PCOS regression analysis adjusted for BMI",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a2"
+      ],
+      "claim": "PCOS associated with mental health problems (higher GHQ), adjusted OR 1.09",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "PCOS associated with lower Mediterranean diet adherence, adjusted OR 0.86",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a11"
+      ],
+      "claim": "PCOS associated with premenstrual syndrome, adjusted OR 1.06",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a31"
+      ],
+      "claim": "PCOS associated with mental health problems",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "PCOS is associated with mental health problems indicated by a higher GHQ score"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a45"
+      ],
+      "claim": "PCOS associated with premenstrual syndrome",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a53"
+      ],
+      "claim": "PCOS associated with lower Mediterranean diet adherence",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05)"
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "a9",
+    "a10",
+    "a12",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a18",
+    "a19",
+    "a21",
+    "a22",
+    "a23",
+    "a24",
+    "a25",
+    "a27",
+    "a28",
+    "a29",
+    "a30",
+    "a32",
+    "a33",
+    "a34",
+    "a35",
+    "a36",
+    "a38",
+    "a39",
+    "a40",
+    "a41",
+    "a42",
+    "a43",
+    "a44",
+    "a46",
+    "a47",
+    "a49",
+    "a50",
+    "a51",
+    "a52",
+    "a54",
+    "a55",
+    "a56"
+  ]
+}

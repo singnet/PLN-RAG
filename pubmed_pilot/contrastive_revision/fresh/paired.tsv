@@ -1,0 +1,154 @@
+pmid	stage	distinction	comparator	candidate	opportunities	correct_before	correct_after	gains	losses	available_to_fix
+38110904	raw	all	baseline	previous	5	5	5			0
+38110904	raw	collective	baseline	previous	5	5	5			0
+38110904	raw	all	baseline	revision	5	5	4		T04	0
+38110904	raw	collective	baseline	revision	5	5	4		T04	0
+38110904	raw	all	previous	revision	5	5	4		T04	0
+38110904	raw	collective	previous	revision	5	5	4		T04	0
+38110904	accepted	all	baseline	previous	5	5	5			0
+38110904	accepted	collective	baseline	previous	5	5	5			0
+38110904	accepted	all	baseline	revision	5	5	4		T04	0
+38110904	accepted	collective	baseline	revision	5	5	4		T04	0
+38110904	accepted	all	previous	revision	5	5	4		T04	0
+38110904	accepted	collective	previous	revision	5	5	4		T04	0
+38110904	retrieved	all	baseline	previous	5	5	5			0
+38110904	retrieved	collective	baseline	previous	5	5	5			0
+38110904	retrieved	all	baseline	revision	5	5	4		T04	0
+38110904	retrieved	collective	baseline	revision	5	5	4		T04	0
+38110904	retrieved	all	previous	revision	5	5	4		T04	0
+38110904	retrieved	collective	previous	revision	5	5	4		T04	0
+37338427	raw	adjustment	baseline	previous	4	4	2		T04,T05	0
+37338427	raw	all	baseline	previous	5	4	3	T01	T04,T05	1
+37338427	raw	collective	baseline	previous	1	0	1	T01		1
+37338427	raw	adjustment	baseline	revision	4	4	2		T04,T05	0
+37338427	raw	all	baseline	revision	5	4	3	T01	T04,T05	1
+37338427	raw	collective	baseline	revision	1	0	1	T01		1
+37338427	raw	adjustment	previous	revision	4	2	2			2
+37338427	raw	all	previous	revision	5	3	3			2
+37338427	raw	collective	previous	revision	1	1	1			0
+37338427	accepted	adjustment	baseline	previous	4	4	2		T04,T05	0
+37338427	accepted	all	baseline	previous	5	4	3	T01	T04,T05	1
+37338427	accepted	collective	baseline	previous	1	0	1	T01		1
+37338427	accepted	adjustment	baseline	revision	4	4	2		T04,T05	0
+37338427	accepted	all	baseline	revision	5	4	3	T01	T04,T05	1
+37338427	accepted	collective	baseline	revision	1	0	1	T01		1
+37338427	accepted	adjustment	previous	revision	4	2	2			2
+37338427	accepted	all	previous	revision	5	3	3			2
+37338427	accepted	collective	previous	revision	1	1	1			0
+37338427	retrieved	adjustment	baseline	previous	4	4	2		T04,T05	0
+37338427	retrieved	all	baseline	previous	5	4	3	T01	T04,T05	1
+37338427	retrieved	collective	baseline	previous	1	0	1	T01		1
+37338427	retrieved	adjustment	baseline	revision	4	4	2		T04,T05	0
+37338427	retrieved	all	baseline	revision	5	4	3	T01	T04,T05	1
+37338427	retrieved	collective	baseline	revision	1	0	1	T01		1
+37338427	retrieved	adjustment	previous	revision	4	2	2			2
+37338427	retrieved	all	previous	revision	5	3	3			2
+37338427	retrieved	collective	previous	revision	1	1	1			0
+37126347	raw	adjusted stage HR	baseline	previous	6	6	6			0
+37126347	raw	all	baseline	previous	35	34	15		T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28	1
+37126347	raw	qualified class	baseline	previous	1	0	0			1
+37126347	raw	separate owner	baseline	previous	28	28	9		T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28	0
+37126347	raw	adjusted stage HR	baseline	revision	6	6	6			0
+37126347	raw	all	baseline	revision	35	34	34			1
+37126347	raw	qualified class	baseline	revision	1	0	0			1
+37126347	raw	separate owner	baseline	revision	28	28	28			0
+37126347	raw	adjusted stage HR	previous	revision	6	6	6			0
+37126347	raw	all	previous	revision	35	15	34	T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28		20
+37126347	raw	qualified class	previous	revision	1	0	0			1
+37126347	raw	separate owner	previous	revision	28	9	28	T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28		19
+37126347	accepted	adjusted stage HR	baseline	previous	6	6	6			0
+37126347	accepted	all	baseline	previous	35	34	15		T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28	1
+37126347	accepted	qualified class	baseline	previous	1	0	0			1
+37126347	accepted	separate owner	baseline	previous	28	28	9		T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28	0
+37126347	accepted	adjusted stage HR	baseline	revision	6	6	6			0
+37126347	accepted	all	baseline	revision	35	34	34			1
+37126347	accepted	qualified class	baseline	revision	1	0	0			1
+37126347	accepted	separate owner	baseline	revision	28	28	28			0
+37126347	accepted	adjusted stage HR	previous	revision	6	6	6			0
+37126347	accepted	all	previous	revision	35	15	34	T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28		20
+37126347	accepted	qualified class	previous	revision	1	0	0			1
+37126347	accepted	separate owner	previous	revision	28	9	28	T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28		19
+37126347	retrieved	adjusted stage HR	baseline	previous	6	6	6			0
+37126347	retrieved	all	baseline	previous	35	34	15		T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28	1
+37126347	retrieved	qualified class	baseline	previous	1	0	0			1
+37126347	retrieved	separate owner	baseline	previous	28	28	9		T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28	0
+37126347	retrieved	adjusted stage HR	baseline	revision	6	6	6			0
+37126347	retrieved	all	baseline	revision	35	34	34			1
+37126347	retrieved	qualified class	baseline	revision	1	0	0			1
+37126347	retrieved	separate owner	baseline	revision	28	28	28			0
+37126347	retrieved	adjusted stage HR	previous	revision	6	6	6			0
+37126347	retrieved	all	previous	revision	35	15	34	T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28		20
+37126347	retrieved	qualified class	previous	revision	1	0	0			1
+37126347	retrieved	separate owner	previous	revision	28	9	28	T10,T11,T12,T13,T14,T15,T16,T17,T18,T19,T20,T21,T22,T23,T24,T25,T26,T27,T28		19
+31977011	raw	adjusted stage HR	baseline	previous	1	1	0		T06	0
+31977011	raw	adjustment	baseline	previous	4	4	4			0
+31977011	raw	all	baseline	previous	7	7	6		T06	0
+31977011	raw	crude stage HR	baseline	previous	1	1	1			0
+31977011	raw	stratification	baseline	previous	1	1	1			0
+31977011	raw	adjusted stage HR	baseline	revision	1	1	1			0
+31977011	raw	adjustment	baseline	revision	4	4	4			0
+31977011	raw	all	baseline	revision	7	7	7			0
+31977011	raw	crude stage HR	baseline	revision	1	1	1			0
+31977011	raw	stratification	baseline	revision	1	1	1			0
+31977011	raw	adjusted stage HR	previous	revision	1	0	1	T06		1
+31977011	raw	adjustment	previous	revision	4	4	4			0
+31977011	raw	all	previous	revision	7	6	7	T06		1
+31977011	raw	crude stage HR	previous	revision	1	1	1			0
+31977011	raw	stratification	previous	revision	1	1	1			0
+31977011	accepted	adjusted stage HR	baseline	previous	1	1	0		T06	0
+31977011	accepted	adjustment	baseline	previous	4	4	4			0
+31977011	accepted	all	baseline	previous	7	7	6		T06	0
+31977011	accepted	crude stage HR	baseline	previous	1	1	1			0
+31977011	accepted	stratification	baseline	previous	1	1	1			0
+31977011	accepted	adjusted stage HR	baseline	revision	1	1	1			0
+31977011	accepted	adjustment	baseline	revision	4	4	4			0
+31977011	accepted	all	baseline	revision	7	7	7			0
+31977011	accepted	crude stage HR	baseline	revision	1	1	1			0
+31977011	accepted	stratification	baseline	revision	1	1	1			0
+31977011	accepted	adjusted stage HR	previous	revision	1	0	1	T06		1
+31977011	accepted	adjustment	previous	revision	4	4	4			0
+31977011	accepted	all	previous	revision	7	6	7	T06		1
+31977011	accepted	crude stage HR	previous	revision	1	1	1			0
+31977011	accepted	stratification	previous	revision	1	1	1			0
+31977011	retrieved	adjusted stage HR	baseline	previous	1	1	0		T06	0
+31977011	retrieved	adjustment	baseline	previous	4	4	0		T01,T02,T03,T04	0
+31977011	retrieved	all	baseline	previous	7	7	1		T01,T02,T03,T04,T05,T06	0
+31977011	retrieved	crude stage HR	baseline	previous	1	1	0		T05	0
+31977011	retrieved	stratification	baseline	previous	1	1	1			0
+31977011	retrieved	adjusted stage HR	baseline	revision	1	1	1			0
+31977011	retrieved	adjustment	baseline	revision	4	4	4			0
+31977011	retrieved	all	baseline	revision	7	7	7			0
+31977011	retrieved	crude stage HR	baseline	revision	1	1	1			0
+31977011	retrieved	stratification	baseline	revision	1	1	1			0
+31977011	retrieved	adjusted stage HR	previous	revision	1	0	1	T06		1
+31977011	retrieved	adjustment	previous	revision	4	0	4	T01,T02,T03,T04		4
+31977011	retrieved	all	previous	revision	7	1	7	T01,T02,T03,T04,T05,T06		6
+31977011	retrieved	crude stage HR	previous	revision	1	0	1	T05		1
+31977011	retrieved	stratification	previous	revision	1	1	1			0
+24707840	raw	adjustment	baseline	previous	5	0	5	T01,T02,T03,T04,T05		5
+24707840	raw	all	baseline	previous	6	0	6	T01,T02,T03,T04,T05,T06		6
+24707840	raw	stratification	baseline	previous	1	0	1	T06		1
+24707840	raw	adjustment	baseline	revision	5	0	0			5
+24707840	raw	all	baseline	revision	6	0	1	T06		6
+24707840	raw	stratification	baseline	revision	1	0	1	T06		1
+24707840	raw	adjustment	previous	revision	5	5	0		T01,T02,T03,T04,T05	0
+24707840	raw	all	previous	revision	6	6	1		T01,T02,T03,T04,T05	0
+24707840	raw	stratification	previous	revision	1	1	1			0
+24707840	accepted	adjustment	baseline	previous	5	0	5	T01,T02,T03,T04,T05		5
+24707840	accepted	all	baseline	previous	6	0	6	T01,T02,T03,T04,T05,T06		6
+24707840	accepted	stratification	baseline	previous	1	0	1	T06		1
+24707840	accepted	adjustment	baseline	revision	5	0	0			5
+24707840	accepted	all	baseline	revision	6	0	1	T06		6
+24707840	accepted	stratification	baseline	revision	1	0	1	T06		1
+24707840	accepted	adjustment	previous	revision	5	5	0		T01,T02,T03,T04,T05	0
+24707840	accepted	all	previous	revision	6	6	1		T01,T02,T03,T04,T05	0
+24707840	accepted	stratification	previous	revision	1	1	1			0
+24707840	retrieved	adjustment	baseline	previous	5	0	5	T01,T02,T03,T04,T05		5
+24707840	retrieved	all	baseline	previous	6	0	6	T01,T02,T03,T04,T05,T06		6
+24707840	retrieved	stratification	baseline	previous	1	0	1	T06		1
+24707840	retrieved	adjustment	baseline	revision	5	0	0			5
+24707840	retrieved	all	baseline	revision	6	0	1	T06		6
+24707840	retrieved	stratification	baseline	revision	1	0	1	T06		1
+24707840	retrieved	adjustment	previous	revision	5	5	0		T01,T02,T03,T04,T05	0
+24707840	retrieved	all	previous	revision	6	6	1		T01,T02,T03,T04,T05	0
+24707840	retrieved	stratification	previous	revision	1	1	1			0

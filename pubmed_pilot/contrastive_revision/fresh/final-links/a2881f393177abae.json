@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "id": "T02",
+      "level": "direct",
+      "used": [
+        "q2"
+      ],
+      "clauses": [
+        "in age and sociodemographic-adjusted models",
+        "network stressors were significantly associated with daytime"
+      ],
+      "excerpts": [
+        "RESULTS: In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10)."
+      ]
+    },
+    {
+      "id": "T03",
+      "level": "direct",
+      "used": [
+        "q2"
+      ],
+      "clauses": [
+        "in age and sociodemographic-adjusted models",
+        "network stressors were significantly associated with daytime"
+      ],
+      "excerpts": [
+        "RESULTS: In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10)."
+      ]
+    },
+    {
+      "id": "T04",
+      "level": "missing",
+      "used": [],
+      "clauses": [
+        "network stressors were significantly associated with daytime",
+        "associations persisted after adjustment for cardiovascular and psychosocial risk factors"
+      ],
+      "excerpts": []
+    },
+    {
+      "id": "T05",
+      "level": "missing",
+      "used": [],
+      "clauses": [
+        "network stressors were significantly associated with daytime",
+        "associations persisted after adjustment for cardiovascular and psychosocial risk factors"
+      ],
+      "excerpts": []
+    }
+  ]
+}

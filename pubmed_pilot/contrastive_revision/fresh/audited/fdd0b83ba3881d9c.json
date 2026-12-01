@@ -1,0 +1,92 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a2",
+          "a33"
+        ]
+      ],
+      "near": [],
+      "quote": "including the components of CHA2DS2-VASc score",
+      "reason": "p0 lists CHA2DS2-VASc components among the multivariate Cox adjustment set for the high-RWT/stroke-SE model."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a33",
+          "a39"
+        ]
+      ],
+      "near": [],
+      "quote": "left atrial diameter",
+      "reason": "p0 names left atrial diameter in the same multivariate Cox adjustment set."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a33",
+          "a41"
+        ]
+      ],
+      "near": [],
+      "quote": "oral anticoagulant prescription at baseline",
+      "reason": "p0 names baseline oral anticoagulant prescription in the multivariate Cox adjustment set."
+    },
+    {
+      "id": "T04",
+      "paths": [
+        [
+          "a33",
+          "a36"
+        ]
+      ],
+      "near": [],
+      "quote": "type of AF",
+      "reason": "p0 names type of AF in the multivariate Cox adjustment set; AF = atrial fibrillation."
+    },
+    {
+      "id": "T05",
+      "paths": [
+        [
+          "a15"
+        ]
+      ],
+      "near": [
+        "a38"
+      ],
+      "quote": "unadjusted hazard ratio (HR), 1.91",
+      "reason": "p1 explicitly labels the 1.91 HR as unadjusted for high-RWT vs low-RWT ischaemic stroke/SE; a38 is only the CI."
+    },
+    {
+      "id": "T06",
+      "paths": [
+        [
+          "a33"
+        ]
+      ],
+      "near": [
+        "a44"
+      ],
+      "quote": "adjusted HR, 1.81",
+      "reason": "p1 gives adjusted HR 1.81 from the multivariate Cox model for high RWT and ischaemic stroke/SE; a44 is only the CI."
+    },
+    {
+      "id": "T07",
+      "paths": [
+        [
+          "a16"
+        ]
+      ],
+      "near": [],
+      "quote": "ordinal RWT quartiles stratified the incidence of ischaemic stroke/SE",
+      "reason": "p2 directly attributes stratification of stroke/SE incidence by ordinal RWT quartiles to Kaplan-Meier analysis."
+    }
+  ],
+  "errors": [],
+  "supported": [],
+  "ancillary_flags": []
+}

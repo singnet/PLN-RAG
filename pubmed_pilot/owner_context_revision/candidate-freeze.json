@@ -1,0 +1,36 @@
+{
+  "utc": "2026-11-30T13:51:02.092153+00:00",
+  "status": "frozen for unseen paired passages",
+  "hashes": {
+    "pubmed_pilot/owner_context_revision/resolve.py": "d87007e4d183cac2cb0c80f2aefb034125bc104db3dff0336f6735b6b5801948",
+    "pubmed_pilot/owner_context_revision/replay.py": "3d6ab3346bfdcf4e41d5cd30dca0b84ddaa3ff7d242fcbc475f0ac58ce3fc62f",
+    "pubmed_pilot/owner_context_revision/verify_freeze.py": "6f79633aab430a35e1a385d94b46ac52b7af672b90a889baae28c3adc5ce7aa7",
+    "pubmed_pilot/owner_context_revision/protocol.md": "05ada9d8c611e39d5f5dab5a17d218200e736f5171c3bbb18fc8260753dce7db",
+    "pubmed_pilot/owner_context_revision/input-pin.json": "531d8c81e6e4b7fcaee2f7ab756a61d0712bc4e24b92acbb9d4b40b627006c5c",
+    "pubmed_pilot/owner_context_revision/paired.json": "09205563088e1a23cb87998564a7c7eae17526abe1fca3a58810225dcfe67691",
+    "pubmed_pilot/owner_context_revision/changed-decisions.json": "aabe1980a9de49e4466569b68d2d718d76d836fc1a5c918fa2364cf37e573dcc",
+    "pubmed_pilot/owner_context_revision/referent-traces.json": "b8aa6cb29a2aa3c61b328635f8394733b3b63aa3eb616cd3156ab81539168df0",
+    "pubmed_pilot/owner_context_revision/by-item.tsv": "bed6c95e6a1db72ba2912a601075f42798e34455f3927902b53de231db6717e6",
+    "pubmed_pilot/owner_first/protocol.md": "cd847abb31ccb70b8c5f61bfd2615b8da1578e3b63216bac4592443de24d984c",
+    "pubmed_pilot/owner_first/owners.txt": "264ca7bc561192ec81b25250c2c76a6753a174f1ace25baf97a3d17064de9a70",
+    "pubmed_pilot/owner_first/checker.txt": "fdd6093dcfd36eec0392d197b8e431a4f29ca532da21ddfa290c6b730d4b9640",
+    "pubmed_pilot/owner_first/compare.txt": "53972baa71197099199feea3cb1d1a7e6df4ea8ee98f23cc1245512d8684d692",
+    "pubmed_pilot/owner_first/experiment.py": "aa04f54e85b3422bc9ee399d3ca190bac579dab6b0fe349694e633e5e56cdcd4",
+    "pubmed_pilot/owner_first/design.json": "7d857a401b649510c8e3d9ca5140fdee98bebe19308ac2069bab064ef579ac8d",
+    "pubmed_pilot/owner_first/result-seal.json": "3c437e4d10f59329aaf0c627de3066d740b4bbb694952d32f74fd79ae3c1c74b",
+    "pubmed_pilot/fresh_adjustment_audit/evaluate.py": "30c3bd9045e7c87f3c770e5b94059d86efd79b1a841c8cf2cac4a4356a9ca880",
+    "pubmed_pilot/adjustment_scope_challenge/challenge.py": "9c2ca4d6e63ef24e1e7056af93bb44d8fdab8f24c7de5f52d6557c1913dbf5ff"
+  },
+  "gate": {
+    "originals_retained": 10,
+    "broadenings_rejected": 4,
+    "roster_variants_rejected": 2,
+    "swaps_rejected": 3,
+    "swaps_unresolved": 1,
+    "natural_errors_rejected": 3,
+    "narrowing_control_rejected": true,
+    "changed_decisions": 2
+  },
+  "base": "previous owner-first, with unchanged paper-reporting, covariate membership and type",
+  "contract": "Apply resolve() to previous owner-first output with the unchanged selector passages, attestation and accepted context for that paper only. Use context() to project positive frames and matching accepted facts. No challenge keys or judgments as model inputs."
+}

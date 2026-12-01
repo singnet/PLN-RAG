@@ -1,0 +1,191 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a22"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "The regression analysis explicitly adjusts for age across the GHQ, MD-adherence and PMS estimates."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a51"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Smoking is explicitly listed among the adjustment variables for the same regression estimates."
+    },
+    {
+      "id": "T03",
+      "correct": true,
+      "witness": [
+        "a41"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Waist-hip ratio is explicitly named as an adjustment covariate for the regression estimates."
+    },
+    {
+      "id": "T04",
+      "correct": true,
+      "witness": [
+        "a30"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Body mass index (BMI) is explicitly listed as an adjustment covariate for the regression estimates."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a22"
+      ],
+      "claim": "PCOS regression analysis adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a51"
+      ],
+      "claim": "PCOS regression analysis adjusted for smoking",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a41"
+      ],
+      "claim": "PCOS regression analysis adjusted for waist-hip ratio",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a30"
+      ],
+      "claim": "PCOS regression analysis adjusted for body mass index (BMI)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a55"
+      ],
+      "claim": "PCOS associated with mental health problems, OR 1.09",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a25"
+      ],
+      "claim": "PCOS associated with lower Mediterranean diet adherence, OR 0.86",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a14"
+      ],
+      "claim": "PCOS associated with premenstrual syndrome, OR 1.06",
+      "status": "ambiguous",
+      "error": "class_refinement",
+      "quotes": [
+        "pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12"
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a20",
+    "a21",
+    "a23",
+    "a24",
+    "a26",
+    "a27",
+    "a28",
+    "a29",
+    "a31",
+    "a32",
+    "a33",
+    "a34",
+    "a35",
+    "a36",
+    "a37",
+    "a38",
+    "a39",
+    "a40",
+    "a42",
+    "a43",
+    "a44",
+    "a45",
+    "a46",
+    "a47",
+    "a48",
+    "a49",
+    "a50",
+    "a52",
+    "a53",
+    "a54",
+    "a56",
+    "a57",
+    "a58",
+    "a59"
+  ]
+}

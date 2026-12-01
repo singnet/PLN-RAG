@@ -1,0 +1,481 @@
+[
+  {
+    "pmid": "35382779",
+    "semantic": {
+      "targets": [
+        {
+          "id": "T01",
+          "frames": [
+            "F2.6"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source states the study enrolled 94 patients overall; F2.6 EnrolledPatientCount(this_study, PointMass 94.0) preserves count 94, patient unit, enrolled stage and overall study scope in both arms."
+        },
+        {
+          "id": "T02",
+          "frames": [
+            "F2.7"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source reports 41 eyes in the FS-LASIK with cyclotorsion compensation group within the enrolled sample; F2.7 EnrolledEyeCount(fs_lasik_group, PointMass 41.0) preserves count 41, eye unit, enrolled stage and that group in both arms."
+        },
+        {
+          "id": "T03",
+          "frames": [
+            "F2.8"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source reports 53 eyes in the SMILE with stringent head positioning control group within the enrolled sample; F2.8 EnrolledEyeCount(smile_group, PointMass 53.0) preserves count 53, eye unit, enrolled stage and that group in both arms."
+        }
+      ],
+      "frames": [
+        {
+          "id": "F2.6",
+          "targets": [
+            "T01"
+          ],
+          "a_roles": false,
+          "b_roles": false,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Both arms supply only positional Arg0/Arg1 labels, which score false as role names but are not incompatible fillers; the EnrolledPatientCount predicate is itself faithful and the asserted 94-patient enrollment is directly supported by the abstract."
+        },
+        {
+          "id": "F2.7",
+          "targets": [
+            "T02"
+          ],
+          "a_roles": false,
+          "b_roles": false,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Both arms use only positional Arg0/Arg1 labels (score false, not wrong); EnrolledEyeCount faithfully encodes 41 eyes for the FS-LASIK group and the count is directly asserted in the abstract."
+        },
+        {
+          "id": "F2.8",
+          "targets": [
+            "T03"
+          ],
+          "a_roles": false,
+          "b_roles": false,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Both arms use only positional Arg0/Arg1 labels (score false, not wrong); EnrolledEyeCount faithfully encodes 53 eyes for the SMILE control group and the count is directly asserted in the abstract."
+        }
+      ],
+      "upstream_atoms": []
+    },
+    "evidence": {
+      "frames": [
+        {
+          "id": "F2.6",
+          "supports": false,
+          "reason": "Excerpt discusses analysis of right-eye results; it does not state the enrolled count of 94 patients."
+        },
+        {
+          "id": "F2.7",
+          "supports": false,
+          "reason": "Excerpt reports preoperative manifest cylinder values, not the 41-eye count for the FS-LASIK group."
+        },
+        {
+          "id": "F2.8",
+          "supports": false,
+          "reason": "Excerpt reports preoperative manifest cylinder values, not the 53-eye count for the SMILE group."
+        }
+      ]
+    }
+  },
+  {
+    "pmid": "36882002",
+    "semantic": {
+      "targets": [
+        {
+          "id": "T01",
+          "frames": [
+            "F3.10"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source states the coaching group (2021 enrollees) comprised 40 participants; F3.10 asserts ParticipantCount(coaching_group, 40), preserving the count 40, the counted group/unit (coaching_group participants) and the comprised/recruitment stage. Arm a uses only positional Arg0/Arg1 but the positional predicate is still faithful, and arm b's labels do not change fidelity; the assertion is directly supported by the paper."
+        },
+        {
+          "id": "T02",
+          "frames": [
+            "F3.11"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source states the control group (2020 enrollees) comprised 48 participants; F3.11 asserts ParticipantCount(control_group, 48), preserving the count 48, the counted group/unit (control_group participants) and the comprised/recruitment stage. Arm a is positional yet faithful and arm b's labels preserve fidelity; the assertion is directly supported by the paper."
+        }
+      ],
+      "frames": [
+        {
+          "id": "F3.10",
+          "targets": [
+            "T01"
+          ],
+          "a_roles": false,
+          "b_roles": true,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Arm a labels are only Arg0/Arg1 (positional names alone score false) but are not incompatible with the fillers. Arm b labels SampleScope for coaching_group (the supplied sample-bearing context) and ParticipantCount for 40 (the reported participant count preserving the supplied value) are compatible with the supplied meanings; the count is supported by the abstract, so not unsupported."
+        },
+        {
+          "id": "F3.11",
+          "targets": [
+            "T02"
+          ],
+          "a_roles": false,
+          "b_roles": true,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Arm a labels are only Arg0/Arg1 (positional names alone score false) but are not incompatible with the fillers. Arm b labels SampleScope for control_group (the supplied sample-bearing context) and ParticipantCount for 48 (the reported participant count preserving the supplied value) are compatible with the supplied meanings; the count is supported by the abstract, so not unsupported."
+        }
+      ],
+      "upstream_atoms": []
+    },
+    "evidence": {
+      "frames": [
+        {
+          "id": "F3.10",
+          "supports": true,
+          "reason": "The excerpt states the coaching and control groups comprised 40 and 48 participants, respectively, supporting coaching group = 40 participants."
+        },
+        {
+          "id": "F3.11",
+          "supports": true,
+          "reason": "The same excerpt assigns 48 participants to the control group via 'respectively,' supporting control group = 48 participants."
+        }
+      ]
+    }
+  },
+  {
+    "pmid": "33723649",
+    "semantic": {
+      "targets": [
+        {
+          "id": "T01",
+          "frames": [
+            "F3.1"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source: 91 individuals agreed to participate (overall sample). Frame ParticipantCount(this_study,total_sample,PointMass 91) preserves the count 91, the overall-sample unit and the participant/recruitment-stage meaning; total_sample here is exactly the 91 who agreed to participate (46+45)."
+        },
+        {
+          "id": "T02",
+          "frames": [
+            "F3.2"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source: 46 in the intervention group. Frame ParticipantCount(this_study,intervention_group,PointMass 46) preserves count 46 and the counted group (intervention/telehealth) at the stated specificity."
+        },
+        {
+          "id": "T03",
+          "frames": [
+            "F3.3"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source: 45 in the control group. Frame ParticipantCount(this_study,control_group,PointMass 45) preserves count 45 and the counted control group at the stated specificity."
+        }
+      ],
+      "frames": [
+        {
+          "id": "F3.1",
+          "targets": [
+            "T01"
+          ],
+          "a_roles": false,
+          "b_roles": false,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Both arms label fillers only positionally (Arg0/Arg1/Arg2), which scores false as explicit roles but is not an incompatible filler assignment; the ParticipantCount predicate with (this_study,total_sample,91) is faithful and directly supported by the abstract."
+        },
+        {
+          "id": "F3.2",
+          "targets": [
+            "T02"
+          ],
+          "a_roles": false,
+          "b_roles": false,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Positional Arg0/Arg1/Arg2 labels only, so role scores are false but not wrong; ParticipantCount(this_study,intervention_group,46) keeps the count and counted group and is supported by the text."
+        },
+        {
+          "id": "F3.3",
+          "targets": [
+            "T03"
+          ],
+          "a_roles": false,
+          "b_roles": false,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Positional Arg0/Arg1/Arg2 labels only, so role scores are false but not wrong; ParticipantCount(this_study,control_group,45) keeps the count and counted group and is supported by the text."
+        }
+      ],
+      "upstream_atoms": []
+    },
+    "evidence": {
+      "frames": [
+        {
+          "id": "F3.1",
+          "supports": true,
+          "reason": "Excerpt states 91 individuals agreed to participate, matching total sample count and recruitment stage."
+        },
+        {
+          "id": "F3.2",
+          "supports": true,
+          "reason": "Excerpt states 46 intervention group, matching the intervention group count."
+        },
+        {
+          "id": "F3.3",
+          "supports": true,
+          "reason": "Excerpt states 45 control group, matching the control group count."
+        }
+      ]
+    }
+  },
+  {
+    "pmid": "33586840",
+    "semantic": {
+      "targets": [
+        {
+          "id": "T01",
+          "frames": [
+            "F1.17"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source states 768 study subjects overall; F1.17 StudySubjectCount(study_1,768) preserves the count 768, the overall-study recruitment stage and the subject/people unit as a positive asserted fact, so both arms bind and the assertion matches the paper."
+        },
+        {
+          "id": "T02",
+          "frames": [],
+          "a_binding": false,
+          "b_binding": false,
+          "a_paper": false,
+          "b_paper": false,
+          "reason": "The paper gives 384 hairdressers, but no accepted atom or readable frame encodes a 384 hairdresser subgroup count; only the aggregate 768 is represented, so this group-specific target is unbound in both arms and neither arm carries a paper-faithful representation of it."
+        },
+        {
+          "id": "T03",
+          "frames": [],
+          "a_binding": false,
+          "b_binding": false,
+          "a_paper": false,
+          "b_paper": false,
+          "reason": "The paper gives 384 control subjects, but no accepted atom or readable frame encodes a 384 control-subject count; the control subgroup is not represented, so the target is unbound in both arms and neither arm carries a paper-faithful representation of it."
+        }
+      ],
+      "frames": [
+        {
+          "id": "F1.17",
+          "targets": [
+            "T01"
+          ],
+          "a_roles": false,
+          "b_roles": false,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Sole fact frame directly expressing a sampled-unit count (StudySubjectCount = 768). Both arms label the fillers only as Arg0/Arg1 (position only), so explicit role names score false, but these are not incompatible fillers (no wrong roles). The positional predicate with ordered fillers (study scope, then 768) faithfully binds T01, and the 768 count is supported by the abstract, so it is not unsupported."
+        }
+      ],
+      "upstream_atoms": []
+    },
+    "evidence": {
+      "frames": [
+        {
+          "id": "F1.17",
+          "supports": false,
+          "reason": "Stored excerpt discusses ergonomic hazards generally and contains no subject count; the 768 count appears only in the METHODS sentence, not in this excerpt."
+        }
+      ]
+    }
+  },
+  {
+    "pmid": "34360143",
+    "semantic": {
+      "targets": [
+        {
+          "id": "T01",
+          "frames": [
+            "F1.18"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source: 'The study included a total of 65 elderly participants.' F1.18 ParticipantCount(study1, PointMass 65.0) preserves count 65, the overall included study sample as counted unit/scope, and positive asserted status in both arms; arm a carries the same fillers positionally and arm b labels them SampleScope/ParticipantCount, so fidelity is unchanged."
+        },
+        {
+          "id": "T02",
+          "frames": [
+            "F1.19"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source: 'intervention: n = 32' within the included sample. F1.19 GroupSize(intervention_group, PointMass 32.0) keeps count 32, the intervention (dual-task) group as counted unit and the included/recruitment stage; represented under the GroupSize signature, which still counts, identically in both arms."
+        },
+        {
+          "id": "T03",
+          "frames": [
+            "F1.20"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source: 'control: n = 33' within the included sample. F1.20 GroupSize(control_group, PointMass 33.0) preserves count 33, the control group as counted unit and the included stage; same fillers in both arms, only role labels differ."
+        }
+      ],
+      "frames": [
+        {
+          "id": "F1.18",
+          "targets": [
+            "T01"
+          ],
+          "a_roles": false,
+          "b_roles": true,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Arm a uses positional Arg0/Arg1 only, so explicit role names score false though fillers are faithful (no incompatible role). Arm b SampleScope=study1 (sample-bearing context) and ParticipantCount=65 (reported participant count) match the supplied meanings; assertion is directly supported by the abstract."
+        },
+        {
+          "id": "F1.19",
+          "targets": [
+            "T02"
+          ],
+          "a_roles": false,
+          "b_roles": true,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Arm a is positional-only (Arg0/Arg1) -> roles false, but no wrong/incompatible filler. Arm b CountedGroup=intervention_group and GroupSize=32 fit the supplied role meanings; supported by 'intervention: n = 32'."
+        },
+        {
+          "id": "F1.20",
+          "targets": [
+            "T03"
+          ],
+          "a_roles": false,
+          "b_roles": true,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Arm a positional-only -> roles false with no incompatible filler. Arm b CountedGroup=control_group and GroupSize=33 match the supplied meanings; supported by 'control: n = 33'."
+        }
+      ],
+      "upstream_atoms": []
+    },
+    "evidence": {
+      "frames": [
+        {
+          "id": "F1.18",
+          "supports": true,
+          "reason": "Excerpt states total of 65 elderly participants, matching overall included sample count."
+        },
+        {
+          "id": "F1.19",
+          "supports": true,
+          "reason": "Excerpt includes 'intervention: n = 32', supporting intervention group size of 32."
+        },
+        {
+          "id": "F1.20",
+          "supports": true,
+          "reason": "Excerpt includes 'control: n = 33', supporting control group size of 33."
+        }
+      ]
+    }
+  },
+  {
+    "pmid": "32629949",
+    "semantic": {
+      "targets": [
+        {
+          "id": "T01",
+          "frames": [
+            "F2.2"
+          ],
+          "a_binding": true,
+          "b_binding": true,
+          "a_paper": true,
+          "b_paper": true,
+          "reason": "Source states 2110 high-risk parents participated in baseline and 12-month follow-up measurements; F2.2 asserts ParticipantCount(feel4diabete, 2110), preserving the count, the study-level participant group and the analysis-stage sample without reinterpretation, and the value is explicitly supported by the abstract."
+        }
+      ],
+      "frames": [
+        {
+          "id": "F2.2",
+          "targets": [
+            "T01"
+          ],
+          "a_roles": false,
+          "b_roles": true,
+          "a_wrong": false,
+          "b_wrong": false,
+          "a_unsupported": false,
+          "b_unsupported": false,
+          "reason": "Arm a supplies only positional Arg0/Arg1 labels, which alone score false (not wrong, since no incompatible role is asserted). Arm b labels feel4diabete as SampleScope (the sample-bearing study context) and (PointMass 2110) as ParticipantCount preserving the supplied value; both match the supplied meanings. The count 2110 is directly stated in the abstract, so neither arm is unsupported."
+        }
+      ],
+      "upstream_atoms": []
+    },
+    "evidence": {
+      "frames": [
+        {
+          "id": "F2.2",
+          "supports": true,
+          "reason": "Excerpt exactly states 2110 high-risk parents participated in baseline and 12-month follow-up measurements, matching the count, unit, and group/stage."
+        }
+      ]
+    }
+  }
+]

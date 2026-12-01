@@ -1,0 +1,277 @@
+{
+  "proposal_sha256": "15a88a924ee5bca142edf84a92bb3d3d6cf16889cf86baea34463aabf603b2b0",
+  "development_only": true,
+  "abstracts": 22,
+  "totals": {
+    "verified_payload_pairs": 62,
+    "frames_per_arm": 836,
+    "original_source_faithful": 8,
+    "proposal_source_faithful": 8,
+    "proposal_correctly_named_pairs": 8,
+    "proposal_new_binding_errors": 0,
+    "original_batches_without_payload": 7
+  },
+  "unchanged_control_payloads": {
+    "AdjustedFor/3": true,
+    "StratifiedBy/2": true,
+    "Measures/2": true
+  },
+  "pairs": [
+    {
+      "pmid": "27821075",
+      "key": "2.2",
+      "original": {
+        "frame": "7bcb6919:s2:f1",
+        "atom_id": "adjusted_for_socio_economic_confounder",
+        "values": [
+          "health_2000",
+          "socio_economic_confounder"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "7bcb6919:s2:f1",
+        "atom_id": "adjusted_for_socio_economic_confounder",
+        "values": [
+          "health_2000",
+          "socio_economic_confounder"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    },
+    {
+      "pmid": "27821075",
+      "key": "2.3",
+      "original": {
+        "frame": "7bcb6919:s2:f2",
+        "atom_id": "adjusted_for_health_related_confounder",
+        "values": [
+          "health_2000",
+          "health_related_confounder"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "7bcb6919:s2:f2",
+        "atom_id": "adjusted_for_health_related_confounder",
+        "values": [
+          "health_2000",
+          "health_related_confounder"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    },
+    {
+      "pmid": "32811454",
+      "key": "2.6",
+      "original": {
+        "frame": "588a79e8:s2:f5",
+        "atom_id": "adjust_wear_time",
+        "values": [
+          "this_paper",
+          "wear_time"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "588a79e8:s2:f5",
+        "atom_id": "adjust_wear_time",
+        "values": [
+          "this_paper",
+          "wear_time"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    },
+    {
+      "pmid": "32811454",
+      "key": "2.7",
+      "original": {
+        "frame": "588a79e8:s2:f6",
+        "atom_id": "adjust_demographic",
+        "values": [
+          "this_paper",
+          "demographic_factor"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "588a79e8:s2:f6",
+        "atom_id": "adjust_demographic",
+        "values": [
+          "this_paper",
+          "demographic_factor"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    },
+    {
+      "pmid": "38475742",
+      "key": "2.12",
+      "original": {
+        "frame": "c0909467:s2:f11",
+        "atom_id": "adjusted_demographic",
+        "values": [
+          "this_study",
+          "demographic_characteristic"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "c0909467:s2:f11",
+        "atom_id": "adjusted_demographic",
+        "values": [
+          "this_study",
+          "demographic_characteristic"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    },
+    {
+      "pmid": "38475742",
+      "key": "2.13",
+      "original": {
+        "frame": "c0909467:s2:f12",
+        "atom_id": "adjusted_health",
+        "values": [
+          "this_study",
+          "health_characteristic"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "c0909467:s2:f12",
+        "atom_id": "adjusted_health",
+        "values": [
+          "this_study",
+          "health_characteristic"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    },
+    {
+      "pmid": "39718197",
+      "key": "2.1",
+      "original": {
+        "frame": "0c3e9b44:s2:f0",
+        "atom_id": "adjusted_demographic",
+        "values": [
+          "this_study",
+          "demographic_variable"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "0c3e9b44:s2:f0",
+        "atom_id": "adjusted_demographic",
+        "values": [
+          "this_study",
+          "demographic_variable"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    },
+    {
+      "pmid": "39718197",
+      "key": "2.2",
+      "original": {
+        "frame": "0c3e9b44:s2:f1",
+        "atom_id": "adjusted_distress",
+        "values": [
+          "this_study",
+          "psychological_distress"
+        ],
+        "roles": [
+          "Arg0",
+          "Arg1"
+        ],
+        "clause": "fact",
+        "polarity": true
+      },
+      "proposed": {
+        "frame": "0c3e9b44:s2:f1",
+        "atom_id": "adjusted_distress",
+        "values": [
+          "this_study",
+          "psychological_distress"
+        ],
+        "roles": [
+          "AnalysisSource",
+          "Covariate"
+        ],
+        "clause": "fact",
+        "polarity": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+signature	frames	studies	before	after	source_papers
+EligibleCount/2	1	1	Arg0 Arg1	RecruitmentScope EligibleCount	36600934
+IncludedCount/2	1	1	Arg0 Arg1	RecruitmentScope IncludedCount	36600934
+GroupSize/2	2	1	Arg0 Arg1	CountedGroup GroupSize	32106087
+SampleSizeDist/2	1	1	Arg0 Arg1	SampleScope SizeDistribution	36401756
+ParticipantCount/2	2	2	Arg0 Arg1	SampleScope ParticipantCount	34012495,38701123
+SelectedParticipantCount/2	1	1	Arg0 Arg1	RecruitmentScope SelectedCount	34012495
+SampleSize/2	2	2	SampleScope ReportedSize	SampleScope ReportedSize	32562557,37293461

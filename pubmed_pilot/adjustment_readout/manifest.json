@@ -1,0 +1,33 @@
+{
+  "base": "80191c18702a44341848a002995c539e53bfe384",
+  "files": {
+    "PLN-RAG-scope/config.py": "027544428431760e10ed51ce1ccc65a3e00fd95016056b32aae244120715acd9",
+    "PLN-RAG-scope/core/senf/adjustment_evidence.py": "b6a31d189f204ac7c568585be6241046409f4215f46c7463bec73d66ca1a1b87",
+    "PLN-RAG-scope/core/senf/adjustment_readout.py": "d043d3c3271425234a3c355e4dffa017721a62fb4d78999498ed862f162ff828",
+    "PLN-RAG-scope/core/service.py": "48ac1c91c210aa1496f9a9ef41b16ce99cbd457bdee86e1ca2572c2d4f7014da",
+    "PLN-RAG-scope/parsers/canonical_senf_pln_parser.py": "447977b6140d8cf3ff597fb3b46b2d25e0a33e96a77ad3b6bdf1ea5d01fa9044",
+    "PLN-RAG-scope/storage/vector_store.py": "301bda1b0c55954d8ea92b63ee11991cca581daca7ab26f04c477231b3f47af0",
+    "PLN-RAG-scope/tests/test_adjustment_readout.py": "c3cb0bee5f04a0e780188df4d75618ce66814843ee19e255a64ea468d5f310d4"
+  },
+  "artifacts": {
+    "before.json": "8cfd5ccd7ae3c7eba0b33c3542dda4be0289824db5095caaeddb894c3fecfe99",
+    "collective-extraction.patch": "23a4a19f4223afde08d1e961c1e8bc6e702e1b7742ca8d5b4d67a2ea1fb7891a",
+    "collective-run/41032231/ce369d48183149e3bef912a32963434d/generation.json": "cf0c62e0b8e8b444186e72dad3d9f47d9141eb7cfcfb8596fe09dc0252b375b8",
+    "collective-run/41032231/ce369d48183149e3bef912a32963434d/ingest.json": "6bd619a5b2564b7a0fdd24aec5711a0fd83c9a77c450e09fde06ddb43939cdb7",
+    "collective-run/41032231/complete.json": "1db755cd4f23fbaaddf3be6a74955485c3e9a040ecf35d291e5fc97479dd69b3",
+    "collective-run/protocol.json": "3889e5e313163cd370c7aeac1e721ce998cac7f7589dbc029d81aa4b601db220",
+    "collective.jsonl": "15d97223f436b5dcf03cdb66c21fd022f3272ca94edc11e6a5c21970dc927926",
+    "generation-delta.json": "81e1f983435d38ea5433440283a6aa7ec0b9b557aecc8a627b796e7c38a8ab6c",
+    "implementation.patch": "3d2109c45223ffe3a5e03e70bbd9daa442ca03ad7a9ed73486f2db10666e4abe",
+    "reference.json": "ff52ca53d5f96b65ca3a706b8c49349389b4b4844786ec729aa30a2cb06de8c1",
+    "regressions.py": "00bd2d6fd99384e61399781ab29a12555e6b93dcb7f017faefadac6e5c9a969f",
+    "replay.py": "f4dae618a12ba600793eff756ada385610b56cacb5b51465e29ddce189589af8",
+    "replay.sh": "9102a516c7ee23a87a3cec14561f49fbe71bc19ee17e1f55a56c438e6f5a2d0d",
+    "report.md": "0b61f4baaa634304a74c64c73a73c819fe225987ca50d12344fdf93d95685db2",
+    "resolver-inputs.json": "15da2ba5b137ca59226bf56cb9938d09cc6d67262ec303e6c65bd61a115e172f",
+    "results.json": "126ff1b4feec9a3db17e0fcbbc0932609ea8ff6622fb56aaeddd4bb6b6bcc1ce",
+    "retrieved-records.jsonl": "c9e35cff3756fc161991eefb1b35f1220c6e1409f65b852896cc26066a840609",
+    "tests.log": "0458a5cae4e6f61d7728170894555dbcb6b26b0414934f5b398e3b0cc6a5647b",
+    "trace.py": "76617de003abca5e7289ef6d9f82e8c7ad1bc9a265905386b18a20cf244f10e6"
+  }
+}

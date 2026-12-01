@@ -1,0 +1,600 @@
+{
+  "38110904": [
+    {
+      "id": "T01",
+      "kind": "collective",
+      "owner": "multiple linear and logistic regression analyses",
+      "value": "sex",
+      "scope": "race/ethnicity and importance of arthroplasty concerns",
+      "quotes": [
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "collective",
+      "owner": "multiple linear and logistic regression analyses",
+      "value": "insurance",
+      "scope": "race/ethnicity and importance of arthroplasty concerns",
+      "quotes": [
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "collective",
+      "owner": "multiple linear and logistic regression analyses",
+      "value": "education",
+      "scope": "race/ethnicity and importance of arthroplasty concerns",
+      "quotes": [
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "collective",
+      "owner": "multiple linear and logistic regression analyses",
+      "value": "HOOS, JR/KOOS, JR (joint-specific measure, alternatives)",
+      "scope": "race/ethnicity and importance of arthroplasty concerns",
+      "quotes": [
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor."
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "collective",
+      "owner": "multiple linear and logistic regression analyses",
+      "value": "discussion of joint replacement with a doctor",
+      "scope": "race/ethnicity and importance of arthroplasty concerns",
+      "quotes": [
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor."
+      ]
+    }
+  ],
+  "37338427": [
+    {
+      "id": "T01",
+      "kind": "collective",
+      "owner": "linear and logistic regression models",
+      "value": "relevant covariates",
+      "scope": "stressors, ambulatory blood pressure and sustained hypertension",
+      "quotes": [
+        "Linear and logistic regression models examined associations between type of stressors and 48-hr daytime and nighttime systolic BP (SBP) and diastolic BP (DBP), and sustained hypertension after adjusting for relevant covariates."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "adjustment",
+      "owner": "initial daytime BP stressor models",
+      "value": "age",
+      "scope": "",
+      "quotes": [
+        "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "adjustment",
+      "owner": "initial daytime BP stressor models",
+      "value": "sociodemographic factors",
+      "scope": "",
+      "quotes": [
+        "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "adjustment",
+      "owner": "subsequent cardiovascular/psychosocial adjustment for the stressor/BP associations",
+      "value": "cardiovascular risk factors",
+      "scope": "",
+      "quotes": [
+        "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors."
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "adjustment",
+      "owner": "subsequent cardiovascular/psychosocial adjustment for the stressor/BP associations",
+      "value": "psychosocial risk factors",
+      "scope": "",
+      "quotes": [
+        "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors."
+      ]
+    }
+  ],
+  "37126347": [
+    {
+      "id": "T01",
+      "kind": "separate owner",
+      "owner": "model 1",
+      "value": "age",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "separate owner",
+      "owner": "model 1",
+      "value": "sex",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "separate owner",
+      "owner": "model 1",
+      "value": "body mass index",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "separate owner",
+      "owner": "model 2",
+      "value": "age",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "separate owner",
+      "owner": "model 2",
+      "value": "sex",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T06",
+      "kind": "separate owner",
+      "owner": "model 2",
+      "value": "body mass index",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T07",
+      "kind": "separate owner",
+      "owner": "model 2",
+      "value": "smoking status",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T08",
+      "kind": "separate owner",
+      "owner": "model 2",
+      "value": "history of diabetes",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T09",
+      "kind": "separate owner",
+      "owner": "model 2",
+      "value": "mean arterial pressure",
+      "scope": "common numbered model before the analysis-specific model 3",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T10",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "age",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T11",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "sex",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T12",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "body mass index",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T13",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "smoking status",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T14",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "history of diabetes",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T15",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "mean arterial pressure",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T16",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "calcium level",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T17",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "phosphorus level",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T18",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "intact parathyroid hormone level",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T19",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "fibroblast growth factor 23 level",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T20",
+      "kind": "separate owner",
+      "owner": "model 3 for CAC progression as exposure and clinical event outcomes",
+      "value": "calcium-based phosphate binder use",
+      "scope": "distinct from mineral target achievement analysis; inherited members can be recovered through explicit includes-model links",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T21",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "age",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T22",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "sex",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T23",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "body mass index",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T24",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "smoking status",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T25",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "history of diabetes",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T26",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "mean arterial pressure",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T27",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "fibroblast growth factor 23 level",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T28",
+      "kind": "separate owner",
+      "owner": "model 3 for mineral target achievement and odds of CAC progression",
+      "value": "calcium-based phosphate binder use",
+      "scope": "contains all model 2 factors plus FGF23 and binder use",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+        "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels."
+      ]
+    },
+    {
+      "id": "T29",
+      "kind": "qualified class",
+      "owner": "clinical event model(s), at the scope of the summary clause",
+      "value": "all confounding factors except presence of baseline calcification",
+      "scope": "do not infer that baseline calcification is a covariate",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T30",
+      "kind": "adjusted stage HR",
+      "owner": "model 1",
+      "value": "1.97",
+      "scope": "CAC progression versus no progression; all-cause death",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T31",
+      "kind": "adjusted stage HR",
+      "owner": "model 2",
+      "value": "1.89",
+      "scope": "CAC progression versus no progression; all-cause death",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T32",
+      "kind": "adjusted stage HR",
+      "owner": "model 3",
+      "value": "1.92",
+      "scope": "CAC progression versus no progression; all-cause death",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T33",
+      "kind": "adjusted stage HR",
+      "owner": "model 1",
+      "value": "1.98",
+      "scope": "CAC progression versus no progression; composite of all-cause death and nonfatal CV events",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T34",
+      "kind": "adjusted stage HR",
+      "owner": "model 2",
+      "value": "1.91",
+      "scope": "CAC progression versus no progression; composite of all-cause death and nonfatal CV events",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    },
+    {
+      "id": "T35",
+      "kind": "adjusted stage HR",
+      "owner": "model 3",
+      "value": "1.95",
+      "scope": "CAC progression versus no progression; composite of all-cause death and nonfatal CV events",
+      "quotes": [
+        "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification."
+      ]
+    }
+  ],
+  "31977011": [
+    {
+      "id": "T01",
+      "kind": "adjustment",
+      "owner": "multivariate Cox regression for high RWT and ischaemic stroke/systemic embolism",
+      "value": "components of CHA2DS2-VASc score",
+      "scope": "",
+      "quotes": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "adjustment",
+      "owner": "multivariate Cox regression for high RWT and ischaemic stroke/systemic embolism",
+      "value": "left atrial diameter",
+      "scope": "",
+      "quotes": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "adjustment",
+      "owner": "multivariate Cox regression for high RWT and ischaemic stroke/systemic embolism",
+      "value": "oral anticoagulant prescription at baseline",
+      "scope": "",
+      "quotes": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "adjustment",
+      "owner": "multivariate Cox regression for high RWT and ischaemic stroke/systemic embolism",
+      "value": "type of atrial fibrillation",
+      "scope": "",
+      "quotes": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "crude stage HR",
+      "owner": "explicitly unadjusted",
+      "value": "1.91",
+      "scope": "above-median relative wall thickness versus remaining participants; ischaemic stroke or systemic embolism",
+      "quotes": [
+        "The high-RWT group (RWT above the median) was more often female, older, and had higher systolic blood pressure, CHADS2 and CHA2DS2-VASc scores, as compared with low-RWT group. During the median follow-up period of 1309 days, there was a higher incidence of ischaemic stroke/SE in the high-RWT group [unadjusted hazard ratio (HR), 1.91; 95% confidence interval (CI), 1.42-2.59]. On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T06",
+      "kind": "adjusted stage HR",
+      "owner": "multivariate Cox",
+      "value": "1.81",
+      "scope": "above-median relative wall thickness versus remaining participants; ischaemic stroke or systemic embolism",
+      "quotes": [
+        "The high-RWT group (RWT above the median) was more often female, older, and had higher systolic blood pressure, CHADS2 and CHA2DS2-VASc scores, as compared with low-RWT group. During the median follow-up period of 1309 days, there was a higher incidence of ischaemic stroke/SE in the high-RWT group [unadjusted hazard ratio (HR), 1.91; 95% confidence interval (CI), 1.42-2.59]. On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T07",
+      "kind": "stratification",
+      "owner": "Kaplan-Meier analysis",
+      "value": "ordinal RWT quartiles",
+      "scope": "stratification of ischaemic stroke/SE incidence",
+      "quotes": [
+        "In Kaplan-Meier analysis, ordinal RWT quartiles stratified the incidence of ischaemic stroke/SE."
+      ]
+    }
+  ],
+  "24707840": [
+    {
+      "id": "T01",
+      "kind": "adjustment",
+      "owner": "adjusted association of lower BMI/weight with narrow angle",
+      "value": "height",
+      "scope": "",
+      "quotes": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "adjustment",
+      "owner": "adjusted association of lower BMI/weight with narrow angle",
+      "value": "age",
+      "scope": "",
+      "quotes": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "adjustment",
+      "owner": "adjusted association of lower BMI/weight with narrow angle",
+      "value": "sex",
+      "scope": "",
+      "quotes": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "adjustment",
+      "owner": "adjusted association of lower BMI/weight with narrow angle",
+      "value": "axial ocular biometric measures",
+      "scope": "",
+      "quotes": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women."
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "adjustment",
+      "owner": "adjusted association of lower BMI/weight with narrow angle",
+      "value": "education",
+      "scope": "",
+      "quotes": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women."
+      ]
+    },
+    {
+      "id": "T06",
+      "kind": "stratification",
+      "owner": "BMI and narrow angle analysis stratified by sex",
+      "value": "sex",
+      "scope": "BMI association only observed in women; adjustment for sex is supported in the separately reported adjusted analysis",
+      "quotes": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women."
+      ]
+    }
+  ]
+}

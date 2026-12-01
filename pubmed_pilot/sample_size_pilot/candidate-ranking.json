@@ -1,0 +1,3499 @@
+[
+  {
+    "signature": "ParticleFromNormal/2",
+    "studies": 8,
+    "frames": 14,
+    "by_pmid": {
+      "20724214": 3,
+      "31978864": 3,
+      "27821075": 1,
+      "36705720": 1,
+      "34645964": 2,
+      "35783581": 2,
+      "31943000": 1,
+      "32811454": 1
+    },
+    "example": "(: weekday_mean_sleep_duration (MeanSleepDuration taiwan_sleep_study weekday (ParticleFromNormal 7.35 1.23)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SampleSize/2",
+    "studies": 5,
+    "frames": 8,
+    "by_pmid": {
+      "39718197": 1,
+      "27821075": 3,
+      "36705720": 1,
+      "37656329": 2,
+      "9604040": 1
+    },
+    "example": "(: sample_size (SampleSize this_study 115) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "GreaterThan/2",
+    "studies": 4,
+    "frames": 11,
+    "by_pmid": {
+      "31978864": 4,
+      "34645964": 3,
+      "35783581": 1,
+      "10589322": 3
+    },
+    "example": "(: short_sleep_rule (Implication (Premises (SleepDurationDist $p $d) (GreaterThan 8.0 $d)) (Conclusions (HasSleepDurationCategory $p short_sleep))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PrevalenceDist/3",
+    "studies": 3,
+    "frames": 13,
+    "by_pmid": {
+      "34645964": 7,
+      "35783581": 2,
+      "10589322": 4
+    },
+    "example": "(: private_prevalence (PrevalenceDist study private_school_children (PointMass 10.1)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Report/2",
+    "studies": 3,
+    "frames": 8,
+    "by_pmid": {
+      "23674938": 1,
+      "32811454": 3,
+      "21391105": 4
+    },
+    "example": "(: study_report_swr (Report survey standardized_regression_weight) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Assess/2",
+    "studies": 2,
+    "frames": 7,
+    "by_pmid": {
+      "23674938": 4,
+      "34645964": 3
+    },
+    "example": "(: study_assess_sleep (Assess survey sleep_duration) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssessedBy/2",
+    "studies": 2,
+    "frames": 6,
+    "by_pmid": {
+      "23674938": 2,
+      "31978864": 4
+    },
+    "example": "(: attention_assessed_by_d2 (AssessedBy attention d2_test) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RiskFactorFor/2",
+    "studies": 2,
+    "frames": 5,
+    "by_pmid": {
+      "31978864": 3,
+      "36705720": 2
+    },
+    "example": "(: older_age_short_sleep_risk (RiskFactorFor older_age short_sleep) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasObjective/2",
+    "studies": 2,
+    "frames": 4,
+    "by_pmid": {
+      "31978864": 3,
+      "26825862": 1
+    },
+    "example": "(: obj_prevalence (HasObjective study_1 prevalence) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Association/2",
+    "studies": 2,
+    "frames": 3,
+    "by_pmid": {
+      "27821075": 2,
+      "34645964": 1
+    },
+    "example": "(: study_investigation (Investigates health_2000 (Association hearing_difficulty health_service_use)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Investigates/2",
+    "studies": 2,
+    "frames": 3,
+    "by_pmid": {
+      "20724214": 1,
+      "27821075": 2
+    },
+    "example": "(: study_purpose1 (Investigates taiwan_sleep_study sleep_problem_prevalence) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ParticipantIn/2",
+    "studies": 2,
+    "frames": 3,
+    "by_pmid": {
+      "31943000": 2,
+      "10589322": 1
+    },
+    "example": "(: participant_questionnaire_rule (Implication (Premises (ParticipantIn $p sitless_study)) (Conclusions (CompletedQuestionnaire $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudyLocation/2",
+    "studies": 2,
+    "frames": 3,
+    "by_pmid": {
+      "20724214": 2,
+      "21391105": 1
+    },
+    "example": "(: study_location (StudyLocation taiwan_sleep_study lin_kou_district_taipei_taiwan) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UsedInstrument/2",
+    "studies": 2,
+    "frames": 3,
+    "by_pmid": {
+      "31943000": 2,
+      "9604040": 1
+    },
+    "example": "(: sitless_instrument_accelerometer (UsedInstrument sitless_study actigraph_accelerometer) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Describe/2",
+    "studies": 2,
+    "frames": 2,
+    "by_pmid": {
+      "35783581": 1,
+      "32811454": 1
+    },
+    "example": "(: report_describe_diff (Describe current_study urban_rural_difference_in_handgrip_strength_and_slow_gait_speed) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Objective/2",
+    "studies": 2,
+    "frames": 2,
+    "by_pmid": {
+      "33713556": 1,
+      "9604040": 1
+    },
+    "example": "(: study_objective (Objective study_1 identify_and_analyze_physical_activity_engagement_factor) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ParticipantCount/2",
+    "studies": 2,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 1,
+      "38475742": 1
+    },
+    "example": "(: sample_size (ParticipantCount study_1 (PointMass 11525.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PositivelyAssociated/2",
+    "studies": 2,
+    "frames": 2,
+    "by_pmid": {
+      "23674938": 1,
+      "34645964": 1
+    },
+    "example": "(: attention_academic_assoc (PositivelyAssociated attention academic_result) (STV 0.99 0.9))"
+  },
+  {
+    "signature": "StudyPopulation/2",
+    "studies": 2,
+    "frames": 2,
+    "by_pmid": {
+      "34645964": 1,
+      "31943000": 1
+    },
+    "example": "(: s1_population (StudyPopulation study rural_school_children) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssociatedWith/2",
+    "studies": 1,
+    "frames": 10,
+    "by_pmid": {
+      "36705720": 10
+    },
+    "example": "(: keyfactor_assoc_rule (Implication (Premises (KeyModifiableRiskFactor $factor $outcome)) (Conclusions (AssociatedWith $factor $outcome))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Increased/2",
+    "studies": 1,
+    "frames": 9,
+    "by_pmid": {
+      "37656329": 9
+    },
+    "example": "(: increased_muscle_strength_current (Increased muscle_strength current_older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantCorrelate/2",
+    "studies": 1,
+    "frames": 8,
+    "by_pmid": {
+      "31943000": 8
+    },
+    "example": "(: corr_older_age (SignificantCorrelate older_age more_sedentary_time) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ESSDist/3",
+    "studies": 1,
+    "frames": 7,
+    "by_pmid": {
+      "31978864": 7
+    },
+    "example": "(: ess_short (ESSDist study_1 short_sleep (ParticleFromNormal 9.7 4.4)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IndirectlyInduces/3",
+    "studies": 1,
+    "frames": 7,
+    "by_pmid": {
+      "20724214": 7
+    },
+    "example": "(: indirect_coffee (IndirectlyInduces taiwan_sleep_study coffee_intake daytime_sleepiness) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SubgroupPrevalence/4",
+    "studies": 1,
+    "frames": 7,
+    "by_pmid": {
+      "31978864": 7
+    },
+    "example": "(: short_prev_afternoon (SubgroupPrevalence study_1 short_sleep afternoon_shift (PointMass 0.382)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AdjustedAssociation/3",
+    "studies": 1,
+    "frames": 6,
+    "by_pmid": {
+      "27821075": 6
+    },
+    "example": "(: hearing_loss_mental_health_association (AdjustedAssociation health_2000 hearing_loss mental_health_service_use) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ExhibitedCount/3",
+    "studies": 1,
+    "frames": 6,
+    "by_pmid": {
+      "29660392": 6
+    },
+    "example": "(: ure_count (ExhibitedCount will_eye_vision_screening_program_for_children uncorrected_refractive_error 2492) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "InvestigatesAssociationAmong/4",
+    "studies": 1,
+    "frames": 6,
+    "by_pmid": {
+      "26825862": 6
+    },
+    "example": "(: cognition_objective (InvestigatesAssociationAmong current_study poorer_audiometric_hearing_threshold poorer_cognition older_american_adult_with_unacknowledged_or_unaddressed_hearing_loss) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Measures/2",
+    "studies": 1,
+    "frames": 6,
+    "by_pmid": {
+      "39718197": 6
+    },
+    "example": "(: sin_measure (Measures speech_in_noise_task objective_listening_ability) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PrevalencePercent/3",
+    "studies": 1,
+    "frames": 6,
+    "by_pmid": {
+      "29660392": 6
+    },
+    "example": "(: ure_prevalence (PrevalencePercent will_eye_vision_screening_program_for_children uncorrected_refractive_error 13.1) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SwitchingProportionDist/3",
+    "studies": 1,
+    "frames": 6,
+    "by_pmid": {
+      "10589322": 6
+    },
+    "example": "(: switching_young (SwitchingProportionDist innate_left_handed age_35_44 (PointMass 0.266)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssociatedWith/3",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "31978864": 5
+    },
+    "example": "(: full_day_short_sleep_assoc (AssociatedWith study_1 full_day_student short_sleep) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DirectlyCorrelatedWith/3",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "20724214": 5
+    },
+    "example": "(: daytime_sleepiness_shorter_weekday_tst (DirectlyCorrelatedWith taiwan_sleep_study daytime_sleepiness shorter_weekday_total_sleep_time) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EastGermanAgeGroup/1",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "9106836": 5
+    },
+    "example": "(: east_german_children_group (EastGermanAgeGroup children) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ObservedCorrelation/2",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "39718197": 5
+    },
+    "example": "(: self_report_correlation (ObservedCorrelation subjective_self_reported_hearing loneliness) (STV 0.9 0.6))"
+  },
+  {
+    "signature": "Reduced/2",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "37656329": 5
+    },
+    "example": "(: reduced_age_specific_mortality_current (Reduced age_specific_mortality current_older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantRiskFactor/2",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "34645964": 5
+    },
+    "example": "(: tv_not_significant (Not (SignificantRiskFactor watching_television myopia)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantlyAssociatedWith/4",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "26825862": 5
+    },
+    "example": "(: pta_fall_70_not_significant (Not (SignificantlyAssociatedWith current_study pta fall adult_aged_70_year_or_older)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "result/11",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "35545760": 5
+    },
+    "example": "(: result_age_prevalence (result age independently associated with higher prevalence of myopia p less_than 0.001) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "result/13",
+    "studies": 1,
+    "frames": 5,
+    "by_pmid": {
+      "35545760": 5
+    },
+    "example": "(: result_al_crc_onset (result regression_analysis showed al_crc_ratio associated with myopia_onset in subsequent_year f 201.557 p less_than 0.001) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Analyzed/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "33713556": 4
+    },
+    "example": "(: analyzed_sociodemographic (Analyzed study_1 sociodemographic_data) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "FiveYearMortalityRate/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "37656329": 4
+    },
+    "example": "(: later_born_women_mortality_rate (FiveYearMortalityRate later_born_women 1.16) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasHearingDifficulty/1",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "27821075": 4
+    },
+    "example": "(: hearing_difficulty_communication_rule (Implication (Premises (HasHearingDifficulty $person)) (Conclusions (FaceProblem $person communication))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Incorporates/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "38475742": 4
+    },
+    "example": "(: domain_living (Incorporates binary_indicator living_arrangement) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Measured/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "37656329": 4
+    },
+    "example": "(: measured_muscle_strength_2017_2018 (Measured muscle_strength measurement_2017_2018) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeasuredBy/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "38475742": 4
+    },
+    "example": "(: isolation_measure (MeasuredBy social_isolation binary_indicator) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "OlderAgeGroup/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "10589322": 4
+    },
+    "example": "(: age_group_order (OlderAgeGroup age_65_74 age_35_44) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Participant/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "39718197": 4
+    },
+    "example": "(: participant_age_rule (Implication (Premises (Participant $p this_study)) (Conclusions (OlderThan60 $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Prevalence/1",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "10589322": 4
+    },
+    "example": "(: study_objective_prevalence (StudyObjective geneva_study (Prevalence innate_left_handed)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PrevalenceAtAgeDist/4",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "9604040": 4
+    },
+    "example": "(: negative_lq_prevalence_15 (PrevalenceAtAgeDist prevalence_left_handedness negative_laterality_quotient 15.0 (PointMass 11.2)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "QuantifiesAssociation/3",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "38475742": 4
+    },
+    "example": "(: study_quantify_hearing (QuantifiesAssociation this_study hearing_impairment social_isolation) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SpentWakingTime/4",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "31943000": 4
+    },
+    "example": "(: sitless_sb_time (SpentWakingTime sitless_study older_adult sedentary_behavior (PointMass 78.8)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudyOutcome/2",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "31978864": 4
+    },
+    "example": "(: outcome_short (StudyOutcome study_1 short_sleep_duration) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudyTestsLink/3",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "21391105": 4
+    },
+    "example": "(: aim_sex (StudyTestsLink sardinia_study left_handedness sex) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Switching/1",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "10589322": 4
+    },
+    "example": "(: study_objective_switching (StudyObjective geneva_study (Switching hand_preference)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "result/10",
+    "studies": 1,
+    "frames": 4,
+    "by_pmid": {
+      "35545760": 4
+    },
+    "example": "(: fact7 (result after excluding 389 participant overall prevalence of myopia was 33.6%) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AimedTo/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "31943000": 3
+    },
+    "example": "(: sitless_aim_describe (AimedTo sitless_study describe_sb_pa_composition) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssessedBy/3",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "27821075": 3
+    },
+    "example": "(: difficulty_assessment (AssessedBy health_2000 self_reported_hearing_difficulty structured_face_to_face_interview) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AttributedTo/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "9604040": 3
+    },
+    "example": "(: attr_mortality (AttributedTo fall_1 premature_mortality) (STV 0.5 0.8))"
+  },
+  {
+    "signature": "Correlated/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "23674938": 3
+    },
+    "example": "(: academic_attention_corr (Correlated poor_academic_achievement reduced_attention) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DaytimeSomnolence/1",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "23674938": 3
+    },
+    "example": "(: sleep_somnolence_rule (Implication (Premises (ShortSleepDuration $person)) (Conclusions (DaytimeSomnolence $person))) (STV 0.7 0.4))"
+  },
+  {
+    "signature": "Determinant/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "31943000": 3
+    },
+    "example": "(: sb_determinant (Determinant sedentary_behavior health) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EngagedMore/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "31943000": 3
+    },
+    "example": "(: accel_women_light_pa (EngagedMore woman light_intensity_physical_activity) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Essential/1",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "34645964": 3
+    },
+    "example": "(: screening_essential (Essential regular_screening) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "FitMeasure/3",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "23674938": 3
+    },
+    "example": "(: rmsea_measure (FitMeasure model rmsea (PointMass 0.0548)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncludesGradeGroup/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "20724214": 3
+    },
+    "example": "(: grade_group1 (IncludesGradeGroup taiwan_sleep_study elementary_grade_6) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "KeyModifiableRiskFactor/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "36705720": 3
+    },
+    "example": "(: key_factor (KeyModifiableRiskFactor outdoor_time myopia) (STV 0.9 0.9))"
+  },
+  {
+    "signature": "MayAlterAssociation/3",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "37656329": 3
+    },
+    "example": "(: current_shift_may_alter_association_rule (Implication (Premises (Reduced age_specific_mortality current_older_adult) (Increased muscle_strength current_older_adult) (Increased walking_speed current_older_adult) (MorePeopleAboveThreshold current_older_adult reserve_capacity_threshold)) (Conclusions (MayAlterAssociation current_older_adult muscle_strength walking_speed) (MayAlterAssociation current_older_adult muscle_strength five_year_mortality) (MayAlterAssociation current_older_adult walking_speed five_year_mortality))) (STV 0.5 0.6))"
+  },
+  {
+    "signature": "MoreLikely/3",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "21391105": 3
+    },
+    "example": "(: male_more_likely_left_hand (MoreLikely males female (Report left_hand_preference single_hand_task)) (STV 0.7 0.4))"
+  },
+  {
+    "signature": "MorePeopleAboveThreshold/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "37656329": 3
+    },
+    "example": "(: more_above_reserve_threshold_current (MorePeopleAboveThreshold current_older_adult reserve_capacity_threshold) (STV 0.6 0.6))"
+  },
+  {
+    "signature": "NegativelyAssociated/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "23674938": 3
+    },
+    "example": "(: sleep_somnolence_assoc (NegativelyAssociated sleep_duration daytime_somnolence) (STV 0.99 0.9))"
+  },
+  {
+    "signature": "ParticipantCount/3",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "21391105": 3
+    },
+    "example": "(: total_participant (ParticipantCount sardinia_study total (PointMass 4239.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PearsonCorrelation/4",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "20724214": 3
+    },
+    "example": "(: corr_weekday_tst_bmi_value (PearsonCorrelation taiwan_sleep_study weekday_total_sleep_time bmi (PointMass -0.047)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PoorAcademicPerformance/1",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "23674938": 3
+    },
+    "example": "(: attention_performance_rule (Implication (Premises (ReducedAttention $person)) (Conclusions (PoorAcademicPerformance $person))) (STV 0.7 0.4))"
+  },
+  {
+    "signature": "PrevalenceOf/1",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "34645964": 3
+    },
+    "example": "(: s1_assess_prevalence (Assess study (PrevalenceOf myopia)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PrevalencePercent/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "38475742": 3
+    },
+    "example": "(: prevalence_hearing (PrevalencePercent hearing_impairment (PointMass 18.9)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RecruitmentPlace/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "21391105": 3
+    },
+    "example": "(: recruit_high_school (RecruitmentPlace sardinia_study high_school) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ReducedAttention/1",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "23674938": 3
+    },
+    "example": "(: somnolence_attention_rule (Implication (Premises (DaytimeSomnolence $person)) (Conclusions (ReducedAttention $person))) (STV 0.7 0.4))"
+  },
+  {
+    "signature": "SeasonalEffect/2",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "21391105": 3
+    },
+    "example": "(: seasonal_birth_effect_left (SeasonalEffect month_of_birth left_hand_preference) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ShortSleepDuration/1",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "23674938": 3
+    },
+    "example": "(: sleep_somnolence_rule (Implication (Premises (ShortSleepDuration $person)) (Conclusions (DaytimeSomnolence $person))) (STV 0.7 0.4))"
+  },
+  {
+    "signature": "SimilarAssociation/4",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "37656329": 3
+    },
+    "example": "(: knee_extension_mortality_similar_between_cohort (SimilarAssociation maximal_isometric_knee_extension_strength mortality cohort_75 cohort_80) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "myopia_detection_indicator/1",
+    "studies": 1,
+    "frames": 3,
+    "by_pmid": {
+      "35545760": 3
+    },
+    "example": "(: al_crc_indicator (myopia_detection_indicator al_crc_ratio) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AbsoluteGripStrengthDist/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "35783581": 2
+    },
+    "example": "(: abs_grip_strength_urban (AbsoluteGripStrengthDist urban_older_adult (ParticleFromNormal 31.75 0.45)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Ageing/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "39718197": 2
+    },
+    "example": "(: hearing_decline_loneliness_rule (Implication (Premises (HearingDecline $person) (Ageing $person)) (Conclusions (IncreasedRisk $person loneliness))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AnalysisPopulationIncludes/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: normal_hearing_population (AnalysisPopulationIncludes current_study older_american_adult_with_normal_hearing) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AscertainedFrom/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: mortality_ascertained_from_register (AscertainedFrom mortality register) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssessedCorrelate/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31943000": 2
+    },
+    "example": "(: sitless_correlate_socio (AssessedCorrelate sitless_study sociodemographic_factor) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssociatedWith/4",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: specific_sample_social_association (AssociatedWith current_study unacknowledged_or_unaddressed_hearing_loss social_isolation older_american_adult_with_unacknowledged_or_unaddressed_hearing_loss) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssociatedWithSignificantlyIncreasedRisk/4",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: unack_unaddressed_social_risk_60_69 (AssociatedWithSignificantlyIncreasedRisk current_study unacknowledged_or_unaddressed_hearing_loss social_isolation adult_aged_60_to_69_year_old) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "BehaviorPattern/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "32811454": 2
+    },
+    "example": "(: few_study_claim (Few (Characterize study (BehaviorPattern older_adult physical_activity sitting)) accurate_accelerometer_posture_measure) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CategorizedAs/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: unacknowledged_categorization (Implication (Premises (PTAGreaterThan25dBHL $participant) (SelfReportedHearingAbility $participant good_or_excellent)) (Conclusions (CategorizedAs $participant unacknowledged_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Characterize/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "32811454": 2
+    },
+    "example": "(: few_study_claim (Few (Characterize study (BehaviorPattern older_adult physical_activity sitting)) accurate_accelerometer_posture_measure) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CohortAge/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: cohort_75_age (CohortAge cohort_75 75) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ComparedAssociationWith/4",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: compared_muscle_strength_mortality (ComparedAssociationWith cohort_75 cohort_80 muscle_strength five_year_mortality) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Completes/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "39718197": 2
+    },
+    "example": "(: participant_sin_rule (Implication (Premises (Participant $p this_study)) (Conclusions (Completes $p speech_in_noise_task))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ConductedAnalysis/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31943000": 2
+    },
+    "example": "(: sitless_analysis_descriptive (ConductedAnalysis sitless_study compositional_descriptive_statistics) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CulturalPressure/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "21391105": 2
+    },
+    "example": "(: reduced_right_hand_pressure_young (ReducedIn (CulturalPressure right_hand_writing) younger_generation) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DataSource/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "32811454": 2
+    },
+    "example": "(: act_am_device_activpal (DataSource act_am activpal) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DefinedAs/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "35783581": 2
+    },
+    "example": "(: slow_gait_speed_def (DefinedAs slow_gait_speed usual_gait_speed) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DistressLevel/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "39718197": 2
+    },
+    "example": "(: low_distress_support_corr_rule (Implication (Premises (DistressLevel low)) (Conclusions (ObservedPositiveCorrelation subjective_self_rated_hearing perceived_social_support))) (STV 0.9 0.8))"
+  },
+  {
+    "signature": "DistributionBy/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31943000": 2
+    },
+    "example": "(: distribution_minor_difference (ShowsMinorDifference (DistributionBy context_specific_sedentary_activity country sex)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "FaceProblem/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "27821075": 2
+    },
+    "example": "(: hearing_difficulty_communication_rule (Implication (Premises (HasHearingDifficulty $person)) (Conclusions (FaceProblem $person communication))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "FallOf/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "9604040": 2
+    },
+    "example": "(: fall_of (FallOf fall_1 prevalence_left_handedness) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "FallWith/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "9604040": 2
+    },
+    "example": "(: fall_with (FallWith fall_1 age) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasHighAmount/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31943000": 2
+    },
+    "example": "(: participant_high_sb (HasHighAmount sitless_participant sedentary_behavior) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasPValue/4",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: social_isolation_pvalue (HasPValue current_study pta_increase_10db social_isolation 0.001) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasSleepDurationCategory/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: short_sleep_rule (Implication (Premises (SleepDurationDist $p $d) (GreaterThan 8.0 $d)) (Conclusions (HasSleepDurationCategory $p short_sleep))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasSubjects/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "20724214": 2
+    },
+    "example": "(: study_subject (HasSubjects taiwan_sleep_study taiwanese_adolescent) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HazardRatio/4",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: grip_mortality_hr_later_women (HazardRatio maximal_isometric_grip_strength mortality later_born_women 1.13) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HazardRatioCI/5",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: grip_mortality_hr_ci_later_women (HazardRatioCI maximal_isometric_grip_strength mortality later_born_women 0.47 2.70) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HearingDecline/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "39718197": 2
+    },
+    "example": "(: hearing_decline_loneliness_rule (Implication (Premises (HearingDecline $person) (Ageing $person)) (Conclusions (IncreasedRisk $person loneliness))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HighLevel/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "32811454": 2
+    },
+    "example": "(: data_indicate_sitting (Indicate data (HighLevel sitting_time older_adult)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HigherESS/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: short_higher_ess_rule (Implication (Premises (ESSDist study_1 short_sleep $short_dist) (ESSDist study_1 normal_sleep $normal_dist) (GreaterThan $short_dist $normal_dist)) (Conclusions (HigherESS study_1 short_sleep))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HigherOddsUseService/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "27821075": 2
+    },
+    "example": "(: hearing_loss_mental_health_service_rule (Implication (Premises (HasHearingLoss $person)) (Conclusions (HigherOddsUseService $person mental_health_service))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Important/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31943000": 2
+    },
+    "example": "(: sb_important (Important sedentary_behavior) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncludesGender/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: gender_male (IncludesGender study_1 male) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncludesPopulation/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: previous_sample_older_adult_inclusion (IncludesPopulation previous_unrestricted_older_adult_sample older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Increase/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "10589322": 2
+    },
+    "example": "(: study_conclusion_increase (StudyConclusion geneva_study (Increase (Prevalence (Switching hand_preference)) innate_left_handed)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncreasedRisk/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "39718197": 2
+    },
+    "example": "(: hearing_decline_loneliness_rule (Implication (Premises (HearingDecline $person) (Ageing $person)) (Conclusions (IncreasedRisk $person loneliness))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncreasingIn/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "21391105": 2
+    },
+    "example": "(: left_younger_increase (IncreasingIn left_hand_preference younger_generation) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Indicate/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "32811454": 2
+    },
+    "example": "(: data_indicate_sitting (Indicate data (HighLevel sitting_time older_adult)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "InitiatedTo/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "32811454": 2
+    },
+    "example": "(: act_am_purpose (InitiatedTo act_am obtain_data) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "InverselyAssociated/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "34645964": 2
+    },
+    "example": "(: outdoor_inverse_association (InverselyAssociated time_spent_outdoor myopia) (STV 0.991 0.9))"
+  },
+  {
+    "signature": "Investigate/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: objective_rule (Implication (Premises (HasObjective $s $o)) (Conclusions (Investigate $s $o))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LargestCorrelationForWritingHandAndHandedness/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "9106836": 2
+    },
+    "example": "(: children_largest_correlation (LargestCorrelationForWritingHandAndHandedness children) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LeftHandPreferenceCount/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "21391105": 2
+    },
+    "example": "(: female_left_count (LeftHandPreferenceCount sardinia_study female (PointMass 270.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LeftHandPreferencePercent/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "21391105": 2
+    },
+    "example": "(: female_left_pct (LeftHandPreferencePercent sardinia_study female (PointMass 10.2)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LowerStrengthLevel/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: earlier_men_lower_strength (LowerStrengthLevel earlier_born_men) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeanSleepDuration/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "20724214": 2
+    },
+    "example": "(: weekday_mean_sleep_duration (MeanSleepDuration taiwan_sleep_study weekday (ParticleFromNormal 7.35 1.23)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MoreLikely/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "38475742": 2
+    },
+    "example": "(: hi_only_live_alone (MoreLikely hearing_impairment_only live_alone) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MustPromoteIntegration/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "33713556": 2
+    },
+    "example": "(: s1_nursing_promote (MustPromoteIntegration nursing_care physical_activity community_dwelling_older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ObservedPositiveCorrelation/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "39718197": 2
+    },
+    "example": "(: low_distress_support_corr_rule (Implication (Premises (DistressLevel low)) (Conclusions (ObservedPositiveCorrelation subjective_self_rated_hearing perceived_social_support))) (STV 0.9 0.8))"
+  },
+  {
+    "signature": "ObtainedFrom/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "23674938": 2
+    },
+    "example": "(: performance_from_literature (ObtainedFrom academic_performance literature_grade) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "OddsRatioDist/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "36705720": 2
+    },
+    "example": "(: outdoor_or (OddsRatioDist outdoor_time (PointMass 0.79)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "OnLinearPartOfCurve/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: earlier_men_linear_part (OnLinearPartOfCurve earlier_born_men maximal_isometric_knee_extension_strength walking_speed) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PTAGreaterThan25dBHL/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: unacknowledged_categorization (Implication (Premises (PTAGreaterThan25dBHL $participant) (SelfReportedHearingAbility $participant good_or_excellent)) (Conclusions (CategorizedAs $participant unacknowledged_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PValueDist/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "34645964": 2
+    },
+    "example": "(: outdoor_pvalue (PValueDist study time_spent_outdoor (PointMass 0.009)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PercentGreaterOdds/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "38475742": 2
+    },
+    "example": "(: hearing_isolation_odd (PercentGreaterOdds hearing_impairment_only social_isolation (PointMass 28.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Prevalence/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: overall_short_prev (Prevalence study_1 short_sleep (PointMass 0.547)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ProtectiveAgainst/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "36705720": 2
+    },
+    "example": "(: outdoor_protective (ProtectiveAgainst outdoor_time myopia) (STV 0.96 0.9))"
+  },
+  {
+    "signature": "RecommendedFutureEffectMeasurement/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: future_social_isolation_effect_measurement (RecommendedFutureEffectMeasurement hearing_screening_program social_isolation adult_with_unacknowledged_or_unaddressed_pure_tone_hearing_loss) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ReducedIn/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "21391105": 2
+    },
+    "example": "(: reduced_right_hand_pressure_young (ReducedIn (CulturalPressure right_hand_writing) younger_generation) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ShouldMeasureEffectOf/4",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "26825862": 2
+    },
+    "example": "(: future_rct_measurement_rule (Implication (Premises (MeasuresEffectivenessOf $trial hearing_screening_program)) (Conclusions (ShouldMeasureEffectOf $trial hearing_screening_program social_isolation adult_with_unacknowledged_or_unaddressed_pure_tone_hearing_loss) (ShouldMeasureEffectOf $trial hearing_screening_program cognition adult_with_unacknowledged_or_unaddressed_pure_tone_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantAssociation/4",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: work_assoc_pvalue (SignificantAssociation study_1 working_adolescent insufficient_sleep (PointMass 0.001)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantlyCorrelated/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "20724214": 2
+    },
+    "example": "(: no_sig_corr_weekday_tst_bmi (Not (SignificantlyCorrelated taiwan_sleep_study weekday_total_sleep_time bmi)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SleepDurationDist/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: short_sleep_rule (Implication (Premises (SleepDurationDist $p $d) (GreaterThan 8.0 $d)) (Conclusions (HasSleepDurationCategory $p short_sleep))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SobelConfirmed/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "23674938": 2
+    },
+    "example": "(: sobel_sleep_attention (SobelConfirmed short_sleep_duration daytime_somnolence attention) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StatisticallyNonSignificant/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "37656329": 2
+    },
+    "example": "(: knee_extension_mortality_nonsig_later_women (StatisticallyNonSignificant maximal_isometric_knee_extension_strength mortality later_born_women) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudiesPopulation/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "38475742": 2
+    },
+    "example": "(: study_population (StudiesPopulation this_study older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudyObjective/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "10589322": 2
+    },
+    "example": "(: study_objective_prevalence (StudyObjective geneva_study (Prevalence innate_left_handed)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Use/2",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "23674938": 2
+    },
+    "example": "(: study_use_pdss (Use survey pdss) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UsualGaitSpeedThreshold/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "35783581": 2
+    },
+    "example": "(: usual_gait_speed_threshold (UsualGaitSpeedThreshold 0.8) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "VeryCommonAmong/3",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "31978864": 2
+    },
+    "example": "(: insufficient_sleep_very_common (VeryCommonAmong study_1 insufficient_sleep brazilian_adolescent) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "associated_with_myopia_onset/1",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "35545760": 2
+    },
+    "example": "(: associated_onset_rule (Implication (Premises (result regression_analysis showed $factor associated with myopia_onset in subsequent_year f $fstat p less_than $pval)) (Conclusions (associated_with_myopia_onset $factor))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "conclusion/14",
+    "studies": 1,
+    "frames": 2,
+    "by_pmid": {
+      "35545760": 2
+    },
+    "example": "(: conclusion_detection_indicator (conclusion consistent with previous cross_sectional data al_crc_ratio and hyperopia_reserve could function as myopia detection indicator) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AccountedForProportionDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: writing_drawing_accounted_less_20 (LessThan (AccountedForProportionDist fall_1 writing_and_drawing_question) 20.0) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AccountedForProportionDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: writing_drawing_accounted_share (AccountedForProportionDist fall_1 writing_and_drawing_question (PointMass 18.38235294117647)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AccountsForConfoundingDueTo/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: confounding_adjustment (AccountsForConfoundingDueTo multivariate_regression demographic_and_health_variable) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AdequatelyExplainedBy/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: fall_not_adequately_explained_by_forced_dextrality (Not (AdequatelyExplainedBy fall_1 cohort_effect_of_forced_dextrality)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AgeCriterion/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_age_criterion (AgeCriterion act_study age_65_plus) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AgeDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: mean_age (AgeDist schoolchildren (ParticleFromNormal 14.0 0.93)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AgeDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: mean_age (AgeDist study rural_school_children (ParticleFromNormal 11.2 1.5)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AimsToInvestigate/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: study_aim (AimsToInvestigate study_1 environmental_risk_factor) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssessedUsing/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "38475742": 1
+    },
+    "example": "(: analysis_model (AssessedUsing this_study multivariate_generalized_logistic_mixed_model) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssessedVia/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: study_instrument (AssessedVia study_1 modified_sydney_myopia_questionnaire) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssessmentFrequency/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_assessment (AssessmentFrequency act_study biennial) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssociatedWithIncreasedOdds/4",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: social_isolation_association (AssociatedWithIncreasedOdds current_study pta_increase_10db social_isolation adult_aged_60_to_69_year_old) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AssociatedWithLowerScoreOn/4",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: unack_unaddressed_lower_dsst_60_69 (AssociatedWithLowerScoreOn current_study unacknowledged_or_unaddressed_hearing_loss digit_symbol_substitution_test adult_aged_60_to_69_year_old) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "AttenuatedRelationship/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "39718197": 1
+    },
+    "example": "(: high_distress_attenuation_rule (Implication (Premises (DistressLevel high)) (Conclusions (AttenuatedRelationship subjective_self_rated_hearing perceived_social_support))) (STV 0.9 0.8))"
+  },
+  {
+    "signature": "AwarenessAbout/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: awareness_essential (Essential (AwarenessAbout modifiable_risk_factor)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "BetterSurvival/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: reserve_survival_rule (Implication (Premises (Increased functional_reserve $group)) (Conclusions (BetterSurvival $group))) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "BornYearsApart/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: cohort_born_28_year_apart (BornYearsApart cohort_75 cohort_80 28) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Calculated/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: design_lq (Calculated study_1 laterality_quotient) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CalculatedWith/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: design_lq_with (CalculatedWith study_1 laterality_quotient writing_and_drawing_question) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CalculatedWithout/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: design_lq_without (CalculatedWithout study_1 laterality_quotient writing_and_drawing_question) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Cause/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: pressure_reduction_cause_left_increase (Cause (ReducedIn (CulturalPressure right_hand_writing) younger_generation) (IncreasingIn left_hand_preference younger_generation)) (STV 0.9 0.8))"
+  },
+  {
+    "signature": "ChangedAsMuchAs/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: child_food_intake_not_changed (Not (ChangedAsMuchAs food_intake_of_taiwanese_child western_country)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CommunityBased/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: study_design (CommunityBased taiwan_sleep_study) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Compare/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: s3_compare (Compare myope control) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ComparedCrossSectionalAssociation/4",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: compared_cross_sectional_muscle_strength_walking_speed (ComparedCrossSectionalAssociation cohort_75 cohort_80 muscle_strength walking_speed) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ComparedWith/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: association_compared_with_1989_1990 (ComparedWith association data_1989_1990) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Compares/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "39718197": 1
+    },
+    "example": "(: compared_predictor (Compares this_study subjective_self_reported_hearing objective_speech_in_noise_performance) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CompletedQuestionnaire/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31943000": 1
+    },
+    "example": "(: participant_questionnaire_rule (Implication (Premises (ParticipantIn $p sitless_study)) (Conclusions (CompletedQuestionnaire $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Compute/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: compute_iprw (Compute this_paper inverse_probability_response_weight) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ConditionIdentified/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: screening_identification_rule (Implication (Premises (ScreenedByProgram $child $program) (IdentifiesCondition $program refractive_error)) (Conclusions (ConditionIdentified $child refractive_error))) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "ConductedIn/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: study_location (ConductedIn study_1 south_india) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ConsentRateDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: consent_rate (ConsentRateDist act_am (PointMass 0.56)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ContributesTo/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: writing_drawing_contribute (ContributesTo writing_and_drawing_question mean_lq_positivity) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ContributionEqualAcrossAge/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: writing_drawing_equal_age (ContributionEqualAcrossAge writing_and_drawing_question mean_lq_positivity) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CountDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: boy_count (CountDist study boy (PointMass 861.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CoverageDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: coverage_rate (CoverageDist study rural_school_children (PointMass 89.5)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "CycloplegicRefractionDone/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: s2_refraction (CycloplegicRefractionDone children) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DataCycleRange/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: data_cycle_range (DataCycleRange current_study 1999 2010) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DataFrom/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "38475742": 1
+    },
+    "example": "(: data_source (DataFrom this_study nhats) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DataObtainedFrom/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: data_source (DataObtainedFrom current_study national_health_and_nutrition_examination_survey) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DataOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: data_1989_1990_same_aged_people (DataOf data_1989_1990 same_aged_people) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DecreasedSignificantlyWithIncreasingSchoolGrade/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: weeknight_sleep_grade_result (DecreasedSignificantlyWithIncreasingSchoolGrade taiwan_sleep_study weeknight_sleep_duration) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DecreasesBy/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31943000": 1
+    },
+    "example": "(: gait_change_decrease (DecreasesBy clinically_relevant_gait_speed_change sedentary_time (ParticleFromNormal 0.45 0.05)) (STV 0.9 0.8))"
+  },
+  {
+    "signature": "DevelopedFor/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: cutpoint_developed (DevelopedFor older_adult_cut_point older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DiagnosedVia/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: myopia_criterion (DiagnosedVia myopia noncycloplegic_spherical_equivalent_refraction) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DiffersFromByFocus/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: prior_study_focus_difference (DiffersFromByFocus current_study prior_study older_american_adult_with_unacknowledged_or_unaddressed_hearing_loss) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DividedIntoTertiles/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: study_analysis (DividedIntoTertiles study_1 time_spent) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DrawnFrom/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: study_school (DrawnFrom schoolchildren tamil_nadu_school) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "DwellingStatus/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: cohort_dwelling (DwellingStatus cohort_1 community_dwelling) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EitherTheory/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: competing_theory (EitherTheory premature_mortality cohort_effect_of_forced_dextrality) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EligibleParticipantDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: eligible_count (EligibleParticipantDist act_am (PointMass 1885.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EnrolledCount/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: study_enrolled_count (EnrolledCount study_1 504) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EnrolledIn/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: cohort_enrollment (EnrolledIn cohort_1 study_1) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EnrollmentDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_enrollment (EnrollmentDist act_study (ParticleFromNormal 2000.0 100.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Equal/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9106836": 1
+    },
+    "example": "(: older_not_largest_rule (Implication (Premises (EastGermanAgeGroup $group) (Not (Equal $group children))) (Conclusions (Not (LargestCorrelationForWritingHandAndHandedness $group)))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EqualDistributionOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: sex_balance (EqualDistributionOf schoolchildren sex) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EquivalentToChronologicalAgingYears/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: dsst_aging_equivalence (EquivalentToChronologicalAgingYears current_study digit_symbol_substitution_test_score_decrease 3.9) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "EspeciallyAppliesTo/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: s1_rural_emphasis (EspeciallyAppliesTo nursing_care rural_area) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Estimate/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: estimate_metric (Estimate this_paper device_based_pattern_metric_mean_ci) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ExaminedBy/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: fail_exam_rule (Implication (Premises (FailedScreening $child)) (Conclusions (ExaminedBy $child on_site_eye_care_professional))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ExaminedPriorStudy/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: first_report_grip_gait_diff (Not (ExaminedPriorStudy urban_rural_difference_in_handgrip_strength_and_slow_gait_speed)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ExclusionCriterion/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_exclusion (ExclusionCriterion act_study dementia) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ExperiencesUnmetNeed/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: hearing_difficulty_unmet_need_rule (Implication (Premises (HasHearingDifficulty $person)) (Conclusions (ExperiencesUnmetNeed $person health_care))) (STV 0.9 0.8))"
+  },
+  {
+    "signature": "ExplainsBy/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "10589322": 1
+    },
+    "example": "(: pressure_explanation (ExplainsBy (Pressure social parental right_hand_use) (Increase (Prevalence (Switching hand_preference)) innate_left_handed)) (STV 0.5 0.3))"
+  },
+  {
+    "signature": "ExtendsPreviousFindingsOn/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: extend_previous_finding (ExtendsPreviousFindingsOn current_study previous_unrestricted_older_adult_sample) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "FacesChallenge/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: blurred_vision_challenge (Implication (Premises (HasCondition $child blurred_vision)) (Conclusions (FacesChallenge $child classroom_challenge))) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "FailedScreening/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: fail_exam_rule (Implication (Premises (FailedScreening $child)) (Conclusions (ExaminedBy $child on_site_eye_care_professional))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "FemaleProportionDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: consenter_female (FemaleProportionDist act_am_consenter (PointMass 0.56)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Few/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: few_study_claim (Few (Characterize study (BehaviorPattern older_adult physical_activity sitting)) accurate_accelerometer_posture_measure) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Follows/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_am_timing (Follows act_am regular_biennial_visit) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasAnalysisMethod/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: study_method (HasAnalysisMethod current_study multivariate_regression) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasCondition/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: blurred_vision_challenge (Implication (Premises (HasCondition $child blurred_vision)) (Conclusions (FacesChallenge $child classroom_challenge))) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "HasFocusPopulation/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: study_focus_population (HasFocusPopulation current_study older_american_adult_with_unacknowledged_or_unaddressed_hearing_loss) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasHearingLoss/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: hearing_loss_mental_health_service_rule (Implication (Premises (HasHearingLoss $person)) (Conclusions (HigherOddsUseService $person mental_health_service))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasMeasure/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: measure_slow_gait (HasMeasure current_study slow_gait_speed) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasPurpose/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: program_purpose (HasPurpose will_eye_vision_screening_program_for_children determine_prevalence_and_severity_of_uncorrected_refractive_error_in_school_age_children_attending_philadelphia_public_school) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HasStudyDesign/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: study_design (HasStudyDesign current_study cross_sectional_population_based_analysis) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HealthierThan/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: consenter_healthier (HealthierThan act_am_consenter act_am_non_consenter) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HelpTestHypothesis/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: data_help_hypothesis (HelpTestHypothesis data researcher physical_behavior_health_hypothesis) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HigherPrevalenceAmong/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: private_higher_prevalence_rule (Implication (Premises (PrevalenceDist study private_school_children $priv_dist) (PrevalenceDist study government_school_children $gov_dist) (GreaterThan $priv_dist $gov_dist)) (Conclusions (HigherPrevalenceAmong private_school_children))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "HighestSubgroupPrevalence/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: short_highest_group (HighestSubgroupPrevalence study_1 short_sleep full_day_student) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IdenticalProtocol/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: data_1989_1990_identical_protocol (IdenticalProtocol data_1989_1990) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IdentifiesCondition/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: screening_identification_rule (Implication (Premises (ScreenedByProgram $child $program) (IdentifiesCondition $program refractive_error)) (Conclusions (ConditionIdentified $child refractive_error))) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "Identify/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: s2_identify (Identify myope) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Included/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "23674938": 1
+    },
+    "example": "(: study_sample_fact (Included study_sample teenager) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Incorporate/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: incorporate_weight (Incorporate this_paper inverse_probability_response_weight linear_regression_model) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncreaseAcrossGenerations/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "10589322": 1
+    },
+    "example": "(: generational_increase_rule (Implication (Premises (OlderAgeGroup $older $younger) (SwitchingProportionDist innate_left_handed $older $old_dist) (SwitchingProportionDist innate_left_handed $younger $young_dist) (GreaterThan $old_dist $young_dist)) (Conclusions (IncreaseAcrossGenerations (Prevalence (Switching hand_preference)) innate_left_handed))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncreasedDaytimeSleepinessTrendWithHigherSchoolGrade/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: daytime_sleepiness_grade_result (IncreasedDaytimeSleepinessTrendWithHigherSchoolGrade taiwan_sleep_study daytime_sleepiness) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IncreasingAmong/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: myopia_increasing_rural (IncreasingAmong (PrevalenceOf myopia) rural_school_children) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Indicates/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: mean_lq_positivity_right (Indicates mean_lq_positivity right_handedness) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "InfluencedBy/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: question_influenced (InfluencedBy writing_and_drawing_question forced_dextrality) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "InitiatedYear/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_am_year (InitiatedYear act_am 2016) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "IntegrationInto/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: s1_daily_life_routine (IntegrationInto daily_life_routine community_dwelling_older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "InvestigatesAssociation/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: study_purpose2 (InvestigatesAssociation taiwan_sleep_study sleep_problem daytime_sleepiness) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "JustifiesNeedFor/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31943000": 1
+    },
+    "example": "(: justify_intervention_rule (Implication (Premises (HasHighAmount $group sedentary_behavior)) (Conclusions (JustifiesNeedFor $group intervention_to_reduce_sitting_time))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "KeyToUnderstanding/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: background_key (KeyToUnderstanding intrinsic_determinant reason_for_older_person_activity_participation) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LessCommonThan/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: long_sleep_less_common (LessCommonThan study_1 long_sleep short_sleep) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LessThan/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: writing_drawing_accounted_less_20 (LessThan (AccountedForProportionDist fall_1 writing_and_drawing_question) 20.0) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LimitedEvidenceAbout/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: limited_evidence (LimitedEvidenceAbout hearing_screening_program effective_at_improving_health_outcome) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LittleKnown/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "38475742": 1
+    },
+    "example": "(: bg_little_known (LittleKnown long_term_impact_of_hearing_and_vision_impairment_on_social_isolation) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LowerAbsoluteGripStrengthIn/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: abs_grip_lower_urban (LowerAbsoluteGripStrengthIn urban_older_adult rural_older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "LowestSubgroupPrevalence/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: short_lowest_group (LowestSubgroupPrevalence study_1 short_sleep afternoon_shift) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MaintainsWalkingAbilityLonger/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: reserve_walking_rule (Implication (Premises (Increased functional_reserve $group)) (Conclusions (MaintainsWalkingAbilityLonger $group))) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "MarkedlyDifferentAssociation/4",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: grip_mortality_association_differ (MarkedlyDifferentAssociation maximal_isometric_grip_strength mortality later_born_women earlier_cohort) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MaxAge/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: max_age (MaxAge study_1 17.0) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MayBenefit/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: screening_may_benefit (MayBenefit hearing_screening_program adult_with_unacknowledged_or_unaddressed_hearing_loss) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MayReduce/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: later_start_may_reduce_sleep_loss (MayReduce later_school_start_time sleep_loss) (STV 0.6 0.6))"
+  },
+  {
+    "signature": "MeanAgeDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: consenter_mean_age (MeanAgeDist act_am_consenter (PointMass 77.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeanOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: mean_lq_of (MeanOf mean_laterality_quotient laterality_quotient) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeanSleepDurationForGradeGroup/4",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: senior_high_school_weeknight_mean_sleep_duration (MeanSleepDurationForGradeGroup taiwan_sleep_study senior_high_school weeknight (ParticleFromNormal 6.87 1.14)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeanSphericalEquivalentDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: mean_se_refraction (MeanSphericalEquivalentDist study rural_school_children (ParticleFromNormal -1.61 1.32)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeasuredBy/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: hearing_loss_measurement (MeasuredBy health_2000 hearing_loss screening_audiometry) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeasuredInBetterHearingEar/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: pta_measurement (MeasuredInBetterHearingEar pta threshold_at_0.51_2_and_4_khz) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeasuredWith/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: measure_hand_preference (MeasuredWith hand_preference writing_question) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MeasuresEffectivenessOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: future_rct_measurement_rule (Implication (Premises (MeasuresEffectivenessOf $trial hearing_screening_program)) (Conclusions (ShouldMeasureEffectOf $trial hearing_screening_program social_isolation adult_with_unacknowledged_or_unaddressed_pure_tone_hearing_loss) (ShouldMeasureEffectOf $trial hearing_screening_program cognition adult_with_unacknowledged_or_unaddressed_pure_tone_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MemberSource/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_member_source (MemberSource act_study kaiser_permanente_washington) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MinAge/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: min_age (MinAge study_1 14.0) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MinimumAge/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: cohort_minimum_age (MinimumAge cohort_1 65) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ModeledCategorically/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "38475742": 1
+    },
+    "example": "(: sensory_categorical (ModeledCategorically sensory_impairment) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MonthlyDistribution/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: rayleigh_birth_dist (StudiedWith (MonthlyDistribution birth) rayleigh_test) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MoreEvident/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: seasonal_effect_more_evident_male (MoreEvident (SeasonalEffect month_of_birth left_hand_preference) male female) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MostCommonDiagnosis/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: mild_myopia_most_common (MostCommonDiagnosis will_eye_vision_screening_program_for_children mild_myopia) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MostLikelyToBenefitFrom/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: pure_tone_screening_benefit_priority (MostLikelyToBenefitFrom older_american_adult_with_unacknowledged_or_unaddressed_hearing_loss pure_tone_hearing_screening) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Multicenter/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31943000": 1
+    },
+    "example": "(: sitless_multicenter (Multicenter sitless_study) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MultipleDiagnosisCount/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: multiple_diagnosis_count (MultipleDiagnosisCount will_eye_vision_screening_program_for_children 368) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MultipleDiagnosisPercent/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: multiple_diagnosis_percent (MultipleDiagnosisPercent will_eye_vision_screening_program_for_children 14.8) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MustTakeIntoAccount/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: s2_consider_factor (MustTakeIntoAccount primary_health_care diverse_factor_influencing_physical_activity) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "MyopiaCaseCount/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: myopia_cas (MyopiaCaseCount study_1 867) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Nationality/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: cohort_nationality (Nationality cohort_1 portuguese) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NeedsAdequateHealthService/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: adequate_service_recommendation_rule (Implication (Premises (HasHearingDifficulty $person)) (Conclusions (NeedsAdequateHealthService $person))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NegativeResult/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: literature_negative (Report literature (NegativeResult male_female_left_hand_link)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NegativelyRelated/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: left_age_negative (NegativelyRelated left_hand_preference age) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NeverHadHearingTest/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: unaddressed_categorization (Implication (Premises (PTAGreaterThan25dBHL $participant) (SelfReportedHearingProblem $participant) (NeverHadHearingTest $participant) (NeverWornHearingAid $participant)) (Conclusions (CategorizedAs $participant unaddressed_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NeverWornHearingAid/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: unaddressed_categorization (Implication (Premises (PTAGreaterThan25dBHL $participant) (SelfReportedHearingProblem $participant) (NeverHadHearingTest $participant) (NeverWornHearingAid $participant)) (Conclusions (CategorizedAs $participant unaddressed_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NoTreatedHearingLoss/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "39718197": 1
+    },
+    "example": "(: participant_hearing_rule (Implication (Premises (Participant $p this_study)) (Conclusions (NoTreatedHearingLoss $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NonHispanicWhiteProportionDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: consenter_nh_white (NonHispanicWhiteProportionDist act_am_consenter (PointMass 0.89)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "NotAmenableToSpectacleCorrection/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: referral_rule (Implication (Premises (NotAmenableToSpectacleCorrection $child)) (Conclusions (ReferredTo $child pediatric_ophthalmologist))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Observed/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: no_gait_speed_diff_observed (Not (Observed urban_rural_difference_in_gait_speed)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ObtainData/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: substudy_obtain_rule (Implication (Premises (InitiatedTo $s obtain_data)) (Conclusions (ObtainData $s))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "OddsIncreasePercentPer10dBPTAIncrease/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: social_isolation_odd_magnitude (OddsIncreasePercentPer10dBPTAIncrease social_isolation 52.0) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "OddsRatio/4",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: unmet_need_odd_ratio (OddsRatio health_2000 self_reported_hearing_difficulty unmet_health_care_need (ParticleFromNormal 1.7 0.18)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Offered/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "23674938": 1
+    },
+    "example": "(: model_fit (Offered model acceptable_fit) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "OlderThan60/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "39718197": 1
+    },
+    "example": "(: participant_age_rule (Implication (Premises (Participant $p this_study)) (Conclusions (OlderThan60 $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "OverPeriod/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "38475742": 1
+    },
+    "example": "(: study_duration (OverPeriod this_study 8year) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PValue/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: gripbmi_urban_rural_pvalue (PValue grip_bmi_weakness_urban_rural_comparison 0.001) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PartOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "23674938": 1
+    },
+    "example": "(: coding_subtest_part (PartOf coding_subtest wisc_iv_scale) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ParticularlyAppliesTo/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: s2_rural_emphasis (ParticularlyAppliesTo primary_health_care rural_area) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PerformedToAssess/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: analysis_purpose (PerformedToAssess mixed_effect_logistic_regression myopia_associated_factor) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PlateauedAtHigherStrength/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: knee_extension_walking_plateau_later_men (PlateauedAtHigherStrength later_born_men maximal_isometric_knee_extension_strength walking_speed) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PolicyTarget/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: policy_recommendation (PolicyTarget balance_near_work_outdoor_time children) (STV 0.9 0.8))"
+  },
+  {
+    "signature": "PopulationOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: service_population_of (PopulationOf british_family_practitioner_service_population british_family_practitioner_service) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PositivityOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: mean_lq_positivity_of (PositivityOf mean_lq_positivity mean_laterality_quotient) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PostSecondaryEducationProportionDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: consenter_education (PostSecondaryEducationProportionDist act_am_consenter (PointMass 0.91)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Present/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: present_consent_characteristic (Present this_paper device_wear_consent_characteristic) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Pressure/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "10589322": 1
+    },
+    "example": "(: pressure_explanation (ExplainsBy (Pressure social parental right_hand_use) (Increase (Prevalence (Switching hand_preference)) innate_left_handed)) (STV 0.5 0.3))"
+  },
+  {
+    "signature": "ProportionDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: boy_proportion (ProportionDist study boy (PointMass 57.9)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ProvidedData/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: sample_data (ProvidedData study_1 questionnaire_and_refraction_data) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "PurposeOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: objective_purpose (PurposeOf evidence_for_forced_dextrality differentiate_competing_theory) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "QuestionnaireAssess/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: s3_questionnaire (QuestionnaireAssess risk_factor myope) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RecruitedFrom/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: school_source (RecruitedFrom study_1 public_high_school_system) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ReducedDueTo/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: sleep_duration_reduced_school_demand (ReducedDueTo sleep_duration school_demand) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ReferredTo/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: referral_rule (Implication (Premises (NotAmenableToSpectacleCorrection $child)) (Conclusions (ReferredTo $child pediatric_ophthalmologist))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RefractionThreshold/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: myopia_threshold (RefractionThreshold myopia -0.75) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RegisteredWith/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: population_registered_gp (RegisteredWith british_family_practitioner_service_population general_practitioner) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RegistrationRateLowerBoundDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: population_registration_lower_bound (RegistrationRateLowerBoundDist british_family_practitioner_service_population general_practitioner (PointMass 95.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RemovalOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: removal_event_target (RemovalOf removal_of_writing_and_drawing_question writing_and_drawing_question) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ReportFrom/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: report_source (ReportFrom this_paper act_study) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Residence/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "33713556": 1
+    },
+    "example": "(: cohort_residence (Residence cohort_1 rural_area) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ResponseRateDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: response_rate (ResponseRateDist study_1 (PointMass 0.784)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ResponseRateDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: edinburgh_response_rate (ResponseRateDist study_1 edinburgh_handedness_inventory (PointMass 82.17)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RiskFactor/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "38475742": 1
+    },
+    "example": "(: hearing_risk_factor_isolation (RiskFactor hearing_impairment social_isolation) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "RiskFactorOf/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: s1_assess_risk_factor (Assess study (RiskFactorOf myopia)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SampleSizeDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "10589322": 1
+    },
+    "example": "(: study_size (SampleSizeDist geneva_study (PointMass 1692)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ScoreDecreasePer10dBPTAIncrease/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: dsst_decline (ScoreDecreasePer10dBPTAIncrease current_study digit_symbol_substitution_test 2.14) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Screen/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: s2_screen (Screen children) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Screened/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: program_screened (Screened will_eye_vision_screening_program_for_children school_age_child) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ScreenedByProgram/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: screening_identification_rule (Implication (Premises (ScreenedByProgram $child $program) (IdentifiesCondition $program refractive_error)) (Conclusions (ConditionIdentified $child refractive_error))) (STV 0.8 0.7))"
+  },
+  {
+    "signature": "ScreenedCount/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: screened_count (ScreenedCount will_eye_vision_screening_program_for_children 18974) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ScreenedDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: screened_count (ScreenedDist study rural_school_children (PointMass 1486.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SelfReportedHearingAbility/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: unacknowledged_categorization (Implication (Premises (PTAGreaterThan25dBHL $participant) (SelfReportedHearingAbility $participant good_or_excellent)) (Conclusions (CategorizedAs $participant unacknowledged_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SelfReportedHearingProblem/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "26825862": 1
+    },
+    "example": "(: unaddressed_categorization (Implication (Premises (PTAGreaterThan25dBHL $participant) (SelfReportedHearingProblem $participant) (NeverHadHearingTest $participant) (NeverWornHearingAid $participant)) (Conclusions (CategorizedAs $participant unaddressed_hearing_loss))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ShowsMinorDifference/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31943000": 1
+    },
+    "example": "(: distribution_minor_difference (ShowsMinorDifference (DistributionBy context_specific_sedentary_activity country sex)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantDifferenceBetween/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: sleep_duration_not_sig_different (Not (SignificantDifferenceBetween taiwan_sleep_study taiwan_survey_12_year_ago sleep_duration)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantInverseAssociation/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: inverse_significance_rule (Implication (Premises (InverselyAssociated $factor $disease) (PValueDist $study $factor $p) (Not (GreaterThan $p 0.05))) (Conclusions (SignificantInverseAssociation $factor $disease))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantNegativeCorrelation/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: sig_neg_corr_weekend_tst_bmi (SignificantNegativeCorrelation taiwan_sleep_study weekend_total_sleep_time bmi) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SignificantlyHigherPrevalenceIn/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: gripbmi_significantly_higher_urban (SignificantlyHigherPrevalenceIn grip_bmi_weakness urban_older_adult rural_older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SlowGaitSpeed/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: slow_gait_speed_rule (Implication (Premises (And (UsualGaitSpeedThreshold $t) (UsualGaitSpeedDist $p $d) (GreaterThan $t $d))) (Conclusions (SlowGaitSpeed $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SphericalEquivalentRange/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "29660392": 1
+    },
+    "example": "(: mild_myopia_range (SphericalEquivalentRange mild_myopia -0.5 -3.0) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StillTraditional/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: child_food_intake_traditional (StillTraditional food_intake_of_taiwanese_child) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudiedIn/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "37656329": 1
+    },
+    "example": "(: data_1989_1990_study_period (StudiedIn data_1989_1990 period_1989_1990) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudiedPopulation/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: study_population (StudiedPopulation study_1 schoolchildren) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudiedWith/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: rayleigh_birth_dist (StudiedWith (MonthlyDistribution birth) rayleigh_test) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudyConclusion/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "10589322": 1
+    },
+    "example": "(: study_conclusion_increase (StudyConclusion geneva_study (Increase (Prevalence (Switching hand_preference)) innate_left_handed)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudyIn/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: private_school_association (PositivelyAssociated (StudyIn private_school) myopia) (STV 0.98 0.9))"
+  },
+  {
+    "signature": "StudyPeriod/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "38475742": 1
+    },
+    "example": "(: nhat_period (StudyPeriod nhats 20112019) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudySetting/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: setting (StudySetting study_1 small_industrial_town_lancashire_uk) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "StudySubject/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: study_population (StudySubject health_2000 older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SubStudyOf/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_am_parent (SubStudyOf act_am act_study) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "SubjectCount/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: subject_count (SubjectCount taiwan_sleep_study (PointMass 1939.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "TargetPopulation/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31978864": 1
+    },
+    "example": "(: study_population (TargetPopulation study_1 brazilian_adolescent) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UnderuseService/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: communication_underuse_rule (Implication (Premises (FaceProblem $person communication)) (Conclusions (UnderuseService $person health_service))) (STV 0.7 0.8))"
+  },
+  {
+    "signature": "Underwent/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: study_exam (Underwent schoolchildren eye_examination) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UnmetNeedDist/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "34645964": 1
+    },
+    "example": "(: spectacle_unmet_need (UnmetNeedDist study spectacle (PointMass 75.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Used/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "27821075": 1
+    },
+    "example": "(: multivariable_logistic_regression_analy_used (Used health_2000 multivariable_logistic_regression_analy) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UsedCutPoint/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: activity_measured_with_cutpoint (UsedCutPoint data older_adult_cut_point) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UsedDefinition/3",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: negative_lq_left_definition (UsedDefinition study_1 left_handedness negative_laterality_quotient) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UsedMethod/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "36705720": 1
+    },
+    "example": "(: analysis_method (UsedMethod study_1 mixed_effect_logistic_regression) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UsesInstrument/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: study_instrument (UsesInstrument taiwan_sleep_study self_reported_sleep_questionnaire) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Using/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "9604040": 1
+    },
+    "example": "(: service_used (Using study_1 british_family_practitioner_service) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "UsualGaitSpeedDist/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: slow_gait_speed_rule (Implication (Premises (And (UsualGaitSpeedThreshold $t) (UsualGaitSpeedDist $p $d) (GreaterThan $t $d))) (Conclusions (SlowGaitSpeed $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "ValidQuestionnaireCount/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "20724214": 1
+    },
+    "example": "(: valid_count (ValidQuestionnaireCount taiwan_sleep_study (PointMass 1906.0)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "VariesBy/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "21391105": 1
+    },
+    "example": "(: left_vary_by_age (VariesBy left_hand_preference age) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "Weaker/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35783581": 1
+    },
+    "example": "(: urban_weaker_than_rural (Weaker urban_older_adult rural_older_adult) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "WearDuration/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: act_am_duration (WearDuration act_am day_7) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "WeightedToAccountFor/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: account_selection_bias (WeightedToAccountFor this_paper device_wear_consent_selection_bias) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "WoreAccelerometer/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31943000": 1
+    },
+    "example": "(: participant_accelerometer_rule (Implication (Premises (ParticipantIn $p sitless_study)) (Conclusions (WoreAccelerometer $p))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "WorthNoting/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "31943000": 1
+    },
+    "example": "(: distribution_worth_noting (WorthNoting (DistributionBy context_specific_sedentary_activity country sex)) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "YoungerThan/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "32811454": 1
+    },
+    "example": "(: consenter_younger (YoungerThan act_am_consenter act_am_non_consenter) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "analyze/6",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: fact2 (analyze association potential_myopia_risk_factor body_mass_index cram_school time_of_outdoor_activity electronic_screen_use) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "conclusion/9",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: conclusion_myopia_prevalence (conclusion prevalence of myopia among chinese schoolchild is alarmingly high) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "defined/15",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: fact5 (defined myopia as ser less_or_equal -0.50 diopter and uncorrected visual acuity ucva less_than 0.00 logmar 6/6) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "follow_up/5",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: fact4 (follow_up study same school conducted 2022) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "hyperopia_reserve_cut_point/2",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: cutpoint_rule (Implication (Premises (result cut_point of hyperopia_reserve for myopia in subsequent_year for grade_1 student was $value diopter)) (Conclusions (hyperopia_reserve_cut_point grade_1 $value))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "independently_associated_with_myopia/1",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: independent_factor_rule (Implication (Premises (result $factor independently associated with higher prevalence of myopia p $cmp $pval)) (Conclusions (independently_associated_with_myopia $factor))) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "method/10",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: fact6 (method logistic regression model used to determine factor associated with myopia) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "method/14",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: fact3 (method cross_sectional_study 4500 primary school student from 5 school participant underwent refraction using non_cycloplegic_autorefractor visual_acuity_testing) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "purpose/14",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: fact1 (purpose investigate prevalence myopia chinese primary school student their ocular biometric including axial_length corneal_radius_of_curvature spherical_equivalent_refraction) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "result/5",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: fact8 (result prevalence of high_myopia was 0.6%) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "result/9",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: result_al_crc_ser (result al_crc_ratio more highly correlated with spherical_equivalent_refraction than axial_length alone) (STV 1.0 1.0))"
+  },
+  {
+    "signature": "result/16",
+    "studies": 1,
+    "frames": 1,
+    "by_pmid": {
+      "35545760": 1
+    },
+    "example": "(: result_myopia_gender (result prevalence of myopia in girl significantly higher than in boy 37.6% vs 30.0% p less_than 0.001) (STV 1.0 1.0))"
+  }
+]

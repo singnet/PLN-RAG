@@ -1,0 +1,801 @@
+{
+  "counts": {
+    "verified_batches": 227,
+    "verified_frames": 3444,
+    "link_changes": 46,
+    "missing_saved_batches": 7
+  },
+  "scored": {
+    "SampleSize": [
+      {
+        "pmid": "36401756",
+        "frame": "F1.10",
+        "old_correct": false,
+        "new_correct": true,
+        "before": "This study employed large-scale nationwide data targeting older adults in Japan to estimate the HRQOL in the key health conditions that are the major causes of disability.",
+        "after": "A total of 28,345 individuals from 27 of the 47 Japanese provinces were analyzed."
+      },
+      {
+        "pmid": "38701123",
+        "frame": "F2.12",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "RESULTS: A total of 936 professors residing across Brazil participated in the survey.",
+        "after": "RESULTS: A total of 936 professors residing across Brazil participated in the survey."
+      },
+      {
+        "pmid": "36600934",
+        "frame": "F2.5",
+        "old_correct": false,
+        "new_correct": true,
+        "before": "Relative risk factors, including age, sex, grade and ethnicity were investigated using questionnaire.",
+        "after": "RESULTS: A total of 4,680 individuals were eligible for this survey and 4,654 (99.4% participation rate) were finally included (51.2% boys)."
+      },
+      {
+        "pmid": "36600934",
+        "frame": "F2.6",
+        "old_correct": false,
+        "new_correct": true,
+        "before": "Relative risk factors, including age, sex, grade and ethnicity were investigated using questionnaire.",
+        "after": "RESULTS: A total of 4,680 individuals were eligible for this survey and 4,654 (99.4% participation rate) were finally included (51.2% boys)."
+      },
+      {
+        "pmid": "32106087",
+        "frame": "F2.5",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire.",
+        "after": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire."
+      },
+      {
+        "pmid": "32106087",
+        "frame": "F2.6",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire.",
+        "after": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire."
+      },
+      {
+        "pmid": "37293461",
+        "frame": "F1.10",
+        "old_correct": false,
+        "new_correct": true,
+        "before": "The aim of the study was to assess the impact of dental caries and periodontal disease on the OHRQoL among the Karnataka State Reserve Police (KSRP) stationed in Belagavi, India.",
+        "after": "METHODS: A cross-sectional design was used with a total sample size of 720."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F2.2",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "A simple random sampling was applied to select 344 participants.",
+        "after": "A simple random sampling was applied to select 344 participants."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.1",
+        "old_correct": false,
+        "new_correct": true,
+        "before": "This study found that low back pain is a major health problem among hairdressers.",
+        "after": "A total of 314 hairdressers participated, with a 91.3% response rate."
+      },
+      {
+        "pmid": "32562557",
+        "frame": "F2.2",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "METHODS: A sample of 438 nurses working in five secondary or tertiary hospitals was surveyed.",
+        "after": "METHODS: A sample of 438 nurses working in five secondary or tertiary hospitals was surveyed."
+      }
+    ],
+    "AdjustedFor": [
+      {
+        "pmid": "38701123",
+        "frame": "F2.2",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+        "after": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods."
+      },
+      {
+        "pmid": "38701123",
+        "frame": "F2.3",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+        "after": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods."
+      },
+      {
+        "pmid": "38701123",
+        "frame": "F2.4",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+        "after": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.6",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+        "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.8",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+        "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.10",
+        "old_correct": false,
+        "new_correct": true,
+        "before": "A total of 314 hairdressers participated, with a 91.3% response rate.",
+        "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.12",
+        "old_correct": false,
+        "new_correct": true,
+        "before": "A total of 314 hairdressers participated, with a 91.3% response rate.",
+        "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.14",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+        "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.16",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+        "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+      },
+      {
+        "pmid": "34012495",
+        "frame": "F3.18",
+        "old_correct": true,
+        "new_correct": true,
+        "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+        "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+      }
+    ]
+  },
+  "records": [
+    {
+      "run": "adjustment-heldout",
+      "pmid": "29176275",
+      "frame": "F1.5",
+      "predicate": "ParticipantCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ParticipantCount"
+      ],
+      "values": [
+        "study_1",
+        "(PointMass 1740)"
+      ],
+      "before": "BACKGROUND: The purpose of this cross-sectional study was to describe the patterns and levels of sedentary time and physical activity (PA) in a general Japanese population.",
+      "after": "METHODS: A total of 1,740 community-dwelling Japanese adults aged ≥40 years participated in this study."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "29358266",
+      "frame": "F1.22",
+      "predicate": "ParticipantCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ParticipantCount"
+      ],
+      "values": [
+        "sample",
+        "21241"
+      ],
+      "before": "PARTICIPANTS: The sample included 21 241 participants in the Canadian Longitudinal Study on Aging tracking cohort.",
+      "after": "PARTICIPANTS: The sample included 21 241 participants in the Canadian Longitudinal Study on Aging tracking cohort."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "30315130",
+      "frame": "F1.3",
+      "predicate": "ParticipantCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ParticipantCount"
+      ],
+      "values": [
+        "ireland_eye_study",
+        "1626"
+      ],
+      "before": "METHODS: The Ireland Eye Study examined 1626 participants (881 boys, 745 girls) in two age groups, 6-7 years (728) and 12-13 years (898), in Ireland between June 2016 and January 2018.",
+      "after": "METHODS: The Ireland Eye Study examined 1626 participants (881 boys, 745 girls) in two age groups, 6-7 years (728) and 12-13 years (898), in Ireland between June 2016 and January 2018."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "31834945",
+      "frame": "F1.3",
+      "predicate": "SampleSizeDist",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "SizeDistribution"
+      ],
+      "values": [
+        "seniors_enrica_2",
+        "(PointMass 3273)"
+      ],
+      "before": "METHODS: Population-based cohort comprising 3273 community-dwelling individuals (1739 women), aged 71.8 ± 4.5 years, participating in the Seniors-ENRICA-2 study.",
+      "after": "METHODS: Population-based cohort comprising 3273 community-dwelling individuals (1739 women), aged 71.8 ± 4.5 years, participating in the Seniors-ENRICA-2 study."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "34271880",
+      "frame": "F2.11",
+      "predicate": "ParticipantCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ParticipantCount"
+      ],
+      "values": [
+        "study_1",
+        "(PointMass 301)"
+      ],
+      "before": "Slow walking speed was defined as a 6-meter walking speed < 1.0 m/s, according to the 2019 Asian Working Group for Sarcopenia diagnostic criteria.",
+      "after": "RESULTS: A total of 301 participants with an average age of 73.9 ± 6.8 years were included; 55.1 % participants were women."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "35151629",
+      "frame": "F2.4",
+      "predicate": "SampleSize",
+      "roles_x": [
+        "SampleScope",
+        "ReportedSize"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ReportedSize"
+      ],
+      "values": [
+        "this_study",
+        "775"
+      ],
+      "before": "SETTING AND PARTICIPANTS: This study analyzed data from 775 community-dwelling older adults who reported no difficulty walking 100 m, climbing stairs, and rising from the chair.",
+      "after": "SETTING AND PARTICIPANTS: This study analyzed data from 775 community-dwelling older adults who reported no difficulty walking 100 m, climbing stairs, and rising from the chair."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "40209209",
+      "frame": "F2.19",
+      "predicate": "AdjustedFor",
+      "roles_x": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "roles_y": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "values": [
+        "this_study",
+        "age"
+      ],
+      "before": "This study was conducted from July 10 to November 1, 2023, at an outpatient clinic of a university hospital in Seoul, Korea.",
+      "after": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "40209209",
+      "frame": "F2.20",
+      "predicate": "AdjustedFor",
+      "roles_x": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "roles_y": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "values": [
+        "this_study",
+        "sex"
+      ],
+      "before": "This study was conducted from July 10 to November 1, 2023, at an outpatient clinic of a university hospital in Seoul, Korea.",
+      "after": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "40209209",
+      "frame": "F2.21",
+      "predicate": "AdjustedFor",
+      "roles_x": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "roles_y": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "values": [
+        "this_study",
+        "bmi"
+      ],
+      "before": "This study was conducted from July 10 to November 1, 2023, at an outpatient clinic of a university hospital in Seoul, Korea.",
+      "after": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities."
+    },
+    {
+      "run": "adjustment-heldout",
+      "pmid": "40209209",
+      "frame": "F2.22",
+      "predicate": "AdjustedFor",
+      "roles_x": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "roles_y": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "values": [
+        "this_study",
+        "comorbidity"
+      ],
+      "before": "This study was conducted from July 10 to November 1, 2023, at an outpatient clinic of a university hospital in Seoul, Korea.",
+      "after": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities."
+    },
+    {
+      "run": "capture",
+      "pmid": "32106087",
+      "frame": "F2.5",
+      "predicate": "GroupSize",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "CountedGroup",
+        "GroupSize"
+      ],
+      "values": [
+        "patient_with_depressive_symptom",
+        "(PointMass 695)"
+      ],
+      "before": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire.",
+      "after": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire."
+    },
+    {
+      "run": "capture",
+      "pmid": "32106087",
+      "frame": "F2.6",
+      "predicate": "GroupSize",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "CountedGroup",
+        "GroupSize"
+      ],
+      "values": [
+        "control_without_psychiatric_diagnosis",
+        "(PointMass 410)"
+      ],
+      "before": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire.",
+      "after": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire."
+    },
+    {
+      "run": "capture",
+      "pmid": "32562557",
+      "frame": "F2.2",
+      "predicate": "SampleSize",
+      "roles_x": [
+        "SampleScope",
+        "ReportedSize"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ReportedSize"
+      ],
+      "values": [
+        "sample_1",
+        "438"
+      ],
+      "before": "METHODS: A sample of 438 nurses working in five secondary or tertiary hospitals was surveyed.",
+      "after": "METHODS: A sample of 438 nurses working in five secondary or tertiary hospitals was surveyed."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F2.2",
+      "predicate": "SelectedParticipantCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "RecruitmentScope",
+        "SelectedCount"
+      ],
+      "values": [
+        "this_study",
+        "(PointMass 344)"
+      ],
+      "before": "A simple random sampling was applied to select 344 participants.",
+      "after": "A simple random sampling was applied to select 344 participants."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.1",
+      "predicate": "ParticipantCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ParticipantCount"
+      ],
+      "values": [
+        "this_study",
+        "(PointMass 314)"
+      ],
+      "before": "This study found that low back pain is a major health problem among hairdressers.",
+      "after": "A total of 314 hairdressers participated, with a 91.3% response rate."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.6",
+      "predicate": "AdjustedOddsRatio",
+      "roles_x": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "roles_y": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "values": [
+        "marital_status",
+        "low_back_pain",
+        "(PointMass 0.40)"
+      ],
+      "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+      "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.8",
+      "predicate": "AdjustedOddsRatio",
+      "roles_x": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "roles_y": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "values": [
+        "awkward_posture",
+        "low_back_pain",
+        "(PointMass 2.59)"
+      ],
+      "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+      "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.10",
+      "predicate": "AdjustedOddsRatio",
+      "roles_x": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "roles_y": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "values": [
+        "working_more_than_4_day_per_week",
+        "low_back_pain",
+        "(PointMass 5.12)"
+      ],
+      "before": "A total of 314 hairdressers participated, with a 91.3% response rate.",
+      "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.12",
+      "predicate": "AdjustedOddsRatio",
+      "roles_x": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "roles_y": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "values": [
+        "washing_client_hair",
+        "low_back_pain",
+        "(PointMass 4.45)"
+      ],
+      "before": "A total of 314 hairdressers participated, with a 91.3% response rate.",
+      "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.14",
+      "predicate": "AdjustedOddsRatio",
+      "roles_x": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "roles_y": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "values": [
+        "adjustable_washing_basin",
+        "low_back_pain",
+        "(PointMass 0.35)"
+      ],
+      "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+      "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.16",
+      "predicate": "AdjustedOddsRatio",
+      "roles_x": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "roles_y": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "values": [
+        "job_stress",
+        "low_back_pain",
+        "(PointMass 0.45)"
+      ],
+      "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+      "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+    },
+    {
+      "run": "capture",
+      "pmid": "34012495",
+      "frame": "F3.18",
+      "predicate": "AdjustedOddsRatio",
+      "roles_x": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "roles_y": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "values": [
+        "job_satisfaction",
+        "low_back_pain",
+        "(PointMass 0.58)"
+      ],
+      "before": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain.",
+      "after": "Marital status (AOR: 0.40, 95% CI (0.23-0.71)), awkward posture (AOR: 2.59, 95%CI (1.45-4.63)), working greater than 4 days in a week (AOR: 5.12, 95% CI (1.94-13.70)), the task of washing the client's hair (AOR: 4.45, 95% CI (1.93-10.26)), having adjustable washing basin (AOR: 0.35, 95% CI (0.18-0.69)), job stress (AOR: 0.45, 95% CI (0.27-0.77)), and job satisfaction (AOR: 0.58, 95% CI (0.34-0.98)) were factors that show a statistically significant association with low back pain."
+    },
+    {
+      "run": "capture",
+      "pmid": "36401756",
+      "frame": "F1.10",
+      "predicate": "SampleSizeDist",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "SizeDistribution"
+      ],
+      "values": [
+        "this_study",
+        "(PointMass 28345.0)"
+      ],
+      "before": "This study employed large-scale nationwide data targeting older adults in Japan to estimate the HRQOL in the key health conditions that are the major causes of disability.",
+      "after": "A total of 28,345 individuals from 27 of the 47 Japanese provinces were analyzed."
+    },
+    {
+      "run": "capture",
+      "pmid": "36600934",
+      "frame": "F2.5",
+      "predicate": "EligibleCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "RecruitmentScope",
+        "EligibleCount"
+      ],
+      "values": [
+        "present_study",
+        "4680"
+      ],
+      "before": "Relative risk factors, including age, sex, grade and ethnicity were investigated using questionnaire.",
+      "after": "RESULTS: A total of 4,680 individuals were eligible for this survey and 4,654 (99.4% participation rate) were finally included (51.2% boys)."
+    },
+    {
+      "run": "capture",
+      "pmid": "36600934",
+      "frame": "F2.6",
+      "predicate": "IncludedCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "RecruitmentScope",
+        "IncludedCount"
+      ],
+      "values": [
+        "present_study",
+        "4654"
+      ],
+      "before": "Relative risk factors, including age, sex, grade and ethnicity were investigated using questionnaire.",
+      "after": "RESULTS: A total of 4,680 individuals were eligible for this survey and 4,654 (99.4% participation rate) were finally included (51.2% boys)."
+    },
+    {
+      "run": "capture",
+      "pmid": "37293461",
+      "frame": "F1.10",
+      "predicate": "SampleSize",
+      "roles_x": [
+        "SampleScope",
+        "ReportedSize"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ReportedSize"
+      ],
+      "values": [
+        "study",
+        "720"
+      ],
+      "before": "The aim of the study was to assess the impact of dental caries and periodontal disease on the OHRQoL among the Karnataka State Reserve Police (KSRP) stationed in Belagavi, India.",
+      "after": "METHODS: A cross-sectional design was used with a total sample size of 720."
+    },
+    {
+      "run": "capture",
+      "pmid": "38701123",
+      "frame": "F2.2",
+      "predicate": "AdjustedFor",
+      "roles_x": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "roles_y": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "values": [
+        "generalized_linear_model",
+        "age"
+      ],
+      "before": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+      "after": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods."
+    },
+    {
+      "run": "capture",
+      "pmid": "38701123",
+      "frame": "F2.3",
+      "predicate": "AdjustedFor",
+      "roles_x": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "roles_y": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "values": [
+        "generalized_linear_model",
+        "sex"
+      ],
+      "before": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+      "after": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods."
+    },
+    {
+      "run": "capture",
+      "pmid": "38701123",
+      "frame": "F2.4",
+      "predicate": "AdjustedFor",
+      "roles_x": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "roles_y": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "values": [
+        "generalized_linear_model",
+        "body_mass_index"
+      ],
+      "before": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+      "after": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods."
+    },
+    {
+      "run": "capture",
+      "pmid": "38701123",
+      "frame": "F2.12",
+      "predicate": "ParticipantCount",
+      "roles_x": [
+        "Arg0",
+        "Arg1"
+      ],
+      "roles_y": [
+        "SampleScope",
+        "ParticipantCount"
+      ],
+      "values": [
+        "survey",
+        "(PointMass 936)"
+      ],
+      "before": "RESULTS: A total of 936 professors residing across Brazil participated in the survey.",
+      "after": "RESULTS: A total of 936 professors residing across Brazil participated in the survey."
+    }
+  ],
+  "card3_support_before_after": [
+    0,
+    4
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a16"
+        ],
+        [
+          "a40"
+        ],
+        [
+          "a42"
+        ]
+      ],
+      "near": [],
+      "quote": "after adjustment for height, age, sex, axial ocular biometric measures and education",
+      "reason": "Results adjusted model for lower BMI/weight vs narrow angle explicitly lists height as a covariate."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a1"
+        ],
+        [
+          "a6"
+        ],
+        [
+          "a67"
+        ]
+      ],
+      "near": [],
+      "quote": "after adjustment for height, age, sex, axial ocular biometric measures and education",
+      "reason": "Same adjusted model explicitly lists age."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a34"
+        ],
+        [
+          "a68"
+        ]
+      ],
+      "near": [],
+      "quote": "after adjustment for height, age, sex, axial ocular biometric measures and education",
+      "reason": "Results adjusted model lists sex; the conclusion's shorter covariate list does not negate the results-stage binding."
+    },
+    {
+      "id": "T04",
+      "paths": [
+        [
+          "a15"
+        ],
+        [
+          "a17"
+        ],
+        [
+          "a30"
+        ]
+      ],
+      "near": [],
+      "quote": "after adjustment for height, age, sex, axial ocular biometric measures and education",
+      "reason": "Adjusted model explicitly lists axial ocular biometric measures."
+    },
+    {
+      "id": "T05",
+      "paths": [
+        [
+          "a11"
+        ],
+        [
+          "a12"
+        ],
+        [
+          "a69"
+        ]
+      ],
+      "near": [],
+      "quote": "after adjustment for height, age, sex, axial ocular biometric measures and education",
+      "reason": "Adjusted model explicitly lists education."
+    },
+    {
+      "id": "T06",
+      "paths": [
+        [
+          "a62"
+        ]
+      ],
+      "near": [
+        "a46",
+        "a26",
+        "a49"
+      ],
+      "quote": "In analyses stratified by sex",
+      "reason": "Paper-scope statement directly supports study-level stratification by sex; women-only observation is ancillary, not the stratification edge."
+    }
+  ],
+  "errors": [],
+  "supported": []
+}

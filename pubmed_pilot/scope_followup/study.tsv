@@ -1,0 +1,13 @@
+pmid	group	arm	positive	wrong_analysis	omitted	generic_only	unsupported_covariate_frames	sentence_support	bound_and_supported
+37744485	analysis	baseline	1	0	0	0	0	1	1
+37744485	analysis	candidate	1	0	0	0	0	0	0
+39423936	analysis	baseline	1	0	0	0	0	1	1
+39423936	analysis	candidate	1	0	0	0	0	1	1
+35670958	analysis	baseline	0	0	1	0	0	0	0
+35670958	analysis	candidate	1	0	0	0	0	1	1
+36441007	limited passage	baseline	1	0	0	0	0	1	1
+36441007	limited passage	candidate	1	0	0	0	0	1	1
+37943555	analysis	baseline	0	0	0	1	0	1	0
+37943555	analysis	candidate	1	0	0	0	0	1	1
+39227021	paper	baseline	1	0	0	0	0	1	1
+39227021	paper	candidate	0	0	1	0	7	0	0

@@ -1,0 +1,92 @@
+{
+  "pmid": "36014818",
+  "rule": "(: analysis_adjustment_rule (Implication (Premises (AdjustedFor $analysis $covariate)) (Conclusions (ReportsAdjustment $analysis $covariate))) (STV 1 1))",
+  "arms": {
+    "typed_triple": {
+      "premises": [
+        {
+          "frame": "F2.6",
+          "fact": "(: adjusted_for_sociodemographic (AdjustedFor adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 1.0))",
+          "excerpt": "We fitted unadjusted and adjusted linear regression analyses, with sociodemographic characteristics and lifestyle- and health-related behaviours as covariates."
+        },
+        {
+          "frame": "F2.7",
+          "fact": "(: adjusted_for_behaviour (AdjustedFor adjusted_linear_regression_analysis lifestyle_health_related_behaviour) (STV 1.0 1.0))",
+          "excerpt": null
+        },
+        {
+          "frame": "F2.8",
+          "fact": "(: supplementary_adjustment (AdjustedFor supplementary_analysis body_mass_index) (STV 1.0 1.0))",
+          "excerpt": "Supplementary analyses further adjusted for body mass index (kg/m2)."
+        }
+      ],
+      "outcomes": [
+        {
+          "query": "(: $proof (ReportsAdjustment supplementary_analysis body_mass_index) $tv)",
+          "expected": true,
+          "proof": true,
+          "traces": [
+            "(: (analysis_adjustment_rule supplementary_adjustment) (ReportsAdjustment supplementary_analysis body_mass_index) (STV 1.0 0.9998000398670517))"
+          ]
+        },
+        {
+          "query": "(: $proof (ReportsAdjustment adjusted_linear_regression_analysis body_mass_index) $tv)",
+          "expected": false,
+          "proof": false,
+          "traces": []
+        },
+        {
+          "query": "(: $proof (ReportsAdjustment adjusted_linear_regression_analysis sociodemographic_characteristic) $tv)",
+          "expected": true,
+          "proof": true,
+          "traces": [
+            "(: (analysis_adjustment_rule adjusted_for_sociodemographic) (ReportsAdjustment adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 0.9998000398670517))"
+          ]
+        }
+      ]
+    },
+    "senf": {
+      "premises": [
+        {
+          "frame": "F2.6",
+          "fact": "(: adjusted_for_sociodemographic (AdjustedFor adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 1.0))",
+          "excerpt": "We fitted unadjusted and adjusted linear regression analyses, with sociodemographic characteristics and lifestyle- and health-related behaviours as covariates."
+        },
+        {
+          "frame": "F2.7",
+          "fact": "(: adjusted_for_behaviour (AdjustedFor adjusted_linear_regression_analysis lifestyle_health_related_behaviour) (STV 1.0 1.0))",
+          "excerpt": null
+        },
+        {
+          "frame": "F2.8",
+          "fact": "(: supplementary_adjustment (AdjustedFor supplementary_analysis body_mass_index) (STV 1.0 1.0))",
+          "excerpt": "Supplementary analyses further adjusted for body mass index (kg/m2)."
+        }
+      ],
+      "outcomes": [
+        {
+          "query": "(: $proof (ReportsAdjustment supplementary_analysis body_mass_index) $tv)",
+          "expected": true,
+          "proof": true,
+          "traces": [
+            "(: (analysis_adjustment_rule supplementary_adjustment) (ReportsAdjustment supplementary_analysis body_mass_index) (STV 1.0 0.9998000398670517))"
+          ]
+        },
+        {
+          "query": "(: $proof (ReportsAdjustment adjusted_linear_regression_analysis body_mass_index) $tv)",
+          "expected": false,
+          "proof": false,
+          "traces": []
+        },
+        {
+          "query": "(: $proof (ReportsAdjustment adjusted_linear_regression_analysis sociodemographic_characteristic) $tv)",
+          "expected": true,
+          "proof": true,
+          "traces": [
+            "(: (analysis_adjustment_rule adjusted_for_sociodemographic) (ReportsAdjustment adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 0.9998000398670517))"
+          ]
+        }
+      ]
+    }
+  }
+}

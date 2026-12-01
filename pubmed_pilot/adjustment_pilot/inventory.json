@@ -1,0 +1,74 @@
+{
+  "studies": [
+    {
+      "pmid": "29358266",
+      "targets": []
+    },
+    {
+      "pmid": "41464400",
+      "targets": []
+    },
+    {
+      "pmid": "30315130",
+      "targets": []
+    },
+    {
+      "pmid": "34271880",
+      "targets": []
+    },
+    {
+      "pmid": "40209209",
+      "targets": [
+        {
+          "id": "40209209-T01",
+          "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+          "analysis": "Multiple regression analysis investigating independent associations between wearable-sensor gait parameters and muscle mass, strength, and physical performance measures",
+          "covariate": "age",
+          "assertion_status": "explicit",
+          "scope": "Stated for the multiple regression analysis overall; not tied to specific exposure-outcome pairs in the abstract",
+          "joint_list_id": "40209209-J1"
+        },
+        {
+          "id": "40209209-T02",
+          "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+          "analysis": "Multiple regression analysis investigating independent associations between wearable-sensor gait parameters and muscle mass, strength, and physical performance measures",
+          "covariate": "sex",
+          "assertion_status": "explicit",
+          "scope": "Stated for the multiple regression analysis overall; not tied to specific exposure-outcome pairs in the abstract",
+          "joint_list_id": "40209209-J1"
+        },
+        {
+          "id": "40209209-T03",
+          "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+          "analysis": "Multiple regression analysis investigating independent associations between wearable-sensor gait parameters and muscle mass, strength, and physical performance measures",
+          "covariate": "BMI",
+          "assertion_status": "explicit",
+          "scope": "Stated for the multiple regression analysis overall; not tied to specific exposure-outcome pairs in the abstract",
+          "joint_list_id": "40209209-J1"
+        },
+        {
+          "id": "40209209-T04",
+          "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+          "analysis": "Multiple regression analysis investigating independent associations between wearable-sensor gait parameters and muscle mass, strength, and physical performance measures",
+          "covariate": "comorbidities",
+          "assertion_status": "explicit",
+          "scope": "Stated for the multiple regression analysis overall; not tied to specific exposure-outcome pairs in the abstract",
+          "joint_list_id": "40209209-J1"
+        }
+      ]
+    },
+    {
+      "pmid": "35151629",
+      "targets": []
+    },
+    {
+      "pmid": "29176275",
+      "targets": []
+    },
+    {
+      "pmid": "31834945",
+      "targets": []
+    }
+  ],
+  "sealed_utc": "2026-11-26T13:52:57.743921+00:00"
+}

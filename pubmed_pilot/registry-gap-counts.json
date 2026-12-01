@@ -1,0 +1,147 @@
+{
+  "capture_revision": "bf11ad37bde3915dbad4367c50b43857ceac6419",
+  "development_papers": 22,
+  "ranked_gaps": [
+    {
+      "category": "lost_qualifier",
+      "decisions": 119,
+      "papers": 17,
+      "first_observed": {
+        "raw_generation": 118,
+        "canonical_parser": 1
+      }
+    },
+    {
+      "category": "unbound_roles",
+      "decisions": 46,
+      "papers": 9,
+      "first_observed": {
+        "raw_generation": 46
+      }
+    },
+    {
+      "category": "numeric_representation",
+      "decisions": 45,
+      "papers": 13,
+      "first_observed": {
+        "raw_generation": 43,
+        "canonical_parser": 2
+      }
+    },
+    {
+      "category": "assertion_status",
+      "decisions": 44,
+      "papers": 15,
+      "first_observed": {
+        "raw_generation": 43,
+        "canonical_parser": 1
+      }
+    },
+    {
+      "category": "mistaken_identity",
+      "decisions": 15,
+      "papers": 4,
+      "first_observed": {
+        "raw_generation": 13,
+        "source_segmentation": 2
+      }
+    },
+    {
+      "category": "no_frame",
+      "decisions": 7,
+      "papers": 5,
+      "first_observed": {
+        "senf_decode": 7
+      }
+    },
+    {
+      "category": "overgeneralization",
+      "decisions": 6,
+      "papers": 3,
+      "first_observed": {
+        "raw_generation": 6
+      }
+    },
+    {
+      "category": "unverified_derivation",
+      "decisions": 4,
+      "papers": 3,
+      "first_observed": {
+        "verification_pending": 4
+      }
+    }
+  ],
+  "primary_stage_totals": {
+    "raw_generation": 269,
+    "canonical_parser": 4,
+    "verification_pending": 4,
+    "source_segmentation": 2,
+    "senf_decode": 7
+  },
+  "pilot": [
+    {
+      "pmid": "39718197",
+      "keys": "2.1",
+      "roles": {
+        "AnalysisSource": "this_study",
+        "Covariate": "demographic_variable"
+      }
+    },
+    {
+      "pmid": "39718197",
+      "keys": "2.2",
+      "roles": {
+        "AnalysisSource": "this_study",
+        "Covariate": "psychological_distress"
+      }
+    },
+    {
+      "pmid": "38475742",
+      "keys": "2.12",
+      "roles": {
+        "AnalysisSource": "this_study",
+        "Covariate": "demographic_characteristic"
+      }
+    },
+    {
+      "pmid": "38475742",
+      "keys": "2.13",
+      "roles": {
+        "AnalysisSource": "this_study",
+        "Covariate": "health_characteristic"
+      }
+    },
+    {
+      "pmid": "27821075",
+      "keys": "2.2",
+      "roles": {
+        "AnalysisSource": "health_2000",
+        "Covariate": "socio_economic_confounder"
+      }
+    },
+    {
+      "pmid": "27821075",
+      "keys": "2.3",
+      "roles": {
+        "AnalysisSource": "health_2000",
+        "Covariate": "health_related_confounder"
+      }
+    },
+    {
+      "pmid": "32811454",
+      "keys": "2.6",
+      "roles": {
+        "AnalysisSource": "this_paper",
+        "Covariate": "wear_time"
+      }
+    },
+    {
+      "pmid": "32811454",
+      "keys": "2.7",
+      "roles": {
+        "AnalysisSource": "this_paper",
+        "Covariate": "demographic_factor"
+      }
+    }
+  ]
+}

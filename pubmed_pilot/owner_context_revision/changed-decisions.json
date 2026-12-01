@@ -1,0 +1,154 @@
+[
+  {
+    "code": "415a75ecb3e3",
+    "pmid": "39198601",
+    "group": "original",
+    "edit": "swap",
+    "claim": "(AdjustedFor cvd_fully_adjusted smoking_status)",
+    "passages": [
+      "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Cox regression analysis"
+        ],
+        "adjustment_words": [
+          "after adjusting for age",
+          "after additional adjustments for sex, smoking status, and BMI"
+        ],
+        "description": "Cox regression analysis of the highest quartile of SAF in relation to cardiovascular mortality"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": {
+      "reason": "The recorded model and selected estimate agree on endpoint and hazard ratio, and the stage-specific adjustment wording includes the covariate.",
+      "evidence": {
+        "stages": [
+          {
+            "endpoint": "cardiovascular_mortality",
+            "endpoint_words": "cardiovascular mortality",
+            "estimate": "12.6",
+            "estimate_words": "HR) 12.6",
+            "adjustment_words": null,
+            "linked_adjustment_clauses": [],
+            "additional": false
+          },
+          {
+            "endpoint": "cardiovascular_mortality",
+            "endpoint_words": "cardiovascular mortality",
+            "estimate": "1.8",
+            "estimate_words": "HR 1.8",
+            "adjustment_words": "after adjusting for age",
+            "linked_adjustment_clauses": [
+              "after adjusting for age"
+            ],
+            "additional": false
+          },
+          {
+            "endpoint": "cardiovascular_mortality",
+            "endpoint_words": "cardiovascular mortality",
+            "estimate": "1.4",
+            "estimate_words": "HR 1.4",
+            "adjustment_words": "after additional adjustments for sex, smoking status, and BMI",
+            "linked_adjustment_clauses": [
+              "after adjusting for age",
+              "after additional adjustments for sex, smoking status, and BMI"
+            ],
+            "additional": true
+          }
+        ],
+        "recorded_endpoints": [
+          "cardiovascular_mortality"
+        ],
+        "recorded_ratios": [
+          "1.4"
+        ],
+        "matched_estimate": "1.4"
+      }
+    },
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "4a2898a1f80b",
+    "pmid": "39284225",
+    "group": "original",
+    "edit": "broaden",
+    "claim": "(AdjustedFor multinomial_logistic_regression_model relevant_confounder)",
+    "passages": [
+      "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    ],
+    "owner_records": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Multinomial logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusted for relevant confounders"
+        ],
+        "description": "Multinomial logistic regression models (plural, collective model family) assessing associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "resolution": {
+      "reason": "The full family wording, the adjustment frame and the shared method and association references identify the collective owner.",
+      "evidence": {
+        "owner_words": "Multinomial logistic regression models",
+        "entity": "c9345923:s2:e13",
+        "atom": "(: adjusted_confounder (AdjustedFor multinomial_logistic_regression_model relevant_confounder) (STV 1.0 1.0))",
+        "frame": "c9345923:s2:f9",
+        "associations": [
+          [
+            "objective_weight_status",
+            "body_positivity_movement_perception"
+          ],
+          [
+            "perceived_weight_status",
+            "body_positivity_movement_perception"
+          ]
+        ]
+      }
+    },
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  }
+]

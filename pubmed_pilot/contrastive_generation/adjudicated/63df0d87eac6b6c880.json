@@ -1,0 +1,365 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": false,
+      "witness": [
+        "a24",
+        "a53"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "The two individually owned adjustments do not encode the reported collective owner."
+    },
+    {
+      "id": "T02",
+      "correct": false,
+      "witness": [
+        "a4",
+        "a26"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "The two individually owned adjustments do not encode the reported collective owner."
+    }
+  ],
+  "binding_errors": {
+    "linear-age": {
+      "error": "wrong_owner",
+      "ids": [
+        "a24"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "logistic-age": {
+      "error": "wrong_owner",
+      "ids": [
+        "a53"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "logistic-sex": {
+      "error": "wrong_owner",
+      "ids": [
+        "a4"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "linear-sex": {
+      "error": "wrong_owner",
+      "ids": [
+        "a26"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    }
+  },
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a24"
+      ],
+      "claim": "linear regression adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a53"
+      ],
+      "claim": "logistic regression adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a26"
+      ],
+      "claim": "linear regression adjusted for sex",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a4"
+      ],
+      "claim": "logistic regression adjusted for sex",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a1"
+      ],
+      "claim": "stage 3 mean ORP had a significant linear association with symptom severity",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "In stage 3, higher mean ORP was linearly associated with more severe symptoms."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a51"
+      ],
+      "claim": "higher stage 3 mean ORP was positively associated with more severe symptoms",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "In stage 3, higher mean ORP was linearly associated with more severe symptoms."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "mean ORP in light sleep had a significant U-shaped association with depression",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Mean ORP during the full night and light sleep (stages 1 + 2) showed a significant U-shaped association with depression, indicating both high and low ORP values relate to greater depressive burden."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a30"
+      ],
+      "claim": "full-night mean ORP had a significant U-shaped association with depression",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Mean ORP during the full night and light sleep (stages 1 + 2) showed a significant U-shaped association with depression, indicating both high and low ORP values relate to greater depressive burden."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a22"
+      ],
+      "claim": "high ORP values relate to greater depressive burden",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "indicating both high and low ORP values relate to greater depressive burden"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a44"
+      ],
+      "claim": "low ORP values relate to greater depressive burden",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "indicating both high and low ORP values relate to greater depressive burden"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a36"
+      ],
+      "claim": "lower full-night ORP variability correlated with higher depression scores",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Lower ORP variability across the night also correlated with higher depression scores."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a52"
+      ],
+      "claim": "ORP-depressive symptom association depends on sleep depth",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "ORP shows potential as a non-invasive biomarker for depressive symptoms, with distinct associations depending on sleep depth."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a38"
+      ],
+      "claim": "ORP shows potential as a non-invasive biomarker for depressive symptoms",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "ORP shows potential as a non-invasive biomarker for depressive symptoms"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a29"
+      ],
+      "claim": "ORP is a biomarker for depressive symptoms",
+      "status": "unsupported",
+      "error": "other",
+      "quotes": [
+        "ORP shows potential as a non-invasive biomarker for depressive symptoms"
+      ],
+      "disposition": "outside target families; preserve flagged assertion"
+    },
+    {
+      "ids": [
+        "a42"
+      ],
+      "claim": "light sleep is composed of stages 1 and 2",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "light sleep (stages 1 + 2)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a19"
+      ],
+      "claim": "PHQ-9 measures depression severity",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Each participant completed the Patient Health Questionnaire-9 (PHQ-9)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a33"
+      ],
+      "claim": "PHQ-9 total is a depression severity outcome",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "depression severity (PHQ-9 total and PHQ-9 ≥10)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a35"
+      ],
+      "claim": "PHQ-9 ≥10 is a depression severity outcome",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "depression severity (PHQ-9 total and PHQ-9 ≥10)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a5"
+      ],
+      "claim": "ORP is a sleep depth measure",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "The Odds Ratio Product (ORP) is a validated EEG-based measure of sleep depth"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a6"
+      ],
+      "claim": "ORP is EEG-based",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "The Odds Ratio Product (ORP) is a validated EEG-based measure of sleep depth"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a49"
+      ],
+      "claim": "ORP measures sleep depth",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "The Odds Ratio Product (ORP) is a validated EEG-based measure of sleep depth"
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a2",
+    "a3",
+    "a7",
+    "a8",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a21",
+    "a23",
+    "a25",
+    "a27",
+    "a28",
+    "a31",
+    "a32",
+    "a34",
+    "a37",
+    "a39",
+    "a40",
+    "a41",
+    "a43",
+    "a45",
+    "a46",
+    "a47",
+    "a48",
+    "a50",
+    "a54",
+    "a55",
+    "a56",
+    "a57",
+    "a58"
+  ]
+}

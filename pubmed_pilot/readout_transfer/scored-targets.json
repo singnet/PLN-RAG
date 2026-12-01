@@ -1,0 +1,2914 @@
+[
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "gender",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T01",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj1",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: s4_adj1 (AdjustedFor multivariable_linear_regression_model gender) (STV 1.0 1.0))",
+        "id": "s4_adj1",
+        "body": [
+          "AdjustedFor",
+          "multivariable_linear_regression_model",
+          "gender"
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f19",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e24",
+                  "mention_id": "c9ef92d5:s1:m24"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      },
+      {
+        "atom": "(: s4_model (Assessed multivariable_linear_regression_model (RelationshipBetween exposure_to_nature positive_mental_health_score)) (STV 1.0 1.0))",
+        "id": "s4_model",
+        "body": [
+          "Assessed",
+          "multivariable_linear_regression_model",
+          [
+            "RelationshipBetween",
+            "exposure_to_nature",
+            "positive_mental_health_score"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f17",
+            "head": "RelationshipBetween",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e18",
+                  "mention_id": "c9ef92d5:s1:m18"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e23",
+                  "mention_id": "c9ef92d5:s1:m23"
+                }
+              }
+            ],
+            "excerpt": "Exposure to nature was categorized into 4 groups based on their self-reported exposure to nature (low or high) in general life and in the context of PA."
+          },
+          {
+            "id": "c9ef92d5:s1:f18",
+            "head": "Assessed",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "frame_ref",
+                  "frame_id": "c9ef92d5:s1:f17"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "age",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T02",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj2",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: s4_adj2 (AdjustedFor multivariable_linear_regression_model age) (STV 1.0 1.0))",
+        "id": "s4_adj2",
+        "body": [
+          "AdjustedFor",
+          "multivariable_linear_regression_model",
+          "age"
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f20",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e25",
+                  "mention_id": "c9ef92d5:s1:m25"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      },
+      {
+        "atom": "(: s4_model (Assessed multivariable_linear_regression_model (RelationshipBetween exposure_to_nature positive_mental_health_score)) (STV 1.0 1.0))",
+        "id": "s4_model",
+        "body": [
+          "Assessed",
+          "multivariable_linear_regression_model",
+          [
+            "RelationshipBetween",
+            "exposure_to_nature",
+            "positive_mental_health_score"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f17",
+            "head": "RelationshipBetween",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e18",
+                  "mention_id": "c9ef92d5:s1:m18"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e23",
+                  "mention_id": "c9ef92d5:s1:m23"
+                }
+              }
+            ],
+            "excerpt": "Exposure to nature was categorized into 4 groups based on their self-reported exposure to nature (low or high) in general life and in the context of PA."
+          },
+          {
+            "id": "c9ef92d5:s1:f18",
+            "head": "Assessed",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "frame_ref",
+                  "frame_id": "c9ef92d5:s1:f17"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "PA level",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T03",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj3",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list. The PA adjustment has no excerpt of its own.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: s4_adj3 (AdjustedFor multivariable_linear_regression_model physical_activity_level) (STV 1.0 1.0))",
+        "id": "s4_adj3",
+        "body": [
+          "AdjustedFor",
+          "multivariable_linear_regression_model",
+          "physical_activity_level"
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f21",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e26",
+                  "mention_id": "c9ef92d5:s1:m26"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      },
+      {
+        "atom": "(: s4_model (Assessed multivariable_linear_regression_model (RelationshipBetween exposure_to_nature positive_mental_health_score)) (STV 1.0 1.0))",
+        "id": "s4_model",
+        "body": [
+          "Assessed",
+          "multivariable_linear_regression_model",
+          [
+            "RelationshipBetween",
+            "exposure_to_nature",
+            "positive_mental_health_score"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f17",
+            "head": "RelationshipBetween",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e18",
+                  "mention_id": "c9ef92d5:s1:m18"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e23",
+                  "mention_id": "c9ef92d5:s1:m23"
+                }
+              }
+            ],
+            "excerpt": "Exposure to nature was categorized into 4 groups based on their self-reported exposure to nature (low or high) in general life and in the context of PA."
+          },
+          {
+            "id": "c9ef92d5:s1:f18",
+            "head": "Assessed",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "frame_ref",
+                  "frame_id": "c9ef92d5:s1:f17"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "financial well-being",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T04",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj4",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: s4_adj4 (AdjustedFor multivariable_linear_regression_model financial_well_being) (STV 1.0 1.0))",
+        "id": "s4_adj4",
+        "body": [
+          "AdjustedFor",
+          "multivariable_linear_regression_model",
+          "financial_well_being"
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f22",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e27",
+                  "mention_id": "c9ef92d5:s1:m27"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      },
+      {
+        "atom": "(: s4_model (Assessed multivariable_linear_regression_model (RelationshipBetween exposure_to_nature positive_mental_health_score)) (STV 1.0 1.0))",
+        "id": "s4_model",
+        "body": [
+          "Assessed",
+          "multivariable_linear_regression_model",
+          [
+            "RelationshipBetween",
+            "exposure_to_nature",
+            "positive_mental_health_score"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f17",
+            "head": "RelationshipBetween",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e18",
+                  "mention_id": "c9ef92d5:s1:m18"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e23",
+                  "mention_id": "c9ef92d5:s1:m23"
+                }
+              }
+            ],
+            "excerpt": "Exposure to nature was categorized into 4 groups based on their self-reported exposure to nature (low or high) in general life and in the context of PA."
+          },
+          {
+            "id": "c9ef92d5:s1:f18",
+            "head": "Assessed",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "frame_ref",
+                  "frame_id": "c9ef92d5:s1:f17"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "positive mental health at baseline",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T05",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj5",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: s4_adj5 (AdjustedFor multivariable_linear_regression_model positive_mental_health_at_baseline) (STV 1.0 1.0))",
+        "id": "s4_adj5",
+        "body": [
+          "AdjustedFor",
+          "multivariable_linear_regression_model",
+          "positive_mental_health_at_baseline"
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f23",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e28",
+                  "mention_id": "c9ef92d5:s1:m28"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      },
+      {
+        "atom": "(: s4_model (Assessed multivariable_linear_regression_model (RelationshipBetween exposure_to_nature positive_mental_health_score)) (STV 1.0 1.0))",
+        "id": "s4_model",
+        "body": [
+          "Assessed",
+          "multivariable_linear_regression_model",
+          [
+            "RelationshipBetween",
+            "exposure_to_nature",
+            "positive_mental_health_score"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "c9ef92d5:s1:f17",
+            "head": "RelationshipBetween",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e18",
+                  "mention_id": "c9ef92d5:s1:m18"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e23",
+                  "mention_id": "c9ef92d5:s1:m23"
+                }
+              }
+            ],
+            "excerpt": "Exposure to nature was categorized into 4 groups based on their self-reported exposure to nature (low or high) in general life and in the context of PA."
+          },
+          {
+            "id": "c9ef92d5:s1:f18",
+            "head": "Assessed",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "c9ef92d5:s1:e22",
+                  "mention_id": "c9ef92d5:s1:m22"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "frame_ref",
+                  "frame_id": "c9ef92d5:s1:f17"
+                }
+              }
+            ],
+            "excerpt": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "race",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T06",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_race",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_race (AdjustedFor cox_regression_model race) (STV 1.0 1.0))",
+        "id": "adj_cox_race",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "race"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f9",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e13",
+                  "mention_id": "d49b7a03:s2:m13"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "education level",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T07",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_education_level",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_education_level (AdjustedFor cox_regression_model education_level) (STV 1.0 1.0))",
+        "id": "adj_cox_education_level",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "education_level"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f10",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e14",
+                  "mention_id": "d49b7a03:s2:m14"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "smoking status",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T08",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_smoking_status",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_smoking_status (AdjustedFor cox_regression_model smoking_status) (STV 1.0 1.0))",
+        "id": "adj_cox_smoking_status",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "smoking_status"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f11",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e15",
+                  "mention_id": "d49b7a03:s2:m15"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "alcohol intake",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T09",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_alcohol_intake",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_alcohol_intake (AdjustedFor cox_regression_model alcohol_intake) (STV 1.0 1.0))",
+        "id": "adj_cox_alcohol_intake",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "alcohol_intake"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f12",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e16",
+                  "mention_id": "d49b7a03:s2:m16"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "body mass index",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T10",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_body_mass_index",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_body_mass_index (AdjustedFor cox_regression_model body_mass_index) (STV 1.0 1.0))",
+        "id": "adj_cox_body_mass_index",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "body_mass_index"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f13",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e17",
+                  "mention_id": "d49b7a03:s2:m17"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "physical activity level",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T11",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_physical_activity_level",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_physical_activity_level (AdjustedFor cox_regression_model physical_activity_level) (STV 1.0 1.0))",
+        "id": "adj_cox_physical_activity_level",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "physical_activity_level"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f14",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e18",
+                  "mention_id": "d49b7a03:s2:m18"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "age at menarche",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T12",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_age_at_menarche",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_age_at_menarche (AdjustedFor cox_regression_model age_at_menarche) (STV 1.0 1.0))",
+        "id": "adj_cox_age_at_menarche",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "age_at_menarche"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f15",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e19",
+                  "mention_id": "d49b7a03:s2:m19"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "then, time-varying covariate",
+    "covariate": "age at natural menopause",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T13",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_age_at_natural_menopause",
+      "cox_estimate_hr",
+      "adj_cox_race",
+      "tv_age_at_natural_menopause"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate. This adjustment has no direct excerpt but the race frame links the complete two-stage sentence via the same entity.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_cox_age_at_natural_menopause (AdjustedFor cox_regression_model age_at_natural_menopause) (STV 1.0 1.0))",
+        "id": "adj_cox_age_at_natural_menopause",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "age_at_natural_menopause"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f16",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e20",
+                  "mention_id": "d49b7a03:s2:m20"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      },
+      {
+        "atom": "(: cox_estimate_hr (Estimates cox_regression_model hazard_ratio) (STV 1.0 1.0))",
+        "id": "cox_estimate_hr",
+        "body": [
+          "Estimates",
+          "cox_regression_model",
+          "hazard_ratio"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f6",
+            "head": "Estimates",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e10",
+                  "mention_id": "d49b7a03:s2:m10"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      },
+      {
+        "atom": "(: adj_cox_race (AdjustedFor cox_regression_model race) (STV 1.0 1.0))",
+        "id": "adj_cox_race",
+        "body": [
+          "AdjustedFor",
+          "cox_regression_model",
+          "race"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f9",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e13",
+                  "mention_id": "d49b7a03:s2:m13"
+                }
+              }
+            ],
+            "excerpt": "All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+          }
+        ]
+      },
+      {
+        "atom": "(: tv_age_at_natural_menopause (TimeVaryingCovariate cox_regression_model age_at_natural_menopause) (STV 1.0 1.0))",
+        "id": "tv_age_at_natural_menopause",
+        "body": [
+          "TimeVaryingCovariate",
+          "cox_regression_model",
+          "age_at_natural_menopause"
+        ],
+        "frames": [
+          {
+            "id": "d49b7a03:s2:f17",
+            "head": "TimeVaryingCovariate",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e9",
+                  "mention_id": "d49b7a03:s2:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "d49b7a03:s2:e21",
+                  "mention_id": "d49b7a03:s2:m21"
+                }
+              }
+            ],
+            "excerpt": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "41148145",
+    "stratum": "family",
+    "owner": "logistic regression models for dietary-factor associations",
+    "endpoint": "Parkinson's disease versus dietary factors",
+    "stage": "subsequent adjustment",
+    "covariate": "other known non-dietary risk/protective factors",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 640,
+        "end": 815,
+        "text": "Logistic regression models were used to assess the associations between these factors and PD, while non-dietary factors were subsequently included in the model for comparison."
+      },
+      {
+        "start": 1094,
+        "end": 1202,
+        "text": "These associations remained significant after adjusting for other known non-dietary risk/protective factors."
+      }
+    ],
+    "id": "T14",
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "s_adj",
+      "s_logistic",
+      "s_nondiet_comparison"
+    ],
+    "reason": "The qualified class was adjusted at study scope. Using logistic regression and including a variable for comparison do not assert which models received the adjustment.",
+    "repaired": "unresolved",
+    "frames_and_atoms": [
+      {
+        "atom": "(: s_adj (AdjustedFor study other_known_non_dietary_risk_protective_factor) (STV 1.0 1.0))",
+        "id": "s_adj",
+        "body": [
+          "AdjustedFor",
+          "study",
+          "other_known_non_dietary_risk_protective_factor"
+        ],
+        "frames": [
+          {
+            "id": "18d8e049:s1:f30",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "18d8e049:s1:e4",
+                  "mention_id": "18d8e049:s1:m4"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "18d8e049:s1:e20",
+                  "mention_id": "18d8e049:s1:m20"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      },
+      {
+        "atom": "(: s_logistic (UsedMethod study logistic_regression_model) (STV 1.0 1.0))",
+        "id": "s_logistic",
+        "body": [
+          "UsedMethod",
+          "study",
+          "logistic_regression_model"
+        ],
+        "frames": [
+          {
+            "id": "18d8e049:s1:f14",
+            "head": "UsedMethod",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "18d8e049:s1:e4",
+                  "mention_id": "18d8e049:s1:m4"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "18d8e049:s1:e11",
+                  "mention_id": "18d8e049:s1:m11"
+                }
+              }
+            ],
+            "excerpt": "BackgroundThe role of dietary factors as risk or protective factors for Parkinson's disease (PD) remains debated.ObjectiveThis retrospective case-control study aimed to evaluate the associations between foods identified through a data-driven analysis and PD, and to compare the relevance of dietary versus non-dietary factors as contributors to PD risk.MethodsThe study included 680 PD patients and 612 matched controls recruited from six Italian neurology centers."
+          }
+        ]
+      },
+      {
+        "atom": "(: s_nondiet_comparison (IncludedForComparison study non_dietary_factor) (STV 1.0 1.0))",
+        "id": "s_nondiet_comparison",
+        "body": [
+          "IncludedForComparison",
+          "study",
+          "non_dietary_factor"
+        ],
+        "frames": [
+          {
+            "id": "18d8e049:s1:f15",
+            "head": "IncludedForComparison",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "18d8e049:s1:e5",
+                  "mention_id": "18d8e049:s1:m5"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "18d8e049:s1:e7",
+                  "mention_id": "18d8e049:s1:m7"
+                }
+              }
+            ],
+            "excerpt": "BackgroundThe role of dietary factors as risk or protective factors for Parkinson's disease (PD) remains debated.ObjectiveThis retrospective case-control study aimed to evaluate the associations between foods identified through a data-driven analysis and PD, and to compare the relevance of dietary versus non-dietary factors as contributors to PD risk.MethodsThe study included 680 PD patients and 612 matched controls recruited from six Italian neurology centers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "33983438",
+    "stratum": "stage",
+    "owner": "African American versus White patients with nonmetastatic TNBC",
+    "endpoint": "breast cancer mortality",
+    "stage": "sociodemographic and county-level factors",
+    "estimate": "1.28",
+    "passages": [
+      {
+        "start": 1180,
+        "end": 1419,
+        "text": "Using logistic regression analysis and competing risk regression analysis, we estimated odds ratios (ORs) of receipt of treatment and hazard ratios (HRs) of breast cancer mortality in African American patients compared with White patients."
+      },
+      {
+        "start": 1858,
+        "end": 2126,
+        "text": "The HR of breast cancer mortality was 1.28 (95% CI, 1.18-1.38) for African American individuals after adjustment for sociodemographic and county-level factors. Further adjustment for clinicopathological and treatment factors reduced the HR to 1.16 (95% CI, 1.06-1.25)."
+      }
+    ],
+    "id": "T15",
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "mortality_hr",
+      "hr_adj_1",
+      "hr_adj_2"
+    ],
+    "reason": "The 1.28 estimate is owned by the study, while the adjustments belong to the mortality HR model. No fact assigns that estimate to that model. The estimate excerpt gives participant counts.",
+    "repaired": "unresolved",
+    "frames_and_atoms": [
+      {
+        "atom": "(: mortality_hr (MortalityHazardRatio tnbc_cohort_study african_american_individual white_individual breast_cancer (PointMass 1.28)) (STV 1.0 1.0))",
+        "id": "mortality_hr",
+        "body": [
+          "MortalityHazardRatio",
+          "tnbc_cohort_study",
+          "african_american_individual",
+          "white_individual",
+          "breast_cancer",
+          [
+            "PointMass",
+            "1.28"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "04e4cbd9:s3:f19",
+            "head": "MortalityHazardRatio",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e0",
+                  "mention_id": "04e4cbd9:s3:m0"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e15",
+                  "mention_id": "04e4cbd9:s3:m15"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e16",
+                  "mention_id": "04e4cbd9:s3:m16"
+                }
+              },
+              {
+                "name": "Arg3",
+                "position": 3,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e13",
+                  "mention_id": "04e4cbd9:s3:m13"
+                }
+              },
+              {
+                "name": "Arg4",
+                "position": 4,
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 1.28)",
+                  "value_type": "expression"
+                }
+              }
+            ],
+            "excerpt": "RESULTS: Of 23 213 participants, 5881 (25.3%) were African American women and 17 332 (74.7%) were White women."
+          }
+        ]
+      },
+      {
+        "atom": "(: hr_adj_1 (AdjustedFor breast_cancer_mortality_hr_model sociodemographic_factor) (STV 1.0 1.0))",
+        "id": "hr_adj_1",
+        "body": [
+          "AdjustedFor",
+          "breast_cancer_mortality_hr_model",
+          "sociodemographic_factor"
+        ],
+        "frames": [
+          {
+            "id": "04e4cbd9:s3:f22",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e17",
+                  "mention_id": "04e4cbd9:s3:m17"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e8",
+                  "mention_id": "04e4cbd9:s3:m8"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      },
+      {
+        "atom": "(: hr_adj_2 (AdjustedFor breast_cancer_mortality_hr_model county_level_factor) (STV 1.0 1.0))",
+        "id": "hr_adj_2",
+        "body": [
+          "AdjustedFor",
+          "breast_cancer_mortality_hr_model",
+          "county_level_factor"
+        ],
+        "frames": [
+          {
+            "id": "04e4cbd9:s3:f23",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e17",
+                  "mention_id": "04e4cbd9:s3:m17"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s3:e10",
+                  "mention_id": "04e4cbd9:s3:m10"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "33983438",
+    "stratum": "stage",
+    "owner": "African American versus White patients with nonmetastatic TNBC",
+    "endpoint": "breast cancer mortality",
+    "stage": "further clinicopathological and treatment factors",
+    "estimate": "1.16",
+    "passages": [
+      {
+        "start": 1180,
+        "end": 1419,
+        "text": "Using logistic regression analysis and competing risk regression analysis, we estimated odds ratios (ORs) of receipt of treatment and hazard ratios (HRs) of breast cancer mortality in African American patients compared with White patients."
+      },
+      {
+        "start": 1858,
+        "end": 2126,
+        "text": "The HR of breast cancer mortality was 1.28 (95% CI, 1.18-1.38) for African American individuals after adjustment for sociodemographic and county-level factors. Further adjustment for clinicopathological and treatment factors reduced the HR to 1.16 (95% CI, 1.06-1.25)."
+      }
+    ],
+    "id": "T16",
+    "recoverable": true,
+    "previous": "unresolved",
+    "first_failure": "insufficient source evidence",
+    "atoms": [
+      "further_mortality_hr",
+      "hr_further_adj_1",
+      "hr_further_adj_2",
+      "measure_hr"
+    ],
+    "reason": "The five-argument MortalityHazardRatio and adjustment facts share the further-stage entity and encode the endpoint and contrast. Their excerpt specifies both added classes and 1.16 but only says “the HR”. The endpoint-bearing preceding result is absent from linked excerpts. A separate methods frame identifies the general endpoint without an explicit link to this stage.",
+    "repaired": "unresolved",
+    "frames_and_atoms": [
+      {
+        "atom": "(: further_mortality_hr (MortalityHazardRatio breast_cancer_mortality_hr_further_adjusted_model african_american_individual white_individual breast_cancer (PointMass 1.16)) (STV 1.0 1.0))",
+        "id": "further_mortality_hr",
+        "body": [
+          "MortalityHazardRatio",
+          "breast_cancer_mortality_hr_further_adjusted_model",
+          "african_american_individual",
+          "white_individual",
+          "breast_cancer",
+          [
+            "PointMass",
+            "1.16"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "04e4cbd9:s4:f2",
+            "head": "MortalityHazardRatio",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e0",
+                  "mention_id": "04e4cbd9:s4:m0"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e3",
+                  "mention_id": "04e4cbd9:s4:m3"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e4",
+                  "mention_id": "04e4cbd9:s4:m4"
+                }
+              },
+              {
+                "name": "Arg3",
+                "position": 3,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e5",
+                  "mention_id": "04e4cbd9:s4:m5"
+                }
+              },
+              {
+                "name": "Arg4",
+                "position": 4,
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 1.16)",
+                  "value_type": "expression"
+                }
+              }
+            ],
+            "excerpt": "Further adjustment for clinicopathological and treatment factors reduced the HR to 1.16 (95% CI, 1.06-1.25)."
+          }
+        ]
+      },
+      {
+        "atom": "(: hr_further_adj_1 (AdjustedFor breast_cancer_mortality_hr_further_adjusted_model clinicopathological_factor) (STV 1.0 1.0))",
+        "id": "hr_further_adj_1",
+        "body": [
+          "AdjustedFor",
+          "breast_cancer_mortality_hr_further_adjusted_model",
+          "clinicopathological_factor"
+        ],
+        "frames": [
+          {
+            "id": "04e4cbd9:s4:f0",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e0",
+                  "mention_id": "04e4cbd9:s4:m0"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e1",
+                  "mention_id": "04e4cbd9:s4:m1"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      },
+      {
+        "atom": "(: hr_further_adj_2 (AdjustedFor breast_cancer_mortality_hr_further_adjusted_model treatment_factor) (STV 1.0 1.0))",
+        "id": "hr_further_adj_2",
+        "body": [
+          "AdjustedFor",
+          "breast_cancer_mortality_hr_further_adjusted_model",
+          "treatment_factor"
+        ],
+        "frames": [
+          {
+            "id": "04e4cbd9:s4:f1",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e0",
+                  "mention_id": "04e4cbd9:s4:m0"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s4:e2",
+                  "mention_id": "04e4cbd9:s4:m2"
+                }
+              }
+            ],
+            "excerpt": "Further adjustment for clinicopathological and treatment factors reduced the HR to 1.16 (95% CI, 1.06-1.25)."
+          }
+        ]
+      },
+      {
+        "atom": "(: measure_hr (EstimatesMeasure tnbc_cohort_study (HazardRatio breast_cancer_mortality)) (STV 1.0 1.0))",
+        "id": "measure_hr",
+        "body": [
+          "EstimatesMeasure",
+          "tnbc_cohort_study",
+          [
+            "HazardRatio",
+            "breast_cancer_mortality"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "04e4cbd9:s2:f9",
+            "head": "HazardRatio",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s2:e11",
+                  "mention_id": "04e4cbd9:s2:m11"
+                }
+              }
+            ],
+            "excerpt": "MAIN OUTCOMES AND MEASURES: Using logistic regression analysis and competing risk regression analysis, we estimated odds ratios (ORs) of receipt of treatment and hazard ratios (HRs) of breast cancer mortality in African American patients compared with White patients."
+          },
+          {
+            "id": "04e4cbd9:s2:f10",
+            "head": "EstimatesMeasure",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "04e4cbd9:s2:e0",
+                  "mention_id": "04e4cbd9:s2:m0"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "frame_ref",
+                  "frame_id": "04e4cbd9:s2:f9"
+                }
+              }
+            ],
+            "excerpt": "The study was conducted from July 2019 to November 2020."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "37898163",
+    "stratum": "stage",
+    "owner": "increment in HOMA-IR among nondiabetic older persons",
+    "endpoint": "mortality",
+    "stage": "basic adjustment: age, sex, Charlson index and number of medications",
+    "estimate": "0.66",
+    "passages": [
+      {
+        "start": 1069,
+        "end": 1240,
+        "text": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+      },
+      {
+        "start": 1250,
+        "end": 1617,
+        "text": "A 1-logaritmic unit increment in HOMA-IR increased the risk of functional decline after basic adjustment [odds ratio (95% confidence interval): 1.41 (1.09-1.83), P = .009]. This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+      },
+      {
+        "start": 1618,
+        "end": 1881,
+        "text": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+      }
+    ],
+    "id": "T17",
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "assoc_ir_mortality",
+      "adj_basic_age",
+      "adj_basic_sex",
+      "adj_basic_charlson",
+      "adj_basic_medication"
+    ],
+    "reason": "The models and associations survived, but the HR point estimate was absent even in raw generation. The stored mortality and functional-decline attenuation frames link to each other’s outcome passages. A quote cannot supply the missing numeric fact.",
+    "repaired": "unresolved",
+    "frames_and_atoms": [
+      {
+        "atom": "(: assoc_ir_mortality (Association insulin_resistance mortality) (STV 1.0 1.0))",
+        "id": "assoc_ir_mortality",
+        "body": [
+          "Association",
+          "insulin_resistance",
+          "mortality"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s1:f2",
+            "head": "Association",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s1:e2",
+                  "mention_id": "2e813e09:s1:m2"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s1:e4",
+                  "mention_id": "2e813e09:s1:m4"
+                }
+              }
+            ],
+            "excerpt": "OBJECTIVE: To assess the potential role of body composition in the association of insulin resistance (IR) with functional decline and mortality in nondiabetic older persons."
+          }
+        ]
+      },
+      {
+        "atom": "(: adj_basic_age (AdjustedFor basic_adjustment_model age) (STV 1.0 1.0))",
+        "id": "adj_basic_age",
+        "body": [
+          "AdjustedFor",
+          "basic_adjustment_model",
+          "age"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f0",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e0",
+                  "mention_id": "2e813e09:s3:m0"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e1",
+                  "mention_id": "2e813e09:s3:m1"
+                }
+              }
+            ],
+            "excerpt": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+          }
+        ]
+      },
+      {
+        "atom": "(: adj_basic_sex (AdjustedFor basic_adjustment_model sex) (STV 1.0 1.0))",
+        "id": "adj_basic_sex",
+        "body": [
+          "AdjustedFor",
+          "basic_adjustment_model",
+          "sex"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f1",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e0",
+                  "mention_id": "2e813e09:s3:m0"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e2",
+                  "mention_id": "2e813e09:s3:m2"
+                }
+              }
+            ],
+            "excerpt": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+          }
+        ]
+      },
+      {
+        "atom": "(: adj_basic_charlson (AdjustedFor basic_adjustment_model charlson_index) (STV 1.0 1.0))",
+        "id": "adj_basic_charlson",
+        "body": [
+          "AdjustedFor",
+          "basic_adjustment_model",
+          "charlson_index"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f2",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e0",
+                  "mention_id": "2e813e09:s3:m0"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e3",
+                  "mention_id": "2e813e09:s3:m3"
+                }
+              }
+            ],
+            "excerpt": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+          }
+        ]
+      },
+      {
+        "atom": "(: adj_basic_medication (AdjustedFor basic_adjustment_model number_of_medication) (STV 1.0 1.0))",
+        "id": "adj_basic_medication",
+        "body": [
+          "AdjustedFor",
+          "basic_adjustment_model",
+          "number_of_medication"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f3",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e0",
+                  "mention_id": "2e813e09:s3:m0"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e4",
+                  "mention_id": "2e813e09:s3:m4"
+                }
+              }
+            ],
+            "excerpt": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "37898163",
+    "stratum": "stage",
+    "owner": "increment in HOMA-IR among nondiabetic older persons",
+    "endpoint": "mortality",
+    "stage": "basic plus total fat mass",
+    "estimate": "0.74",
+    "passages": [
+      {
+        "start": 1069,
+        "end": 1240,
+        "text": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+      },
+      {
+        "start": 1250,
+        "end": 1617,
+        "text": "A 1-logaritmic unit increment in HOMA-IR increased the risk of functional decline after basic adjustment [odds ratio (95% confidence interval): 1.41 (1.09-1.83), P = .009]. This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+      },
+      {
+        "start": 1618,
+        "end": 1881,
+        "text": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+      }
+    ],
+    "id": "T18",
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "adj_total_fat",
+      "attenu_mort_tfm",
+      "attenu_decline_tfm"
+    ],
+    "reason": "The models and associations survived, but the HR point estimate was absent even in raw generation. The stored mortality and functional-decline attenuation frames link to each other’s outcome passages. A quote cannot supply the missing numeric fact.",
+    "repaired": "unresolved",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_total_fat (AdjustedFor total_fat_mass_adjusted_model total_fat_mass) (STV 1.0 1.0))",
+        "id": "adj_total_fat",
+        "body": [
+          "AdjustedFor",
+          "total_fat_mass_adjusted_model",
+          "total_fat_mass"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f4",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e5",
+                  "mention_id": "2e813e09:s3:m5"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e6",
+                  "mention_id": "2e813e09:s3:m6"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      },
+      {
+        "atom": "(: attenu_mort_tfm (AttenuatedAssociation total_fat_mass insulin_resistance mortality) (STV 1.0 1.0))",
+        "id": "attenu_mort_tfm",
+        "body": [
+          "AttenuatedAssociation",
+          "total_fat_mass",
+          "insulin_resistance",
+          "mortality"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f10",
+            "head": "AttenuatedAssociation",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e6",
+                  "mention_id": "2e813e09:s3:m6"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e15",
+                  "mention_id": "2e813e09:s3:m15"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e17",
+                  "mention_id": "2e813e09:s3:m17"
+                }
+              }
+            ],
+            "excerpt": "This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+          }
+        ]
+      },
+      {
+        "atom": "(: attenu_decline_tfm (AttenuatedAssociation total_fat_mass insulin_resistance functional_decline) (STV 1.0 1.0))",
+        "id": "attenu_decline_tfm",
+        "body": [
+          "AttenuatedAssociation",
+          "total_fat_mass",
+          "insulin_resistance",
+          "functional_decline"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f8",
+            "head": "AttenuatedAssociation",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e7",
+                  "mention_id": "2e813e09:s3:m7"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e15",
+                  "mention_id": "2e813e09:s3:m15"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e16",
+                  "mention_id": "2e813e09:s3:m16"
+                }
+              }
+            ],
+            "excerpt": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "37898163",
+    "stratum": "stage",
+    "owner": "increment in HOMA-IR among nondiabetic older persons",
+    "endpoint": "mortality",
+    "stage": "basic plus trunk fat mass (alternative to total fat mass)",
+    "estimate": "0.80",
+    "passages": [
+      {
+        "start": 1069,
+        "end": 1240,
+        "text": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+      },
+      {
+        "start": 1250,
+        "end": 1617,
+        "text": "A 1-logaritmic unit increment in HOMA-IR increased the risk of functional decline after basic adjustment [odds ratio (95% confidence interval): 1.41 (1.09-1.83), P = .009]. This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+      },
+      {
+        "start": 1618,
+        "end": 1881,
+        "text": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+      }
+    ],
+    "id": "T19",
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "adj_trunk_fat",
+      "attenu_mort_trunk",
+      "attenu_decline_trunk"
+    ],
+    "reason": "The models and associations survived, but the HR point estimate was absent even in raw generation. The stored mortality and functional-decline attenuation frames link to each other’s outcome passages. A quote cannot supply the missing numeric fact.",
+    "repaired": "unresolved",
+    "frames_and_atoms": [
+      {
+        "atom": "(: adj_trunk_fat (AdjustedFor trunk_fat_mass_adjusted_model trunk_fat_mass) (STV 1.0 1.0))",
+        "id": "adj_trunk_fat",
+        "body": [
+          "AdjustedFor",
+          "trunk_fat_mass_adjusted_model",
+          "trunk_fat_mass"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f5",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e8",
+                  "mention_id": "2e813e09:s3:m8"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e9",
+                  "mention_id": "2e813e09:s3:m9"
+                }
+              }
+            ],
+            "excerpt": null
+          }
+        ]
+      },
+      {
+        "atom": "(: attenu_mort_trunk (AttenuatedAssociation trunk_fat_mass insulin_resistance mortality) (STV 1.0 1.0))",
+        "id": "attenu_mort_trunk",
+        "body": [
+          "AttenuatedAssociation",
+          "trunk_fat_mass",
+          "insulin_resistance",
+          "mortality"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f11",
+            "head": "AttenuatedAssociation",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e9",
+                  "mention_id": "2e813e09:s3:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e15",
+                  "mention_id": "2e813e09:s3:m15"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e17",
+                  "mention_id": "2e813e09:s3:m17"
+                }
+              }
+            ],
+            "excerpt": "This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+          }
+        ]
+      },
+      {
+        "atom": "(: attenu_decline_trunk (AttenuatedAssociation trunk_fat_mass insulin_resistance functional_decline) (STV 1.0 1.0))",
+        "id": "attenu_decline_trunk",
+        "body": [
+          "AttenuatedAssociation",
+          "trunk_fat_mass",
+          "insulin_resistance",
+          "functional_decline"
+        ],
+        "frames": [
+          {
+            "id": "2e813e09:s3:f9",
+            "head": "AttenuatedAssociation",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e10",
+                  "mention_id": "2e813e09:s3:m10"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e15",
+                  "mention_id": "2e813e09:s3:m15"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "2e813e09:s3:e16",
+                  "mention_id": "2e813e09:s3:m16"
+                }
+              }
+            ],
+            "excerpt": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "34675015",
+    "stratum": "stage",
+    "owner": "non-Western men versus Danish-born men",
+    "endpoint": "all-cause 1-year mortality after ischaemic stroke",
+    "stage": "initially adjusted, variables unspecified",
+    "estimate": "1.38",
+    "passages": [
+      {
+        "start": 1127,
+        "end": 1404,
+        "text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+      }
+    ],
+    "id": "T20",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "hr1",
+      "mo1"
+    ],
+    "reason": "The model, population contrast and point estimate occur together in AdjustedMortalityHazardRatio. MeasuredOutcome shares the model entity and the stored excerpt gives the endpoint and both stages in order. Initial adjustment variables are unspecified.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: hr1 (AdjustedMortalityHazardRatio ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 1.38)) (STV 1.0 1.0))",
+        "id": "hr1",
+        "body": [
+          "AdjustedMortalityHazardRatio",
+          "ischaemic_stroke_non_western_men_initial_model",
+          "ischaemic_stroke_case",
+          "non_western_man",
+          "danish_born_man",
+          [
+            "PointMass",
+            "1.38"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "6900bf80:s3:f8",
+            "head": "AdjustedMortalityHazardRatio",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e7",
+                  "mention_id": "6900bf80:s3:m7"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e4",
+                  "mention_id": "6900bf80:s3:m4"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e0",
+                  "mention_id": "6900bf80:s3:m0"
+                }
+              },
+              {
+                "name": "Arg3",
+                "position": 3,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e3",
+                  "mention_id": "6900bf80:s3:m3"
+                }
+              },
+              {
+                "name": "Arg4",
+                "position": 4,
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 1.38)",
+                  "value_type": "expression"
+                }
+              }
+            ],
+            "excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+          }
+        ]
+      },
+      {
+        "atom": "(: mo1 (MeasuredOutcome ischaemic_stroke_non_western_men_initial_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+        "id": "mo1",
+        "body": [
+          "MeasuredOutcome",
+          "ischaemic_stroke_non_western_men_initial_model",
+          "all_cause_1_year_mortality"
+        ],
+        "frames": [
+          {
+            "id": "6900bf80:s3:f10",
+            "head": "MeasuredOutcome",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e7",
+                  "mention_id": "6900bf80:s3:m7"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e8",
+                  "mention_id": "6900bf80:s3:m8"
+                }
+              }
+            ],
+            "excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "pmid": "34675015",
+    "stratum": "stage",
+    "owner": "non-Western men versus Danish-born men",
+    "endpoint": "all-cause 1-year mortality after ischaemic stroke",
+    "stage": "additional adjustment for comorbidities",
+    "estimate": "0.85",
+    "passages": [
+      {
+        "start": 1127,
+        "end": 1404,
+        "text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+      }
+    ],
+    "id": "T21",
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "hr2",
+      "mo2",
+      "adj1"
+    ],
+    "reason": "The model, population contrast and point estimate occur together in AdjustedMortalityHazardRatio. MeasuredOutcome shares the model entity and the stored excerpt gives the endpoint and both stages in order. AdjustedFor shares that same comorbidity-model entity.",
+    "repaired": "correct",
+    "frames_and_atoms": [
+      {
+        "atom": "(: hr2 (AdjustedMortalityHazardRatio ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 0.85)) (STV 1.0 1.0))",
+        "id": "hr2",
+        "body": [
+          "AdjustedMortalityHazardRatio",
+          "ischaemic_stroke_non_western_men_comorbidity_model",
+          "ischaemic_stroke_case",
+          "non_western_man",
+          "danish_born_man",
+          [
+            "PointMass",
+            "0.85"
+          ]
+        ],
+        "frames": [
+          {
+            "id": "6900bf80:s3:f11",
+            "head": "AdjustedMortalityHazardRatio",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e9",
+                  "mention_id": "6900bf80:s3:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e4",
+                  "mention_id": "6900bf80:s3:m4"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e0",
+                  "mention_id": "6900bf80:s3:m0"
+                }
+              },
+              {
+                "name": "Arg3",
+                "position": 3,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e3",
+                  "mention_id": "6900bf80:s3:m3"
+                }
+              },
+              {
+                "name": "Arg4",
+                "position": 4,
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 0.85)",
+                  "value_type": "expression"
+                }
+              }
+            ],
+            "excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+          }
+        ]
+      },
+      {
+        "atom": "(: mo2 (MeasuredOutcome ischaemic_stroke_non_western_men_comorbidity_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+        "id": "mo2",
+        "body": [
+          "MeasuredOutcome",
+          "ischaemic_stroke_non_western_men_comorbidity_model",
+          "all_cause_1_year_mortality"
+        ],
+        "frames": [
+          {
+            "id": "6900bf80:s3:f13",
+            "head": "MeasuredOutcome",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e9",
+                  "mention_id": "6900bf80:s3:m9"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e8",
+                  "mention_id": "6900bf80:s3:m8"
+                }
+              }
+            ],
+            "excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+          }
+        ]
+      },
+      {
+        "atom": "(: adj1 (AdjustedFor ischaemic_stroke_non_western_men_comorbidity_model comorbidity) (STV 1.0 1.0))",
+        "id": "adj1",
+        "body": [
+          "AdjustedFor",
+          "ischaemic_stroke_non_western_men_comorbidity_model",
+          "comorbidity"
+        ],
+        "frames": [
+          {
+            "id": "6900bf80:s3:f14",
+            "head": "AdjustedFor",
+            "roles": [
+              {
+                "name": "AnalysisSource",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e9",
+                  "mention_id": "6900bf80:s3:m9"
+                }
+              },
+              {
+                "name": "Covariate",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "6900bf80:s3:e10",
+                  "mention_id": "6900bf80:s3:m10"
+                }
+              }
+            ],
+            "excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+          }
+        ]
+      }
+    ]
+  }
+]

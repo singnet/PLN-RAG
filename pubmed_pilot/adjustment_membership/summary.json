@@ -1,0 +1,668 @@
+{
+  "off": {
+    "targets": {
+      "distinct_claims": 46,
+      "papers": 6
+    },
+    "emitted_all": {
+      "distinct_claims": 38,
+      "papers": 6
+    },
+    "emitted_supported": {
+      "distinct_claims": 22,
+      "papers": 4
+    },
+    "emitted_unsupported": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "emitted_owner_and_covariate": {
+      "distinct_claims": 15,
+      "papers": 4
+    },
+    "emitted_targets": {
+      "distinct_claims": 16,
+      "papers": 4
+    },
+    "emitted_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "emitted_broader_owner": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "emitted_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "emitted_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "emitted_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_all": {
+      "distinct_claims": 38,
+      "papers": 6
+    },
+    "raw_supported": {
+      "distinct_claims": 22,
+      "papers": 4
+    },
+    "raw_unsupported": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "raw_owner_and_covariate": {
+      "distinct_claims": 15,
+      "papers": 4
+    },
+    "raw_targets": {
+      "distinct_claims": 16,
+      "papers": 4
+    },
+    "raw_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_broader_owner": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "raw_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "raw_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_all": {
+      "distinct_claims": 34,
+      "papers": 5
+    },
+    "accepted_supported": {
+      "distinct_claims": 18,
+      "papers": 3
+    },
+    "accepted_unsupported": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "accepted_owner_and_covariate": {
+      "distinct_claims": 13,
+      "papers": 3
+    },
+    "accepted_targets": {
+      "distinct_claims": 14,
+      "papers": 3
+    },
+    "accepted_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_broader_owner": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "accepted_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "accepted_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_all": {
+      "distinct_claims": 34,
+      "papers": 5
+    },
+    "stored_supported": {
+      "distinct_claims": 18,
+      "papers": 3
+    },
+    "stored_unsupported": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "stored_owner_and_covariate": {
+      "distinct_claims": 13,
+      "papers": 3
+    },
+    "stored_targets": {
+      "distinct_claims": 14,
+      "papers": 3
+    },
+    "stored_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_broader_owner": {
+      "distinct_claims": 16,
+      "papers": 2
+    },
+    "stored_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "stored_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "member_targets": {
+      "distinct_claims": 37,
+      "papers": 5
+    },
+    "member_recovered": {
+      "distinct_claims": 13,
+      "papers": 3
+    },
+    "member_omitted": {
+      "distinct_claims": 24,
+      "papers": 2
+    },
+    "class_targets": {
+      "distinct_claims": 6,
+      "papers": 3
+    },
+    "class_recovered": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "class_omitted": {
+      "distinct_claims": 6,
+      "papers": 3
+    },
+    "inherited_targets": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "inherited_recovered": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "inherited_omitted": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "unspecified_targets": {
+      "distinct_claims": 2,
+      "papers": 2
+    },
+    "unspecified_recovered": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "unspecified_omitted": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "same_frame_supported_targets": {
+      "distinct_claims": 13,
+      "papers": 3
+    },
+    "same_frame_supported_claims": {
+      "distinct_claims": 13,
+      "papers": 3
+    }
+  },
+  "frozen": {
+    "targets": {
+      "distinct_claims": 46,
+      "papers": 6
+    },
+    "emitted_all": {
+      "distinct_claims": 46,
+      "papers": 6
+    },
+    "emitted_supported": {
+      "distinct_claims": 28,
+      "papers": 6
+    },
+    "emitted_unsupported": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "emitted_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "emitted_targets": {
+      "distinct_claims": 26,
+      "papers": 6
+    },
+    "emitted_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "emitted_broader_owner": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "emitted_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "emitted_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "emitted_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_all": {
+      "distinct_claims": 46,
+      "papers": 6
+    },
+    "raw_supported": {
+      "distinct_claims": 28,
+      "papers": 6
+    },
+    "raw_unsupported": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "raw_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "raw_targets": {
+      "distinct_claims": 26,
+      "papers": 6
+    },
+    "raw_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_broader_owner": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "raw_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "raw_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_all": {
+      "distinct_claims": 46,
+      "papers": 6
+    },
+    "accepted_supported": {
+      "distinct_claims": 28,
+      "papers": 6
+    },
+    "accepted_unsupported": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "accepted_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "accepted_targets": {
+      "distinct_claims": 26,
+      "papers": 6
+    },
+    "accepted_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_broader_owner": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "accepted_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "accepted_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_all": {
+      "distinct_claims": 46,
+      "papers": 6
+    },
+    "stored_supported": {
+      "distinct_claims": 28,
+      "papers": 6
+    },
+    "stored_unsupported": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "stored_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "stored_targets": {
+      "distinct_claims": 26,
+      "papers": 6
+    },
+    "stored_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_broader_owner": {
+      "distinct_claims": 18,
+      "papers": 1
+    },
+    "stored_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "stored_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "member_targets": {
+      "distinct_claims": 37,
+      "papers": 5
+    },
+    "member_recovered": {
+      "distinct_claims": 23,
+      "papers": 5
+    },
+    "member_omitted": {
+      "distinct_claims": 14,
+      "papers": 1
+    },
+    "class_targets": {
+      "distinct_claims": 6,
+      "papers": 3
+    },
+    "class_recovered": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "class_omitted": {
+      "distinct_claims": 5,
+      "papers": 2
+    },
+    "inherited_targets": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "inherited_recovered": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "inherited_omitted": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "unspecified_targets": {
+      "distinct_claims": 2,
+      "papers": 2
+    },
+    "unspecified_recovered": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "unspecified_omitted": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "same_frame_supported_targets": {
+      "distinct_claims": 16,
+      "papers": 6
+    },
+    "same_frame_supported_claims": {
+      "distinct_claims": 16,
+      "papers": 6
+    }
+  },
+  "revised": {
+    "targets": {
+      "distinct_claims": 46,
+      "papers": 6
+    },
+    "emitted_all": {
+      "distinct_claims": 44,
+      "papers": 6
+    },
+    "emitted_supported": {
+      "distinct_claims": 29,
+      "papers": 6
+    },
+    "emitted_unsupported": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "emitted_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "emitted_targets": {
+      "distinct_claims": 27,
+      "papers": 6
+    },
+    "emitted_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "emitted_broader_owner": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "emitted_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "emitted_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "emitted_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_all": {
+      "distinct_claims": 44,
+      "papers": 6
+    },
+    "raw_supported": {
+      "distinct_claims": 29,
+      "papers": 6
+    },
+    "raw_unsupported": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "raw_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "raw_targets": {
+      "distinct_claims": 27,
+      "papers": 6
+    },
+    "raw_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_broader_owner": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "raw_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "raw_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "raw_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_all": {
+      "distinct_claims": 44,
+      "papers": 6
+    },
+    "accepted_supported": {
+      "distinct_claims": 29,
+      "papers": 6
+    },
+    "accepted_unsupported": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "accepted_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "accepted_targets": {
+      "distinct_claims": 27,
+      "papers": 6
+    },
+    "accepted_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_broader_owner": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "accepted_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "accepted_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "accepted_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_all": {
+      "distinct_claims": 44,
+      "papers": 6
+    },
+    "stored_supported": {
+      "distinct_claims": 29,
+      "papers": 6
+    },
+    "stored_unsupported": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "stored_owner_and_covariate": {
+      "distinct_claims": 25,
+      "papers": 6
+    },
+    "stored_targets": {
+      "distinct_claims": 27,
+      "papers": 6
+    },
+    "stored_refinement": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_broader_owner": {
+      "distinct_claims": 15,
+      "papers": 1
+    },
+    "stored_wrong_owner": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "stored_qualifier_loss": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "stored_other": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "member_targets": {
+      "distinct_claims": 37,
+      "papers": 5
+    },
+    "member_recovered": {
+      "distinct_claims": 23,
+      "papers": 5
+    },
+    "member_omitted": {
+      "distinct_claims": 14,
+      "papers": 1
+    },
+    "class_targets": {
+      "distinct_claims": 6,
+      "papers": 3
+    },
+    "class_recovered": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "class_omitted": {
+      "distinct_claims": 5,
+      "papers": 2
+    },
+    "inherited_targets": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "inherited_recovered": {
+      "distinct_claims": 1,
+      "papers": 1
+    },
+    "inherited_omitted": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "unspecified_targets": {
+      "distinct_claims": 2,
+      "papers": 2
+    },
+    "unspecified_recovered": {
+      "distinct_claims": 2,
+      "papers": 2
+    },
+    "unspecified_omitted": {
+      "distinct_claims": 0,
+      "papers": 0
+    },
+    "same_frame_supported_targets": {
+      "distinct_claims": 17,
+      "papers": 6
+    },
+    "same_frame_supported_claims": {
+      "distinct_claims": 17,
+      "papers": 6
+    }
+  }
+}

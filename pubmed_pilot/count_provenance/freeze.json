@@ -1,0 +1,532 @@
+{
+  "utc": "2026-11-30T07:18:22.035917+00:00",
+  "revision": "f4afdadc9463675efde3938dbf359c3bc0fe0321",
+  "pmids": [
+    "35382779",
+    "36882002",
+    "33723649",
+    "33586840",
+    "34360143",
+    "32629949"
+  ],
+  "registries": {
+    "pubmed_count_base": {
+      "entries": [
+        {
+          "predicate": "AdjustedFor",
+          "arity": 2,
+          "roles": [
+            "AnalysisSource",
+            "Covariate"
+          ]
+        },
+        {
+          "predicate": "AtLocation",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Location"
+          ]
+        },
+        {
+          "predicate": "AtTime",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Time"
+          ]
+        },
+        {
+          "predicate": "Borrowed",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Borrowed",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Theme",
+            "Time"
+          ]
+        },
+        {
+          "predicate": "Borrows",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Borrows",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Theme",
+            "Time"
+          ]
+        },
+        {
+          "predicate": "Claims",
+          "arity": 2,
+          "roles": [
+            "Speaker",
+            "Content"
+          ]
+        },
+        {
+          "predicate": "HasProperty",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Property"
+          ]
+        },
+        {
+          "predicate": "InGroup",
+          "arity": 2,
+          "roles": [
+            "Member",
+            "Group"
+          ]
+        },
+        {
+          "predicate": "IsA",
+          "arity": 2,
+          "roles": [
+            "Instance",
+            "Class"
+          ]
+        },
+        {
+          "predicate": "Lends",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Recipient",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Lent",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Recipient",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Loaned",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Recipient",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "LocatedAt",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Location"
+          ]
+        },
+        {
+          "predicate": "LocatedIn",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Location"
+          ]
+        },
+        {
+          "predicate": "May",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "Must",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "Necessary",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "Possible",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "Returned",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Returns",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "SampleSize",
+          "arity": 2,
+          "roles": [
+            "SampleScope",
+            "ReportedSize"
+          ]
+        },
+        {
+          "predicate": "Says",
+          "arity": 2,
+          "roles": [
+            "Speaker",
+            "Content"
+          ]
+        }
+      ],
+      "sha256": "38842c942351bbe9014da675c3ce1f24cb3b77cf7d1e8d9cfdedaddc916ca6b3"
+    },
+    "pubmed_count_expanded": {
+      "entries": [
+        {
+          "predicate": "AdjustedFor",
+          "arity": 2,
+          "roles": [
+            "AnalysisSource",
+            "Covariate"
+          ]
+        },
+        {
+          "predicate": "AtLocation",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Location"
+          ]
+        },
+        {
+          "predicate": "AtTime",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Time"
+          ]
+        },
+        {
+          "predicate": "Borrowed",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Borrowed",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Theme",
+            "Time"
+          ]
+        },
+        {
+          "predicate": "Borrows",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Borrows",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Theme",
+            "Time"
+          ]
+        },
+        {
+          "predicate": "Claims",
+          "arity": 2,
+          "roles": [
+            "Speaker",
+            "Content"
+          ]
+        },
+        {
+          "predicate": "EligibleCount",
+          "arity": 2,
+          "roles": [
+            "RecruitmentScope",
+            "EligibleCount"
+          ]
+        },
+        {
+          "predicate": "GroupSize",
+          "arity": 2,
+          "roles": [
+            "CountedGroup",
+            "GroupSize"
+          ]
+        },
+        {
+          "predicate": "HasProperty",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Property"
+          ]
+        },
+        {
+          "predicate": "InGroup",
+          "arity": 2,
+          "roles": [
+            "Member",
+            "Group"
+          ]
+        },
+        {
+          "predicate": "IncludedCount",
+          "arity": 2,
+          "roles": [
+            "RecruitmentScope",
+            "IncludedCount"
+          ]
+        },
+        {
+          "predicate": "IsA",
+          "arity": 2,
+          "roles": [
+            "Instance",
+            "Class"
+          ]
+        },
+        {
+          "predicate": "Lends",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Recipient",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Lent",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Recipient",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Loaned",
+          "arity": 3,
+          "roles": [
+            "Agent",
+            "Recipient",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "LocatedAt",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Location"
+          ]
+        },
+        {
+          "predicate": "LocatedIn",
+          "arity": 2,
+          "roles": [
+            "Theme",
+            "Location"
+          ]
+        },
+        {
+          "predicate": "May",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "Must",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "Necessary",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "ParticipantCount",
+          "arity": 2,
+          "roles": [
+            "SampleScope",
+            "ParticipantCount"
+          ]
+        },
+        {
+          "predicate": "Possible",
+          "arity": 1,
+          "roles": [
+            "Content"
+          ]
+        },
+        {
+          "predicate": "Returned",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "Returns",
+          "arity": 2,
+          "roles": [
+            "Agent",
+            "Theme"
+          ]
+        },
+        {
+          "predicate": "SampleSize",
+          "arity": 2,
+          "roles": [
+            "SampleScope",
+            "ReportedSize"
+          ]
+        },
+        {
+          "predicate": "SampleSizeDist",
+          "arity": 2,
+          "roles": [
+            "SampleScope",
+            "SizeDistribution"
+          ]
+        },
+        {
+          "predicate": "Says",
+          "arity": 2,
+          "roles": [
+            "Speaker",
+            "Content"
+          ]
+        },
+        {
+          "predicate": "SelectedParticipantCount",
+          "arity": 2,
+          "roles": [
+            "RecruitmentScope",
+            "SelectedCount"
+          ]
+        }
+      ],
+      "sha256": "e072d1efbe4e85d0c3ca8bbd179b3a45a8e068c5ff8bc6d6969aa0d4c55ebf35"
+    }
+  },
+  "model": {
+    "model": "moonshotai/kimi-k3",
+    "temperature": 0,
+    "max_tokens": 15000,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "image": "sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa",
+  "generation": "Card 3 settings except senf_role_registry=pubmed_count_base; new corpus and parser hashes",
+  "files": {
+    "pubmed_pilot/count_provenance/binding.txt": "c1b536bbfb5185235de749064f2f05662d810b1b049b737ddea76c99b79d148f",
+    "pubmed_pilot/count_provenance/historical.py": "49b6023e29c86786af814793b12e1521284310911db36e8c3815d548196c8dc2",
+    "pubmed_pilot/count_provenance/historical-replay.json": "10b86db86ac948ded512ef9b4aa15541caed58536053d678ff8d6204d2a843cf",
+    "pubmed_pilot/count_provenance/fresh.py": "997eef9a69e11eb9eff1d52be0bfa60a5b3590be11e64caf289bd8f7d3475d17",
+    "pubmed_pilot/count_provenance/protocol.md": "b3ac45770488926e20b7ac52a0ee96d5458fd39700aee74fb57c217a91e393dd",
+    "pubmed_pilot/count_provenance/link.txt": "b1cd7eb6ab11a9981659a6f4a0b74878351dbba27291865c09d8879855bd95c7",
+    "pubmed_pilot/count_provenance/matched_pln.py": "4b43680646004440c81562963ddf6ca489e9d2f20d7f6a527b2bb649e5be2ae5",
+    "pubmed_pilot/count_provenance/selection.json": "b2eae667066a4c6b4f2bef258481b6b6c97b0b2dcedf21366701fa165152745f",
+    "pubmed_pilot/count_provenance/select_ids.py": "8c3e0eb79f42258b032818b2ccdb37b433396cbcdcddc571d5371c74f9cf6fb9",
+    "pubmed_pilot/count_provenance/roles.json": "63e18a01d51ce64276763a3592c5f5307bf0fe2b1a069484e16d1d2cc9bc78c3",
+    "pubmed_pilot/count_provenance/inventory.txt": "44cc743476e9b5be8c870be6c47cfce109f5094b0b85c8d415ff9aa9155f45c3",
+    "pubmed_pilot/count_provenance/shared.py": "22127ad5828e43fc75639fdf7f80cc0ebc61ca567e9a3bc3788ba06bab181e1d",
+    "pubmed_pilot/count_provenance/capture.py": "684a62812dd6c1b581b4b88641bf47296184725013deefc9715f04b2007a901e",
+    "pubmed_pilot/prepare.py": "61a7da059cfa0320727602ca962c5bfe470dda36c5228ee62638e2f1a6537f21",
+    "pubmed_pilot/sample_size_pilot/evaluator.py": "61e56b096618f3cda716db7da4f920988ec9a50d154e3fa21974b41d9fb511c1",
+    "pubmed_pilot/sample_size_pilot/common.py": "65351aeda666bdff378d047f96e16a469edd47173eed758d7d20f942514a83ae",
+    "pubmed_pilot/adjustment_pilot/generation-config.json": "acdccba6dc25282c581827a9c8ff0f0aa21c3b20cf3805c6e53a27649b5ed56b",
+    "PLN-RAG-counts/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "PLN-RAG-counts/core/answer_generator.py": "e06f30c387088365f66c901b969a54a852564450a5c4b8f876b09a200e92bfba",
+    "PLN-RAG-counts/core/chunker.py": "e3a69204fee14ecaab30168a59a618a1ff09f975846e87a360250df64ad95b43",
+    "PLN-RAG-counts/core/conceptnet.py": "41464c8fa875343d251fcec9c1ca9776b7aef0e6fadc8126c1fd4ee22feffa3c",
+    "PLN-RAG-counts/core/langextract_chunker.py": "43124ceaa4fcf7caf60321cf22fc97f0ca7ad02a6310f345c62ac34967bf75b8",
+    "PLN-RAG-counts/core/langextract_examples.py": "1d1787ba349ae75154a00bec6eea483d54fd2bc670828d08ce6bbcd1a064075c",
+    "PLN-RAG-counts/core/langextract_pln.py": "4556f5788516c435d6f123b16ff8bd7097a1f227815e111fcf5c256522ebe5d1",
+    "PLN-RAG-counts/core/lm.py": "508f8a8a340114745b39fe94714bf2132125f9a433ac43516e5b9aad008ba560",
+    "PLN-RAG-counts/core/parser.py": "0772f13af62f252ebe26d0813b8bb45df829a1fdcf8de4c7d9f9faf23b784e44",
+    "PLN-RAG-counts/core/pln_postprocessor.py": "c62880eec83aa508c9bb186b51b497af36460f73257606d329e9628751f5a3b8",
+    "PLN-RAG-counts/core/query_scoring.py": "c9dff5270f7c0806b39fcdbed7f670039553ce18e3081933f0abf94daeeee1a8",
+    "PLN-RAG-counts/core/reasoner.py": "df3e9dcdba2e0c96c452a0537f9a1dfb47ab3bb4b99f53bd522ae7ddf7a6442d",
+    "PLN-RAG-counts/core/senf/__init__.py": "a0b367ac589f4716d5d9a8716d2c4efc9714a7a80791367468c4a2199515e9f2",
+    "PLN-RAG-counts/core/senf/bridge.py": "87a0222f33aced382c59af0170e2d063e2eb6a5f540ed79ffdaed2a9c6348f91",
+    "PLN-RAG-counts/core/senf/exemplars.py": "adfa5d74cfcf694270c00f42a4e577c488a2aa86bdc530461f0a579bbd4f5016",
+    "PLN-RAG-counts/core/senf/extractor.py": "ca612d0bc7b4aa3a4197e08c9a4728a04af98c4d1ddf1c8374b0db4dabbb9f1f",
+    "PLN-RAG-counts/core/senf/feature_binding.py": "b9fa30f2800f96f469d2bbd2e85dd12c39d526b8bc8317a97a9b1a27c9e04cc4",
+    "PLN-RAG-counts/core/senf/feature_provider.py": "3112a29ecab0784930befe38ba812b7fc560780561a1107de0d98e35f668d602",
+    "PLN-RAG-counts/core/senf/features.py": "42bb929aeb3a495cfcc85b3c960a11029ac2f5d5051adc5b48fb254e5cc9f59b",
+    "PLN-RAG-counts/core/senf/identity.py": "41308eb6d4da452e45577101f95a983729b4ce6f1ea59d4e92fa9f3ae010af12",
+    "PLN-RAG-counts/core/senf/langextract_features.py": "cae05b36dcdb346a6ef64e8330ac67f96e009bbf3f31caf2681464e8fb0652c4",
+    "PLN-RAG-counts/core/senf/sinkhorn.py": "958a353ed4612af2ea280fc1eeeb9e82af3c7ef2ed720ee74209ef0c589c814d",
+    "PLN-RAG-counts/core/senf/temporal.py": "1c119ae47f2cb407592fef6c804d3f847aa10ab76c7b7b0470fed0d3530a3339",
+    "PLN-RAG-counts/core/senf/types.py": "d0ed0648c8d90e9bee1525d71faa20041946b0db0b74bf08091eb4380a6e637c",
+    "PLN-RAG-counts/core/senf/weave.py": "abf17bf96008a9170376b81ac5bda901419fb564ab859bbbbddb089e7d98de1d",
+    "PLN-RAG-counts/core/senf/weave_hierarchy.py": "efaa554aebbd475cbf80b8f5024d6cfc5855f6845240b735ecf74e93e898a172",
+    "PLN-RAG-counts/core/senf/weave_model.py": "39b7c8ba1945d0115736bbfea5ca9dffcdaf5cfe6477113e68202ef6368cac6c",
+    "PLN-RAG-counts/core/service.py": "20dfbfbee969c3cb4a8d71069c10e02824bee45ea9f0a5675256069fba6df84f",
+    "PLN-RAG-counts/core/statement_validation.py": "14ae8ac85619623fcaf2e54395abb31e6a52b91d30e905cad299de280d91e337",
+    "PLN-RAG-counts/core/symbol_normalization.py": "01395de07baace057d46146628bf10ed6938f7cf2adb4e8999847844c5f48d0d",
+    "PLN-RAG-counts/parsers/__init__.py": "f083c746e2e21ab502ab2fde3cb733c9e4adbc1c7f2999ad5f2ac8d41f109a85",
+    "PLN-RAG-counts/parsers/canonical_langextract_parser.py": "88dc8417f50a8607233bd60466118c69cfcb36c020e34cfadded94849745fd51",
+    "PLN-RAG-counts/parsers/canonical_pln_parser.py": "b598daa045c6d55ce3c09199fd4d29dd20250b05b6aec1f8d41946a6d7d808e3",
+    "PLN-RAG-counts/parsers/canonical_pln_prev_parser.py": "8b39efce0d3358c77aba213b0721ec958e3de7a6c4530746f6f830eef68f3180",
+    "PLN-RAG-counts/parsers/canonical_senf_pln_parser.py": "d704d1c11c5fc0c56cdfffa2fe515d09c6a0c571c1136b66954b5bdc0a154714",
+    "PLN-RAG-counts/parsers/langextract_pln_parser.py": "49ba2bbc881fd755c29366271c7ca230b6e0c82855e04c41424a3223022607d5",
+    "PLN-RAG-counts/parsers/manhin_parser.py": "7a91894e8ae97319edc3e60acd8920115714e3aeff1b9d6cdc9c535c3f3a1eb6",
+    "PLN-RAG-counts/parsers/nl2pln_parser.py": "147c51001e7f68930b6e487e84a48b59f46f9a5638900d60f459a82aec0e1a9e",
+    "PLN-RAG-counts/Dockerfile": "1b4fa20ae7a343ef6514b8eb4e91d499b03caeb883bb47c54257b2f217d92edc",
+    "PLN-RAG-counts/benchmark_replay.py": "c3619e43a77a4883b2d805bdc4193c31111ed73964423cfe5dbbb52f09b81f39",
+    "PLN-RAG-counts/config.py": "1bd347a58f066708860e372827122e502f490428c275f506951303a7a039398e",
+    "PLN-RAG-counts/storage/vector_store.py": "1a65173ff3b4ce9ce2f84aeffd57cda9f0f93aa7edb14918b8112c3f2fb10287",
+    "PLN-RAG-counts/scripts/capture_senf_ingest.py": "7fbca6a5cf1b24369be1af061a1805a41fd61a4a95f7d212bee820f2b2dd7abf",
+    "PLN-RAG-counts/data/simba_canonical_pln.json": "98453b8d866ff0158c7850df7ebc30c733537d19a4b4558d3e85ef9e7047754e"
+  }
+}

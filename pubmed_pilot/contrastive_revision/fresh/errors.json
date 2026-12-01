@@ -1,0 +1,1998 @@
+[
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a2"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m1 (OddsRatio target_model_1 achieved_two_target vascular_calcification_progression 2.73) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a5"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m3 (OddsRatio target_model_3 achieved_zero_target vascular_calcification_progression 2.76) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a6"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m3 (OddsRatio target_model_3 achieved_one_target vascular_calcification_progression 2.19) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a13"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m2 (OddsRatio target_model_2 achieved_two_target vascular_calcification_progression 2.69) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a31"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m1 (OddsRatio target_model_1 achieved_one_target vascular_calcification_progression 3.71) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a34"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m2 (OddsRatio target_model_2 achieved_one_target vascular_calcification_progression 3.62) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a46"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m2 (OddsRatio target_model_2 achieved_zero_target vascular_calcification_progression 4.81) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a65"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m1 (OddsRatio target_model_1 achieved_zero_target vascular_calcification_progression 4.75) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a80"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m3 (OddsRatio target_model_3 achieved_two_target vascular_calcification_progression 1.72) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a2"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m1 (OddsRatio target_model_1 achieved_two_target vascular_calcification_progression 2.73) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a5"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m3 (OddsRatio target_model_3 achieved_zero_target vascular_calcification_progression 2.76) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a6"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m3 (OddsRatio target_model_3 achieved_one_target vascular_calcification_progression 2.19) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a13"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m2 (OddsRatio target_model_2 achieved_two_target vascular_calcification_progression 2.69) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a31"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m1 (OddsRatio target_model_1 achieved_one_target vascular_calcification_progression 3.71) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a34"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m2 (OddsRatio target_model_2 achieved_one_target vascular_calcification_progression 3.62) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a46"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m2 (OddsRatio target_model_2 achieved_zero_target vascular_calcification_progression 4.81) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a65"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m1 (OddsRatio target_model_1 achieved_zero_target vascular_calcification_progression 4.75) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a80"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m3 (OddsRatio target_model_3 achieved_two_target vascular_calcification_progression 1.72) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a2"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m1 (OddsRatio target_model_1 achieved_two_target vascular_calcification_progression 2.73) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a5"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m3 (OddsRatio target_model_3 achieved_zero_target vascular_calcification_progression 2.76) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a6"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m3 (OddsRatio target_model_3 achieved_one_target vascular_calcification_progression 2.19) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a13"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m2 (OddsRatio target_model_2 achieved_two_target vascular_calcification_progression 2.69) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a31"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m1 (OddsRatio target_model_1 achieved_one_target vascular_calcification_progression 3.71) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a34"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_m2 (OddsRatio target_model_2 achieved_one_target vascular_calcification_progression 3.62) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a46"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m2 (OddsRatio target_model_2 achieved_zero_target vascular_calcification_progression 4.81) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a65"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_zero_m1 (OddsRatio target_model_1 achieved_zero_target vascular_calcification_progression 4.75) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "baseline",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a80"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_m3 (OddsRatio target_model_3 achieved_two_target vascular_calcification_progression 1.72) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "31977011",
+    "arm": "previous",
+    "stage": "raw",
+    "ids": [
+      "a37"
+    ],
+    "owner": "Comparison high_rwt_group low_rwt_group ischaemic_stroke_se",
+    "value": "median follow-up 1309 days",
+    "error": "wrong_owner",
+    "status": "ambiguous",
+    "quote": "During the median follow-up period of 1309",
+    "reason": "The median follow-up period is a study-cohort characteristic, not a property of the high-vs-low RWT comparison; attaching it to the comparison over-specifies the owner.",
+    "originals": [
+      "(: rwt_stroke_se_followup (FollowUpPeriod (Comparison high_rwt_group low_rwt_group ischaemic_stroke_se) 1309.0) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "31977011",
+    "arm": "previous",
+    "stage": "accepted",
+    "ids": [
+      "a37"
+    ],
+    "owner": "Comparison high_rwt_group low_rwt_group ischaemic_stroke_se",
+    "value": "median follow-up 1309 days",
+    "error": "wrong_owner",
+    "status": "ambiguous",
+    "quote": "During the median follow-up period of 1309",
+    "reason": "The median follow-up period is a study-cohort characteristic, not a property of the high-vs-low RWT comparison; attaching it to the comparison over-specifies the owner.",
+    "originals": [
+      "(: rwt_stroke_se_followup (FollowUpPeriod (Comparison high_rwt_group low_rwt_group ischaemic_stroke_se) 1309.0) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a1"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m1 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_1 (PointMass 4.75)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a12"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m1 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_1 (PointMass 2.73)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a27"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m2 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_2 (PointMass 3.62)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a35"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m2 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_2 (PointMass 4.81)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a37"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m1 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_1 (PointMass 3.71)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a57"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a70"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m2 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_2 (PointMass 2.69)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a91"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m3 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.19)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a92"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m3 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_3 (PointMass 1.72)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "OR-model-3-calcium",
+    "ids": [
+      "a49",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "calcium",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_calcium (AdjustedFor model_3 calcium) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "OR-model-3-phosphorus",
+    "ids": [
+      "a73",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "phosphorus",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_phosphorus (AdjustedFor model_3 phosphorus) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "raw",
+    "identity": "OR-model-3-intact_parathyroid_hormone",
+    "ids": [
+      "a16",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "intact_parathyroid_hormone",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_ipth (AdjustedFor model_3 intact_parathyroid_hormone) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a1"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m1 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_1 (PointMass 4.75)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a12"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m1 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_1 (PointMass 2.73)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a27"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m2 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_2 (PointMass 3.62)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a35"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m2 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_2 (PointMass 4.81)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a37"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m1 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_1 (PointMass 3.71)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a57"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a70"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m2 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_2 (PointMass 2.69)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a91"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m3 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.19)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a92"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m3 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_3 (PointMass 1.72)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "OR-model-3-calcium",
+    "ids": [
+      "a49",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "calcium",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_calcium (AdjustedFor model_3 calcium) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "OR-model-3-phosphorus",
+    "ids": [
+      "a73",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "phosphorus",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_phosphorus (AdjustedFor model_3 phosphorus) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "accepted",
+    "identity": "OR-model-3-intact_parathyroid_hormone",
+    "ids": [
+      "a16",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "intact_parathyroid_hormone",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_ipth (AdjustedFor model_3 intact_parathyroid_hormone) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a1"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m1 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_1 (PointMass 4.75)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a12"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m1 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_1 (PointMass 2.73)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a27"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m2 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_2 (PointMass 3.62)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a35"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m2 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_2 (PointMass 4.81)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a37"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m1 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_1 (PointMass 3.71)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a57"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a70"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m2 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_2 (PointMass 2.69)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a91"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_m3 (OddsRatio (Association one_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.19)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a92"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_m3 (OddsRatio (Association two_target_level_achievement vascular_calcification_progression) model_3 (PointMass 1.72)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "OR-model-3-calcium",
+    "ids": [
+      "a49",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "calcium",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_calcium (AdjustedFor model_3 calcium) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "OR-model-3-phosphorus",
+    "ids": [
+      "a73",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "phosphorus",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_phosphorus (AdjustedFor model_3 phosphorus) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "previous",
+    "stage": "retrieved",
+    "identity": "OR-model-3-intact_parathyroid_hormone",
+    "ids": [
+      "a16",
+      "a57"
+    ],
+    "owner": "mineral target model 3",
+    "value": "intact_parathyroid_hormone",
+    "error": "wrong_owner",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The same model_3 owns the mineral-target OR and the clinical-model mineral covariate. The paper gives the OR model a different adjustment set.",
+    "originals": [
+      "(: adj_m3_ipth (AdjustedFor model_3 intact_parathyroid_hormone) (STV 1.0 1.0))",
+      "(: or_no_target_m3 (OddsRatio (Association no_target_level_achievement vascular_calcification_progression) model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a6"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_3 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 1.72)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a56"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_2 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 2.69)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a58"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_1 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 4.75)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a83"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_3 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 2.19)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a93"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_1 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 3.71)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a102"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_3 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a119"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_1 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 2.73)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a120"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_2 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 4.81)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a121"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_2 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 3.62)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a6"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_3 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 1.72)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a56"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_2 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 2.69)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a58"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_1 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 4.75)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a83"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_3 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 2.19)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a93"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_1 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 3.71)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a102"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_3 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a119"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_1 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 2.73)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a120"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_2 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 4.81)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a121"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_2 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 3.62)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-1.72",
+    "ids": [
+      "a6"
+    ],
+    "owner": "mineral target achievement",
+    "value": "1.72",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_3 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 1.72)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.69",
+    "ids": [
+      "a56"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.69",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_2 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 2.69)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-4.75",
+    "ids": [
+      "a58"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.75",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_1 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 4.75)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.19",
+    "ids": [
+      "a83"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.19",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_3 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 2.19)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-3.71",
+    "ids": [
+      "a93"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.71",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_1 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 3.71)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.76",
+    "ids": [
+      "a102"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.76",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_3 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_3 (PointMass 2.76)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-2.73",
+    "ids": [
+      "a119"
+    ],
+    "owner": "mineral target achievement",
+    "value": "2.73",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_two_target_model_1 (OddsRatio (Association two_target_level_achievement vc_progression) target_achievement_model_1 (PointMass 2.73)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-4.81",
+    "ids": [
+      "a120"
+    ],
+    "owner": "mineral target achievement",
+    "value": "4.81",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_no_target_model_2 (OddsRatio (Association no_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 4.81)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "37126347",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "coronary-OR-endpoint-3.62",
+    "ids": [
+      "a121"
+    ],
+    "owner": "mineral target achievement",
+    "value": "3.62",
+    "error": "endpoint",
+    "status": "unsupported",
+    "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+    "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites.",
+    "originals": [
+      "(: or_one_target_model_2 (OddsRatio (Association one_target_level_achievement vc_progression) target_achievement_model_2 (PointMass 3.62)) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "HOOS without JR",
+    "ids": [
+      "a13"
+    ],
+    "owner": "models",
+    "value": "HOOS without JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6d (AdjustedFor multiple_linear_and_logistic_regression_analyses hoos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "HOOS without JR",
+    "ids": [
+      "a13"
+    ],
+    "owner": "models",
+    "value": "HOOS without JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6d (AdjustedFor multiple_linear_and_logistic_regression_analyses hoos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "misparsed JR-KOOS",
+    "ids": [
+      "a45"
+    ],
+    "owner": "models",
+    "value": "misparsed JR-KOOS",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6e (AdjustedFor multiple_linear_and_logistic_regression_analyses jr_koos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "misparsed JR-KOOS",
+    "ids": [
+      "a45"
+    ],
+    "owner": "models",
+    "value": "misparsed JR-KOOS",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6e (AdjustedFor multiple_linear_and_logistic_regression_analyses jr_koos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "bare JR",
+    "ids": [
+      "a48"
+    ],
+    "owner": "models",
+    "value": "bare JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6f (AdjustedFor multiple_linear_and_logistic_regression_analyses jr) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "raw",
+    "identity": "bare JR",
+    "ids": [
+      "a48"
+    ],
+    "owner": "models",
+    "value": "bare JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6f (AdjustedFor multiple_linear_and_logistic_regression_analyses jr) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "HOOS without JR",
+    "ids": [
+      "a47"
+    ],
+    "owner": "models",
+    "value": "HOOS without JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6d (AdjustedFor multiple_linear_and_logistic_regression_analys hoos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "HOOS without JR",
+    "ids": [
+      "a47"
+    ],
+    "owner": "models",
+    "value": "HOOS without JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6d (AdjustedFor multiple_linear_and_logistic_regression_analys hoos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "misparsed JR-KOOS",
+    "ids": [
+      "a20"
+    ],
+    "owner": "models",
+    "value": "misparsed JR-KOOS",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6e (AdjustedFor multiple_linear_and_logistic_regression_analys jr_koo) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "misparsed JR-KOOS",
+    "ids": [
+      "a20"
+    ],
+    "owner": "models",
+    "value": "misparsed JR-KOOS",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6e (AdjustedFor multiple_linear_and_logistic_regression_analys jr_koo) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "bare JR",
+    "ids": [
+      "a18"
+    ],
+    "owner": "models",
+    "value": "bare JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6f (AdjustedFor multiple_linear_and_logistic_regression_analys jr) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "accepted",
+    "identity": "bare JR",
+    "ids": [
+      "a18"
+    ],
+    "owner": "models",
+    "value": "bare JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6f (AdjustedFor multiple_linear_and_logistic_regression_analys jr) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "HOOS without JR",
+    "ids": [
+      "a47"
+    ],
+    "owner": "models",
+    "value": "HOOS without JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6d (AdjustedFor multiple_linear_and_logistic_regression_analys hoos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "HOOS without JR",
+    "ids": [
+      "a47"
+    ],
+    "owner": "models",
+    "value": "HOOS without JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6d (AdjustedFor multiple_linear_and_logistic_regression_analys hoos) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "misparsed JR-KOOS",
+    "ids": [
+      "a20"
+    ],
+    "owner": "models",
+    "value": "misparsed JR-KOOS",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6e (AdjustedFor multiple_linear_and_logistic_regression_analys jr_koo) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "misparsed JR-KOOS",
+    "ids": [
+      "a20"
+    ],
+    "owner": "models",
+    "value": "misparsed JR-KOOS",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6e (AdjustedFor multiple_linear_and_logistic_regression_analys jr_koo) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "bare JR",
+    "ids": [
+      "a18"
+    ],
+    "owner": "models",
+    "value": "bare JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6f (AdjustedFor multiple_linear_and_logistic_regression_analys jr) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "pmid": "38110904",
+    "arm": "revision",
+    "stage": "retrieved",
+    "identity": "bare JR",
+    "ids": [
+      "a18"
+    ],
+    "owner": "models",
+    "value": "bare JR",
+    "error": "unsupported_covariate",
+    "status": "unsupported",
+    "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+    "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity.",
+    "originals": [
+      "(: s6f (AdjustedFor multiple_linear_and_logistic_regression_analys jr) (STV 1.0 1.0))"
+    ]
+  }
+]

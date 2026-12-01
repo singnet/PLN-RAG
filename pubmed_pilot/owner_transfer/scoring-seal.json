@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-30T14:01:57.319494+00:00",
+  "files": {
+    "score.py": "9393d27086dd28879a01fb20d9b15a6ee13f72c9ef28124c7b1096854899ba8d",
+    "capture.py": "1e04bf8cd094bd05e815012f720349067e35d7081891d6d9252bac1b221fbbf8",
+    "run_check.py": "97fcaaf5a20709f73324c6e3da48e832b189f83c6283d28b0b3d692d5db1b02f",
+    "protocol.md": "443a10d7813f3df7d3cbfc57fefdd858e94729ead158c221c9be7577daac3b31",
+    "source-seal.json": "63e9e775d1394508bd5d84beaa4e6a8451015a5c9dc2c2c94fe893985b3ea59a"
+  }
+}

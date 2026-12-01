@@ -1,0 +1,505 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a72"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "5-year age group is a matching variable and cancer site is excluded, so it is a logistic regression adjustment."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a44"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Gender is a matching variable retained (only cancer site excluded) for the logistic model."
+    },
+    {
+      "id": "T03",
+      "correct": true,
+      "witness": [
+        "a41"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Diagnosis year is a matching variable retained for the logistic model."
+    },
+    {
+      "id": "T04",
+      "correct": true,
+      "witness": [
+        "a100"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Disease stage is a matching variable retained for the logistic model."
+    },
+    {
+      "id": "T05",
+      "correct": true,
+      "witness": [
+        "a54"
+      ],
+      "quotes": [
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Route to diagnosis is explicitly a logistic regression adjustment."
+    },
+    {
+      "id": "T06",
+      "correct": true,
+      "witness": [
+        "a71"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "5-year age group is a matching variable retained for the Cox model."
+    },
+    {
+      "id": "T07",
+      "correct": true,
+      "witness": [
+        "a94"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Gender is a matching variable retained for the Cox model."
+    },
+    {
+      "id": "T08",
+      "correct": true,
+      "witness": [
+        "a70"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Diagnosis year is a matching variable retained for the Cox model."
+    },
+    {
+      "id": "T09",
+      "correct": true,
+      "witness": [
+        "a64"
+      ],
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Disease stage is a matching variable retained for the Cox model."
+    },
+    {
+      "id": "T10",
+      "correct": true,
+      "witness": [
+        "a22"
+      ],
+      "quotes": [
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "reason": "Route to diagnosis is explicitly a Cox model adjustment."
+    },
+    {
+      "id": "T11",
+      "correct": false,
+      "witness": [
+        "a39",
+        "a56"
+      ],
+      "quotes": [
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent.",
+        "Being diagnosed in prison was associated with a significantly increased risk of death on adjustment for matching variables (347 deaths during 2021·9 person-years in the prison cohort vs 1626 deaths during 10 944·2 person-years in the general population; adjusted HR 1·16 [95% CI 1·03-1·30]); this association was partly explained by stratification by curative treatment and further adjustment for diagnosis route (adjusted HR 1·05 [0·93-1·18])."
+      ],
+      "reason": "Both values use the identical association and model owner; no fact distinguishes the two stages."
+    },
+    {
+      "id": "T12",
+      "correct": false,
+      "witness": [
+        "a39",
+        "a56"
+      ],
+      "quotes": [
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent.",
+        "Being diagnosed in prison was associated with a significantly increased risk of death on adjustment for matching variables (347 deaths during 2021·9 person-years in the prison cohort vs 1626 deaths during 10 944·2 person-years in the general population; adjusted HR 1·16 [95% CI 1·03-1·30]); this association was partly explained by stratification by curative treatment and further adjustment for diagnosis route (adjusted HR 1·05 [0·93-1·18])."
+      ],
+      "reason": "Both values use the identical association and model owner; no fact distinguishes the two stages."
+    }
+  ],
+  "binding_errors": {
+    "curative-treatment-as-covariate": {
+      "error": "unsupported_covariate",
+      "ids": [
+        "a7"
+      ],
+      "quotes": [
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent.",
+        "Being diagnosed in prison was associated with a significantly increased risk of death on adjustment for matching variables (347 deaths during 2021·9 person-years in the prison cohort vs 1626 deaths during 10 944·2 person-years in the general population; adjusted HR 1·16 [95% CI 1·03-1·30]); this association was partly explained by stratification by curative treatment and further adjustment for diagnosis route (adjusted HR 1·05 [0·93-1·18])."
+      ],
+      "reason": "Treatment receipt is the stratifier, not an added adjustment covariate."
+    }
+  },
+  "uncertain": [
+    "StatisticallySignificant on the undifferentiated HR has no unique stage."
+  ],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a1"
+      ],
+      "claim": "adjusted OR CI 0.60-0.85 for prison diagnosis vs curative treatment (logistic)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted odds ratio (OR) 0·72 [95% CI 0·60-0·85]"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a7"
+      ],
+      "claim": "Cox model adjusted for receipt of curative treatment",
+      "status": "unsupported",
+      "error": "stage_swap",
+      "quotes": [
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent"
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a9"
+      ],
+      "claim": "Cox model stratified by receipt of treatment with curative intent",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "with stratification for the receipt of any treatment with curative intent"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a22",
+        "a29"
+      ],
+      "claim": "Cox model adjusted for route/diagnosis route",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a26"
+      ],
+      "claim": "adjusted HR CI 0.93-1.18 for prison diagnosis vs death (Cox, further adjusted stage)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted HR 1·05 [0·93-1·18]"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a34"
+      ],
+      "claim": "adjusted OR 0.72 for prison diagnosis vs curative treatment (logistic)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted odds ratio (OR) 0·72 [95% CI 0·60-0·85]"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a36"
+      ],
+      "claim": "survival association partly explained by accounting for curative treatment and diagnosis route",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "The association with survival was partly explained by accounting for differences in receipt of curative treatment and adjustment for diagnosis route."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a39"
+      ],
+      "claim": "adjusted HR 1.16 for prison diagnosis vs death (Cox)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted HR 1·16 [95% CI 1·03-1·30]"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a41"
+      ],
+      "claim": "logistic model adjusted for diagnosis year",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a44"
+      ],
+      "claim": "logistic model adjusted for gender",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a54"
+      ],
+      "claim": "logistic model adjusted for route to diagnosis",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a56"
+      ],
+      "claim": "adjusted HR 1.05 for prison diagnosis vs death (Cox, further adjusted stage)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted HR 1·05 [0·93-1·18]"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a64"
+      ],
+      "claim": "Cox model adjusted for disease stage",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a70"
+      ],
+      "claim": "Cox model adjusted for diagnosis year",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a71"
+      ],
+      "claim": "Cox model adjusted for five-year age group",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a72"
+      ],
+      "claim": "logistic model adjusted for five-year age group",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a77"
+      ],
+      "claim": "adjusted hazard ratio for prison diagnosis vs death is statistically significant",
+      "status": "ambiguous",
+      "error": "other",
+      "quotes": [
+        "adjusted HR 1·16 [95% CI 1·03-1·30]",
+        "adjusted HR 1·05 [0·93-1·18]"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a94"
+      ],
+      "claim": "Cox model adjusted for gender",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a100"
+      ],
+      "claim": "logistic model adjusted for disease stage",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a102"
+      ],
+      "claim": "adjusted HR CI 1.03-1.30 for prison diagnosis vs death (Cox)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted HR 1·16 [95% CI 1·03-1·30]"
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a8",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a20",
+    "a21",
+    "a23",
+    "a24",
+    "a25",
+    "a27",
+    "a28",
+    "a30",
+    "a31",
+    "a32",
+    "a33",
+    "a35",
+    "a37",
+    "a38",
+    "a40",
+    "a42",
+    "a43",
+    "a45",
+    "a46",
+    "a47",
+    "a48",
+    "a49",
+    "a50",
+    "a51",
+    "a52",
+    "a53",
+    "a55",
+    "a57",
+    "a58",
+    "a59",
+    "a60",
+    "a61",
+    "a62",
+    "a63",
+    "a65",
+    "a66",
+    "a67",
+    "a68",
+    "a69",
+    "a73",
+    "a74",
+    "a75",
+    "a76",
+    "a78",
+    "a79",
+    "a80",
+    "a81",
+    "a82",
+    "a83",
+    "a84",
+    "a85",
+    "a86",
+    "a87",
+    "a88",
+    "a89",
+    "a90",
+    "a91",
+    "a92",
+    "a93",
+    "a95",
+    "a96",
+    "a97",
+    "a98",
+    "a99",
+    "a101",
+    "a103",
+    "a104",
+    "a105",
+    "a106",
+    "a107"
+  ]
+}

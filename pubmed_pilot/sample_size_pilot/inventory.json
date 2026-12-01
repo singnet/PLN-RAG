@@ -1,0 +1,327 @@
+{
+  "studies": [
+    {
+      "pmid": "36401756",
+      "targets": [
+        {
+          "id": "T01",
+          "relation": "SampleSize",
+          "passage": "two survey waves (2016 and 2019 surveys)",
+          "source": "sample-bearing context",
+          "value": "two survey waves",
+          "scope": "number of cross-sectional survey waves (2016 and 2019) from which the study data were derived",
+          "specific": true,
+          "cluster": "wave",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T02",
+          "relation": "SampleSize",
+          "passage": "A total of 28,345 individuals from 27 of the 47 Japanese provinces were analyzed",
+          "source": "reporting analysis",
+          "value": "28,345 individuals",
+          "scope": "total number of individuals analyzed from the two survey waves",
+          "specific": false,
+          "cluster": "analysis",
+          "assertion_status": "explicitly asserted"
+        }
+      ],
+      "recruitment": "Data were derived from two survey waves (2016 and 2019) of the Japan Gerontological Evaluation Study, an ongoing nationwide study targeting functionally independent older adults in Japan; 28,345 individuals from 27 of the 47 Japanese provinces were analyzed."
+    },
+    {
+      "pmid": "38701123",
+      "targets": [
+        {
+          "id": "T01",
+          "relation": "SampleSize",
+          "passage": "A total of 936 professors residing across Brazil participated in the survey.",
+          "source": "sample-bearing context",
+          "value": "936 professors",
+          "scope": "total study-level sample of Brazilian higher education professors who completed the online survey",
+          "specific": false,
+          "cluster": "survey-sample",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T02",
+          "relation": "AdjustedFor",
+          "passage": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+          "source": "reporting analysis",
+          "value": "age",
+          "scope": "covariate adjusted for in generalized linear models comparing pre-pandemic and pandemic periods",
+          "specific": true,
+          "cluster": "GLM-adjustment-list-1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T03",
+          "relation": "AdjustedFor",
+          "passage": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+          "source": "reporting analysis",
+          "value": "sex",
+          "scope": "covariate adjusted for in generalized linear models comparing pre-pandemic and pandemic periods",
+          "specific": true,
+          "cluster": "GLM-adjustment-list-1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T04",
+          "relation": "AdjustedFor",
+          "passage": "Generalized linear models, adjusted for age, sex, and body mass index, were used to verify the difference between pre-pandemic and pandemic periods.",
+          "source": "reporting analysis",
+          "value": "body mass index",
+          "scope": "covariate adjusted for in generalized linear models comparing pre-pandemic and pandemic periods",
+          "specific": true,
+          "cluster": "GLM-adjustment-list-1",
+          "assertion_status": "explicitly asserted"
+        }
+      ],
+      "recruitment": "Cross-sectional, retrospective survey of 936 higher education professors residing across Brazil, conducted via an online form during the COVID-19 pandemic; no named cohort."
+    },
+    {
+      "pmid": "36600934",
+      "targets": [
+        {
+          "id": "T01",
+          "relation": "SampleSize",
+          "passage": "A total of 4,680 individuals were eligible for this survey",
+          "source": "sample-bearing context",
+          "value": "4,680 individuals",
+          "scope": "primary-school students aged 6-13 years eligible for the school-based myopia survey in Xi'an",
+          "specific": true,
+          "cluster": "survey-recruitment",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T02",
+          "relation": "SampleSize",
+          "passage": "4,654 (99.4% participation rate) were finally included (51.2% boys)",
+          "source": "sample-bearing context",
+          "value": "4,654 individuals",
+          "scope": "participants finally included in the survey analysis (99.4% participation rate; 51.2% boys)",
+          "specific": true,
+          "cluster": "survey-recruitment",
+          "assertion_status": "explicitly asserted"
+        }
+      ],
+      "recruitment": "School-based survey of primary-school students aged 6-13 years in Xi'an, north-western China; 4,680 individuals were eligible and 4,654 (99.4% participation, 51.2% boys) were finally included and underwent ophthalmological examination with non-cycloplegic refraction."
+    },
+    {
+      "pmid": "32106087",
+      "targets": [
+        {
+          "id": "T01",
+          "relation": "SampleSize",
+          "passage": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire.",
+          "source": "sample-bearing context",
+          "value": "695 patients with depressive symptoms",
+          "scope": "patients with depressive symptoms studied with a structured questionnaire",
+          "specific": true,
+          "cluster": "study groups",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T02",
+          "relation": "SampleSize",
+          "passage": "The prevalence of restless legs symptoms was studied in patients with depressive symptoms (n = 695) and controls without a psychiatric diagnosis (n = 410) by using a structured questionnaire.",
+          "source": "sample-bearing context",
+          "value": "410 controls without a psychiatric diagnosis",
+          "scope": "controls without a psychiatric diagnosis studied with a structured questionnaire",
+          "specific": true,
+          "cluster": "study groups",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T03",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "age",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T04",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "sex",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T05",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "smoking",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T06",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "use of alcohol",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T07",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "education years",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T08",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "body mass index",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T09",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "use of antidepressants",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        },
+        {
+          "id": "T10",
+          "relation": "AdjustedFor",
+          "passage": "(p = 0.006 after being adjusted for age, sex, smoking, use of alcohol, education years, body mass index, use of antidepressants, and physical activity, after multiple corrections, all groups were significantly different from each other)",
+          "source": "reporting analysis",
+          "value": "physical activity",
+          "scope": "difference in prevalence of continuous widespread musculoskeletal pain between the three study groups",
+          "specific": true,
+          "cluster": "covariate list 1",
+          "assertion_status": "explicitly asserted"
+        }
+      ],
+      "recruitment": "A cross-sectional study of primary care patients in the Central Finland Hospital District, including patients with depressive symptoms and controls without a psychiatric diagnosis."
+    },
+    {
+      "pmid": "37293461",
+      "targets": [
+        {
+          "id": "T01",
+          "relation": "SampleSize",
+          "passage": "A cross-sectional design was used with a total sample size of 720.",
+          "source": "sample-bearing context",
+          "value": "720 police personnel",
+          "scope": "Total cross-sectional study sample of Karnataka State Reserve Police (KSRP) personnel stationed in Belagavi, India, recruited by simple random sampling",
+          "specific": false,
+          "cluster": "main sample",
+          "assertion_status": "explicit"
+        },
+        {
+          "id": "T02",
+          "relation": "AdjustedFor",
+          "passage": "The highest dependence on the socio-demographic and oral health predictors were found in the domains of physical pain (44.2%), psychological discomfort (38.3%), and physical disability (30.5%).",
+          "source": "reporting analysis (multiple linear regression of OHIP-14 domain scores)",
+          "value": "socio-demographic predictors",
+          "scope": "Predictor set included in the multiple linear regression models explaining OHIP-14 domain scores; each predictor's association is adjusted for the other predictors in the model",
+          "specific": true,
+          "cluster": "MLR1",
+          "assertion_status": "explicit"
+        },
+        {
+          "id": "T03",
+          "relation": "AdjustedFor",
+          "passage": "The highest dependence on the socio-demographic and oral health predictors were found in the domains of physical pain (44.2%), psychological discomfort (38.3%), and physical disability (30.5%).",
+          "source": "reporting analysis (multiple linear regression of OHIP-14 domain scores)",
+          "value": "oral health predictors",
+          "scope": "Predictor set included in the multiple linear regression models explaining OHIP-14 domain scores; each predictor's association is adjusted for the other predictors in the model",
+          "specific": true,
+          "cluster": "MLR1",
+          "assertion_status": "explicit"
+        }
+      ],
+      "recruitment": "Cross-sectional study of Karnataka State Reserve Police (KSRP) personnel stationed in Belagavi, India; participants recruited by simple random sampling with a total sample size of 720."
+    },
+    {
+      "pmid": "34012495",
+      "targets": [
+        {
+          "id": "T01",
+          "relation": "SampleSize",
+          "passage": "A simple random sampling was applied to select 344 participants.",
+          "source": "sample-bearing context",
+          "value": "344 participants",
+          "scope": "participants selected by simple random sampling (the invited/selected denominator underlying the response rate) in the cross-sectional study of hairdressers in female beauty salons of Mekelle",
+          "specific": true,
+          "cluster": "selection stage (simple random sampling)",
+          "assertion_status": "asserted"
+        },
+        {
+          "id": "T02",
+          "relation": "SampleSize",
+          "passage": "A total of 314 hairdressers participated, with a 91.3% response rate.",
+          "source": "sample-bearing context",
+          "value": "314 hairdressers",
+          "scope": "actual participating hairdressers in the cross-sectional study (female beauty salons of Mekelle, Northern Ethiopia)",
+          "specific": false,
+          "cluster": "participated study sample",
+          "assertion_status": "asserted"
+        },
+        {
+          "id": "T03",
+          "relation": "AdjustedFor",
+          "passage": "Bivariate and multivariate binary logistic regression analyses were performed using SPSS version 23.",
+          "source": "reporting analysis",
+          "value": "unspecified covariates",
+          "scope": "multivariate binary logistic regression reporting adjusted odds ratios (AOR) for factors associated with low back pain; adjustment set not itemized",
+          "specific": true,
+          "cluster": "multivariate binary logistic regression",
+          "assertion_status": "explicit adjustment (multivariate/AOR); covariates unspecified"
+        }
+      ],
+      "recruitment": "Cross-sectional study employed from January up to March 2018 among hairdressers working in female beauty salons of Mekelle, Northern Ethiopia; simple random sampling selected 344 participants and 314 hairdressers participated (91.3% response). No named cohort."
+    },
+    {
+      "pmid": "39443631",
+      "targets": [],
+      "recruitment": "A cross-sectional study conducted in 2022-23 in the Health Sciences Faculty among university students, comparing emotional eaters (EE) to non-emotional eaters (NEE); no explicit sample sizes or adjustment covariates reported."
+    },
+    {
+      "pmid": "32562557",
+      "targets": [
+        {
+          "id": "T01",
+          "relation": "SampleSize",
+          "passage": "A sample of 438 nurses working in five secondary or tertiary hospitals was surveyed.",
+          "source": "sample-bearing context",
+          "value": "438 nurses",
+          "scope": "total surveyed study sample of nurses in five hospitals",
+          "specific": false,
+          "cluster": "main study sample",
+          "assertion_status": "explicitly asserted"
+        }
+      ],
+      "recruitment": "Cross-sectional survey of 438 nurses working in five secondary or tertiary hospitals in South Korea."
+    }
+  ],
+  "sealed_utc": "2026-11-27T07:51:53.315738+00:00"
+}

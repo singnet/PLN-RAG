@@ -1,0 +1,245 @@
+{
+  "T01": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj1",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct"
+  },
+  "T02": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj2",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct"
+  },
+  "T03": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj3",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list. The PA adjustment has no excerpt of its own.",
+    "repaired": "correct"
+  },
+  "T04": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj4",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct"
+  },
+  "T05": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "s4_adj5",
+      "s4_model"
+    ],
+    "reason": "AnalysisSource and Covariate share the multivariable linear family in the stored Assessed frame. Its excerpt explicitly identifies the plural owner, endpoint and covariate list.",
+    "repaired": "correct"
+  },
+  "T06": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_race",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct"
+  },
+  "T07": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_education_level",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct"
+  },
+  "T08": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_smoking_status",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct"
+  },
+  "T09": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_alcohol_intake",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct"
+  },
+  "T10": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_body_mass_index",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct"
+  },
+  "T11": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_physical_activity_level",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct"
+  },
+  "T12": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_age_at_menarche",
+      "cox_estimate_hr"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate.",
+    "repaired": "correct"
+  },
+  "T13": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "adj_cox_age_at_natural_menopause",
+      "cox_estimate_hr",
+      "adj_cox_race",
+      "tv_age_at_natural_menopause"
+    ],
+    "reason": "The typed Cox-family adjustment shares its owner with the model-methods excerpt. The owner-linked fixed-list sentence names the fixed covariates and the later time-varying covariate. This adjustment has no direct excerpt but the race frame links the complete two-stage sentence via the same entity.",
+    "repaired": "correct"
+  },
+  "T14": {
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "s_adj",
+      "s_logistic",
+      "s_nondiet_comparison"
+    ],
+    "reason": "The qualified class was adjusted at study scope. Using logistic regression and including a variable for comparison do not assert which models received the adjustment.",
+    "repaired": "unresolved"
+  },
+  "T15": {
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "mortality_hr",
+      "hr_adj_1",
+      "hr_adj_2"
+    ],
+    "reason": "The 1.28 estimate is owned by the study, while the adjustments belong to the mortality HR model. No fact assigns that estimate to that model. The estimate excerpt gives participant counts.",
+    "repaired": "unresolved"
+  },
+  "T16": {
+    "recoverable": true,
+    "previous": "unresolved",
+    "first_failure": "insufficient source evidence",
+    "atoms": [
+      "further_mortality_hr",
+      "hr_further_adj_1",
+      "hr_further_adj_2",
+      "measure_hr"
+    ],
+    "reason": "The five-argument MortalityHazardRatio and adjustment facts share the further-stage entity and encode the endpoint and contrast. Their excerpt specifies both added classes and 1.16 but only says \u201cthe HR\u201d. The endpoint-bearing preceding result is absent from linked excerpts. A separate methods frame identifies the general endpoint without an explicit link to this stage.",
+    "repaired": "unresolved"
+  },
+  "T17": {
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "assoc_ir_mortality",
+      "adj_basic_age",
+      "adj_basic_sex",
+      "adj_basic_charlson",
+      "adj_basic_medication"
+    ],
+    "reason": "The models and associations survived, but the HR point estimate was absent even in raw generation. The stored mortality and functional-decline attenuation frames link to each other\u2019s outcome passages. A quote cannot supply the missing numeric fact.",
+    "repaired": "unresolved"
+  },
+  "T18": {
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "adj_total_fat",
+      "attenu_mort_tfm",
+      "attenu_decline_tfm"
+    ],
+    "reason": "The models and associations survived, but the HR point estimate was absent even in raw generation. The stored mortality and functional-decline attenuation frames link to each other\u2019s outcome passages. A quote cannot supply the missing numeric fact.",
+    "repaired": "unresolved"
+  },
+  "T19": {
+    "recoverable": false,
+    "previous": "unresolved",
+    "first_failure": "missing accepted fact",
+    "atoms": [
+      "adj_trunk_fat",
+      "attenu_mort_trunk",
+      "attenu_decline_trunk"
+    ],
+    "reason": "The models and associations survived, but the HR point estimate was absent even in raw generation. The stored mortality and functional-decline attenuation frames link to each other\u2019s outcome passages. A quote cannot supply the missing numeric fact.",
+    "repaired": "unresolved"
+  },
+  "T20": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "hr1",
+      "mo1"
+    ],
+    "reason": "The model, population contrast and point estimate occur together in AdjustedMortalityHazardRatio. MeasuredOutcome shares the model entity and the stored excerpt gives the endpoint and both stages in order. Initial adjustment variables are unspecified.",
+    "repaired": "correct"
+  },
+  "T21": {
+    "recoverable": true,
+    "previous": "correct",
+    "first_failure": "none",
+    "atoms": [
+      "hr2",
+      "mo2",
+      "adj1"
+    ],
+    "reason": "The model, population contrast and point estimate occur together in AdjustedMortalityHazardRatio. MeasuredOutcome shares the model entity and the stored excerpt gives the endpoint and both stages in order. AdjustedFor shares that same comorbidity-model entity.",
+    "repaired": "correct"
+  }
+}

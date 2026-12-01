@@ -1,0 +1,332 @@
+{
+  "35392499": [
+    {
+      "id": "T01",
+      "kind": "adjustment",
+      "owner": "age and surgery adjusted ACE recurrence analysis",
+      "value": "age",
+      "scope": "infarction patterns versus NAI after bypass",
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "adjustment",
+      "owner": "age and surgery adjusted ACE recurrence analysis",
+      "value": "surgery modalities",
+      "scope": "infarction patterns versus NAI after bypass",
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "qualified class",
+      "owner": "further adjusted ACE recurrence analysis",
+      "value": "several potential confounders",
+      "scope": "no specific further members identified",
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "stage HR",
+      "owner": "initial, adjustment unspecified",
+      "value": "2.92",
+      "scope": "SAI vs NAI; recurrent ACEs, not stroke alone",
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "stage HR",
+      "owner": "initial, adjustment unspecified",
+      "value": "4.44",
+      "scope": "MAIs vs NAI; recurrent ACEs, not stroke alone",
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ]
+    },
+    {
+      "id": "T06",
+      "kind": "stage HR",
+      "owner": "age and surgery modalities",
+      "value": "2.90",
+      "scope": "SAI vs NAI; recurrent ACEs, not stroke alone",
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ]
+    },
+    {
+      "id": "T07",
+      "kind": "stage HR",
+      "owner": "age and surgery modalities",
+      "value": "4.10",
+      "scope": "MAIs vs NAI; recurrent ACEs, not stroke alone",
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ]
+    }
+  ],
+  "38697154": [
+    {
+      "id": "T01",
+      "kind": "adjustment",
+      "owner": "logistic regression for curative treatment",
+      "value": "5-year age group",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "adjustment",
+      "owner": "logistic regression for curative treatment",
+      "value": "gender",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "adjustment",
+      "owner": "logistic regression for curative treatment",
+      "value": "diagnosis year",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "adjustment",
+      "owner": "logistic regression for curative treatment",
+      "value": "disease stage",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "adjustment",
+      "owner": "logistic regression for curative treatment",
+      "value": "route to diagnosis",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T06",
+      "kind": "adjustment",
+      "owner": "Cox proportional hazards model for overall survival",
+      "value": "5-year age group",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T07",
+      "kind": "adjustment",
+      "owner": "Cox proportional hazards model for overall survival",
+      "value": "gender",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T08",
+      "kind": "adjustment",
+      "owner": "Cox proportional hazards model for overall survival",
+      "value": "diagnosis year",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T09",
+      "kind": "adjustment",
+      "owner": "Cox proportional hazards model for overall survival",
+      "value": "disease stage",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T10",
+      "kind": "adjustment",
+      "owner": "Cox proportional hazards model for overall survival",
+      "value": "route to diagnosis",
+      "scope": "prison vs general population, excludes cancer site; curative treatment is a Cox stratifier",
+      "quotes": [
+        "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent."
+      ]
+    },
+    {
+      "id": "T11",
+      "kind": "stage HR",
+      "owner": "matching variables excluding cancer site",
+      "value": "1.16",
+      "scope": "death/overall survival, prison diagnosis versus matched general population",
+      "quotes": [
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent.",
+        "Being diagnosed in prison was associated with a significantly increased risk of death on adjustment for matching variables (347 deaths during 2021·9 person-years in the prison cohort vs 1626 deaths during 10 944·2 person-years in the general population; adjusted HR 1·16 [95% CI 1·03-1·30]); this association was partly explained by stratification by curative treatment and further adjustment for diagnosis route (adjusted HR 1·05 [0·93-1·18])."
+      ]
+    },
+    {
+      "id": "T12",
+      "kind": "stage HR",
+      "owner": "further diagnosis route, stratified by curative treatment",
+      "value": "1.05",
+      "scope": "death/overall survival, prison diagnosis versus matched general population",
+      "quotes": [
+        "the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curative intent.",
+        "Being diagnosed in prison was associated with a significantly increased risk of death on adjustment for matching variables (347 deaths during 2021·9 person-years in the prison cohort vs 1626 deaths during 10 944·2 person-years in the general population; adjusted HR 1·16 [95% CI 1·03-1·30]); this association was partly explained by stratification by curative treatment and further adjustment for diagnosis route (adjusted HR 1·05 [0·93-1·18])."
+      ]
+    }
+  ],
+  "41425189": [
+    {
+      "id": "T01",
+      "kind": "collective adjustment",
+      "owner": "linear and logistic regressions",
+      "value": "age",
+      "scope": "ORP versus depression severity",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "collective adjustment",
+      "owner": "linear and logistic regressions",
+      "value": "sex",
+      "scope": "ORP versus depression severity",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ]
+    }
+  ],
+  "40759939": [
+    {
+      "id": "T01",
+      "kind": "collective adjustment",
+      "owner": "regression analysis (linear and logistic)",
+      "value": "age",
+      "scope": "resilience association with psychological distress and prolonged grief; avoid extending the adjustment to every determinant analysis",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "collective adjustment",
+      "owner": "regression analysis (linear and logistic)",
+      "value": "sex",
+      "scope": "resilience association with psychological distress and prolonged grief; avoid extending the adjustment to every determinant analysis",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "collective adjustment",
+      "owner": "regression analysis (linear and logistic)",
+      "value": "time since death",
+      "scope": "resilience association with psychological distress and prolonged grief; avoid extending the adjustment to every determinant analysis",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ]
+    }
+  ],
+  "41308281": [
+    {
+      "id": "T01",
+      "kind": "adjustment",
+      "owner": "linear mixed-effects models",
+      "value": "pre-HL depressive trajectories",
+      "scope": "acute change and post-HL rate of depressive symptoms",
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "qualified class",
+      "owner": "linear mixed-effects models",
+      "value": "baseline covariates",
+      "scope": "no individual members stated",
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+      ]
+    }
+  ],
+  "38907183": [
+    {
+      "id": "T01",
+      "kind": "adjustment",
+      "owner": "PCOS association regression analysis",
+      "value": "age",
+      "scope": "GHQ, Mediterranean diet adherence and PMS",
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "adjustment",
+      "owner": "PCOS association regression analysis",
+      "value": "smoking",
+      "scope": "GHQ, Mediterranean diet adherence and PMS",
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "adjustment",
+      "owner": "PCOS association regression analysis",
+      "value": "waist-hip ratio",
+      "scope": "GHQ, Mediterranean diet adherence and PMS",
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "adjustment",
+      "owner": "PCOS association regression analysis",
+      "value": "BMI",
+      "scope": "GHQ, Mediterranean diet adherence and PMS",
+      "quotes": [
+        "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ]
+    }
+  ]
+}

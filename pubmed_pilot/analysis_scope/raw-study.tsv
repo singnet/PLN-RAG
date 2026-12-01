@@ -1,0 +1,7 @@
+pmid	covariate	specific	direct	analyses_distinct	wrong_comparator	explicit_exclusion	paper_or_ambiguous	potential_propagation	has_adjustment_record	sentence_support	scoped_record_linked	safe_binding	complete
+36014818	body mass index	1	1	1	0	0	0	0	1	1	1	1	1
+37932789	smoking	0	0	0	0	0	0	0	0	0	0	0	0
+35932548	psychiatric comorbidities	1	0	1	0	0	1	0	1	0	0	0	0
+35818308	energy intake	1	1	1	0	0	0	1	1	0	0	0	0
+36670541	age	0	0	1	0	1	1	0	1	1	0	0	0
+38219085	maternal age	0	0	1	0	1	1	0	1	1	0	0	0

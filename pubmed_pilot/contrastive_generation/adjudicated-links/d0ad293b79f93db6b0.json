@@ -1,0 +1,30 @@
+[
+  {
+    "id": "T01",
+    "level": "shared",
+    "used": [
+      "q1"
+    ],
+    "required_source_clauses": [
+      "linear mixed-effects models",
+      "adjusting for pre-hl trajectories and baseline covariates"
+    ],
+    "excerpts": [
+      "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+    ]
+  },
+  {
+    "id": "T02",
+    "level": "direct",
+    "used": [
+      "q1"
+    ],
+    "required_source_clauses": [
+      "linear mixed-effects models",
+      "adjusting for pre-hl trajectories and baseline covariates"
+    ],
+    "excerpts": [
+      "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+    ]
+  }
+]

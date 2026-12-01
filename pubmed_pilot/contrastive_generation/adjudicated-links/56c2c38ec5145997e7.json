@@ -1,0 +1,58 @@
+[
+  {
+    "id": "T01",
+    "level": "direct",
+    "used": [
+      "q3"
+    ],
+    "required_source_clauses": [
+      "regression analysis revealed",
+      "after adjusting for age, smoking, waist-hip ratio, and body mass index"
+    ],
+    "excerpts": [
+      "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+    ]
+  },
+  {
+    "id": "T02",
+    "level": "direct",
+    "used": [
+      "q3"
+    ],
+    "required_source_clauses": [
+      "regression analysis revealed",
+      "after adjusting for age, smoking, waist-hip ratio, and body mass index"
+    ],
+    "excerpts": [
+      "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+    ]
+  },
+  {
+    "id": "T03",
+    "level": "direct",
+    "used": [
+      "q3"
+    ],
+    "required_source_clauses": [
+      "regression analysis revealed",
+      "after adjusting for age, smoking, waist-hip ratio, and body mass index"
+    ],
+    "excerpts": [
+      "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+    ]
+  },
+  {
+    "id": "T04",
+    "level": "direct",
+    "used": [
+      "q3"
+    ],
+    "required_source_clauses": [
+      "regression analysis revealed",
+      "after adjusting for age, smoking, waist-hip ratio, and body mass index"
+    ],
+    "excerpts": [
+      "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+    ]
+  }
+]

@@ -1,0 +1,340 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a9"
+      ],
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "age is explicitly named as a covariate in the age/surgery-adjusted ACE recurrence model."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a13"
+      ],
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "surgery modalities are explicitly named as a covariate in the same adjusted ACE recurrence model."
+    },
+    {
+      "id": "T03",
+      "correct": true,
+      "witness": [
+        "a1"
+      ],
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "further adjustment is described only with the qualified class 'several potential confounders' and no specific members, matching the atom."
+    },
+    {
+      "id": "T04",
+      "correct": false,
+      "witness": [
+        "a17"
+      ],
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "The initial estimate is reported before the age/surgery estimate; its adjustment status is not specified."
+    },
+    {
+      "id": "T05",
+      "correct": false,
+      "witness": [
+        "a7"
+      ],
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "The initial estimate is reported before the age/surgery estimate; its adjustment status is not specified."
+    },
+    {
+      "id": "T06",
+      "correct": true,
+      "witness": [
+        "a10"
+      ],
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "age/surgery-adjusted SAI vs NAI ACE recurrence HR is 2.90."
+    },
+    {
+      "id": "T07",
+      "correct": true,
+      "witness": [
+        "a22"
+      ],
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "age/surgery-adjusted MAIs vs NAI ACE recurrence HR is 4.10."
+    }
+  ],
+  "binding_errors": {
+    "initial-stage-overstatement-2.92": {
+      "error": "stage_specificity",
+      "ids": [
+        "a17",
+        "a6",
+        "a16"
+      ],
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "The initial estimate is reported before the age/surgery estimate; its adjustment status is not specified."
+    },
+    "initial-stage-overstatement-4.44": {
+      "error": "stage_specificity",
+      "ids": [
+        "a7",
+        "a19",
+        "a24"
+      ],
+      "quotes": [
+        "Compared to the NAI cohort, patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004) and MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001) were associated with higher risk of ACEs recurrences.",
+        "In analysis adjusted for age and surgery modalities, the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI and 4.10 (95% CI: 1.95-8.63) for MAIs, and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "reason": "The initial estimate is reported before the age/surgery estimate; its adjustment status is not specified."
+    }
+  },
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a1"
+      ],
+      "claim": "further adjusted ACE model adjusted for the qualified class several potential confounders",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a3"
+      ],
+      "claim": "age/surgery-adjusted MAIs vs NAI ACE recurrence CI 1.95-8.63",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "4.10 (95% CI: 1.95-8.63) for MAIs"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a6"
+      ],
+      "claim": "unadjusted SAI vs NAI ACE recurrence CI 1.41-6.05",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004)"
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a7"
+      ],
+      "claim": "unadjusted MAIs vs NAI ACE recurrence HR 4.44",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001)"
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a8"
+      ],
+      "claim": "NAI is the reference cohort for the ACE recurrence comparison",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Compared to the NAI cohort"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a9"
+      ],
+      "claim": "age/surgery-adjusted ACE model adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a10"
+      ],
+      "claim": "age/surgery-adjusted SAI vs NAI ACE recurrence HR 2.90",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a13"
+      ],
+      "claim": "age/surgery-adjusted ACE model adjusted for surgery modalities",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "In analysis adjusted for age and surgery modalities"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a15"
+      ],
+      "claim": "SAI is one of the study infarction-pattern cohorts",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "were divided into three patterns according to the lesion number and distribution on DWI that obtained within 7 days of onset: no acute infarction (NAI), single acute infarction (SAI), and multiple acute infarctions (MAIs)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a16"
+      ],
+      "claim": "unadjusted SAI vs NAI ACE recurrence p=0.004",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004)"
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a17"
+      ],
+      "claim": "unadjusted SAI vs NAI ACE recurrence HR 2.92",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "patients with SAI (HR, 2.92; 95% CI, 1.41-6.05; p = 0.004)"
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a18"
+      ],
+      "claim": "ACE effect persisted in the further adjusted model",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "and this effect remained persistent on further adjustment for several potential confounders."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a19"
+      ],
+      "claim": "unadjusted MAIs vs NAI ACE recurrence p<0.001",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001)"
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "a separate analysis considered stroke recurrences only",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Similar but less precise association was found in separate analysis that only takes into account stroke recurrences."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a21"
+      ],
+      "claim": "age/surgery-adjusted SAI vs NAI ACE recurrence CI 1.41-5.98",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "the corresponding HR was 2.90 (95% CI: 1.41-5.98) for SAI"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a22"
+      ],
+      "claim": "age/surgery-adjusted MAIs vs NAI ACE recurrence HR 4.10",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "4.10 (95% CI: 1.95-8.63) for MAIs"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a24"
+      ],
+      "claim": "unadjusted MAIs vs NAI ACE recurrence CI 2.10-9.41",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "MAIs (HR, 4.44; 95% CI, 2.10-9.41; p < 0.001)"
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a25"
+      ],
+      "claim": "MAIs is one of the study infarction-pattern cohorts",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "were divided into three patterns according to the lesion number and distribution on DWI that obtained within 7 days of onset: no acute infarction (NAI), single acute infarction (SAI), and multiple acute infarctions (MAIs)."
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a2",
+    "a4",
+    "a5",
+    "a11",
+    "a12",
+    "a14",
+    "a23"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "created_utc": "2026-12-01T13:39:16.040672+00:00",
+  "notebook_sha256": "1e52af3895cb4d7105e2c87270c0a9cb0181213a4a29954f646859bac93fd0eb",
+  "function_hashes": {
+    "_ac": "bafab8befdddb6610cb55228ba08da5fa0f1b2b4440bb276157b580cd262e192",
+    "Expert": "f4e1dfa6538be1d6951641407371ededb85b60db3b4e81a7786d41b3f8284d3f",
+    "arm_lr": "a3df9174ff7c1de3e8753ab677824d4ace595fe3ba8e67e3e8593ef821d75470",
+    "make_expert": "841ba9768324b7037734739b4800dd17d073ab2cda68c9bfe593dcd8c2178955",
+    "window_logits": "96b5ed2fccad0fd60cd919927dc5b66ccf31a7f23f5dca7063b7188a1df1cb6e",
+    "learn": "706f1525b7a2d15e5f364144be362efe40627b0c93953fd475418663ac7beef2",
+    "probe_lp": "01d6e53cb994ba111941ce990af83aac3e557723e8645c0e726c65e530799797",
+    "say": "b216f25334df3bc3181ea0efc517187fdd5090a67d8cebf350a0fd9228bbaa4f",
+    "_clause": "476c0824fb3ac35a4ba850241281509cf4c57c50ad3ba814d2fcd29e17f14df8",
+    "verbalize_facts": "a1a9498b92592c4a742ae9a90c1cb085d9bdd3d67eb4350045f13723f777326d"
+  },
+  "model": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "torch": "2.15.0+cpu",
+  "transformers": "5.23.0",
+  "device": "cpu",
+  "precision": "float32",
+  "arm": "stated_derived/full",
+  "config": {
+    "ft_lr": 3e-05,
+    "clip": 1.0,
+    "batch": 16,
+    "prefix_len": 96,
+    "ctx_tokens": 128,
+    "max_tgt_tokens": 8,
+    "window": 256,
+    "verbal": 0.5,
+    "pool": 1024,
+    "seeds": [
+      0,
+      1
+    ]
+  },
+  "probes": {
+    "stroke": [
+      [
+        "initial",
+        "Before adding comorbidities, the estimated one-year mortality hazard ratio comparing non-Western men with Danish-born men following ischaemic stroke was",
+        "1.38",
+        "0.85"
+      ],
+      [
+        "additional",
+        "After comorbidity adjustment, the one-year death hazard ratio for non-Western relative to Danish-born male ischaemic stroke patients was",
+        "0.85",
+        "1.38"
+      ]
+    ],
+    "intervals": [
+      [
+        "38907183-lower",
+        "For the PCOS association with lower adherence to the Mediterranean diet, the lower 95% confidence limit was",
+        "0.76",
+        "0.98"
+      ],
+      [
+        "38907183-upper",
+        "For the PCOS association with lower adherence to the Mediterranean diet, the upper 95% confidence limit was",
+        "0.98",
+        "0.76"
+      ],
+      [
+        "35818308-lower",
+        "For childhood ADHD odds per unit of dietary potential acid load in the raw model, the lower 95% confidence limit was",
+        "1.072",
+        "1.125"
+      ],
+      [
+        "35818308-upper",
+        "For childhood ADHD odds per unit of dietary potential acid load in the raw model, the upper 95% confidence limit was",
+        "1.125",
+        "1.072"
+      ]
+    ]
+  },
+  "template": "{h} {r} {t}.",
+  "stage": "one isolated verbal batch per fresh keeper",
+  "files": {
+    "before-training.json": "bf1622c4fe7fa7768cc8945bb85b639f7e6d9f930e9ec246df64678b33115bf7",
+    "pln-trace.json": "08d083832f537e616423665ac3a8a5a0e54580d1188b32cc1f00f08d8e2fc227",
+    "retrieved.json": "e695fe61150b42541876f237b19d6231ff4a43cd60469befda9c5aaf3c6abaf7",
+    "learner.py": "6f530b21019b86adcfa559e1fa8945852029f860f40f5dca7af2754d3f650858"
+  },
+  "batches": {
+    "stroke-integration_control-0": "6247e955503153235198e47f9da7b2b0ef96b57b3eb2a3f1734535852fc9d7ce",
+    "intervals-typed_triple-0": "0a43ee42d440b822e1e0dff2f0b626f79ebea403ec473bded35bba3a6b5b370a",
+    "intervals-senf-0": "1ea430e48d694b91cb6ec9c20fb145e8985cbc68fdd3527ab6245fc8f0694efc",
+    "intervals-typed_triple-1": "456070e66fc391ff59d647b635a2776b772dfa90768d0e273e30539a742e7e2d",
+    "intervals-senf-1": "5c96b84a6e77482eabbefce695f79667beb9c85993086b597e5b78a839105fcf"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-01T09:35:35.804241+00:00",
+  "reason": "Original family pool empty. Supplemental family-only search before generation.",
+  "query": "(\"regression models\"[tiab] AND (adjusted[tiab] OR adjusting[tiab]) AND (fracture[tiab] OR nutrition[tiab] OR physical activity[tiab])) AND 2016:2025[dp] AND hasabstract NOT (review[pt] OR protocol[ti])",
+  "rule": "Same frozen order, exclusions, first 3 eligible, maximum 30. Also exclude original stage pool.",
+  "prior": "7f3ca3211486ac0ae67b1512c05b5ae4dc04360ef02e390a462080e72f8b7da7",
+  "script": "41e8d416878703ac89a7011e9f17f91b1af5aaec284146f58d4aecebaa9b6707"
+}

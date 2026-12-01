@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "batches": 18,
+    "responses": 18,
+    "extra_responses": 0,
+    "prompt_tokens": 270917,
+    "completion_tokens": 76088,
+    "cached_tokens": 204800,
+    "provider_cost_usd": 1.4812566500000002
+  },
+  "previous": {
+    "batches": 18,
+    "responses": 18,
+    "extra_responses": 0,
+    "prompt_tokens": 302971,
+    "completion_tokens": 64617,
+    "cached_tokens": 235520,
+    "provider_cost_usd": 1.28766695
+  },
+  "revision": {
+    "batches": 18,
+    "responses": 18,
+    "extra_responses": 0,
+    "prompt_tokens": 301465,
+    "completion_tokens": 75844,
+    "cached_tokens": 237568,
+    "provider_cost_usd": 1.4889728500000001
+  }
+}

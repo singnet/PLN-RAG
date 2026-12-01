@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-01T10:40:15.473384+00:00",
+  "files": {
+    "examples.json": "ed115a36f33981a1462ec3655d1a3342dda7a2609b0f34eb4b098add349515a4",
+    "revise.py": "a5802935c75a232b5075bc5a380bf6b24c7fd2acb7cc85606c3a2fd470bf2cc8",
+    "program.json": "d92c2e30bd4ba9fd44e65d7e47e9e87624796bb2b0671e8967b7692343adefba",
+    "capture.py": "e36cd3c4d53b5b4c094514596e51e0ee3cf42295e23ca945b1ebcae5d27fbd29",
+    "run.sh": "db185c63226f4a7aba2d9b827f00715b5cdd0a518ece3a2930c19d96c762dfb9",
+    "development/corpus.jsonl": "65d28cb327feccdca01ef2dd1a325028464bcf88d864f436bf0081166f1672ec",
+    "../contrastive_generation/program.json": "bac1da48eb35258b5884f44c6b2d2515843cbae1a11954a15a5016f4ca1b1f5f"
+  }
+}

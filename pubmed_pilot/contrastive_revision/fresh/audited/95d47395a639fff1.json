@@ -1,0 +1,71 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a53"
+        ],
+        [
+          "a65"
+        ]
+      ],
+      "near": [],
+      "quote": "Linear and logistic regression models examined associations between type of stressors and 48-hr daytime and nighttime systolic BP (SBP) and diastolic BP (DBP), and sustained hypertension after adjusting for relevant covariates.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a10"
+        ],
+        [
+          "a57"
+        ]
+      ],
+      "near": [
+        "a2",
+        "a29"
+      ],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a2"
+        ],
+        [
+          "a29"
+        ]
+      ],
+      "near": [
+        "a10",
+        "a57"
+      ],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T04",
+      "paths": [],
+      "near": [
+        "a39"
+      ],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T05",
+      "paths": [],
+      "near": [
+        "a71"
+      ],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    }
+  ],
+  "errors": []
+}

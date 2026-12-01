@@ -1,0 +1,19 @@
+pmid	stage	targets	baseline_correct	examples_correct	gained	lost	baseline_unsupported	examples_unsupported	new_errors	removed_errors	baseline_linked	examples_linked	baseline_direct	examples_direct	baseline_shared	examples_shared
+35392499	raw	7	7	5	0	2	0	2	2	0						
+35392499	accepted	7	7	5	0	2	0	2	2	0						
+35392499	retrieved	7	7	5	0	2	0	2	2	0	7	5	0	0	7	5
+38697154	raw	12	10	10	0	0	2	1	1	2						
+38697154	accepted	12	10	10	0	0	2	1	1	2						
+38697154	retrieved	12	10	10	0	0	2	1	1	2	6	10	2	2	4	8
+41425189	raw	2	0	0	0	0	4	4	0	0						
+41425189	accepted	2	0	0	0	0	4	4	0	0						
+41425189	retrieved	2	0	0	0	0	4	4	0	0	0	0	0	0	0	0
+40759939	raw	3	0	3	3	0	0	0	0	0						
+40759939	accepted	3	0	3	3	0	0	0	0	0						
+40759939	retrieved	3	0	3	3	0	0	0	0	0	0	3	0	3	0	0
+41308281	raw	2	2	2	0	0	0	0	0	0						
+41308281	accepted	2	2	2	0	0	0	0	0	0						
+41308281	retrieved	2	2	2	0	0	0	0	0	0	2	2	2	1	0	1
+38907183	raw	4	4	4	0	0	0	0	0	0						
+38907183	accepted	4	4	4	0	0	0	0	0	0						
+38907183	retrieved	4	4	4	0	0	0	0	0	0	4	4	4	4	0	0

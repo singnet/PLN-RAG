@@ -1,0 +1,46 @@
+{
+  "rows": [
+    {
+      "id": "T01",
+      "level": "direct",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "linear and logistic regression models examined",
+        "after adjusting for relevant covariates"
+      ],
+      "excerpts": [
+        "Linear and logistic regression models examined associations between type of stressors and 48-hr daytime and nighttime systolic BP (SBP) and diastolic BP (DBP), and sustained hypertension after adjusting for relevant covariates."
+      ]
+    },
+    {
+      "id": "T02",
+      "level": "direct",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "in age and sociodemographic-adjusted models",
+        "network stressors were significantly associated with daytime"
+      ],
+      "excerpts": [
+        "RESULTS: In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10)."
+      ]
+    },
+    {
+      "id": "T03",
+      "level": "direct",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "in age and sociodemographic-adjusted models",
+        "network stressors were significantly associated with daytime"
+      ],
+      "excerpts": [
+        "RESULTS: In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10)."
+      ]
+    }
+  ]
+}

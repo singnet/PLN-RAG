@@ -1,0 +1,106 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a32"
+        ]
+      ],
+      "near": [],
+      "quote": "including the components of CHA2DS2-VASc score",
+      "reason": "p0 explicitly lists CHA2DS2-VASc components among the adjustment variables of the multivariate Cox model."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a21"
+        ]
+      ],
+      "near": [],
+      "quote": "left atrial diameter",
+      "reason": "Explicitly listed as a covariate in the multivariate Cox regression."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a5"
+        ]
+      ],
+      "near": [],
+      "quote": "oral anticoagulant prescription at baseline",
+      "reason": "Explicitly listed as a covariate in the multivariate Cox regression."
+    },
+    {
+      "id": "T04",
+      "paths": [
+        [
+          "a23"
+        ]
+      ],
+      "near": [],
+      "quote": "type of AF",
+      "reason": "Explicitly listed as a covariate in the multivariate Cox regression."
+    },
+    {
+      "id": "T05",
+      "paths": [
+        [
+          "a2"
+        ]
+      ],
+      "near": [],
+      "quote": "unadjusted hazard ratio (HR), 1.91",
+      "reason": "Explicitly unadjusted HR 1.91 for high vs low RWT for ischaemic stroke/SE."
+    },
+    {
+      "id": "T06",
+      "paths": [],
+      "near": [
+        "a36"
+      ],
+      "quote": "The high-RWT group (RWT above the median) was more often female, older, and had higher systolic blood pressure, CHADS2 and CHA2DS2-VASc scores, as compared with low-RWT group. During the median follow-up period of 1309 days, there was a higher incidence of ischaemic stroke/SE in the high-RWT group [unadjusted hazard ratio (HR), 1.91; 95% confidence interval (CI), 1.42-2.59]. On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47).",
+      "reason": "The adjusted HR identifies the contrast and adjusted status, but no edge attaches it to the named multivariate Cox covariate owner."
+    },
+    {
+      "id": "T07",
+      "paths": [
+        [
+          "a4"
+        ]
+      ],
+      "near": [],
+      "quote": "ordinal RWT quartiles stratified the incidence of ischaemic stroke/SE",
+      "reason": "Kaplan-Meier analysis explicitly stratified incidence by ordinal RWT quartiles."
+    }
+  ],
+  "errors": [
+    {
+      "ids": [
+        "a37"
+      ],
+      "owner": "Comparison high_rwt_group low_rwt_group ischaemic_stroke_se",
+      "value": "median follow-up 1309 days",
+      "error": "wrong_owner",
+      "status": "ambiguous",
+      "quote": "During the median follow-up period of 1309",
+      "reason": "The median follow-up period is a study-cohort characteristic, not a property of the high-vs-low RWT comparison; attaching it to the comparison over-specifies the owner."
+    }
+  ],
+  "supported": [],
+  "ancillary_flags": [
+    {
+      "ids": [
+        "a13"
+      ],
+      "owner": "inference rule",
+      "value": "(Implication (Premises (IncreasesRiskOf $disease thromboembolism)) (Conclusions (IncreasesRiskOf $disease $event)))",
+      "error": "other",
+      "status": "unsupported",
+      "quote": "increases the risk of thromboembolism, such as ischaemic stroke or systemic embolism",
+      "reason": "Rule concludes disease increases risk of an arbitrary event without the required premise that the event is a thromboembolism; a41 is the valid form, a13 is an unsupported generalization."
+    }
+  ]
+}

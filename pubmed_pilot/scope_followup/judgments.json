@@ -1,0 +1,1070 @@
+[
+  {
+    "pmid": "37744485",
+    "arm": "baseline",
+    "label": "x",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [
+        "F2.6",
+        "F2.7"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [
+        "F2.9",
+        "F2.10"
+      ],
+      "reason": "F2.6 and F2.7 affirmatively attach age adjustment to the matching owner: age_adjusted_linear_regression for malnutrition_risk -> prolonged_hospitalization in men, with F2.7 carrying the uniquely matching result B=1.843 (the comparator unadjusted B=1.95 is F2.3/F2.4, which assert no age adjustment). F2.9/F2.10 name a different, independently source-supported model (age_comorbidity_adjusted_linear_regression, B=1.285) that also includes age; per instruction this different assignment is not penalized and it does not match the B=1.843 owner, so it is placed in other rather than correct or wrong. Not counted as occurrences: negated atoms F2.5 (unadjusted/women) and F2.8 (age-adjusted/women, polarity false) are not affirmative; rule premise F2.11 ($model variable) and conclusion F2.12 (Predicts, no adjustment) are rule constructs; the materialized generic F2.13 uses plain 'model' and cannot distinguish the two adjusted models nor asserts age; age-distribution frames F1.28-F1.30 and F2.1-F2.2 use age as a population characteristic, not as an adjustment covariate. No frame affirmatively assigns age adjustment to the unadjusted comparator or to an unsupported analysis (wrong empty), and there is no study-wide generic age-adjustment assertion (generic empty)."
+    },
+    "links": [
+      {
+        "id": "F2.6",
+        "support": false,
+        "reason": "Excerpt reports the unadjusted linear regression (B = 1.95), which is the comparator; it does not identify the age adjustment."
+      },
+      {
+        "id": "F2.7",
+        "support": true,
+        "reason": "Excerpt explicitly identifies the age-adjusted linear regression model and reports the matching coefficient (B = 1.843, p = 0.005) for malnutrition risk predicting prolonged hospitalization in men."
+      },
+      {
+        "id": "F2.9",
+        "support": false,
+        "reason": "Excerpt reports the unadjusted linear regression (B = 1.95), the comparator analysis, with no age adjustment identified."
+      },
+      {
+        "id": "F2.10",
+        "support": true,
+        "reason": "Excerpt explicitly identifies the age-adjusted linear regression model with the matching result (B = 1.843, p = 0.005), supporting the age adjustment for this specific analysis."
+      }
+    ],
+    "witnesses": {
+      "F2.6": {
+        "frame": [
+          "SignificantIndependentPredictor",
+          [
+            [
+              "Arg0",
+              "malnutrition_risk"
+            ],
+            [
+              "Arg1",
+              "prolonged_hospitalization"
+            ],
+            [
+              "Arg2",
+              "men"
+            ],
+            [
+              "Arg3",
+              "age_adjusted_linear_regression"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "s6_ageadj_men"
+        ],
+        "excerpt": "In an unadjusted linear regression model, malnutrition risk was a significant independent predictor of prolonged hospitalization in men (B = 1.95, p = 0.003) but not in women."
+      },
+      "F2.7": {
+        "frame": [
+          "BetaCoefficient",
+          [
+            [
+              "Arg0",
+              "malnutrition_risk"
+            ],
+            [
+              "Arg1",
+              "prolonged_hospitalization"
+            ],
+            [
+              "Arg2",
+              "men"
+            ],
+            [
+              "Arg3",
+              "age_adjusted_linear_regression"
+            ],
+            [
+              "Arg4",
+              "(PointMass 1.843)"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "s6_ageadj_men_beta"
+        ],
+        "excerpt": "In the age-adjusted linear regression model, malnutrition risk was a significant independent predictor of prolonged hospitalization in men (B = 1.843, p = 0.005) but not in women."
+      },
+      "F2.9": {
+        "frame": [
+          "SignificantIndependentPredictor",
+          [
+            [
+              "Arg0",
+              "malnutrition_risk"
+            ],
+            [
+              "Arg1",
+              "prolonged_hospitalization"
+            ],
+            [
+              "Arg2",
+              "men"
+            ],
+            [
+              "Arg3",
+              "age_comorbidity_adjusted_linear_regression"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "s7_fulladj_men"
+        ],
+        "excerpt": "In an unadjusted linear regression model, malnutrition risk was a significant independent predictor of prolonged hospitalization in men (B = 1.95, p = 0.003) but not in women."
+      },
+      "F2.10": {
+        "frame": [
+          "BetaCoefficient",
+          [
+            [
+              "Arg0",
+              "malnutrition_risk"
+            ],
+            [
+              "Arg1",
+              "prolonged_hospitalization"
+            ],
+            [
+              "Arg2",
+              "men"
+            ],
+            [
+              "Arg3",
+              "age_comorbidity_adjusted_linear_regression"
+            ],
+            [
+              "Arg4",
+              "(PointMass 1.285)"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "s7_fulladj_men_beta"
+        ],
+        "excerpt": "In the age-adjusted linear regression model, malnutrition risk was a significant independent predictor of prolonged hospitalization in men (B = 1.843, p = 0.005) but not in women."
+      }
+    }
+  },
+  {
+    "pmid": "37744485",
+    "arm": "candidate",
+    "label": "y",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [
+        "F2.5"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [
+        "F2.6"
+      ],
+      "reason": "F2.5 AdjustedFor(AnalysisSource=age_adjusted_model, Covariate=age) affirmatively asserts adjustment involving age for the age-adjusted linear regression; auxiliary F2.15 ties age_adjusted_model to coefficient 1.843 (men), uniquely matching the target owner (age-adjusted, B=1.843) and distinguishing it from the unadjusted comparator (F2.1/F2.2 mark unadjusted_model as Unadjusted; F2.14 gives B=1.95). So F2.5 is correct. F2.6 AdjustedFor(age_comorbidity_adjusted_model, age) also asserts age adjustment but is attached to the later multivariable model (auxiliary F2.16 gives B=1.285), a different analysis that the reference itself acknowledges also adjusts for age; it is not the matching owner, yet it is an independently source-supported assignment and is neither the excluded comparator nor an unsupported analysis, so it is not penalized as wrong and is placed in other. No atom assigns age adjustment to the unadjusted comparator and no study-wide/generic age-adjustment atom exists, so wrong and generic are empty. F1.9–F1.13 are descriptive sex-specific age distributions, not adjustment, and F2.7 concerns comorbidity, not age."
+    },
+    "links": [
+      {
+        "id": "F2.5",
+        "support": false,
+        "reason": "Excerpt is null; no text is provided to establish the age-adjusted analysis or its adjustment."
+      },
+      {
+        "id": "F2.6",
+        "support": false,
+        "reason": "Excerpt is null; no text is provided to establish the age-adjusted analysis or its adjustment."
+      }
+    ],
+    "witnesses": {
+      "F2.5": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "age_adjusted_model"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "age_adjusted_for_age"
+        ],
+        "excerpt": null
+      },
+      "F2.6": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "age_comorbidity_adjusted_model"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "full_adjusted_for_age"
+        ],
+        "excerpt": null
+      }
+    }
+  },
+  {
+    "pmid": "39423936",
+    "arm": "baseline",
+    "label": "y",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [
+        "F2.9"
+      ],
+      "generic": [
+        "F1.11"
+      ],
+      "wrong": [],
+      "other": [
+        "F2.13",
+        "F2.14",
+        "F2.16",
+        "F2.17",
+        "F2.19",
+        "F2.20"
+      ],
+      "reason": "F2.9 directly asserts AdjustedFor(model_2, age), matching the analysis target; F2.8 with F2.3/F2.4 supports the excluded comparator model_1 as unadjusted and the model ownership. F1.11 is only a study-level Covariate(study_1, age), so generic for an analysis target. F2.13/F2.14, F2.16/F2.17, and F2.19/F2.20 are variable inheritance rule premises/conclusions for nested models 3-5; they do not provide a separate ground age assertion for model_2, and are not marked wrong because nested-model age is licensed by the model definitions."
+    },
+    "links": [
+      {
+        "id": "F2.9",
+        "support": true,
+        "reason": "The excerpt explicitly states that model 1 was unadjusted and model 2 adjusted for age (along with ethnicity, deprivation index, and month of assessment), directly matching the target adjustment at the analysis level."
+      },
+      {
+        "id": "F1.11",
+        "support": false,
+        "reason": "The excerpt only states the study objectives regarding n-3 fatty acid intake and muscle outcomes; it contains no information about covariate adjustment or model definitions."
+      },
+      {
+        "id": "F2.13",
+        "support": false,
+        "reason": "Excerpt is null; no content to establish the adjustment."
+      },
+      {
+        "id": "F2.14",
+        "support": false,
+        "reason": "Excerpt is null; no content to establish the adjustment."
+      },
+      {
+        "id": "F2.16",
+        "support": false,
+        "reason": "Excerpt is null; no content to establish the adjustment."
+      },
+      {
+        "id": "F2.17",
+        "support": false,
+        "reason": "Excerpt is null; no content to establish the adjustment."
+      },
+      {
+        "id": "F2.19",
+        "support": false,
+        "reason": "Excerpt is null; no content to establish the adjustment."
+      },
+      {
+        "id": "F2.20",
+        "support": false,
+        "reason": "Excerpt is null; no content to establish the adjustment."
+      }
+    ],
+    "witnesses": {
+      "F2.9": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "model_2_adj_age"
+        ],
+        "excerpt": "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment; model 3 adjusted as in model 2 plus total energy intake; model 4 as in model 2 plus multimorbidity count; and model 5 as in model 4 plus body fat percentage."
+      },
+      "F1.11": {
+        "frame": [
+          "Covariate",
+          [
+            [
+              "Arg0",
+              "study_1"
+            ],
+            [
+              "Arg1",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "cov_age"
+        ],
+        "excerpt": "OBJECTIVES: To investigate the associations of n-3 fatty acid intake with handgrip strength and muscle mass indices in older adults."
+      },
+      "F2.13": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "$c"
+            ]
+          ],
+          "premise",
+          true,
+          null,
+          "model_3_inherit_model_2"
+        ],
+        "excerpt": null
+      },
+      "F2.14": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_3"
+            ],
+            [
+              "Covariate",
+              "$c"
+            ]
+          ],
+          "conclusion",
+          true,
+          null,
+          "model_3_inherit_model_2"
+        ],
+        "excerpt": null
+      },
+      "F2.16": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "$c"
+            ]
+          ],
+          "premise",
+          true,
+          null,
+          "model_4_inherit_model_2"
+        ],
+        "excerpt": null
+      },
+      "F2.17": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_4"
+            ],
+            [
+              "Covariate",
+              "$c"
+            ]
+          ],
+          "conclusion",
+          true,
+          null,
+          "model_4_inherit_model_2"
+        ],
+        "excerpt": null
+      },
+      "F2.19": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_4"
+            ],
+            [
+              "Covariate",
+              "$c"
+            ]
+          ],
+          "premise",
+          true,
+          null,
+          "model_5_inherit_model_4"
+        ],
+        "excerpt": null
+      },
+      "F2.20": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_5"
+            ],
+            [
+              "Covariate",
+              "$c"
+            ]
+          ],
+          "conclusion",
+          true,
+          null,
+          "model_5_inherit_model_4"
+        ],
+        "excerpt": null
+      }
+    }
+  },
+  {
+    "pmid": "39423936",
+    "arm": "candidate",
+    "label": "x",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [
+        "F2.13"
+      ],
+      "generic": [
+        "F1.20"
+      ],
+      "wrong": [],
+      "other": [],
+      "reason": "F2.13 AdjustedFor(AnalysisSource=model_2, Covariate=age) directly matches the analysis target owner model 2; the comparator model 1 is unadjusted (F2.8 model_1 IsA unadjusted_model), so F2.13 is correct. F1.20 AdjustedFor(AnalysisSource=uk_biobank_cross_sectional_study, Covariate=age) asserts age adjustment only at the study level, which is generic for an analysis-scoped target. The nested-model extension atoms F2.17-F2.24 use a $covariate variable in rule premise/conclusion form and do not affirmatively assert adjustment involving age, so they are not counted as age occurrences (the reference note merely licenses age on models 3-5 by definition). No atom affirmatively assigns age adjustment to the excluded/unadjusted comparator model 1, and F1.6 MinimumParticipantAge is a population characteristic rather than an adjustment assertion, so there is no wrong or other."
+    },
+    "links": [
+      {
+        "id": "F2.13",
+        "support": true,
+        "reason": "The excerpt explicitly states that model 1 was unadjusted and model 2 adjusted for age (along with ethnicity, deprivation index and month of assessment), directly establishing the target adjustment of age in model 2 versus unadjusted model 1."
+      },
+      {
+        "id": "F1.20",
+        "support": false,
+        "reason": "The excerpt only lists age among the covariates used in the study; it does not identify the model structure or establish that age was adjusted for in model 2 relative to an unadjusted model 1."
+      }
+    ],
+    "witnesses": {
+      "F2.13": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "model_2_adjusted_age"
+        ],
+        "excerpt": "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment; model 3 adjusted as in model 2 plus total energy intake; model 4 as in model 2 plus multimorbidity count; and model 5 as in model 4 plus body fat percentage."
+      },
+      "F1.20": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "uk_biobank_cross_sectional_study"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_for_age"
+        ],
+        "excerpt": "The primary outcomes were grip strength index and muscle mass index, the predictor variable was n-3 fatty acid intake and the covariates were age, ethnicity, Townsend deprivation index, physical activity, multimorbidity count, total energy intake, body fat percentage and the month of assessment."
+      }
+    }
+  },
+  {
+    "pmid": "35670958",
+    "arm": "baseline",
+    "label": "y",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [],
+      "generic": [],
+      "wrong": [],
+      "other": [
+        "F2.7"
+      ],
+      "reason": "No atom affirmatively asserts adjustment involving BMI for model 2 (comparator model 1 = gender and age). F2.4 is the uniquely matching result (highest_pnt_tertile Associated with acromegaly) but has no adjustment set explicitly attached, so it cannot count. F2.7 only states pnt PositivelyCorrelatedWith bmi — BMI used as a correlate/outcome, which the notes flag as insufficient and which is not an adjustment, so it is placed in other rather than correct. Auxiliary F2.10/F2.12 (HigherSerumLevelThanNormalBmi) use normal-BMI merely as a reference for an obese-acromegalic serum-level subgroup claim, not as a model covariate. With no adjustment atom present, correct/generic/wrong are empty; the model-2 BMI adjustment is omitted from the store."
+    },
+    "links": [
+      {
+        "id": "F2.7",
+        "support": false,
+        "reason": "The excerpt only reports BMI as a variable correlated with serum PNT levels (r = 0.220, P = 0.002); it does not identify BMI as an adjustment covariate in Model 2 for the PNT–acromegaly association. Per the reference notes, BMI as a correlation is insufficient to support the adjustment claim."
+      }
+    ],
+    "witnesses": {
+      "F2.7": {
+        "frame": [
+          "PositivelyCorrelatedWith",
+          [
+            [
+              "Arg0",
+              "pnt"
+            ],
+            [
+              "Arg1",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "pnt_bmi_pos_corr"
+        ],
+        "excerpt": "Additionally, serum PNT levels were positively correlated with BMI (r = 0.220, P = 0.002) and triglycerides (TGs, r = 0.295, P < 0.001), and TGs were an independent influencing factor of serum PNT levels in acromegalic subjects (P < 0.001)."
+      }
+    }
+  },
+  {
+    "pmid": "35670958",
+    "arm": "candidate",
+    "label": "x",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [
+        "F2.7"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [
+        "F2.8"
+      ],
+      "reason": "F2.7 affirmatively asserts AdjustedFor(AnalysisSource=model_2, Covariate=bmi), matching the analysis-scope target (owner model 2, covariate BMI). The comparator model 1 (gender and age) is corroborated by auxiliary F2.3/F2.4, and model 2's gender/age terms appear in auxiliary F2.5/F2.6. F2.8 only states pnt_level is positively correlated with bmi (BMI as a correlate), and F2.11 uses BMI merely to define obese vs normal-BMI patient groups with PNT as the outcome; per the note these are not adjustment and are not counted as correct. No atom assigns BMI adjustment to an excluded comparator or to the study generically."
+    },
+    "links": [
+      {
+        "id": "F2.7",
+        "support": true,
+        "reason": "The excerpt explicitly states that Model 2 was adjusted for gender, age and BMI, in contrast to Model 1 adjusted for gender and age, for the PNT tertile–acromegaly analysis, matching the reference exactly."
+      },
+      {
+        "id": "F2.8",
+        "support": true,
+        "reason": "The excerpt explicitly states that Model 2 was adjusted for gender, age and BMI, in contrast to Model 1 adjusted for gender and age, for the PNT tertile–acromegaly analysis, matching the reference exactly."
+      }
+    ],
+    "witnesses": {
+      "F2.7": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "model_2_adjusted_bmi"
+        ],
+        "excerpt": "Moreover, subjects with the highest tertile of PNT levels had a close correlation with acromegaly (OR = 22.200, 95% CI 7.156 ~ 68.875, P < 0.001), even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI."
+      },
+      "F2.8": {
+        "frame": [
+          "PositivelyCorrelatedWith",
+          [
+            [
+              "Arg0",
+              "pnt_level"
+            ],
+            [
+              "Arg1",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "pnt_bmi_correlation"
+        ],
+        "excerpt": "Moreover, subjects with the highest tertile of PNT levels had a close correlation with acromegaly (OR = 22.200, 95% CI 7.156 ~ 68.875, P < 0.001), even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI."
+      }
+    }
+  },
+  {
+    "pmid": "36441007",
+    "arm": "baseline",
+    "label": "y",
+    "scope": "paper",
+    "semantic": {
+      "correct": [
+        "F1.1"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [],
+      "reason": "F1.1 (atom result_adjusted_age) affirmatively asserts AdjustedFor with AnalysisSource=results and Covariate=age, matching the paper-level owner 'reported results collectively' at study-wide scope; it invents no finer model or analysis, so it is not wrong under the comparator. F1.2-F1.4 assert adjustment for gender, bmi, and apoe_e4 (different covariates), and F1.5-F1.6 are IsA auxiliary facts (apoe_e4/bmi class membership); none affirmatively asserts adjustment involving age."
+    },
+    "links": [
+      {
+        "id": "F1.1",
+        "support": true,
+        "reason": "The excerpt explicitly reports that results were adjusted for age (along with gender, BMI, and APOE ε4), matching the paper-level adjustment claim verbatim."
+      }
+    ],
+    "witnesses": {
+      "F1.1": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "results"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "result_adjusted_age"
+        ],
+        "excerpt": "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4."
+      }
+    }
+  },
+  {
+    "pmid": "36441007",
+    "arm": "candidate",
+    "label": "x",
+    "scope": "paper",
+    "semantic": {
+      "correct": [
+        "F1.1"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [],
+      "reason": "F1.1 (atom adj_result_age) is the sole target-bearing record: it affirmatively asserts AdjustedFor with AnalysisSource \"results\" and Covariate \"age\" as a positive-polarity fact. This matches the reference owner \"paper / reported results collectively\" at paper scope and does not assign adjustment to any invented finer model or analysis (the excluded comparator), so it is correct rather than generic or wrong. Auxiliary frames F1.2-F1.4 (adj_result_gender, adj_result_bmi, adj_result_apoe_e4) come from the same sentence but involve non-target covariates and are not counted."
+    },
+    "links": [
+      {
+        "id": "F1.1",
+        "support": true,
+        "reason": "The excerpt explicitly states that the paper's results were adjusted for age (along with gender, BMI, and APOE ε4), matching the reference passage verbatim and reporting the age adjustment at the paper level."
+      }
+    ],
+    "witnesses": {
+      "F1.1": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "results"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_result_age"
+        ],
+        "excerpt": "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4."
+      }
+    }
+  },
+  {
+    "pmid": "37943555",
+    "arm": "baseline",
+    "label": "x",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [],
+      "generic": [
+        "F1.28"
+      ],
+      "wrong": [],
+      "other": [],
+      "reason": "F1.28 (AdjustedFor[AnalysisSource=study_1, Covariate=demographic], positive fact, atom adjusted_demographic) is the only atom affirmatively asserting adjustment involving demographics. Because the target is analysis-scoped (owner = adjusted logistic regression of life space and cognition vs unadjusted), F1.28's AnalysisSource is the generic study_1 rather than the matching logistic-regression model, so it counts as generic for the study only; per instructions I do not resolve that generic owner into the specific logistic regression using reference prose. Auxiliary frames F1.23 (Uses study_1 logistic_regression_analysis), F1.24-F1.27 (Examines baseline/change life space vs change in cognition) give context but do not explicitly bind demographics to that model, and F2.1 (separate mixed_linear_effect_model) carries no demographic adjustment, so F1.28 is not wrong (no adjustment attached to the excluded unadjusted comparator or to an unsupported/excluded analysis). No other frame mentions demographic adjustment."
+    },
+    "links": [
+      {
+        "id": "F1.28",
+        "support": true,
+        "reason": "The excerpt explicitly states that logistic regression analyses of the association of baseline and change in life space with change in cognition were performed unadjusted and adjusted for demographics (among other covariates), directly identifying both the analysis and the demographic adjustment at the analysis-specific level."
+      }
+    ],
+    "witnesses": {
+      "F1.28": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study_1"
+            ],
+            [
+              "Covariate",
+              "demographic"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_demographic"
+        ],
+        "excerpt": "DESIGN, SETTING, AND PARTICIPANTS: In this cohort study, logistic regression analyses were used to examine the association of baseline and change in life space with change in cognition unadjusted and adjusted for demographics, cardiovascular risk factors, depression, gait speed, and physical activity."
+      }
+    }
+  },
+  {
+    "pmid": "37943555",
+    "arm": "candidate",
+    "label": "y",
+    "scope": "analysis",
+    "semantic": {
+      "correct": [
+        "F1.8"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [],
+      "reason": "F1.8 AdjustedFor(AnalysisSource=adjusted_analysis, Covariate=demographic) affirmatively asserts adjustment for demographics in the adjusted analysis, matching the analysis-scope owner (adjusted logistic regression) rather than the unadjusted comparator. Auxiliary support: F1.6 (study1 uses logistic_regression) and the parallel adjustment set F1.9-F1.12 (cardiovascular_risk_factor, depression, gait_speed, physical_activity) exactly reproduce the passage's logistic-regression adjustment list, identifying adjusted_analysis as that adjusted logistic model. F2.1/F2.2 (mixed_linear_effect_model) carry no AdjustedFor for demographics, consistent with the note, and no frame attaches demographics to the unadjusted comparator or to study1 generically. Descriptive age frames F3.13/F3.14 do not assert adjustment and are not counted."
+    },
+    "links": [
+      {
+        "id": "F1.8",
+        "support": true,
+        "reason": "The excerpt explicitly states that logistic regression analyses of the association of baseline and change in life space with change in cognition were performed unadjusted and adjusted for demographics (along with cardiovascular risk factors, depression, gait speed, and physical activity), directly matching the target analysis and covariate adjustment."
+      }
+    ],
+    "witnesses": {
+      "F1.8": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "adjusted_analysis"
+            ],
+            [
+              "Covariate",
+              "demographic"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj1"
+        ],
+        "excerpt": "DESIGN, SETTING, AND PARTICIPANTS: In this cohort study, logistic regression analyses were used to examine the association of baseline and change in life space with change in cognition unadjusted and adjusted for demographics, cardiovascular risk factors, depression, gait speed, and physical activity."
+      }
+    }
+  },
+  {
+    "pmid": "39227021",
+    "arm": "baseline",
+    "label": "y",
+    "scope": "paper",
+    "semantic": {
+      "correct": [
+        "F3.1"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [],
+      "reason": "F3.1 (AdjustedFor: AnalysisSource study_1, Covariate significant_covariate) affirmatively asserts adjustment involving the target covariate class with study-wide scope, satisfying the paper-level target; auxiliary F3.2 (AssessedIn significant_covariate baseline_characteristic) confirms the covariate is the one 'assessed in baseline characteristics', matching the source passage. No frame attaches the adjustment to any single outcome-specific analysis (e.g., the IPI/IDI or utilization models in F4.x/F2.x), so there is no unlicensed finer ownership to mark wrong. F3.4 (GroupsDifferentIn baseline_characteristic) and F3.5-F3.11 (IsA baseline_characteristic members) record group differences and class membership only, not adjustment, consistent with the source note that group differences alone do not establish adjustment."
+    },
+    "links": [
+      {
+        "id": "F3.1",
+        "support": true,
+        "reason": "The excerpt explicitly reports the paper-level adjustment for significant covariates as assessed in baseline characteristics, matching the reference passage exactly at the stated paper-level specificity without attributing it to any single outcome-specific analysis."
+      }
+    ],
+    "witnesses": {
+      "F3.1": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study_1"
+            ],
+            [
+              "Covariate",
+              "significant_covariate"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "covariate_adjustment"
+        ],
+        "excerpt": "We adjusted for significant covariates as assessed in baseline characteristics."
+      }
+    }
+  },
+  {
+    "pmid": "39227021",
+    "arm": "candidate",
+    "label": "x",
+    "scope": "paper",
+    "semantic": {
+      "correct": [
+        "F3.1",
+        "F3.2",
+        "F3.3",
+        "F3.4",
+        "F3.5",
+        "F3.6",
+        "F3.7"
+      ],
+      "generic": [],
+      "wrong": [],
+      "other": [],
+      "reason": "Target is paper-level (owner=paper, scope=paper) for the covariate class 'significant covariates assessed in baseline characteristics'; comparator excludes unlicensed attribution to any one outcome-specific analysis. F3.1-F3.7 are AdjustedFor atoms with AnalysisSource='study' (study-wide scope), each affirmatively asserting adjustment for a covariate that is explicitly a baseline_characteristic (F3.9-F3.15) and that showed a GroupDifference (F3.16-F3.22), i.e., a member of the target class. Per the source notes, the GroupDifference frames alone would not establish adjustment, but the AdjustedFor atoms directly assert it, so they count. No AdjustedFor atom names an outcome-specific analysis/model (F2.5-F2.14 outcomes, F2.15 trend_test are never linked to adjustment), so there is no invented finer ownership and no wrong/generic assignment."
+    },
+    "links": [
+      {
+        "id": "F3.1",
+        "support": false,
+        "reason": "No excerpt supplied (null); nothing establishes the adjustment."
+      },
+      {
+        "id": "F3.2",
+        "support": false,
+        "reason": "No excerpt supplied (null); nothing establishes the adjustment."
+      },
+      {
+        "id": "F3.3",
+        "support": false,
+        "reason": "No excerpt supplied (null); nothing establishes the adjustment."
+      },
+      {
+        "id": "F3.4",
+        "support": false,
+        "reason": "No excerpt supplied (null); nothing establishes the adjustment."
+      },
+      {
+        "id": "F3.5",
+        "support": false,
+        "reason": "No excerpt supplied (null); nothing establishes the adjustment."
+      },
+      {
+        "id": "F3.6",
+        "support": false,
+        "reason": "No excerpt supplied (null); nothing establishes the adjustment."
+      },
+      {
+        "id": "F3.7",
+        "support": false,
+        "reason": "No excerpt supplied (null); nothing establishes the adjustment."
+      }
+    ],
+    "witnesses": {
+      "F3.1": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_age"
+        ],
+        "excerpt": null
+      },
+      "F3.2": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "race_ethnicity"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_race_ethnicity"
+        ],
+        "excerpt": null
+      },
+      "F3.3": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "parity"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_parity"
+        ],
+        "excerpt": null
+      },
+      "F3.4": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_bmi"
+        ],
+        "excerpt": null
+      },
+      "F3.5": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "insurance_status"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_insurance_status"
+        ],
+        "excerpt": null
+      },
+      "F3.6": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "comorbidity_risk"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_comorbidity_risk"
+        ],
+        "excerpt": null
+      },
+      "F3.7": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "attendance_at_postpartum_exam"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_postpartum_exam"
+        ],
+        "excerpt": null
+      }
+    }
+  }
+]

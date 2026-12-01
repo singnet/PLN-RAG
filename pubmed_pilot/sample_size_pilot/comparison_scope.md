@@ -1,0 +1,5 @@
+# Disputed control target in PMID 34012495
+
+The frozen inventory explicitly includes statistical adjustment with unspecified covariates, here supported by reported adjusted odds ratios. The initial output screen excluded seven AdjustedOddsRatio/3 frames because no covariate is named. The independent semantic evaluator consistently cited these accepted frames and the regression-method frame as evidence of generic adjustment. Its first four responses failed the fixed output-list validation. Preserve them.
+
+For this target, take the union of both evaluator readings. Add the seven estimate frames for assessment as alternative expressions of an adjustment with an unspecified covariate; the regression-method frame supplies context only. No exposed factor receives the role of covariate. A fresh evidence assessor evaluates the seven actual stored passages, and a separate context without links assesses semantic fidelity. Preserve the narrower counts alongside this sensitivity. Apply no change to the SampleSize data, role scores or inventory.

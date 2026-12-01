@@ -1,0 +1,46 @@
+pmid	arm	stage	targets	correct	unsupported	direct	direct_or_shared	adjustment	stratification	crude stage HR	adjusted stage HR	separate owner	collective
+24707840	baseline	accepted	6	0	0								
+24707840	baseline	raw	6	0	0								
+24707840	baseline	retrieved	6	0	0	0	0						
+24707840	previous	accepted	6	6	0			5	1				
+24707840	previous	raw	6	6	0			5	1				
+24707840	previous	retrieved	6	6	0	1	5	5	1				
+24707840	revision	accepted	6	1	0				1				
+24707840	revision	raw	6	1	0				1				
+24707840	revision	retrieved	6	1	0	0	0		1				
+31977011	baseline	accepted	7	7	0			4	1	1	1		
+31977011	baseline	raw	7	7	0			4	1	1	1		
+31977011	baseline	retrieved	7	7	0	2	7	4	1	1	1		
+31977011	previous	accepted	7	6	0			4	1	1			
+31977011	previous	raw	7	6	0			4	1	1			
+31977011	previous	retrieved	7	1	0	1	1		1				
+31977011	revision	accepted	7	7	0			4	1	1	1		
+31977011	revision	raw	7	7	0			4	1	1	1		
+31977011	revision	retrieved	7	7	0	4	6	4	1	1	1		
+37126347	baseline	accepted	35	34	9						6	28	
+37126347	baseline	raw	35	34	9						6	28	
+37126347	baseline	retrieved	35	34	9	18	26				6	28	
+37126347	previous	accepted	35	15	12						6	9	
+37126347	previous	raw	35	15	12						6	9	
+37126347	previous	retrieved	35	15	12	9	10				6	9	
+37126347	revision	accepted	35	34	9						6	28	
+37126347	revision	raw	35	34	9						6	28	
+37126347	revision	retrieved	35	34	9	16	21				6	28	
+37338427	baseline	accepted	5	4	0			4					
+37338427	baseline	raw	5	4	0			4					
+37338427	baseline	retrieved	5	4	0	2	2	4					
+37338427	previous	accepted	5	3	0			2					1
+37338427	previous	raw	5	3	0			2					1
+37338427	previous	retrieved	5	3	0	3	3	2					1
+37338427	revision	accepted	5	3	0			2					1
+37338427	revision	raw	5	3	0			2					1
+37338427	revision	retrieved	5	3	0	3	3	2					1
+38110904	baseline	accepted	5	5	0								5
+38110904	baseline	raw	5	5	0								5
+38110904	baseline	retrieved	5	5	0	3	5						5
+38110904	previous	accepted	5	5	0								5
+38110904	previous	raw	5	5	0								5
+38110904	previous	retrieved	5	5	0	0	5						5
+38110904	revision	accepted	5	4	3								4
+38110904	revision	raw	5	4	3								4
+38110904	revision	retrieved	5	4	3	0	4						4

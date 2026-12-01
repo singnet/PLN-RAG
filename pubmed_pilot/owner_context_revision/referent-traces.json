@@ -1,0 +1,345 @@
+{
+  "415a75ecb3e3": [
+    {
+      "atom": "(: cvd_unadjusted_model (ModelOf cvd_unadjusted cardiovascular_mortality) (STV 1.0 1.0))",
+      "expr": [
+        "ModelOf",
+        "cvd_unadjusted",
+        "cardiovascular_mortality"
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f4",
+      "roles": [
+        "Arg0",
+        "Arg1"
+      ],
+      "entities": [
+        "bd35df49:s2:e7",
+        "bd35df49:s2:e6"
+      ],
+      "values": [
+        "cvd_unadjusted",
+        "cardiovascular_mortality"
+      ],
+      "excerpt": "SAF and age-adjusted SAF-z score were higher in all mortality groups."
+    },
+    {
+      "atom": "(: cvd_unadjusted_hr (HazardRatio cvd_unadjusted (PointMass 12.6)) (STV 1.0 1.0))",
+      "expr": [
+        "HazardRatio",
+        "cvd_unadjusted",
+        [
+          "PointMass",
+          "12.6"
+        ]
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f5",
+      "roles": [
+        "Arg0",
+        "Arg1"
+      ],
+      "entities": [
+        "bd35df49:s2:e7",
+        null
+      ],
+      "values": [
+        "cvd_unadjusted",
+        "(PointMass 12.6)"
+      ],
+      "excerpt": "SAF and age-adjusted SAF-z score were higher in all mortality groups."
+    },
+    {
+      "atom": "(: cvd_age_adjusted_model (ModelOf cvd_age_adjusted cardiovascular_mortality) (STV 1.0 1.0))",
+      "expr": [
+        "ModelOf",
+        "cvd_age_adjusted",
+        "cardiovascular_mortality"
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f7",
+      "roles": [
+        "Arg0",
+        "Arg1"
+      ],
+      "entities": [
+        "bd35df49:s2:e8",
+        "bd35df49:s2:e6"
+      ],
+      "values": [
+        "cvd_age_adjusted",
+        "cardiovascular_mortality"
+      ],
+      "excerpt": "SAF and age-adjusted SAF-z score were higher in all mortality groups."
+    },
+    {
+      "atom": "(: cvd_age_adjusted_hr (HazardRatio cvd_age_adjusted (PointMass 1.8)) (STV 1.0 1.0))",
+      "expr": [
+        "HazardRatio",
+        "cvd_age_adjusted",
+        [
+          "PointMass",
+          "1.8"
+        ]
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f8",
+      "roles": [
+        "Arg0",
+        "Arg1"
+      ],
+      "entities": [
+        "bd35df49:s2:e8",
+        null
+      ],
+      "values": [
+        "cvd_age_adjusted",
+        "(PointMass 1.8)"
+      ],
+      "excerpt": "SAF and age-adjusted SAF-z score were higher in all mortality groups."
+    },
+    {
+      "atom": "(: cvd_fully_adjusted_model (ModelOf cvd_fully_adjusted cardiovascular_mortality) (STV 1.0 1.0))",
+      "expr": [
+        "ModelOf",
+        "cvd_fully_adjusted",
+        "cardiovascular_mortality"
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f11",
+      "roles": [
+        "Arg0",
+        "Arg1"
+      ],
+      "entities": [
+        "bd35df49:s2:e13",
+        "bd35df49:s2:e6"
+      ],
+      "values": [
+        "cvd_fully_adjusted",
+        "cardiovascular_mortality"
+      ],
+      "excerpt": "SAF and age-adjusted SAF-z score were higher in all mortality groups."
+    },
+    {
+      "atom": "(: cvd_fully_adjusted_hr (HazardRatio cvd_fully_adjusted (PointMass 1.4)) (STV 1.0 1.0))",
+      "expr": [
+        "HazardRatio",
+        "cvd_fully_adjusted",
+        [
+          "PointMass",
+          "1.4"
+        ]
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f12",
+      "roles": [
+        "Arg0",
+        "Arg1"
+      ],
+      "entities": [
+        "bd35df49:s2:e13",
+        null
+      ],
+      "values": [
+        "cvd_fully_adjusted",
+        "(PointMass 1.4)"
+      ],
+      "excerpt": "SAF and age-adjusted SAF-z score were higher in all mortality groups."
+    },
+    {
+      "atom": "(: cvd_fully_adjusted_age (AdjustedFor cvd_fully_adjusted age) (STV 1.0 1.0))",
+      "expr": [
+        "AdjustedFor",
+        "cvd_fully_adjusted",
+        "age"
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f14",
+      "roles": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "entities": [
+        "bd35df49:s2:e13",
+        "bd35df49:s2:e10"
+      ],
+      "values": [
+        "cvd_fully_adjusted",
+        "age"
+      ],
+      "excerpt": ""
+    },
+    {
+      "atom": "(: cvd_fully_adjusted_sex (AdjustedFor cvd_fully_adjusted sex) (STV 1.0 1.0))",
+      "expr": [
+        "AdjustedFor",
+        "cvd_fully_adjusted",
+        "sex"
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f15",
+      "roles": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "entities": [
+        "bd35df49:s2:e13",
+        "bd35df49:s2:e14"
+      ],
+      "values": [
+        "cvd_fully_adjusted",
+        "sex"
+      ],
+      "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+    },
+    {
+      "atom": "(: cvd_fully_adjusted_smoking (AdjustedFor cvd_fully_adjusted smoking_status) (STV 1.0 1.0))",
+      "expr": [
+        "AdjustedFor",
+        "cvd_fully_adjusted",
+        "smoking_status"
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f16",
+      "roles": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "entities": [
+        "bd35df49:s2:e13",
+        "bd35df49:s2:e16"
+      ],
+      "values": [
+        "cvd_fully_adjusted",
+        "smoking_status"
+      ],
+      "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+    },
+    {
+      "atom": "(: cvd_fully_adjusted_bmi (AdjustedFor cvd_fully_adjusted bmi) (STV 1.0 1.0))",
+      "expr": [
+        "AdjustedFor",
+        "cvd_fully_adjusted",
+        "bmi"
+      ],
+      "batch": 2,
+      "frame": "bd35df49:s2:f17",
+      "roles": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "entities": [
+        "bd35df49:s2:e13",
+        "bd35df49:s2:e18"
+      ],
+      "values": [
+        "cvd_fully_adjusted",
+        "bmi"
+      ],
+      "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+    }
+  ],
+  "4a2898a1f80b": [
+    {
+      "atom": "(: analysis_model (AnalysisModel study multinomial_logistic_regression_model) (STV 1.0 1.0))",
+      "expr": [
+        "AnalysisModel",
+        "study",
+        "multinomial_logistic_regression_model"
+      ],
+      "batch": 2,
+      "frame": "c9345923:s2:f8",
+      "roles": [
+        "Arg0",
+        "Arg1"
+      ],
+      "entities": [
+        "c9345923:s2:e1",
+        "c9345923:s2:e13"
+      ],
+      "values": [
+        "study",
+        "multinomial_logistic_regression_model"
+      ],
+      "excerpt": "Subjects rated 6 study-specific viewpoint questions about the body positivity movement on a 5pt Likert scale."
+    },
+    {
+      "atom": "(: adjusted_confounder (AdjustedFor multinomial_logistic_regression_model relevant_confounder) (STV 1.0 1.0))",
+      "expr": [
+        "AdjustedFor",
+        "multinomial_logistic_regression_model",
+        "relevant_confounder"
+      ],
+      "batch": 2,
+      "frame": "c9345923:s2:f9",
+      "roles": [
+        "AnalysisSource",
+        "Covariate"
+      ],
+      "entities": [
+        "c9345923:s2:e13",
+        "c9345923:s2:e14"
+      ],
+      "values": [
+        "multinomial_logistic_regression_model",
+        "relevant_confounder"
+      ],
+      "excerpt": "ANALYSIS: Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    },
+    {
+      "atom": "(: assessed_objective (AssessedAssociation multinomial_logistic_regression_model objective_weight_status body_positivity_movement_perception) (STV 1.0 1.0))",
+      "expr": [
+        "AssessedAssociation",
+        "multinomial_logistic_regression_model",
+        "objective_weight_status",
+        "body_positivity_movement_perception"
+      ],
+      "batch": 2,
+      "frame": "c9345923:s2:f10",
+      "roles": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "entities": [
+        "c9345923:s2:e13",
+        "c9345923:s2:e15",
+        "c9345923:s2:e17"
+      ],
+      "values": [
+        "multinomial_logistic_regression_model",
+        "objective_weight_status",
+        "body_positivity_movement_perception"
+      ],
+      "excerpt": "ANALYSIS: Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    },
+    {
+      "atom": "(: assessed_perceived (AssessedAssociation multinomial_logistic_regression_model perceived_weight_status body_positivity_movement_perception) (STV 1.0 1.0))",
+      "expr": [
+        "AssessedAssociation",
+        "multinomial_logistic_regression_model",
+        "perceived_weight_status",
+        "body_positivity_movement_perception"
+      ],
+      "batch": 2,
+      "frame": "c9345923:s2:f11",
+      "roles": [
+        "Arg0",
+        "Arg1",
+        "Arg2"
+      ],
+      "entities": [
+        "c9345923:s2:e13",
+        "c9345923:s2:e18",
+        "c9345923:s2:e17"
+      ],
+      "values": [
+        "multinomial_logistic_regression_model",
+        "perceived_weight_status",
+        "body_positivity_movement_perception"
+      ],
+      "excerpt": "ANALYSIS: Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    }
+  ]
+}

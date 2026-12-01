@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-30T10:42:32.176914+00:00",
+  "files": {
+    "protocol.md": "a50c2287a3965a98be86e281d58d09f91fbd8c95a3a956e5dc1fd49abb69d2b4",
+    "inventory.txt": "621bbd86773e3a40b2a5483e4673d5f555ab887edd57a9bc8e00c217e38b246e",
+    "checker.txt": "fdd6093dcfd36eec0392d197b8e431a4f29ca532da21ddfa290c6b730d4b9640",
+    "reference.txt": "2bdfd5dfe0eec0c4e3d54236b14a9fdbb454e65314831030f90e973f5520f7c4",
+    "select_studies.py": "4d5b5fa88f70d6953c28f5f1a65200aaf36ef39f5d63d47c2da29fb32b98728d"
+  },
+  "extractor": "80191c18702a44341848a002995c539e53bfe384",
+  "hint": true,
+  "model": "moonshotai/kimi-k3",
+  "temperature": 0,
+  "max_tokens": 8000
+}

@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-27T08:15:14.042269+00:00",
+  "model": {
+    "model": "moonshotai/kimi-k3",
+    "temperature": 0,
+    "max_tokens": 15000,
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "scope": "All 16 study-relation cells. Mask evidence links; keep primary role and link judgments. Reassess semantic fidelity and unsupported assertions.",
+  "inputs": {
+    "fidelity.txt": "21c8a5654cf50f257f5cb34674a042f2d554d80659f9c714ab0cbf615b908a21",
+    "independent.py": "50b7434c7059f37da75a3cfb454bd1338bf2bf064cd533c2e876fc8a6bb55969",
+    "scores.json": "3691c03ba8259e85261a2822aebd884a97df8d66c2532f17164e772e794e3f33",
+    "inventory.json": "5c286b543ece74939046806982913ece5f5c7ed4a9307a946604854620e426ae",
+    "separate_results.py": "8f274e7cbfe7e53b1a7d2f6931b98845128a6048e429a081861420db9bc3ee9a",
+    "36401756.packet.json": "541564fca080aa26c81002d63ed2a1698fe3e0b94382133d370fc769be717d1b",
+    "32106087.packet.json": "1c8856bffe506c290185ea735e1546984df36574d3cff84dcd886f7af0086fa5",
+    "36600934.packet.json": "4c810b74384ec551937c6c4f25421030bb10fc326d61a3ce7823e8130e39d99c",
+    "38701123.packet.json": "8ce9f61ae4add63b66157dd7ce69086c08386ac63b8230e122a7f0ef44c8b1e3",
+    "39443631.packet.json": "1590524a4d744792317826259745330a7202e37f04f49c19e91053d8fb4fae5e",
+    "32562557.packet.json": "9d672214bf9ee848970216b543367f5b9766d400d17eaf9f475dad52ecfa5154",
+    "37293461.packet.json": "9979b35b85b1187d6093095f0113aecdba6a54cf0ac514148009529d0f26e471",
+    "34012495.packet.json": "eb1a6fc3b5cf05a548f8293b18610f9f619bcfa15c38655b6a37b37678559017"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "rows": [
+    {
+      "id": "T01",
+      "level": "shared",
+      "used": [
+        "q2"
+      ],
+      "clauses": [
+        "on multivariate cox regression analysis, including the components",
+        "high rwt was independently associated with ischaemic stroke/se"
+      ],
+      "excerpts": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T02",
+      "level": "direct",
+      "used": [
+        "q2"
+      ],
+      "clauses": [
+        "on multivariate cox regression analysis, including the components",
+        "high rwt was independently associated with ischaemic stroke/se"
+      ],
+      "excerpts": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T03",
+      "level": "direct",
+      "used": [
+        "q2"
+      ],
+      "clauses": [
+        "on multivariate cox regression analysis, including the components",
+        "high rwt was independently associated with ischaemic stroke/se"
+      ],
+      "excerpts": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T04",
+      "level": "direct",
+      "used": [
+        "q2"
+      ],
+      "clauses": [
+        "on multivariate cox regression analysis, including the components",
+        "high rwt was independently associated with ischaemic stroke/se"
+      ],
+      "excerpts": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47)."
+      ]
+    },
+    {
+      "id": "T05",
+      "level": "missing",
+      "used": [],
+      "clauses": [
+        "rwt above the median",
+        "in the high-rwt group [unadjusted hazard ratio (hr), 1.91"
+      ],
+      "excerpts": []
+    },
+    {
+      "id": "T06",
+      "level": "shared",
+      "used": [
+        "q2",
+        "q3"
+      ],
+      "clauses": [
+        "rwt above the median",
+        "on multivariate cox regression analysis",
+        "ischaemic stroke/se (adjusted hr, 1.81"
+      ],
+      "excerpts": [
+        "On multivariate Cox regression analysis, including the components of CHA2DS2-VASc score, left atrial diameter, oral anticoagulant prescription at baseline, and type of AF, high RWT was independently associated with ischaemic stroke/SE (adjusted HR, 1.81; 95% CI, 1.34-2.47).",
+        "The high-RWT group (RWT above the median) was more often female, older, and had higher systolic blood pressure, CHADS2 and CHA2DS2-VASc scores, as compared with low-RWT group."
+      ]
+    },
+    {
+      "id": "T07",
+      "level": "direct",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "in kaplan-meier analysis, ordinal rwt quartiles stratified the incidence of ischaemic stroke/se"
+      ],
+      "excerpts": [
+        "In Kaplan-Meier analysis, ordinal RWT quartiles stratified the incidence of ischaemic stroke/SE."
+      ]
+    }
+  ]
+}

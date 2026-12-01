@@ -1,0 +1,17 @@
+pmid	relation	studies	complete	batches	unreadable	targets	accepted_exact_atoms	eligible	outputs	specific_targets	alternative_frames	alternative_only_targets	missing_targets	upstream_atoms_without_frame	x_roles	x_wrong	x_unsupported	x_paper	x_faithful	x_specific	y_roles	y_wrong	y_unsupported	y_paper	y_faithful	y_specific	link_correct	exact_link_correct	paper_link_correct	missing_link	nonsupporting_link	coverage_gains	added_faithful	lost_faithful	new_unsupported	collateral_changes
+36401756	SampleSize	1	1	2	0	2	0	0	1	1	1	1	1	0	0	0	0	1	1	0	0	0	0	1	1	0	0	0	0	0	1	0	0	0	0	0
+36401756	AdjustedFor	1	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+38701123	SampleSize	1	1	3	0	1	0	0	1	0	1	1	0	0	0	0	0	1	1	0	0	0	0	1	1	0	1	0	1	0	0	0	0	0	0	0
+38701123	AdjustedFor	1	1	3	0	3	3	3	3	3	0	0	0	0	3	0	0	3	3	3	3	0	0	3	3	3	3	3	3	0	0	0	0	0	0	0
+36600934	SampleSize	1	1	4	0	2	0	0	2	2	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0
+36600934	AdjustedFor	1	1	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+32106087	SampleSize	1	1	5	0	2	0	0	2	2	2	2	0	0	0	0	0	2	2	2	0	0	0	2	2	2	2	0	2	0	0	0	0	0	0	0
+32106087	AdjustedFor	1	1	5	0	8	0	0	0	8	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+37293461	SampleSize	1	1	4	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0
+37293461	AdjustedFor	1	1	4	0	2	0	0	0	2	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+34012495	SampleSize	1	1	4	0	2	0	0	2	1	2	2	0	0	0	0	1	1	1	1	0	0	1	1	1	1	1	0	1	0	1	0	0	0	0	0
+34012495	AdjustedFor	1	1	4	0	1	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+39443631	SampleSize	1	1	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+39443631	AdjustedFor	1	1	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+32562557	SampleSize	1	1	3	0	1	1	1	1	0	0	0	0	0	0	0	0	1	1	0	1	0	0	1	1	0	1	1	1	0	0	1	0	0	0	0
+32562557	AdjustedFor	1	1	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0

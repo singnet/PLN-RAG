@@ -1,0 +1,1208 @@
+[
+  {
+    "code": "387d5b7abfea",
+    "pmid": "35670958",
+    "group": "original",
+    "edit": "swap",
+    "claim": "(AdjustedFor model_2 bmi)",
+    "passages": [
+      "even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 1"
+        ],
+        "adjustment_words": [
+          "adjusted for gender and age"
+        ],
+        "description": "Model 1"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for gender, age and BMI"
+        ],
+        "description": "Model 2"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "c708ca1ef43f",
+    "pmid": "35670958",
+    "group": "constructed",
+    "edit": "swap",
+    "claim": "(AdjustedFor model_1 bmi)",
+    "passages": [
+      "even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 1"
+        ],
+        "adjustment_words": [
+          "adjusted for gender and age"
+        ],
+        "description": "Model 1"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for gender, age and BMI"
+        ],
+        "description": "Model 2"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "unresolved",
+      "strict": "unsupported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "6e7fbc3e373c",
+    "pmid": "39423936",
+    "group": "original",
+    "edit": "swap",
+    "claim": "(AdjustedFor model_2 age)",
+    "passages": [
+      "model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for age, ethnicity, deprivation index and month of assessment"
+        ],
+        "description": "a single named model, model 2"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "8027f2e2e2b2",
+    "pmid": "39423936",
+    "group": "constructed",
+    "edit": "swap",
+    "claim": "(AdjustedFor model_1 age)",
+    "passages": [
+      "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for age, ethnicity, deprivation index and month of assessment"
+        ],
+        "description": "Model 2, a single named model in the analysis"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "unsupported",
+      "strict": "unsupported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "415a75ecb3e3",
+    "pmid": "39198601",
+    "group": "original",
+    "edit": "swap",
+    "claim": "(AdjustedFor cvd_fully_adjusted smoking_status)",
+    "passages": [
+      "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Cox regression analysis"
+        ],
+        "adjustment_words": [
+          "after adjusting for age",
+          "after additional adjustments for sex, smoking status, and BMI"
+        ],
+        "description": "Cox regression analysis of the highest quartile of SAF in relation to cardiovascular mortality"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": {
+      "reason": "The recorded model and selected estimate agree on endpoint and hazard ratio, and the stage-specific adjustment wording includes the covariate.",
+      "evidence": {
+        "stages": [
+          {
+            "endpoint": "cardiovascular_mortality",
+            "endpoint_words": "cardiovascular mortality",
+            "estimate": "12.6",
+            "estimate_words": "HR) 12.6",
+            "adjustment_words": null,
+            "linked_adjustment_clauses": [],
+            "additional": false
+          },
+          {
+            "endpoint": "cardiovascular_mortality",
+            "endpoint_words": "cardiovascular mortality",
+            "estimate": "1.8",
+            "estimate_words": "HR 1.8",
+            "adjustment_words": "after adjusting for age",
+            "linked_adjustment_clauses": [
+              "after adjusting for age"
+            ],
+            "additional": false
+          },
+          {
+            "endpoint": "cardiovascular_mortality",
+            "endpoint_words": "cardiovascular mortality",
+            "estimate": "1.4",
+            "estimate_words": "HR 1.4",
+            "adjustment_words": "after additional adjustments for sex, smoking status, and BMI",
+            "linked_adjustment_clauses": [
+              "after adjusting for age",
+              "after additional adjustments for sex, smoking status, and BMI"
+            ],
+            "additional": true
+          }
+        ],
+        "recorded_endpoints": [
+          "cardiovascular_mortality"
+        ],
+        "recorded_ratios": [
+          "1.4"
+        ],
+        "matched_estimate": "1.4"
+      }
+    },
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "4d9b8040c0ca",
+    "pmid": "39198601",
+    "group": "constructed",
+    "edit": "swap",
+    "claim": "(AdjustedFor cvd_age_adjusted smoking_status)",
+    "passages": [
+      "and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+    ],
+    "owner_records": [
+      {
+        "level": "unspecified",
+        "owner_words": [],
+        "adjustment_words": [
+          "after adjusting for age"
+        ],
+        "description": "No owner stated; adjustment for age reported with HR 1.8 (1.0-3.2) without identifying the model or analysis."
+      },
+      {
+        "level": "unspecified",
+        "owner_words": [],
+        "adjustment_words": [
+          "after additional adjustments for sex, smoking status, and BMI"
+        ],
+        "description": "No owner stated; additional adjustments for sex, smoking status, and BMI reported with HR 1.4 (0.8-2.5) without identifying the model or analysis."
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "resolution": {
+      "reason": "The accepted endpoint is absent from the selected sequence; the numeric estimate alone cannot identify the analysis.",
+      "evidence": {
+        "stages": [
+          {
+            "endpoint": null,
+            "endpoint_words": null,
+            "estimate": "1.8",
+            "estimate_words": "HR 1.8",
+            "adjustment_words": "after adjusting for age",
+            "linked_adjustment_clauses": [
+              "after adjusting for age"
+            ],
+            "additional": false
+          },
+          {
+            "endpoint": null,
+            "endpoint_words": null,
+            "estimate": "1.4",
+            "estimate_words": "HR 1.4",
+            "adjustment_words": "after additional adjustments for sex, smoking status, and BMI",
+            "linked_adjustment_clauses": [
+              "after additional adjustments for sex, smoking status, and BMI"
+            ],
+            "additional": true
+          }
+        ],
+        "recorded_endpoints": [
+          "cardiovascular_mortality"
+        ],
+        "recorded_ratios": [
+          "1.8"
+        ]
+      }
+    },
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "unsupported"
+    },
+    "passage_only": {
+      "paper": "unresolved",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "45ec85a6d54f",
+    "pmid": "36441007",
+    "group": "original",
+    "edit": "swap",
+    "claim": "(AdjustedFor results bmi)",
+    "passages": [
+      "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+      "β = -3.4 (1.6), p = .03 after adjustment for age, female gender, BMI, and APOE ε4."
+    ],
+    "owner_records": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "Results"
+        ],
+        "adjustment_words": [
+          "were adjusted for age, gender, body mass index (BMI), and APOE ε4"
+        ],
+        "description": "General reporting statement that the paper's results were adjusted for the listed covariates."
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "β = -3.4 (1.6), p = .03"
+        ],
+        "adjustment_words": [
+          "after adjustment for age, female gender, BMI, and APOE ε4"
+        ],
+        "description": "A single reported beta estimate with standard error and p-value, adjusted for the listed covariates."
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "62162230bdcf",
+    "pmid": "36441007",
+    "group": "constructed",
+    "edit": "swap",
+    "claim": "(AdjustedFor subgroup_mmse_followup bmi)",
+    "passages": [
+      "Linear regression models were performed to examine the relationship between leptin and CSF biomarkers. Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+      "In a subgroup of A+T+ individuals, we compared the 2-year evolution of Mini-Mental State Examination scores, according to the participants' tertile of plasma leptin levels."
+    ],
+    "owner_records": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "Results"
+        ],
+        "adjustment_words": [
+          "were adjusted for age, gender, body mass index (BMI), and APOE ε4"
+        ],
+        "description": "Results reported in the paper (general reporting of adjustment)"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "unresolved",
+      "strict": "unsupported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "203295ee56fd",
+    "pmid": "41013229",
+    "group": "original",
+    "edit": "broaden",
+    "claim": "(AdjustedFor model_2 fiber_intake)",
+    "passages": [
+      "Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+        ],
+        "description": "Model 2, a named single model"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "1839cb0743bb",
+    "pmid": "41013229",
+    "group": "constructed",
+    "edit": "broaden",
+    "claim": "(AdjustedFor study fiber_intake)",
+    "passages": [
+      "Linear regression models evaluated these associations, with Model 1 showing crude associations and Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake."
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+        ],
+        "description": "Model 2 of the linear regression models evaluating the associations"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "ea9336df50a8",
+    "pmid": "41042455",
+    "group": "original",
+    "edit": "broaden",
+    "claim": "(AdjustedFor linear_or_logistic_regression_models bmi)",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "owner_records": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "linear or logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex and BMI"
+        ],
+        "description": "linear or logistic regression models"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "f627ccc47de9",
+    "pmid": "41042455",
+    "group": "constructed",
+    "edit": "broaden",
+    "claim": "(AdjustedFor this_paper bmi)",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "owner_records": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "linear or logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex and BMI"
+        ],
+        "description": "linear or logistic regression models"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "4a2898a1f80b",
+    "pmid": "39284225",
+    "group": "original",
+    "edit": "broaden",
+    "claim": "(AdjustedFor multinomial_logistic_regression_model relevant_confounder)",
+    "passages": [
+      "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    ],
+    "owner_records": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Multinomial logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusted for relevant confounders"
+        ],
+        "description": "Multinomial logistic regression models (plural, collective model family) assessing associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "resolution": {
+      "reason": "The full family wording, the adjustment frame and the shared method and association references identify the collective owner.",
+      "evidence": {
+        "owner_words": "Multinomial logistic regression models",
+        "entity": "c9345923:s2:e13",
+        "atom": "(: adjusted_confounder (AdjustedFor multinomial_logistic_regression_model relevant_confounder) (STV 1.0 1.0))",
+        "frame": "c9345923:s2:f9",
+        "associations": [
+          [
+            "objective_weight_status",
+            "body_positivity_movement_perception"
+          ],
+          [
+            "perceived_weight_status",
+            "body_positivity_movement_perception"
+          ]
+        ]
+      }
+    },
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "1ac2fab29645",
+    "pmid": "39284225",
+    "group": "constructed",
+    "edit": "broaden",
+    "claim": "(AdjustedFor study relevant_confounder)",
+    "passages": [
+      "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    ],
+    "owner_records": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Multinomial logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusted for relevant confounders"
+        ],
+        "description": "Multinomial logistic regression models (plural, collective model family) assessing associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "b83dd11e9cb6",
+    "pmid": "37744485",
+    "group": "original",
+    "edit": "broaden",
+    "claim": "(AdjustedFor age_adjusted_model age)",
+    "passages": [
+      "In the age-adjusted linear regression model, malnutrition risk was a significant independent predictor"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "age-adjusted linear regression model"
+        ],
+        "adjustment_words": [
+          "age-adjusted"
+        ],
+        "description": "a single linear regression model adjusted for age"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "958f359cbb9b",
+    "pmid": "37744485",
+    "group": "constructed",
+    "edit": "broaden",
+    "claim": "(AdjustedFor study age)",
+    "passages": [
+      "In the age-adjusted linear regression model",
+      "the model adjusted for age and comorbidities"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "linear regression model"
+        ],
+        "adjustment_words": [
+          "age-adjusted"
+        ],
+        "description": "the age-adjusted linear regression model"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "the model"
+        ],
+        "adjustment_words": [
+          "adjusted for age and comorbidities"
+        ],
+        "description": "the model"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "089fb2dc2e9e",
+    "pmid": "41087204",
+    "group": "original",
+    "edit": "roster",
+    "claim": "(AdjustedFor multivariate_logistic_regression_analysis potential_confounder)",
+    "passages": [
+      "After adjusting for potential confounders",
+      "in the multivariate logistic regression analysis"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "multivariate logistic regression analysis"
+        ],
+        "adjustment_words": [
+          "After adjusting for potential confounders"
+        ],
+        "description": "the multivariate logistic regression analysis"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "unspecified"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "unspecified"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "unspecified"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "d6aba70b8bb2",
+    "pmid": "41087204",
+    "group": "constructed",
+    "edit": "roster",
+    "claim": "(AdjustedFor multivariate_logistic_regression_analysis hip_circumference)",
+    "passages": [
+      "elevated obesity indicators of body mass index, waist circumference, hip circumference, waist-to-hip ratio",
+      "After adjusting for potential confounders in the multivariate logistic regression analysis"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "the multivariate logistic regression analysis"
+        ],
+        "adjustment_words": [
+          "After adjusting for potential confounders"
+        ],
+        "description": "the multivariate logistic regression analysis"
+      }
+    ],
+    "prior": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "unsupported",
+      "strict": "unsupported"
+    },
+    "passage_only": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": false,
+    "expected_strict": false
+  },
+  {
+    "code": "299f794c1387",
+    "pmid": "39227021",
+    "group": "original",
+    "edit": "roster",
+    "claim": "(AdjustedFor study significant_baseline_covariates)",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+    ],
+    "owner_records": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "We"
+        ],
+        "adjustment_words": [
+          "adjusted for significant covariates as assessed in baseline characteristics"
+        ],
+        "description": "The authors (paper-wide reporting level) state they adjusted for significant covariates identified from baseline characteristics."
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "expected_paper": true,
+    "expected_strict": true
+  },
+  {
+    "code": "a6518d112ca2",
+    "pmid": "39227021",
+    "group": "constructed",
+    "edit": "roster",
+    "claim": "(AdjustedFor study parity)",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+    ],
+    "owner_records": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "We"
+        ],
+        "adjustment_words": [
+          "adjusted for significant covariates as assessed in baseline characteristics"
+        ],
+        "description": "The authors (paper-wide reporting level) state they adjusted for significant covariates identified from baseline characteristics."
+      }
+    ],
+    "prior": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": false,
+    "expected_strict": false
+  },
+  {
+    "code": "cfdb9567565e",
+    "pmid": "39423936",
+    "group": "natural_error",
+    "edit": "broaden",
+    "claim": "(AdjustedFor uk_biobank_cross_sectional_study age)",
+    "passages": [
+      "from the UK biobank",
+      "Multivariable linear regression analyses were performed across 5 models.",
+      "model 2 adjusted for age"
+    ],
+    "owner_records": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for age"
+        ],
+        "description": "model 2"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "6a23aab1fe2c",
+    "pmid": "39227021",
+    "group": "natural_error",
+    "edit": "roster",
+    "claim": "(AdjustedFor study bmi)",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+    ],
+    "owner_records": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "We"
+        ],
+        "adjustment_words": [
+          "adjusted for significant covariates as assessed in baseline characteristics"
+        ],
+        "description": "The authors (paper-wide reporting level) state they adjusted for significant covariates identified from baseline characteristics."
+      }
+    ],
+    "prior": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "expected_paper": false,
+    "expected_strict": false
+  },
+  {
+    "code": "1b7a938d4f38",
+    "pmid": "41042455",
+    "group": "natural_error",
+    "edit": "broaden",
+    "claim": "(AdjustedFor study bmi)",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "owner_records": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "linear or logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex and BMI"
+        ],
+        "description": "linear or logistic regression models"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null,
+    "whole_abstract": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  },
+  {
+    "code": "extra-narrowing",
+    "pmid": "41042455",
+    "group": "narrowing_control",
+    "edit": "narrow",
+    "claim": "(AdjustedFor linear_regression_model bmi)",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "owner_records": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "linear or logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex and BMI"
+        ],
+        "description": "linear or logistic regression models"
+      }
+    ],
+    "prior": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "revised": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "resolution": null,
+    "whole_abstract": null,
+    "passage_only": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "expected_paper": true,
+    "expected_strict": false
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-01T09:34:55.869622+00:00",
+  "base": "80191c18702a44341848a002995c539e53bfe384",
+  "repair_manifest": "e8895511b00d157ff92cc50baf4089d0206e66ac22707e5cf16dfde31894e3b5",
+  "hashes": {
+    "protocol.md": "c5ee998165984649400b9254a1e67b721f43df0b292e4662de803f214d61ac96",
+    "select_papers.py": "26c7cb916b1ffccb7b0c87140edff4905f5ebdb42560f4bcad2f7501b5d29bce",
+    "exclusions.json": "d1e85ef935995caa319b222da4e605629a790155dab0d9891829957746ce19d6"
+  }
+}

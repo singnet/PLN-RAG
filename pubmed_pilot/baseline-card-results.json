@@ -1,0 +1,110 @@
+{
+  "baseline_capture_revision": "bf11ad37bde3915dbad4367c50b43857ceac6419",
+  "development_abstracts": 22,
+  "study_groups_by_split": {
+    "development": 21,
+    "reserved": 8
+  },
+  "ingest_seconds": 2037.55,
+  "abstracts_per_ingest_hour": 38.87,
+  "machine_audit_two_narrow_targets": {
+    "decisions": {
+      "usable": 7,
+      "needs_correction": 2,
+      "unavailable": 1,
+      "derivation_required": 2
+    },
+    "errors": {
+      "unbound_roles": 1,
+      "no_frame": 1,
+      "lost_qualifier": 1
+    },
+    "usable_target_claims_per_development_abstract": 0.318
+  },
+  "extra_machine_error_probes": {
+    "lost_qualifier": 3
+  },
+  "machine_full_output_audit": {
+    "reviewed_abstracts": 22,
+    "distinct_usable_claims": 296,
+    "usable_by_paper": {
+      "20724214": 30,
+      "23674938": 18,
+      "31978864": 23,
+      "39718197": 17,
+      "26825862": 31,
+      "38475742": 27,
+      "27821075": 13,
+      "29660392": 9,
+      "35545760": 0,
+      "36705720": 12,
+      "34645964": 6,
+      "35783581": 3,
+      "37656329": 13,
+      "31943000": 12,
+      "33713556": 15,
+      "32811454": 33,
+      "10589322": 3,
+      "3374805": 0,
+      "21391105": 18,
+      "9604040": 12,
+      "3371011": 0,
+      "9106836": 1
+    },
+    "decision_groups_by_primary_category": {
+      "retained": 296,
+      "lost_qualifier": 119,
+      "numeric_representation": 45,
+      "unbound_roles": 46,
+      "overgeneralization": 6,
+      "assertion_status": 44,
+      "support_or_repeat": 83,
+      "unverified_derivation": 4,
+      "mistaken_identity": 15,
+      "no_frame": 7
+    },
+    "accepted_outputs_without_payload": 118,
+    "accepted_outputs_checked": 813,
+    "usable_claims_per_audited_abstract": 13.454545454545455
+  },
+  "owner_oversight": {
+    "method": "AI-led source review with owner spot-checks",
+    "owner": "Bereket Legesse",
+    "owner_report": "The first item looked good. The owner requested AI-led detailed review with personal oversight.",
+    "spot_checks_reported": 1,
+    "confirmed_pmid": null,
+    "measured_oversight_minutes": null
+  },
+  "human_review": {
+    "required_for_revised_protocol": false,
+    "reviewed_abstracts": 0,
+    "pending_pmids": [
+      "20724214",
+      "23674938",
+      "31978864",
+      "39718197",
+      "26825862",
+      "38475742",
+      "27821075",
+      "29660392",
+      "35545760",
+      "36705720",
+      "34645964",
+      "35783581",
+      "37656329",
+      "31943000",
+      "33713556",
+      "32811454",
+      "10589322",
+      "3374805",
+      "21391105",
+      "9604040",
+      "3371011",
+      "9106836"
+    ],
+    "distinct_usable_claims": null,
+    "usable_claims_per_reviewed_abstract": null,
+    "active_minutes_per_reviewed_abstract": null,
+    "error_counts": null
+  }
+}

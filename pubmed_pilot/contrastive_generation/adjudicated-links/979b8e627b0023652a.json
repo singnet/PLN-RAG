@@ -1,0 +1,44 @@
+[
+  {
+    "id": "T01",
+    "level": "direct",
+    "used": [
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression analysis (linear and logistic)",
+      "adjusted for age, sex, and time since death"
+    ],
+    "excerpts": [
+      "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+    ]
+  },
+  {
+    "id": "T02",
+    "level": "direct",
+    "used": [
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression analysis (linear and logistic)",
+      "adjusted for age, sex, and time since death"
+    ],
+    "excerpts": [
+      "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+    ]
+  },
+  {
+    "id": "T03",
+    "level": "direct",
+    "used": [
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression analysis (linear and logistic)",
+      "adjusted for age, sex, and time since death"
+    ],
+    "excerpts": [
+      "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+    ]
+  }
+]

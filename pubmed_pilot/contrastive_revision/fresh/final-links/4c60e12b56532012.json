@@ -1,0 +1,84 @@
+{
+  "rows": [
+    {
+      "id": "T01",
+      "level": "shared",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "lower bmi and weight remained significantly associated with narrow angle after adjustment",
+        "height"
+      ],
+      "excerpts": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education."
+      ]
+    },
+    {
+      "id": "T02",
+      "level": "shared",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "lower bmi and weight remained significantly associated with narrow angle after adjustment",
+        "age"
+      ],
+      "excerpts": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education."
+      ]
+    },
+    {
+      "id": "T03",
+      "level": "direct",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "lower bmi and weight remained significantly associated with narrow angle after adjustment",
+        "sex"
+      ],
+      "excerpts": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education."
+      ]
+    },
+    {
+      "id": "T04",
+      "level": "shared",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "lower bmi and weight remained significantly associated with narrow angle after adjustment",
+        "axial ocular biometric measures"
+      ],
+      "excerpts": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education."
+      ]
+    },
+    {
+      "id": "T05",
+      "level": "shared",
+      "used": [
+        "q1"
+      ],
+      "clauses": [
+        "lower bmi and weight remained significantly associated with narrow angle after adjustment",
+        "education"
+      ],
+      "excerpts": [
+        "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education."
+      ]
+    },
+    {
+      "id": "T06",
+      "level": "missing",
+      "used": [],
+      "clauses": [
+        "in analyses stratified by sex",
+        "association between bmi and narrow angle"
+      ],
+      "excerpts": []
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a24",
+        "a16",
+        "a23"
+      ],
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "reason": "LMMs estimate both acute change and post-HL annual rate while adjusting for pre-HL trajectories."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a4"
+      ],
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "reason": "Baseline covariates stated as a class with no individual members; atom preserves the class qualifier."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a24"
+      ],
+      "claim": "linear mixed-effects models adjusted for pre-HL depressive trajectories",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a4"
+      ],
+      "claim": "linear mixed-effects models adjusted for baseline covariates (class, no members)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a16"
+      ],
+      "claim": "LMMs estimate annual rate of change post-HL",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a23"
+      ],
+      "claim": "LMMs estimate acute change at HL onset",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a5"
+      ],
+      "claim": "post-HL annual rate of change estimate 0.013/year",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "(β = 0.013/year; 95 % CI: 0.005 to 0.022)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a21"
+      ],
+      "claim": "post-HL annual rate CI lower 0.005",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "(β = 0.013/year; 95 % CI: 0.005 to 0.022)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a1"
+      ],
+      "claim": "post-HL annual rate CI upper 0.022",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "(β = 0.013/year; 95 % CI: 0.005 to 0.022)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a9"
+      ],
+      "claim": "post-HL annual rate acceleration significant",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "there was a sustained acceleration in the annual rate of increase in depressive symptoms post-HL"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a18"
+      ],
+      "claim": "acute change at HL onset estimate 0.234",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "(β = 0.234; 95 % CI: 0.184 to 0.283)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a6"
+      ],
+      "claim": "acute change CI lower 0.184",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "(β = 0.234; 95 % CI: 0.184 to 0.283)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a11"
+      ],
+      "claim": "acute change CI upper 0.283",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "(β = 0.234; 95 % CI: 0.184 to 0.283)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a22"
+      ],
+      "claim": "acute increase at HL onset significant",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "a significant acute increase in depressive symptoms was observed"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a13"
+      ],
+      "claim": "incident HL associated with immediate increase in depressive symptoms",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Incident HL is associated with an immediate increase"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a12"
+      ],
+      "claim": "incident HL associated with long-term progression in depressive symptoms",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Incident HL is associated with an immediate increase and a long-term progress in depressive symptoms"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "HL-depressive symptom association independent of pre-onset trajectories",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "independent of pre-onset trajectories"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a26"
+      ],
+      "claim": "no significant pre-HL difference in annual depressive symptom change between incident-HL and HL-free groups",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "the annual increase in depressive symptoms did not differ significantly between those who developed HL and those who remained free of HL"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a19"
+      ],
+      "claim": "hearing loss is a risk factor for depressive symptoms",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "hearing loss (HL) is a known risk factor for depressive symptoms"
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a2",
+    "a3",
+    "a7",
+    "a8",
+    "a10",
+    "a14",
+    "a15",
+    "a17",
+    "a25",
+    "a27"
+  ]
+}

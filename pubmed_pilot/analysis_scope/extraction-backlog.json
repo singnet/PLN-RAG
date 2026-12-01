@@ -1,0 +1,48 @@
+[
+  {
+    "issue": "EXTRACT-33586840-T02",
+    "pmid": "33586840",
+    "stage": "extraction",
+    "status": "open",
+    "source": {
+      "id": "T02",
+      "scope": "group",
+      "stage_or_group": "hairdressers",
+      "count": "384",
+      "unit": "people",
+      "quote": "This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India.",
+      "cluster": "analysis"
+    },
+    "regression": "The group and count are explicitly represented, separately for each group, alongside the overall count of 768.",
+    "first_observed": "Raw generation omitted the subgroup counts.",
+    "batch": 1,
+    "raw_contains_384": false,
+    "accepted_contains_384": false,
+    "preserved_total": [
+      "(: study_subject_count (StudySubjectCount study_1 768) (STV 1.0 1.0))"
+    ]
+  },
+  {
+    "issue": "EXTRACT-33586840-T03",
+    "pmid": "33586840",
+    "stage": "extraction",
+    "status": "open",
+    "source": {
+      "id": "T03",
+      "scope": "group",
+      "stage_or_group": "control subjects",
+      "count": "384",
+      "unit": "people",
+      "quote": "This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India.",
+      "cluster": "analysis"
+    },
+    "regression": "The group and count are explicitly represented, separately for each group, alongside the overall count of 768.",
+    "first_observed": "Raw generation omitted the subgroup counts.",
+    "batch": 1,
+    "raw_contains_384": false,
+    "accepted_contains_384": false,
+    "preserved_total": [
+      "(: study_subject_count (StudySubjectCount study_1 768) (STV 1.0 1.0))"
+    ]
+  }
+]

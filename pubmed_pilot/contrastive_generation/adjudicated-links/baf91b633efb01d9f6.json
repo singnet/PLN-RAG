@@ -1,0 +1,152 @@
+[
+  {
+    "id": "T01",
+    "level": "shared",
+    "used": [
+      "q1",
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": [
+      "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+      "Our primary objectives were to compare the incidence of cancer (1998-2017); the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curativ ith stratification for the receipt of any treatment with curative intent."
+    ]
+  },
+  {
+    "id": "T02",
+    "level": "shared",
+    "used": [
+      "q1",
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": [
+      "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+      "Our primary objectives were to compare the incidence of cancer (1998-2017); the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curativ ith stratification for the receipt of any treatment with curative intent."
+    ]
+  },
+  {
+    "id": "T03",
+    "level": "shared",
+    "used": [
+      "q1",
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": [
+      "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+      "Our primary objectives were to compare the incidence of cancer (1998-2017); the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curativ ith stratification for the receipt of any treatment with curative intent."
+    ]
+  },
+  {
+    "id": "T04",
+    "level": "shared",
+    "used": [
+      "q1",
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": [
+      "Matching was done in a 1:5 ratio according to 5-year age group, gender, diagnosis year, cancer site, and disease stage.",
+      "Our primary objectives were to compare the incidence of cancer (1998-2017); the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curativ ith stratification for the receipt of any treatment with curative intent."
+    ]
+  },
+  {
+    "id": "T05",
+    "level": "direct",
+    "used": [
+      "q2"
+    ],
+    "required_source_clauses": [
+      "regression adjusted for matching variables"
+    ],
+    "excerpts": [
+      "Our primary objectives were to compare the incidence of cancer (1998-2017); the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curativ ith stratification for the receipt of any treatment with curative intent."
+    ]
+  },
+  {
+    "id": "T06",
+    "level": "missing",
+    "used": [],
+    "required_source_clauses": [
+      "hazards model adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": []
+  },
+  {
+    "id": "T07",
+    "level": "missing",
+    "used": [],
+    "required_source_clauses": [
+      "hazards model adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": []
+  },
+  {
+    "id": "T08",
+    "level": "missing",
+    "used": [],
+    "required_source_clauses": [
+      "hazards model adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": []
+  },
+  {
+    "id": "T09",
+    "level": "missing",
+    "used": [],
+    "required_source_clauses": [
+      "hazards model adjusted for matching variables",
+      "matching was done in a 1:5 ratio"
+    ],
+    "excerpts": []
+  },
+  {
+    "id": "T10",
+    "level": "direct",
+    "used": [
+      "q1"
+    ],
+    "required_source_clauses": [
+      "hazards model adjusted for matching variables"
+    ],
+    "excerpts": [
+      "Our primary objectives were to compare the incidence of cancer (1998-2017); the receipt of treatment with curative intent (2012-17 matched cohort), using logistic regression adjusted for matching variables (excluding cancer site) and route to diagnosis; and overall survival following cancer diagnosis (2012-17 matched cohort), using a Cox proportional hazards model adjusted for matching variables (excluding cancer site) and route to diagnosis, with stratification for the receipt of any treatment with curativ ith stratification for the receipt of any treatment with curative intent."
+    ]
+  },
+  {
+    "id": "T11",
+    "level": "missing",
+    "used": [],
+    "required_source_clauses": [
+      "being diagnosed in prison was associated",
+      "adjusted hr"
+    ],
+    "excerpts": []
+  },
+  {
+    "id": "T12",
+    "level": "missing",
+    "used": [],
+    "required_source_clauses": [
+      "being diagnosed in prison was associated",
+      "adjusted hr"
+    ],
+    "excerpts": []
+  }
+]

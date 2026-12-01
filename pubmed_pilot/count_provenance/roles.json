@@ -1,0 +1,14 @@
+{
+  "RecruitmentScope": "study, cohort or recruitment context to which this stage-specific count applies",
+  "EligibleCount": "number satisfying the eligibility stage",
+  "IncludedCount": "number included at the reported stage",
+  "SelectedCount": "number selected, without implying participation",
+  "CountedGroup": "the group whose size is reported",
+  "GroupSize": "reported size of this group",
+  "SampleScope": "sample-bearing context as supplied",
+  "ReportedSize": "reported size of the sample",
+  "SizeDistribution": "sample-size quantity or distribution exactly as supplied, without assuming unique participants",
+  "ParticipantCount": "reported participant count for the indicated sample, preserving the supplied value",
+  "Arg0": "position only",
+  "Arg1": "position only"
+}

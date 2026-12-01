@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-30T07:40:24.470675+00:00",
+  "files": {
+    "semantic.txt": "a1aa27a5d90b976f83f5832fd49576d06683fd76ff822226e2bd7dcada2105a5",
+    "citation.txt": "b58afc9669f5dd4ae72bdc26d5199257a334f3f33f81d54880b36155d983311e",
+    "grade.py": "1615ff45a635ea2e2b5f01e2af1c8fe316caae513c007dcb8d15ad6118efe438"
+  },
+  "method": "Two stateless Kimi evaluations. No excerpts in semantic adjudication. Source citations scored separately; Codex cross-check of complete trace."
+}

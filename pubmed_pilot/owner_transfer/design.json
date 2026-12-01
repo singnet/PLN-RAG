@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-30T13:59:43.904749+00:00",
+  "manifest": "6f4b646f8a6cffe883cd7a53df362221dd8fe3a04198808b89ea24509cb12dcf",
+  "hashes": {
+    "protocol.md": "443a10d7813f3df7d3cbfc57fefdd858e94729ead158c221c9be7577daac3b31",
+    "search_pool.py": "44dbd98c7ab7b7733822637443ca906cc6b7ecf7146e2b47df3878dade362201",
+    "exclusions.json": "192b29a986aec049e23f483e44c189559109bfce62987db4491dae0e7876996d"
+  },
+  "candidate": "d87007e4d183cac2cb0c80f2aefb034125bc104db3dff0336f6735b6b5801948"
+}

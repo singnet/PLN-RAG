@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-30T13:09:25.308033+00:00",
+  "files": {
+    "design.json": "7d857a401b649510c8e3d9ca5140fdee98bebe19308ac2069bab064ef579ac8d",
+    "dev/owner-seal.json": "2c2e42d3d393291aac2441a6fb32d03adba84e6d85535f90acc460a8b4407be8",
+    "owner-review.json": "3a16599e4fe1d49edbee36705274b6dcc112918bb707c6f91ba5bc8de4034915",
+    "owner-identification.tsv": "8ae7ea1e445fff21436129f8b0a30a6136c0dbe592acd69c6b2838a05315d134",
+    "dev/decisions.json": "634f7cb3713a7467f423c7668ee1d836fd9cf5973fc70dba7fda0d5cc7b632c8",
+    "paired.json": "ea3b542754ba848c5fd45aad47084bbb2c50267f6af1908c99aa47b9af988213",
+    "scores.tsv": "223d6b2bc43ae189a424e766de2d6f393e3ceb403645a3ddef245342cf1fd90f",
+    "usage.json": "55499404dc1517693cc44b4d8e947dfab272de77957c6b2c2a488491dfdd12fc",
+    "family-control-key.json": "236457512c0411b99ab2a960ff94328d4f9e8ef93b02853e69a2d2f312624275",
+    "family-control/result.json": "717ca1934941cec4a95c45b7f86c7aa53adb998e78a2f9d7ce1569cab9a07eeb",
+    "results.md": "c834326f879950fe589e31f9816e9ab053d2e4b29cae7cbb2230a1917c08db17"
+  }
+}

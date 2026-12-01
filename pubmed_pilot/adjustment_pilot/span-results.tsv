@@ -1,0 +1,10 @@
+pmid	exact_frames	correct_source_unit	primary_A_faithful	primary_B_faithful	resolved_A_faithful	resolved_B_faithful	resolved_A_correct_pairs	resolved_B_correct_pairs	resolved_additional_faithful	resolved_corrected_errors	resolved_new_unsupported	resolved_wrong_fillers	resolved_lost_faithful
+29358266	0	0	0	0	0	0	0	0	0	0	0	0	0
+41464400	0	0	0	0	0	0	0	0	0	0	0	0	0
+30315130	0	0	0	0	0	0	0	0	0	0	0	0	0
+34271880	0	0	0	0	0	0	0	0	0	0	0	0	0
+40209209	4	0	4	4	4	4	0	4	0	0	0	0	0
+35151629	0	0	0	0	0	0	0	0	0	0	0	0	0
+29176275	0	0	0	0	0	0	0	0	0	0	0	0	0
+31834945	0	0	0	0	0	0	0	0	0	0	0	0	0
+TOTAL	4	0	4	4	4	4	0	4	0	0	0	0	0

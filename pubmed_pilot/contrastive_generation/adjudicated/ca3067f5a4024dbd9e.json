@@ -1,0 +1,158 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a20"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Atom a20 states regression analysis adjusted for age, matching the source adjustment set for the PCOS associations."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a51"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Atom a51 states adjustment for smoking, explicitly listed in the source."
+    },
+    {
+      "id": "T03",
+      "correct": true,
+      "witness": [
+        "a40"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Atom a40 states adjustment for waist-hip ratio, explicitly listed in the source."
+    },
+    {
+      "id": "T04",
+      "correct": true,
+      "witness": [
+        "a29"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Atom a29 states adjustment for body mass index (BMI), explicitly listed in the source."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "PCOS regression analysis adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a51"
+      ],
+      "claim": "PCOS regression analysis adjusted for smoking",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a40"
+      ],
+      "claim": "PCOS regression analysis adjusted for waist-hip ratio",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a29"
+      ],
+      "claim": "PCOS regression analysis adjusted for body mass index (BMI)",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a21",
+    "a22",
+    "a23",
+    "a24",
+    "a25",
+    "a26",
+    "a27",
+    "a28",
+    "a30",
+    "a31",
+    "a32",
+    "a33",
+    "a34",
+    "a35",
+    "a36",
+    "a37",
+    "a38",
+    "a39",
+    "a41",
+    "a42",
+    "a43",
+    "a44",
+    "a45",
+    "a46",
+    "a47",
+    "a48",
+    "a49",
+    "a50",
+    "a52",
+    "a53",
+    "a54",
+    "a55",
+    "a56",
+    "a57",
+    "a58",
+    "a59"
+  ]
+}

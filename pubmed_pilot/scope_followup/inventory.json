@@ -1,0 +1,74 @@
+[
+  {
+    "pmid": "39423936",
+    "covariate": "age",
+    "owner": "model 2",
+    "comparator": "unadjusted model 1",
+    "passage": "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment; model 3 adjusted as in model 2 plus total energy intake; model 4 as in model 2 plus multimorbidity count; and model 5 as in model 4 plus body fat percentage.",
+    "comparator_passage": "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment; model 3 adjusted as in model 2 plus total energy intake; model 4 as in model 2 plus multimorbidity count; and model 5 as in model 4 plus body fat percentage.",
+    "scope": "analysis",
+    "input": "abstract",
+    "notes": "Age on nested models 3, 4 or 5 is licensed by their definitions.",
+    "text_sha256": "b466001821a5771f05253da7a3f120c0a42fbe26626e5314f3943381f0174d8b"
+  },
+  {
+    "pmid": "37744485",
+    "covariate": "age",
+    "owner": "age-adjusted linear regression (B = 1.843)",
+    "comparator": "unadjusted linear regression (B = 1.95)",
+    "passage": "In the age-adjusted linear regression model, malnutrition risk was a significant independent predictor of prolonged hospitalization in men (B = 1.843, p = 0.005) but not in women.",
+    "comparator_passage": "In an unadjusted linear regression model, malnutrition risk was a significant independent predictor of prolonged hospitalization in men (B = 1.95, p = 0.003) but not in women.",
+    "scope": "analysis",
+    "input": "abstract",
+    "notes": "The later multivariable model also adjusts for age. A generic adjusted model cannot distinguish these two adjusted models.",
+    "text_sha256": "76a2b3702de34f789fcdc77146b8c96b448c508c3219c2b69aabee382fb48311"
+  },
+  {
+    "pmid": "35670958",
+    "covariate": "BMI",
+    "owner": "model 2",
+    "comparator": "model 1 (gender and age)",
+    "passage": "Moreover, subjects with the highest tertile of PNT levels had a close correlation with acromegaly (OR = 22.200, 95% CI 7.156 ~ 68.875, P < 0.001), even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI.",
+    "comparator_passage": "Moreover, subjects with the highest tertile of PNT levels had a close correlation with acromegaly (OR = 22.200, 95% CI 7.156 ~ 68.875, P < 0.001), even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI.",
+    "scope": "analysis",
+    "input": "abstract",
+    "notes": "BMI as a correlation or outcome is insufficient.",
+    "text_sha256": "2a93b24db579694505446ca67afad40f379492f90626a12c99e8e3039344ea56"
+  },
+  {
+    "pmid": "37943555",
+    "covariate": "demographics",
+    "owner": "adjusted logistic regression of life space and cognition",
+    "comparator": "unadjusted logistic regression",
+    "passage": "In this cohort study, logistic regression analyses were used to examine the association of baseline and change in life space with change in cognition unadjusted and adjusted for demographics, cardiovascular risk factors, depression, gait speed, and physical activity.",
+    "comparator_passage": "In this cohort study, logistic regression analyses were used to examine the association of baseline and change in life space with change in cognition unadjusted and adjusted for demographics, cardiovascular risk factors, depression, gait speed, and physical activity.",
+    "scope": "analysis",
+    "input": "abstract",
+    "notes": "The mixed linear effects model is separately mentioned without an explicit assignment of demographics.",
+    "text_sha256": "383f57f0ab5fd749ff40892fc43c7c9ad8fcb5449f8d4a3a651a086a6a836c8a"
+  },
+  {
+    "pmid": "39227021",
+    "covariate": "significant covariates assessed in baseline characteristics",
+    "owner": "paper",
+    "comparator": "unlicensed attribution to any one outcome-specific analysis",
+    "passage": "We adjusted for significant covariates as assessed in baseline characteristics.",
+    "comparator_passage": "We adjusted for significant covariates as assessed in baseline characteristics.",
+    "scope": "paper",
+    "input": "abstract",
+    "notes": "The source reports a covariate class. Group differences alone do not individually establish which variables entered an adjustment.",
+    "text_sha256": "ecf50d7eb6b8f60f795bb88f027cee65cfe0a4438cbe41987d3e45a78bedf703"
+  },
+  {
+    "pmid": "36441007",
+    "covariate": "age",
+    "owner": "paper / reported results collectively",
+    "comparator": "any invented model or analysis",
+    "passage": "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+    "comparator_passage": "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+    "scope": "paper",
+    "input": "passage",
+    "notes": "Supplementary passage-only control. The supplied source is this verbatim sentence alone. The complete abstract has a more specific attribution and is excluded from the primary whole-abstract cohort.",
+    "text_sha256": "574e253ba7ae92f5fe312d52c43595d38e3f784747d3f729157e337a17cdb4f9"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "T01",
+    "level": "direct",
+    "used": [
+      "q1"
+    ],
+    "required_source_clauses": [
+      "using linear and logistic regressions, adjusting for age and sex"
+    ],
+    "excerpts": [
+      "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+    ]
+  },
+  {
+    "id": "T02",
+    "level": "direct",
+    "used": [
+      "q1"
+    ],
+    "required_source_clauses": [
+      "using linear and logistic regressions, adjusting for age and sex"
+    ],
+    "excerpts": [
+      "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+    ]
+  }
+]

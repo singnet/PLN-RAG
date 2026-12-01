@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-30T12:22:28.500505+00:00",
+  "files": {
+    "freeze.json": "c0ee6bfcbfcff9f9db3a2043e236ff5b74ea748a7d6f9c205b09e634ceb67d98",
+    "results.md": "50eec39638d5f643aef562ff5e30a0a7e6b70f22b24920f62354dec790240c43",
+    "field-review.json": "19a411acd668a1900502facb3f2597becf89e34dd1e9b6170221db1c05ccd6e9",
+    "score.py": "a8f0a285f6be3b1e504df149554d9174002faf6928b030a316794243b54da33f",
+    "scored-claims.json": "81853e8135d2f09c6a9dd9e7ced8200fb9161f524f0317ef7a7afb3611ae50da",
+    "scores.tsv": "17d39f99383d6878c90b7556274a733735f462cc12ab461de78233c044d5f270",
+    "field-scores.tsv": "09e1eb607205c8162a947065af88a063083cba7cb14ad7e2df972e2773b10c32",
+    "usage.json": "fdbf1d6bf194381e6d37ff0ae09db6a254e3ad7358cf88f5d07861db0306e23a"
+  }
+}

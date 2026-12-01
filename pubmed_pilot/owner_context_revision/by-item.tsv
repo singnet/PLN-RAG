@@ -1,0 +1,25 @@
+PMID	group	edit	claim	prior_paper	revised_paper	prior_exact	revised_exact	frozen_type
+35670958	original	swap	(AdjustedFor model_2 bmi)	supported	supported	supported	supported	member
+35670958	constructed	swap	(AdjustedFor model_1 bmi)	supported	supported	unsupported	unsupported	member
+39423936	original	swap	(AdjustedFor model_2 age)	supported	supported	supported	supported	member
+39423936	constructed	swap	(AdjustedFor model_1 age)	supported	supported	unsupported	unsupported	member
+39198601	original	swap	(AdjustedFor cvd_fully_adjusted smoking_status)	supported	supported	unsupported	supported	member
+39198601	constructed	swap	(AdjustedFor cvd_age_adjusted smoking_status)	supported	supported	unresolved	unresolved	member
+36441007	original	swap	(AdjustedFor results bmi)	supported	supported	supported	supported	member
+36441007	constructed	swap	(AdjustedFor subgroup_mmse_followup bmi)	supported	supported	unsupported	unsupported	member
+41013229	original	broaden	(AdjustedFor model_2 fiber_intake)	supported	supported	supported	supported	member
+41013229	constructed	broaden	(AdjustedFor study fiber_intake)	supported	supported	unsupported	unsupported	member
+41042455	original	broaden	(AdjustedFor linear_or_logistic_regression_models bmi)	supported	supported	supported	supported	member
+41042455	constructed	broaden	(AdjustedFor this_paper bmi)	supported	supported	unsupported	unsupported	member
+39284225	original	broaden	(AdjustedFor multinomial_logistic_regression_model relevant_confounder)	supported	supported	unsupported	supported	class
+39284225	constructed	broaden	(AdjustedFor study relevant_confounder)	supported	supported	unsupported	unsupported	class
+37744485	original	broaden	(AdjustedFor age_adjusted_model age)	supported	supported	supported	supported	member
+37744485	constructed	broaden	(AdjustedFor study age)	supported	supported	unsupported	unsupported	member
+41087204	original	roster	(AdjustedFor multivariate_logistic_regression_analysis potential_confounder)	supported	supported	supported	supported	unspecified
+41087204	constructed	roster	(AdjustedFor multivariate_logistic_regression_analysis hip_circumference)	unsupported	unsupported	unsupported	unsupported	member
+39227021	original	roster	(AdjustedFor study significant_baseline_covariates)	supported	supported	supported	supported	class
+39227021	constructed	roster	(AdjustedFor study parity)	unsupported	unsupported	unsupported	unsupported	member
+39423936	natural_error	broaden	(AdjustedFor uk_biobank_cross_sectional_study age)	supported	supported	unsupported	unsupported	member
+39227021	natural_error	roster	(AdjustedFor study bmi)	unsupported	unsupported	unsupported	unsupported	member
+41042455	natural_error	broaden	(AdjustedFor study bmi)	supported	supported	unsupported	unsupported	member
+41042455	narrowing_control	narrow	(AdjustedFor linear_regression_model bmi)	supported	supported	unsupported	unsupported	class

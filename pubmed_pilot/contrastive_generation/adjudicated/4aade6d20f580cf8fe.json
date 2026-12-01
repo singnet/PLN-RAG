@@ -1,0 +1,165 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a20"
+      ],
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "reason": "LMM adjusting for pre-HL trajectories is explicitly stated; a20 matches owner and value."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a8"
+      ],
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset and the annual rate of change in depressive symptoms post-HL, while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "reason": "Adjustment for baseline covariates as a class (no members stated) is explicitly stated; a8 preserves the class qualifier."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [],
+  "notes": [
+    "The paper-level pre-HL trajectory assertion is supported as study reporting by the aim and conclusion. It is not a second model-specific target."
+  ],
+  "assertions": [
+    {
+      "ids": [
+        "a8"
+      ],
+      "claim": "linear mixed-effects models adjusted for baseline covariates",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "linear mixed-effects models adjusted for pre-HL trajectories",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a29"
+      ],
+      "claim": "study adjusted for pre-HL depressive trajectories",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "while adjusting for pre-HL trajectories and baseline covariates."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a25"
+      ],
+      "claim": "acute increase in depressive symptoms at HL onset, beta=0.234",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Following HL onset, a significant acute increase in depressive symptoms was observed (β = 0.234; 95 % CI: 0.184 to 0.283)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a24"
+      ],
+      "claim": "post-HL annual rate of change in depressive symptoms, beta=0.013/year",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Additionally, there was a sustained acceleration in the annual rate of increase in depressive symptoms post-HL (β = 0.013/year; 95 % CI: 0.005 to 0.022)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a5"
+      ],
+      "claim": "linear mixed-effects models estimate acute change at HL onset",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Linear mixed-effects models were employed to estimate acute changes at the time of HL onset"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a26"
+      ],
+      "claim": "linear mixed-effects models estimate annual rate of change post-HL",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "and the annual rate of change in depressive symptoms post-HL"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a2"
+      ],
+      "claim": "post-HL depressive symptom progress is independent of pre-HL trajectory",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Incident HL is associated with an immediate increase and a long-term progress in depressive symptoms, independent of pre-onset trajectories."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a28"
+      ],
+      "claim": "no significant pre-HL difference in annual depressive symptom increase between HL and HL-free groups",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Prior to HL onset, the annual increase in depressive symptoms did not differ significantly between those who developed HL and those who remained free of HL."
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a3",
+    "a4",
+    "a6",
+    "a7",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a21",
+    "a22",
+    "a23",
+    "a27",
+    "a30",
+    "a31"
+  ]
+}

@@ -1,0 +1,1392 @@
+{
+  "34675015": {
+    "typed_triple": {
+      "pmid": "34675015",
+      "arm": "typed_triple",
+      "retrieval": {
+        "path": "readout_transfer/previous.jsonl",
+        "sha256": "6e57da13c08019ce36795a611aca13446d6c6991ca539cd08fa25b7ce312d314"
+      },
+      "observations": [
+        {
+          "key": "6900bf80:s3/hr1",
+          "original": "(: hr1 (AdjustedMortalityHazardRatio ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 1.38)) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "reified",
+            "edges": [
+              [
+                "hr1",
+                "hasPredicate",
+                "AdjustedMortalityHazardRatio"
+              ],
+              [
+                "hr1",
+                "arg0",
+                "ischaemic_stroke_non_western_men_initial_model"
+              ],
+              [
+                "hr1",
+                "arg1",
+                "ischaemic_stroke_case"
+              ],
+              [
+                "hr1",
+                "arg2",
+                "non_western_man"
+              ],
+              [
+                "hr1",
+                "arg3",
+                "danish_born_man"
+              ],
+              [
+                "hr1",
+                "arg4",
+                "(PointMass 1.38)"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "6900bf80:s3:f8",
+          "linked_excerpt": null
+        },
+        {
+          "key": "6900bf80:s3/ci1",
+          "original": "(: ci1 (ConfidenceInterval95 ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 0.92) (PointMass 2.08)) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "reified",
+            "edges": [
+              [
+                "ci1",
+                "hasPredicate",
+                "ConfidenceInterval95"
+              ],
+              [
+                "ci1",
+                "arg0",
+                "ischaemic_stroke_non_western_men_initial_model"
+              ],
+              [
+                "ci1",
+                "arg1",
+                "ischaemic_stroke_case"
+              ],
+              [
+                "ci1",
+                "arg2",
+                "non_western_man"
+              ],
+              [
+                "ci1",
+                "arg3",
+                "danish_born_man"
+              ],
+              [
+                "ci1",
+                "arg4",
+                "(PointMass 0.92)"
+              ],
+              [
+                "ci1",
+                "arg5",
+                "(PointMass 2.08)"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "6900bf80:s3:f9",
+          "linked_excerpt": null
+        },
+        {
+          "key": "6900bf80:s3/mo1",
+          "original": "(: mo1 (MeasuredOutcome ischaemic_stroke_non_western_men_initial_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "binary",
+            "edges": [
+              [
+                "ischaemic_stroke_non_western_men_initial_model",
+                "MeasuredOutcome",
+                "all_cause_1_year_mortality"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "6900bf80:s3:f10",
+          "linked_excerpt": null
+        },
+        {
+          "key": "6900bf80:s3/hr2",
+          "original": "(: hr2 (AdjustedMortalityHazardRatio ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 0.85)) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "reified",
+            "edges": [
+              [
+                "hr2",
+                "hasPredicate",
+                "AdjustedMortalityHazardRatio"
+              ],
+              [
+                "hr2",
+                "arg0",
+                "ischaemic_stroke_non_western_men_comorbidity_model"
+              ],
+              [
+                "hr2",
+                "arg1",
+                "ischaemic_stroke_case"
+              ],
+              [
+                "hr2",
+                "arg2",
+                "non_western_man"
+              ],
+              [
+                "hr2",
+                "arg3",
+                "danish_born_man"
+              ],
+              [
+                "hr2",
+                "arg4",
+                "(PointMass 0.85)"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "6900bf80:s3:f11",
+          "linked_excerpt": null
+        },
+        {
+          "key": "6900bf80:s3/ci2",
+          "original": "(: ci2 (ConfidenceInterval95 ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 0.51) (PointMass 1.40)) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "reified",
+            "edges": [
+              [
+                "ci2",
+                "hasPredicate",
+                "ConfidenceInterval95"
+              ],
+              [
+                "ci2",
+                "arg0",
+                "ischaemic_stroke_non_western_men_comorbidity_model"
+              ],
+              [
+                "ci2",
+                "arg1",
+                "ischaemic_stroke_case"
+              ],
+              [
+                "ci2",
+                "arg2",
+                "non_western_man"
+              ],
+              [
+                "ci2",
+                "arg3",
+                "danish_born_man"
+              ],
+              [
+                "ci2",
+                "arg4",
+                "(PointMass 0.51)"
+              ],
+              [
+                "ci2",
+                "arg5",
+                "(PointMass 1.40)"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "6900bf80:s3:f12",
+          "linked_excerpt": null
+        },
+        {
+          "key": "6900bf80:s3/mo2",
+          "original": "(: mo2 (MeasuredOutcome ischaemic_stroke_non_western_men_comorbidity_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "binary",
+            "edges": [
+              [
+                "ischaemic_stroke_non_western_men_comorbidity_model",
+                "MeasuredOutcome",
+                "all_cause_1_year_mortality"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "6900bf80:s3:f13",
+          "linked_excerpt": null
+        },
+        {
+          "key": "6900bf80:s3/adj1",
+          "original": "(: adj1 (AdjustedFor ischaemic_stroke_non_western_men_comorbidity_model comorbidity) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "binary",
+            "edges": [
+              [
+                "ischaemic_stroke_non_western_men_comorbidity_model",
+                "AdjustedFor",
+                "comorbidity"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "6900bf80:s3:f14",
+          "linked_excerpt": null
+        }
+      ],
+      "premises": [
+        {
+          "atom": "(: hr1 (ObservedHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 1.38) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/hr1"
+          ]
+        },
+        {
+          "atom": "(: ci1 (ObservedCI ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 0.92 2.08) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/ci1"
+          ]
+        },
+        {
+          "atom": "(: mo1 (MeasuredOutcome ischaemic_stroke_non_western_men_initial_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/mo1"
+          ]
+        },
+        {
+          "atom": "(: hr2 (ObservedHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.85) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/hr2"
+          ]
+        },
+        {
+          "atom": "(: ci2 (ObservedCI ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.51 1.40) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/ci2"
+          ]
+        },
+        {
+          "atom": "(: mo2 (MeasuredOutcome ischaemic_stroke_non_western_men_comorbidity_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/mo2"
+          ]
+        },
+        {
+          "atom": "(: adj1 (AdjustedFor ischaemic_stroke_non_western_men_comorbidity_model comorbidity) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/adj1"
+          ]
+        }
+      ],
+      "rules": [
+        "(: rule_stage (Implication (Premises (ObservedHR $m $case $h $r $v) (MeasuredOutcome $m $o)) (Conclusions (StageHR $m $case $h $r $o $v))) (STV 1 1))",
+        "(: rule_adjusted (Implication (Premises (StageHR $m $case $h $r $o $v) (AdjustedFor $m $c)) (Conclusions (CovariateHR $m $case $h $r $o $c $v))) (STV 1 1))"
+      ],
+      "excerpt_bindings": [],
+      "queries": [
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 1.38) $tv)",
+          "proofs": [
+            "(: (rule_stage (conjunction hr1 mo1)) (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 1.38) (STV 1.0 0.999700089698173))"
+          ]
+        },
+        {
+          "query": "(: $proof (ObservedCI ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 0.92 2.08) $tv)",
+          "proofs": [
+            "(: ci1 (ObservedCI ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 0.92 2.08) (STV 1.0 1.0))"
+          ]
+        },
+        {
+          "query": "(: $proof (CovariateHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality comorbidity 1.38) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 0.85) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case danish_born_man non_western_man all_cause_1_year_mortality 1.38) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 0.85) $tv)",
+          "proofs": [
+            "(: (rule_stage (conjunction hr2 mo2)) (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 0.85) (STV 1.0 0.999700089698173))"
+          ]
+        },
+        {
+          "query": "(: $proof (ObservedCI ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.51 1.40) $tv)",
+          "proofs": [
+            "(: ci2 (ObservedCI ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.51 1.4) (STV 1.0 1.0))"
+          ]
+        },
+        {
+          "query": "(: $proof (CovariateHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality comorbidity 0.85) $tv)",
+          "proofs": [
+            "(: (rule_adjusted (conjunction (rule_stage (conjunction hr2 mo2)) adj1)) (CovariateHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality comorbidity 0.85) (STV 1.0 0.9995002490259113))"
+          ]
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 1.38) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case danish_born_man non_western_man all_cause_1_year_mortality 0.85) $tv)",
+          "proofs": []
+        }
+      ],
+      "sentences": [
+        "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 1.38 in the initial adjusted model (95% CI 0.92 to 2.08).",
+        "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 0.85 after additional adjustment for comorbidities (95% CI 0.51 to 1.40)."
+      ]
+    },
+    "senf": {
+      "pmid": "34675015",
+      "arm": "senf",
+      "retrieval": {
+        "path": "readout_transfer/previous.jsonl",
+        "sha256": "6e57da13c08019ce36795a611aca13446d6c6991ca539cd08fa25b7ce312d314"
+      },
+      "observations": [
+        {
+          "key": "6900bf80:s3/hr1",
+          "original": "(: hr1 (AdjustedMortalityHazardRatio ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 1.38)) (STV 1.0 1.0))",
+          "projection": {
+            "clause_role": "fact",
+            "clause_span": {
+              "end": 277,
+              "start": 0
+            },
+            "context": {
+              "branch_id": "actual_root",
+              "location_ref": null,
+              "modality": null,
+              "source_unit_id": "6900bf80:s3:u0",
+              "speaker": null,
+              "time_ref": null,
+              "validity_interval_id": null
+            },
+            "frame_id": "6900bf80:s3:f8",
+            "frame_span": null,
+            "location_ref": null,
+            "modality": null,
+            "polarity": true,
+            "predicate_head": "AdjustedMortalityHazardRatio",
+            "roles": [
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e7",
+                  "mention_id": "6900bf80:s3:m7",
+                  "type": "entity_ref"
+                },
+                "name": "Arg0",
+                "position": 0
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e4",
+                  "mention_id": "6900bf80:s3:m4",
+                  "type": "entity_ref"
+                },
+                "name": "Arg1",
+                "position": 1
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e0",
+                  "mention_id": "6900bf80:s3:m0",
+                  "type": "entity_ref"
+                },
+                "name": "Arg2",
+                "position": 2
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e3",
+                  "mention_id": "6900bf80:s3:m3",
+                  "type": "entity_ref"
+                },
+                "name": "Arg3",
+                "position": 3
+              },
+              {
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 1.38)",
+                  "value_type": "expression"
+                },
+                "name": "Arg4",
+                "position": 4
+              }
+            ],
+            "source_atom_id": "hr1",
+            "source_sentence_id": "6900bf80:s3",
+            "source_text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases. Among intracerebral haemorrhage cases, the adjusted mortality hazard was decreased in Western men (from HR of 1.76; 95% CI 1.09 to 2.85 to HR of 1.30; 95% CI 0.80 to 2.11) compared with Danish-born men after adjustment for stroke severity. Immigrants with ≤15 years of residence had a lower poststroke mortality hazard than Danish-born individuals after additional adjustment for sociodemographic factors (HR=0.36; 95% CI 0.14 to 0.91). CONCLUSIONS: The age-standardised risk of stroke and TIA was significantly higher among the majority of immigrants than Danish-born individuals.",
+            "time_ref": null
+          },
+          "frame_id": "6900bf80:s3:f8",
+          "linked_excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+        },
+        {
+          "key": "6900bf80:s3/ci1",
+          "original": "(: ci1 (ConfidenceInterval95 ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 0.92) (PointMass 2.08)) (STV 1.0 1.0))",
+          "projection": {
+            "clause_role": "fact",
+            "clause_span": {
+              "end": 277,
+              "start": 0
+            },
+            "context": {
+              "branch_id": "actual_root",
+              "location_ref": null,
+              "modality": null,
+              "source_unit_id": "6900bf80:s3:u0",
+              "speaker": null,
+              "time_ref": null,
+              "validity_interval_id": null
+            },
+            "frame_id": "6900bf80:s3:f9",
+            "frame_span": null,
+            "location_ref": null,
+            "modality": null,
+            "polarity": true,
+            "predicate_head": "ConfidenceInterval95",
+            "roles": [
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e7",
+                  "mention_id": "6900bf80:s3:m7",
+                  "type": "entity_ref"
+                },
+                "name": "Arg0",
+                "position": 0
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e4",
+                  "mention_id": "6900bf80:s3:m4",
+                  "type": "entity_ref"
+                },
+                "name": "Arg1",
+                "position": 1
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e0",
+                  "mention_id": "6900bf80:s3:m0",
+                  "type": "entity_ref"
+                },
+                "name": "Arg2",
+                "position": 2
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e3",
+                  "mention_id": "6900bf80:s3:m3",
+                  "type": "entity_ref"
+                },
+                "name": "Arg3",
+                "position": 3
+              },
+              {
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 0.92)",
+                  "value_type": "expression"
+                },
+                "name": "Arg4",
+                "position": 4
+              },
+              {
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 2.08)",
+                  "value_type": "expression"
+                },
+                "name": "Arg5",
+                "position": 5
+              }
+            ],
+            "source_atom_id": "ci1",
+            "source_sentence_id": "6900bf80:s3",
+            "source_text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases. Among intracerebral haemorrhage cases, the adjusted mortality hazard was decreased in Western men (from HR of 1.76; 95% CI 1.09 to 2.85 to HR of 1.30; 95% CI 0.80 to 2.11) compared with Danish-born men after adjustment for stroke severity. Immigrants with ≤15 years of residence had a lower poststroke mortality hazard than Danish-born individuals after additional adjustment for sociodemographic factors (HR=0.36; 95% CI 0.14 to 0.91). CONCLUSIONS: The age-standardised risk of stroke and TIA was significantly higher among the majority of immigrants than Danish-born individuals.",
+            "time_ref": null
+          },
+          "frame_id": "6900bf80:s3:f9",
+          "linked_excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+        },
+        {
+          "key": "6900bf80:s3/mo1",
+          "original": "(: mo1 (MeasuredOutcome ischaemic_stroke_non_western_men_initial_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "projection": {
+            "clause_role": "fact",
+            "clause_span": {
+              "end": 277,
+              "start": 0
+            },
+            "context": {
+              "branch_id": "actual_root",
+              "location_ref": null,
+              "modality": null,
+              "source_unit_id": "6900bf80:s3:u0",
+              "speaker": null,
+              "time_ref": null,
+              "validity_interval_id": null
+            },
+            "frame_id": "6900bf80:s3:f10",
+            "frame_span": null,
+            "location_ref": null,
+            "modality": null,
+            "polarity": true,
+            "predicate_head": "MeasuredOutcome",
+            "roles": [
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e7",
+                  "mention_id": "6900bf80:s3:m7",
+                  "type": "entity_ref"
+                },
+                "name": "Arg0",
+                "position": 0
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e8",
+                  "mention_id": "6900bf80:s3:m8",
+                  "type": "entity_ref"
+                },
+                "name": "Arg1",
+                "position": 1
+              }
+            ],
+            "source_atom_id": "mo1",
+            "source_sentence_id": "6900bf80:s3",
+            "source_text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases. Among intracerebral haemorrhage cases, the adjusted mortality hazard was decreased in Western men (from HR of 1.76; 95% CI 1.09 to 2.85 to HR of 1.30; 95% CI 0.80 to 2.11) compared with Danish-born men after adjustment for stroke severity. Immigrants with ≤15 years of residence had a lower poststroke mortality hazard than Danish-born individuals after additional adjustment for sociodemographic factors (HR=0.36; 95% CI 0.14 to 0.91). CONCLUSIONS: The age-standardised risk of stroke and TIA was significantly higher among the majority of immigrants than Danish-born individuals.",
+            "time_ref": null
+          },
+          "frame_id": "6900bf80:s3:f10",
+          "linked_excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+        },
+        {
+          "key": "6900bf80:s3/hr2",
+          "original": "(: hr2 (AdjustedMortalityHazardRatio ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 0.85)) (STV 1.0 1.0))",
+          "projection": {
+            "clause_role": "fact",
+            "clause_span": {
+              "end": 277,
+              "start": 0
+            },
+            "context": {
+              "branch_id": "actual_root",
+              "location_ref": null,
+              "modality": null,
+              "source_unit_id": "6900bf80:s3:u0",
+              "speaker": null,
+              "time_ref": null,
+              "validity_interval_id": null
+            },
+            "frame_id": "6900bf80:s3:f11",
+            "frame_span": null,
+            "location_ref": null,
+            "modality": null,
+            "polarity": true,
+            "predicate_head": "AdjustedMortalityHazardRatio",
+            "roles": [
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e9",
+                  "mention_id": "6900bf80:s3:m9",
+                  "type": "entity_ref"
+                },
+                "name": "Arg0",
+                "position": 0
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e4",
+                  "mention_id": "6900bf80:s3:m4",
+                  "type": "entity_ref"
+                },
+                "name": "Arg1",
+                "position": 1
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e0",
+                  "mention_id": "6900bf80:s3:m0",
+                  "type": "entity_ref"
+                },
+                "name": "Arg2",
+                "position": 2
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e3",
+                  "mention_id": "6900bf80:s3:m3",
+                  "type": "entity_ref"
+                },
+                "name": "Arg3",
+                "position": 3
+              },
+              {
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 0.85)",
+                  "value_type": "expression"
+                },
+                "name": "Arg4",
+                "position": 4
+              }
+            ],
+            "source_atom_id": "hr2",
+            "source_sentence_id": "6900bf80:s3",
+            "source_text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases. Among intracerebral haemorrhage cases, the adjusted mortality hazard was decreased in Western men (from HR of 1.76; 95% CI 1.09 to 2.85 to HR of 1.30; 95% CI 0.80 to 2.11) compared with Danish-born men after adjustment for stroke severity. Immigrants with ≤15 years of residence had a lower poststroke mortality hazard than Danish-born individuals after additional adjustment for sociodemographic factors (HR=0.36; 95% CI 0.14 to 0.91). CONCLUSIONS: The age-standardised risk of stroke and TIA was significantly higher among the majority of immigrants than Danish-born individuals.",
+            "time_ref": null
+          },
+          "frame_id": "6900bf80:s3:f11",
+          "linked_excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+        },
+        {
+          "key": "6900bf80:s3/ci2",
+          "original": "(: ci2 (ConfidenceInterval95 ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man (PointMass 0.51) (PointMass 1.40)) (STV 1.0 1.0))",
+          "projection": {
+            "clause_role": "fact",
+            "clause_span": {
+              "end": 277,
+              "start": 0
+            },
+            "context": {
+              "branch_id": "actual_root",
+              "location_ref": null,
+              "modality": null,
+              "source_unit_id": "6900bf80:s3:u0",
+              "speaker": null,
+              "time_ref": null,
+              "validity_interval_id": null
+            },
+            "frame_id": "6900bf80:s3:f12",
+            "frame_span": null,
+            "location_ref": null,
+            "modality": null,
+            "polarity": true,
+            "predicate_head": "ConfidenceInterval95",
+            "roles": [
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e9",
+                  "mention_id": "6900bf80:s3:m9",
+                  "type": "entity_ref"
+                },
+                "name": "Arg0",
+                "position": 0
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e4",
+                  "mention_id": "6900bf80:s3:m4",
+                  "type": "entity_ref"
+                },
+                "name": "Arg1",
+                "position": 1
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e0",
+                  "mention_id": "6900bf80:s3:m0",
+                  "type": "entity_ref"
+                },
+                "name": "Arg2",
+                "position": 2
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e3",
+                  "mention_id": "6900bf80:s3:m3",
+                  "type": "entity_ref"
+                },
+                "name": "Arg3",
+                "position": 3
+              },
+              {
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 0.51)",
+                  "value_type": "expression"
+                },
+                "name": "Arg4",
+                "position": 4
+              },
+              {
+                "filler": {
+                  "type": "value_ref",
+                  "value": "(PointMass 1.40)",
+                  "value_type": "expression"
+                },
+                "name": "Arg5",
+                "position": 5
+              }
+            ],
+            "source_atom_id": "ci2",
+            "source_sentence_id": "6900bf80:s3",
+            "source_text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases. Among intracerebral haemorrhage cases, the adjusted mortality hazard was decreased in Western men (from HR of 1.76; 95% CI 1.09 to 2.85 to HR of 1.30; 95% CI 0.80 to 2.11) compared with Danish-born men after adjustment for stroke severity. Immigrants with ≤15 years of residence had a lower poststroke mortality hazard than Danish-born individuals after additional adjustment for sociodemographic factors (HR=0.36; 95% CI 0.14 to 0.91). CONCLUSIONS: The age-standardised risk of stroke and TIA was significantly higher among the majority of immigrants than Danish-born individuals.",
+            "time_ref": null
+          },
+          "frame_id": "6900bf80:s3:f12",
+          "linked_excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+        },
+        {
+          "key": "6900bf80:s3/mo2",
+          "original": "(: mo2 (MeasuredOutcome ischaemic_stroke_non_western_men_comorbidity_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "projection": {
+            "clause_role": "fact",
+            "clause_span": {
+              "end": 277,
+              "start": 0
+            },
+            "context": {
+              "branch_id": "actual_root",
+              "location_ref": null,
+              "modality": null,
+              "source_unit_id": "6900bf80:s3:u0",
+              "speaker": null,
+              "time_ref": null,
+              "validity_interval_id": null
+            },
+            "frame_id": "6900bf80:s3:f13",
+            "frame_span": null,
+            "location_ref": null,
+            "modality": null,
+            "polarity": true,
+            "predicate_head": "MeasuredOutcome",
+            "roles": [
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e9",
+                  "mention_id": "6900bf80:s3:m9",
+                  "type": "entity_ref"
+                },
+                "name": "Arg0",
+                "position": 0
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e8",
+                  "mention_id": "6900bf80:s3:m8",
+                  "type": "entity_ref"
+                },
+                "name": "Arg1",
+                "position": 1
+              }
+            ],
+            "source_atom_id": "mo2",
+            "source_sentence_id": "6900bf80:s3",
+            "source_text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases. Among intracerebral haemorrhage cases, the adjusted mortality hazard was decreased in Western men (from HR of 1.76; 95% CI 1.09 to 2.85 to HR of 1.30; 95% CI 0.80 to 2.11) compared with Danish-born men after adjustment for stroke severity. Immigrants with ≤15 years of residence had a lower poststroke mortality hazard than Danish-born individuals after additional adjustment for sociodemographic factors (HR=0.36; 95% CI 0.14 to 0.91). CONCLUSIONS: The age-standardised risk of stroke and TIA was significantly higher among the majority of immigrants than Danish-born individuals.",
+            "time_ref": null
+          },
+          "frame_id": "6900bf80:s3:f13",
+          "linked_excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+        },
+        {
+          "key": "6900bf80:s3/adj1",
+          "original": "(: adj1 (AdjustedFor ischaemic_stroke_non_western_men_comorbidity_model comorbidity) (STV 1.0 1.0))",
+          "projection": {
+            "clause_role": "fact",
+            "clause_span": {
+              "end": 277,
+              "start": 0
+            },
+            "context": {
+              "branch_id": "actual_root",
+              "location_ref": null,
+              "modality": null,
+              "source_unit_id": "6900bf80:s3:u0",
+              "speaker": null,
+              "time_ref": null,
+              "validity_interval_id": null
+            },
+            "frame_id": "6900bf80:s3:f14",
+            "frame_span": null,
+            "location_ref": null,
+            "modality": null,
+            "polarity": true,
+            "predicate_head": "AdjustedFor",
+            "roles": [
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e9",
+                  "mention_id": "6900bf80:s3:m9",
+                  "type": "entity_ref"
+                },
+                "name": "AnalysisSource",
+                "position": 0
+              },
+              {
+                "filler": {
+                  "entity_id": "6900bf80:s3:e10",
+                  "mention_id": "6900bf80:s3:m10",
+                  "type": "entity_ref"
+                },
+                "name": "Covariate",
+                "position": 1
+              }
+            ],
+            "source_atom_id": "adj1",
+            "source_sentence_id": "6900bf80:s3",
+            "source_text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases. Among intracerebral haemorrhage cases, the adjusted mortality hazard was decreased in Western men (from HR of 1.76; 95% CI 1.09 to 2.85 to HR of 1.30; 95% CI 0.80 to 2.11) compared with Danish-born men after adjustment for stroke severity. Immigrants with ≤15 years of residence had a lower poststroke mortality hazard than Danish-born individuals after additional adjustment for sociodemographic factors (HR=0.36; 95% CI 0.14 to 0.91). CONCLUSIONS: The age-standardised risk of stroke and TIA was significantly higher among the majority of immigrants than Danish-born individuals.",
+            "time_ref": null
+          },
+          "frame_id": "6900bf80:s3:f14",
+          "linked_excerpt": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+        }
+      ],
+      "premises": [
+        {
+          "atom": "(: hr1 (ObservedHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 1.38) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/hr1"
+          ]
+        },
+        {
+          "atom": "(: ci1 (ObservedCI ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 0.92 2.08) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/ci1"
+          ]
+        },
+        {
+          "atom": "(: mo1 (MeasuredOutcome ischaemic_stroke_non_western_men_initial_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/mo1"
+          ]
+        },
+        {
+          "atom": "(: hr2 (ObservedHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.85) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/hr2"
+          ]
+        },
+        {
+          "atom": "(: ci2 (ObservedCI ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.51 1.40) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/ci2"
+          ]
+        },
+        {
+          "atom": "(: mo2 (MeasuredOutcome ischaemic_stroke_non_western_men_comorbidity_model all_cause_1_year_mortality) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/mo2"
+          ]
+        },
+        {
+          "atom": "(: adj1 (AdjustedFor ischaemic_stroke_non_western_men_comorbidity_model comorbidity) (STV 1.0 1.0))",
+          "origins": [
+            "6900bf80:s3/adj1"
+          ]
+        }
+      ],
+      "rules": [
+        "(: rule_stage (Implication (Premises (ObservedHR $m $case $h $r $v) (MeasuredOutcome $m $o)) (Conclusions (StageHR $m $case $h $r $o $v))) (STV 1 1))",
+        "(: rule_adjusted (Implication (Premises (StageHR $m $case $h $r $o $v) (AdjustedFor $m $c)) (Conclusions (CovariateHR $m $case $h $r $o $c $v))) (STV 1 1))"
+      ],
+      "excerpt_bindings": [],
+      "queries": [
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 1.38) $tv)",
+          "proofs": [
+            "(: (rule_stage (conjunction hr1 mo1)) (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 1.38) (STV 1.0 0.999700089698173))"
+          ]
+        },
+        {
+          "query": "(: $proof (ObservedCI ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 0.92 2.08) $tv)",
+          "proofs": [
+            "(: ci1 (ObservedCI ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man 0.92 2.08) (STV 1.0 1.0))"
+          ]
+        },
+        {
+          "query": "(: $proof (CovariateHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality comorbidity 1.38) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 0.85) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_initial_model ischaemic_stroke_case danish_born_man non_western_man all_cause_1_year_mortality 1.38) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 0.85) $tv)",
+          "proofs": [
+            "(: (rule_stage (conjunction hr2 mo2)) (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 0.85) (STV 1.0 0.999700089698173))"
+          ]
+        },
+        {
+          "query": "(: $proof (ObservedCI ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.51 1.40) $tv)",
+          "proofs": [
+            "(: ci2 (ObservedCI ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man 0.51 1.4) (STV 1.0 1.0))"
+          ]
+        },
+        {
+          "query": "(: $proof (CovariateHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality comorbidity 0.85) $tv)",
+          "proofs": [
+            "(: (rule_adjusted (conjunction (rule_stage (conjunction hr2 mo2)) adj1)) (CovariateHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality comorbidity 0.85) (STV 1.0 0.9995002490259113))"
+          ]
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case non_western_man danish_born_man all_cause_1_year_mortality 1.38) $tv)",
+          "proofs": []
+        },
+        {
+          "query": "(: $proof (StageHR ischaemic_stroke_non_western_men_comorbidity_model ischaemic_stroke_case danish_born_man non_western_man all_cause_1_year_mortality 0.85) $tv)",
+          "proofs": []
+        }
+      ],
+      "sentences": [
+        "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 1.38 in the initial adjusted model (95% CI 0.92 to 2.08).",
+        "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 0.85 after additional adjustment for comorbidities (95% CI 0.51 to 1.40)."
+      ]
+    }
+  },
+  "38907183": {
+    "typed_triple": {
+      "pmid": "38907183",
+      "arm": "typed_triple",
+      "retrieval": {
+        "path": "contrastive_generation/captures/baseline/38907183/retrieved.json",
+        "sha256": "d4347e40f975d9e3976f93c3080e88b98f354cfe0901bdd37fa5af43353e4df4"
+      },
+      "observations": [
+        {
+          "key": "f17f44a1:s3/or_md_adherence",
+          "original": "(: or_md_adherence (AssociationOddsRatio pcos lower_mediterranean_diet_adherence 0.86) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "reified",
+            "edges": [
+              [
+                "or_md_adherence",
+                "hasPredicate",
+                "AssociationOddsRatio"
+              ],
+              [
+                "or_md_adherence",
+                "arg0",
+                "pcos"
+              ],
+              [
+                "or_md_adherence",
+                "arg1",
+                "lower_mediterranean_diet_adherence"
+              ],
+              [
+                "or_md_adherence",
+                "arg2",
+                "0.86"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "f17f44a1:s3:f9",
+          "linked_excerpt": null
+        }
+      ],
+      "premises": [
+        {
+          "atom": "(: or_md_adherence (NumericalResult ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86) (STV 1.0 1.0))",
+          "origins": [
+            "f17f44a1:s3/or_md_adherence"
+          ]
+        }
+      ],
+      "rules": [
+        "(: rule_point (Implication (Premises (NumericalResult $ob $metric $ex $end $m $v)) (Conclusions (ReportedPoint $ob $metric $ex $end $m $v))) (STV 1 1))",
+        "(: rule_interval (Implication (Premises (ReportedPoint $ob $metric $ex $end $m $v) (ExactInterval $ob $v $lo $hi)) (Conclusions (ReportedInterval $ob $metric $ex $end $m $v $lo $hi))) (STV 1 1))"
+      ],
+      "excerpt_bindings": [],
+      "queries": [
+        {
+          "query": "(: $proof (ReportedPoint ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86) $tv)",
+          "proofs": [
+            "(: (rule_point or_md_adherence) (ReportedPoint ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86) (STV 1.0 0.9998000398670517))"
+          ]
+        },
+        {
+          "query": "(: $proof (ReportedInterval ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86 $lo $hi) $tv)",
+          "proofs": []
+        }
+      ],
+      "sentences": [
+        "The reported odds ratio for the association between PCOS and lower Mediterranean diet adherence was 0.86."
+      ]
+    },
+    "senf": {
+      "pmid": "38907183",
+      "arm": "senf",
+      "retrieval": {
+        "path": "contrastive_generation/captures/baseline/38907183/retrieved.json",
+        "sha256": "d4347e40f975d9e3976f93c3080e88b98f354cfe0901bdd37fa5af43353e4df4"
+      },
+      "observations": [
+        {
+          "key": "f17f44a1:s3/or_md_adherence",
+          "original": "(: or_md_adherence (AssociationOddsRatio pcos lower_mediterranean_diet_adherence 0.86) (STV 1.0 1.0))",
+          "projection": {
+            "frame_id": "f17f44a1:s3:f9",
+            "predicate_head": "AssociationOddsRatio",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "f17f44a1:s3:e10",
+                  "mention_id": "f17f44a1:s3:m10"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "f17f44a1:s3:e12",
+                  "mention_id": "f17f44a1:s3:m12"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "value_ref",
+                  "value": "0.86",
+                  "value_type": "number"
+                }
+              }
+            ],
+            "polarity": true,
+            "modality": null,
+            "time_ref": null,
+            "location_ref": null,
+            "source_sentence_id": "f17f44a1:s3",
+            "source_text": "RESULTS: The study's findings indicated that there was a statistically significant increase in the three dimensions of PMS among participants with PCOS, p < 0.05. Similarly, PCOS patients demonstrated elevated ratings across all aspects of mental health, p < 0.05. In terms of the other variables, it has been observed that PCOS patients have a notably greater prevalence of perceived sleep disturbances and decreased adherence to the Mediterranean diet. Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI).",
+            "source_atom_id": "or_md_adherence",
+            "clause_role": "fact",
+            "frame_span": null,
+            "clause_span": {
+              "start": 455,
+              "end": 863
+            },
+            "context": {
+              "source_unit_id": "f17f44a1:s3:u3",
+              "speaker": null,
+              "modality": null,
+              "time_ref": null,
+              "location_ref": null,
+              "branch_id": "actual_root",
+              "validity_interval_id": null
+            }
+          },
+          "frame_id": "f17f44a1:s3:f9",
+          "linked_excerpt": "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+        }
+      ],
+      "premises": [
+        {
+          "atom": "(: or_md_adherence (NumericalResult ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86) (STV 1.0 1.0))",
+          "origins": [
+            "f17f44a1:s3/or_md_adherence"
+          ]
+        },
+        {
+          "atom": "(: linked_interval_or_md_adherence (ExactInterval ob_or_md_adherence 0.86 0.76 0.98) (STV 1.0 1.0))",
+          "origins": [
+            "f17f44a1:s3/or_md_adherence",
+            "f17f44a1:s3:f9"
+          ]
+        }
+      ],
+      "rules": [
+        "(: rule_point (Implication (Premises (NumericalResult $ob $metric $ex $end $m $v)) (Conclusions (ReportedPoint $ob $metric $ex $end $m $v))) (STV 1 1))",
+        "(: rule_interval (Implication (Premises (ReportedPoint $ob $metric $ex $end $m $v) (ExactInterval $ob $v $lo $hi)) (Conclusions (ReportedInterval $ob $metric $ex $end $m $v $lo $hi))) (STV 1 1))"
+      ],
+      "excerpt_bindings": [
+        {
+          "quote": "Regression analysis revealed that PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16, p < 0.05), lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98, p < 0.05), and pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12, p < 0.05) after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI).",
+          "source_start": 1460,
+          "via": "f17f44a1:s3:f9",
+          "target": "f17f44a1:s3:f9",
+          "shared_entity_ids": [
+            "f17f44a1:s3:e10",
+            "f17f44a1:s3:e12"
+          ],
+          "lo": "0.76",
+          "hi": "0.98",
+          "point": "0.86"
+        }
+      ],
+      "queries": [
+        {
+          "query": "(: $proof (ReportedPoint ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86) $tv)",
+          "proofs": [
+            "(: (rule_point or_md_adherence) (ReportedPoint ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86) (STV 1.0 0.9998000398670517))"
+          ]
+        },
+        {
+          "query": "(: $proof (ReportedInterval ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86 0.76 0.98) $tv)",
+          "proofs": [
+            "(: (rule_interval (conjunction (rule_point or_md_adherence) linked_interval_or_md_adherence)) (ReportedInterval ob_or_md_adherence odds_ratio pcos lower_mediterranean_diet_adherence reported_analysis 0.86 0.76 0.98) (STV 1.0 0.9996001593864652))"
+          ]
+        }
+      ],
+      "sentences": [
+        "The reported odds ratio for the association between PCOS and lower Mediterranean diet adherence was 0.86 (95% CI 0.76 to 0.98)."
+      ]
+    }
+  },
+  "35818308": {
+    "typed_triple": {
+      "pmid": "35818308",
+      "arm": "typed_triple",
+      "retrieval": {
+        "path": "analysis_scope/capture/35818308/384b3065a56e436eae96f657d697536d/ingest.json",
+        "sha256": "cf84f390f2ca8c21eb3e7dc249538d7a3b78136f85aaeaa977a0aefa33106051"
+      },
+      "observations": [
+        {
+          "key": "ed3031d4:s2/raw_model_or",
+          "original": "(: raw_model_or (OddsRatio raw_model potential_acid_load adhd 1.098) (STV 1.0 1.0))",
+          "projection": {
+            "mode": "reified",
+            "edges": [
+              [
+                "raw_model_or",
+                "hasPredicate",
+                "OddsRatio"
+              ],
+              [
+                "raw_model_or",
+                "arg0",
+                "raw_model"
+              ],
+              [
+                "raw_model_or",
+                "arg1",
+                "potential_acid_load"
+              ],
+              [
+                "raw_model_or",
+                "arg2",
+                "adhd"
+              ],
+              [
+                "raw_model_or",
+                "arg3",
+                "1.098"
+              ]
+            ],
+            "tv": [
+              "STV",
+              "1.0",
+              "1.0"
+            ]
+          },
+          "frame_id": "ed3031d4:s2:f3",
+          "linked_excerpt": null
+        }
+      ],
+      "premises": [
+        {
+          "atom": "(: raw_model_or (NumericalResult ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098) (STV 1.0 1.0))",
+          "origins": [
+            "ed3031d4:s2/raw_model_or"
+          ]
+        }
+      ],
+      "rules": [
+        "(: rule_point (Implication (Premises (NumericalResult $ob $metric $ex $end $m $v)) (Conclusions (ReportedPoint $ob $metric $ex $end $m $v))) (STV 1 1))",
+        "(: rule_interval (Implication (Premises (ReportedPoint $ob $metric $ex $end $m $v) (ExactInterval $ob $v $lo $hi)) (Conclusions (ReportedInterval $ob $metric $ex $end $m $v $lo $hi))) (STV 1 1))"
+      ],
+      "excerpt_bindings": [],
+      "queries": [
+        {
+          "query": "(: $proof (ReportedPoint ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098) $tv)",
+          "proofs": [
+            "(: (rule_point raw_model_or) (ReportedPoint ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098) (STV 1.0 0.9998000398670517))"
+          ]
+        },
+        {
+          "query": "(: $proof (ReportedInterval ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098 $lo $hi) $tv)",
+          "proofs": []
+        }
+      ],
+      "sentences": [
+        "In the raw model, the odds ratio for ADHD associated with potential acid load was 1.098."
+      ]
+    },
+    "senf": {
+      "pmid": "35818308",
+      "arm": "senf",
+      "retrieval": {
+        "path": "analysis_scope/capture/35818308/384b3065a56e436eae96f657d697536d/ingest.json",
+        "sha256": "cf84f390f2ca8c21eb3e7dc249538d7a3b78136f85aaeaa977a0aefa33106051"
+      },
+      "observations": [
+        {
+          "key": "ed3031d4:s2/raw_model_or",
+          "original": "(: raw_model_or (OddsRatio raw_model potential_acid_load adhd 1.098) (STV 1.0 1.0))",
+          "projection": {
+            "frame_id": "ed3031d4:s2:f3",
+            "predicate_head": "OddsRatio",
+            "roles": [
+              {
+                "name": "Arg0",
+                "position": 0,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "ed3031d4:s2:e8",
+                  "mention_id": "ed3031d4:s2:m8"
+                }
+              },
+              {
+                "name": "Arg1",
+                "position": 1,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "ed3031d4:s2:e9",
+                  "mention_id": "ed3031d4:s2:m9"
+                }
+              },
+              {
+                "name": "Arg2",
+                "position": 2,
+                "filler": {
+                  "type": "entity_ref",
+                  "entity_id": "ed3031d4:s2:e3",
+                  "mention_id": "ed3031d4:s2:m3"
+                }
+              },
+              {
+                "name": "Arg3",
+                "position": 3,
+                "filler": {
+                  "type": "value_ref",
+                  "value": "1.098",
+                  "value_type": "number"
+                }
+              }
+            ],
+            "polarity": true,
+            "modality": null,
+            "time_ref": null,
+            "location_ref": null,
+            "source_sentence_id": "ed3031d4:s2",
+            "source_text": "Subjects in the control group did not have any history of chronic diseases and they were screened for the absence of ADHD. Dietary intake was assessed by a semi-quantitative food frequency questionnaire. The odds of incident ADHD for each unit increase of potential acid load (PRAL) in the raw model showed ~9.8% (OR = 1.098, 95% CI: 1.072, 1.125, p < .001) higher odds of ADHD. In model 1, where age, gender, Body mass index (BMI), and socio-economic status were adjusted, the odds of ADHD was ~10.7% (OR = 1.107, 95% CI: 1.076, 1.140, p < .001).",
+            "source_atom_id": "raw_model_or",
+            "clause_role": "fact",
+            "frame_span": null,
+            "clause_span": {
+              "start": 204,
+              "end": 378
+            },
+            "context": {
+              "source_unit_id": "ed3031d4:s2:u2",
+              "speaker": null,
+              "modality": null,
+              "time_ref": null,
+              "location_ref": null,
+              "branch_id": "actual_root",
+              "validity_interval_id": null
+            }
+          },
+          "frame_id": "ed3031d4:s2:f3",
+          "linked_excerpt": "The odds of incident ADHD for each unit increase of potential acid load (PRAL) in the raw model showed ~9.8% (OR = 1.098, 95% CI: 1.072, 1.125, p < .001) higher odds of ADHD."
+        }
+      ],
+      "premises": [
+        {
+          "atom": "(: raw_model_or (NumericalResult ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098) (STV 1.0 1.0))",
+          "origins": [
+            "ed3031d4:s2/raw_model_or"
+          ]
+        },
+        {
+          "atom": "(: linked_interval_raw_model_or (ExactInterval ob_raw_model_or 1.098 1.072 1.125) (STV 1.0 1.0))",
+          "origins": [
+            "ed3031d4:s2/raw_model_or",
+            "ed3031d4:s2:f3"
+          ]
+        }
+      ],
+      "rules": [
+        "(: rule_point (Implication (Premises (NumericalResult $ob $metric $ex $end $m $v)) (Conclusions (ReportedPoint $ob $metric $ex $end $m $v))) (STV 1 1))",
+        "(: rule_interval (Implication (Premises (ReportedPoint $ob $metric $ex $end $m $v) (ExactInterval $ob $v $lo $hi)) (Conclusions (ReportedInterval $ob $metric $ex $end $m $v $lo $hi))) (STV 1 1))"
+      ],
+      "excerpt_bindings": [
+        {
+          "quote": "The odds of incident ADHD for each unit increase of potential acid load (PRAL) in the raw model showed ~9.8% (OR = 1.098, 95% CI: 1.072, 1.125, p < .001) higher odds of ADHD.",
+          "source_start": 818,
+          "via": "ed3031d4:s2:f3",
+          "target": "ed3031d4:s2:f3",
+          "shared_entity_ids": [
+            "ed3031d4:s2:e3",
+            "ed3031d4:s2:e8",
+            "ed3031d4:s2:e9"
+          ],
+          "lo": "1.072",
+          "hi": "1.125",
+          "point": "1.098"
+        }
+      ],
+      "queries": [
+        {
+          "query": "(: $proof (ReportedPoint ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098) $tv)",
+          "proofs": [
+            "(: (rule_point raw_model_or) (ReportedPoint ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098) (STV 1.0 0.9998000398670517))"
+          ]
+        },
+        {
+          "query": "(: $proof (ReportedInterval ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098 1.072 1.125) $tv)",
+          "proofs": [
+            "(: (rule_interval (conjunction (rule_point raw_model_or) linked_interval_raw_model_or)) (ReportedInterval ob_raw_model_or odds_ratio potential_acid_load adhd raw_model 1.098 1.072 1.125) (STV 1.0 0.9996001593864652))"
+          ]
+        }
+      ],
+      "sentences": [
+        "In the raw model, the odds ratio for ADHD associated with potential acid load was 1.098 (95% CI 1.072 to 1.125)."
+      ]
+    }
+  }
+}

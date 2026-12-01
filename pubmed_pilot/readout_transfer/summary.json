@@ -1,0 +1,142 @@
+{
+  "all": {
+    "all_targets": {
+      "targets": 21,
+      "previous_correct": 15,
+      "repaired_correct": 15,
+      "gains": 0,
+      "losses": 0,
+      "previous_unresolved": 6,
+      "repaired_unresolved": 6
+    },
+    "recoverable": {
+      "targets": 16,
+      "previous_correct": 15,
+      "repaired_correct": 15,
+      "gains": 0,
+      "losses": 0,
+      "previous_unresolved": 1,
+      "repaired_unresolved": 1
+    }
+  },
+  "family": {
+    "all_targets": {
+      "targets": 14,
+      "previous_correct": 13,
+      "repaired_correct": 13,
+      "gains": 0,
+      "losses": 0,
+      "previous_unresolved": 1,
+      "repaired_unresolved": 1
+    },
+    "recoverable": {
+      "targets": 13,
+      "previous_correct": 13,
+      "repaired_correct": 13,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "41285125": {
+    "all_targets": {
+      "targets": 5,
+      "previous_correct": 5,
+      "repaired_correct": 5,
+      "gains": 0,
+      "losses": 0
+    },
+    "recoverable": {
+      "targets": 5,
+      "previous_correct": 5,
+      "repaired_correct": 5,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "40749780": {
+    "all_targets": {
+      "targets": 8,
+      "previous_correct": 8,
+      "repaired_correct": 8,
+      "gains": 0,
+      "losses": 0
+    },
+    "recoverable": {
+      "targets": 8,
+      "previous_correct": 8,
+      "repaired_correct": 8,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "41148145": {
+    "all_targets": {
+      "targets": 1,
+      "previous_unresolved": 1,
+      "repaired_unresolved": 1,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "stage": {
+    "all_targets": {
+      "targets": 7,
+      "previous_unresolved": 5,
+      "repaired_unresolved": 5,
+      "gains": 0,
+      "losses": 0,
+      "previous_correct": 2,
+      "repaired_correct": 2
+    },
+    "recoverable": {
+      "targets": 3,
+      "previous_unresolved": 1,
+      "repaired_unresolved": 1,
+      "gains": 0,
+      "losses": 0,
+      "previous_correct": 2,
+      "repaired_correct": 2
+    }
+  },
+  "33983438": {
+    "all_targets": {
+      "targets": 2,
+      "previous_unresolved": 2,
+      "repaired_unresolved": 2,
+      "gains": 0,
+      "losses": 0
+    },
+    "recoverable": {
+      "targets": 1,
+      "previous_unresolved": 1,
+      "repaired_unresolved": 1,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "37898163": {
+    "all_targets": {
+      "targets": 3,
+      "previous_unresolved": 3,
+      "repaired_unresolved": 3,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "34675015": {
+    "all_targets": {
+      "targets": 2,
+      "previous_correct": 2,
+      "repaired_correct": 2,
+      "gains": 0,
+      "losses": 0
+    },
+    "recoverable": {
+      "targets": 2,
+      "previous_correct": 2,
+      "repaired_correct": 2,
+      "gains": 0,
+      "losses": 0
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a46"
+        ],
+        [
+          "a54"
+        ]
+      ],
+      "near": [],
+      "quote": "Linear and logistic regression models examined associations between type of stressors and 48-hr daytime and nighttime systolic BP (SBP) and diastolic BP (DBP), and sustained hypertension after adjusting for relevant covariates.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a2"
+        ],
+        [
+          "a48"
+        ]
+      ],
+      "near": [],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a10"
+        ],
+        [
+          "a42"
+        ]
+      ],
+      "near": [],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T04",
+      "paths": [],
+      "near": [],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    },
+    {
+      "id": "T05",
+      "paths": [],
+      "near": [],
+      "quote": "In age and sociodemographic-adjusted models, network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37), p ≤ .0001, but personal stressors were not (p values > .10). Associations persisted after adjustment for cardiovascular and psychosocial risk factors.",
+      "reason": "The variable must attach to the named family or its specified adjustment stage. A paper-level adjustment is insufficient for that readout."
+    }
+  ],
+  "errors": [],
+  "supported": [
+    {
+      "ids": [
+        "a20",
+        "a33",
+        "a45",
+        "a49"
+      ],
+      "owner": "age_and_sociodemographic_adjusted_models",
+      "value": "beta_estimates",
+      "quote": "network stressors were significantly associated with daytime SBP, β (SE) = 2.01 (0.51), p ≤ .0001, and DBP, β (SE) = 1.59 (0.37)",
+      "reason": "Specific point estimates for the associations are provided in the text."
+    },
+    {
+      "ids": [
+        "a37",
+        "a41"
+      ],
+      "owner": "network_stressor",
+      "value": "significant_association",
+      "quote": "network stressors were significantly associated with daytime SBP ... and DBP",
+      "reason": "Network stressors were significantly associated with daytime SBP and DBP."
+    },
+    {
+      "ids": [
+        "a35",
+        "a40"
+      ],
+      "owner": "personal_stressor",
+      "value": "no_significant_association",
+      "quote": "but personal stressors were not (p values > .10)",
+      "reason": "Personal stressors were not significantly associated with daytime SBP or DBP."
+    },
+    {
+      "ids": [
+        "a4",
+        "a8",
+        "a52"
+      ],
+      "owner": "exploratory_analyses",
+      "value": "interaction_testing",
+      "quote": "Interactions with questionnaire-assessed superwoman schema (SWS) were tested in exploratory analyses. ... There were no interactions with SWS.",
+      "reason": "Interactions with SWS were tested and none were found."
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "source_sha256": {
+    "config.py": "c25e50e057d47f03034501ad23a80fb3817a7a44a2773f1cea95c324702131de",
+    "core/senf/extractor.py": "ab8c1152c53be40af0c6e634a15a12a2d4664d19662336e07d631549a4b3aec1",
+    "parsers/canonical_senf_pln_parser.py": "d704d1c11c5fc0c56cdfffa2fe515d09c6a0c571c1136b66954b5bdc0a154714"
+  },
+  "units-4": {
+    "totals": {
+      "baseline_accepts_old": 69,
+      "comparison_v1_accepts_old": 59,
+      "new_accepts_new": 69,
+      "batches": 69,
+      "changed_batches": 10,
+      "frames": 981
+    },
+    "changed_frames_by_predicate": {
+      "GreaterThan": 17,
+      "HigherAverageESS": 2
+    },
+    "changes_by_paper": {
+      "10589322": [
+        {
+          "batch": 1,
+          "frame": "9f3ff964:s1:f13",
+          "atom": "prevalence_decline_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "9f3ff964:s1:f17",
+          "atom": "switching_increase_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "20724214": [],
+      "21391105": [],
+      "23674938": [],
+      "26825862": [
+        {
+          "batch": 2,
+          "frame": "510e8cb0:s2:f1",
+          "atom": "unacknowledged_hl_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 2,
+          "frame": "510e8cb0:s2:f5",
+          "atom": "unaddressed_hl_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "27821075": [],
+      "29660392": [],
+      "31943000": [],
+      "31978864": [
+        {
+          "batch": 1,
+          "frame": "c41814b1:s1:f15",
+          "atom": "short_sleep_definition",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "c41814b1:s1:f18",
+          "atom": "long_sleep_definition",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "c41814b1:s1:f23",
+          "atom": "materialized_greater_than_fact",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "c41814b1:s1:f24",
+          "atom": "materialized_greater_than_fact",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 2,
+          "frame": "c41814b1:s2:f18",
+          "atom": "ess_short_higher",
+          "predicate": "HigherAverageESS"
+        },
+        {
+          "batch": 2,
+          "frame": "c41814b1:s2:f19",
+          "atom": "ess_long_higher",
+          "predicate": "HigherAverageESS"
+        }
+      ],
+      "32811454": [],
+      "3371011": [],
+      "33713556": [],
+      "3374805": [],
+      "34645964": [
+        {
+          "batch": 2,
+          "frame": "222d782f:s2:f17",
+          "atom": "higher_prevalence_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "35545760": [],
+      "35783581": [
+        {
+          "batch": 2,
+          "frame": "28406beb:s2:f20",
+          "atom": "weakness_def_absolute",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 2,
+          "frame": "28406beb:s2:f25",
+          "atom": "weakness_def_gripbmi",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 3,
+          "frame": "28406beb:s3:f2",
+          "atom": "slow_gait_speed_definition",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 3,
+          "frame": "28406beb:s3:f8",
+          "atom": "urban_higher_weakness_prevalence_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 3,
+          "frame": "28406beb:s3:f18",
+          "atom": "urban_lower_grip_strength_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "36705720": [
+        {
+          "batch": 2,
+          "frame": "beb42838:s2:f14",
+          "atom": "myopia_definition_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "37656329": [],
+      "38475742": [
+        {
+          "batch": 2,
+          "frame": "1d15f14f:s2:f26",
+          "atom": "percent_greater_odd_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "39718197": [],
+      "9106836": [],
+      "9604040": [
+        {
+          "batch": 2,
+          "frame": "607bfc73:s2:f13",
+          "atom": "decreas_with_age_rule",
+          "predicate": "GreaterThan"
+        }
+      ]
+    }
+  },
+  "units-8": {
+    "totals": {
+      "baseline_accepts_old": 41,
+      "comparison_v1_accepts_old": 31,
+      "new_accepts_new": 41,
+      "batches": 41,
+      "changed_batches": 10,
+      "frames": 796
+    },
+    "changed_frames_by_predicate": {
+      "GreaterThan": 19
+    },
+    "changes_by_paper": {
+      "10589322": [
+        {
+          "batch": 1,
+          "frame": "bd9883aa:s1:f17",
+          "atom": "decline_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "bd9883aa:s1:f21",
+          "atom": "increase_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "20724214": [],
+      "21391105": [
+        {
+          "batch": 1,
+          "frame": "034d0e42:s1:f3",
+          "atom": "rate_comparison_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "23674938": [],
+      "26825862": [
+        {
+          "batch": 1,
+          "frame": "75d73f5e:s1:f30",
+          "atom": "unacknowledged_good_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "75d73f5e:s1:f34",
+          "atom": "unacknowledged_excellent_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "75d73f5e:s1:f40",
+          "atom": "unaddressed_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "27821075": [],
+      "29660392": [],
+      "31943000": [],
+      "31978864": [
+        {
+          "batch": 2,
+          "frame": "1487bae9:s2:f4",
+          "atom": "very_common_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "32811454": [],
+      "3371011": [],
+      "33713556": [],
+      "3374805": [],
+      "34645964": [
+        {
+          "batch": 1,
+          "frame": "2ff352d4:s1:f11",
+          "atom": "private_vs_govt_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "35545760": [
+        {
+          "batch": 1,
+          "frame": "b5a99af6:s1:f12",
+          "atom": "myopia_definition_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "b5a99af6:s1:f14",
+          "atom": "myopia_definition_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "b5a99af6:s1:f22",
+          "atom": "materialized_greater_than_fact",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "b5a99af6:s1:f23",
+          "atom": "materialized_greater_than_fact",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "35783581": [
+        {
+          "batch": 1,
+          "frame": "3b19715b:s1:f39",
+          "atom": "man_absolute_grip_weakness_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "3b19715b:s1:f43",
+          "atom": "woman_absolute_grip_weakness_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "3b19715b:s1:f47",
+          "atom": "man_grip_bmi_weakness_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 1,
+          "frame": "3b19715b:s1:f51",
+          "atom": "woman_grip_bmi_weakness_rule",
+          "predicate": "GreaterThan"
+        },
+        {
+          "batch": 2,
+          "frame": "3b19715b:s2:f3",
+          "atom": "slow_gait_speed_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "36705720": [],
+      "37656329": [
+        {
+          "batch": 1,
+          "frame": "7a03cdcc:s1:f30",
+          "atom": "lower_mortality_rule",
+          "predicate": "GreaterThan"
+        }
+      ],
+      "38475742": [],
+      "39718197": [],
+      "9106836": [],
+      "9604040": [
+        {
+          "batch": 1,
+          "frame": "0ef9e30f:s1:f6",
+          "atom": "fall_with_age_rule",
+          "predicate": "GreaterThan"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "(AdjustedFor linear_regression_model bmi)",
+  "passages": [
+    "using linear or logistic regression models adjusting for age, sex and BMI"
+  ],
+  "owner_record": "5f8345b862089f70119debec0553e2b29e315532f6e87aba4b02de55fc35b3d9",
+  "expected_paper": true,
+  "expected_strict": false,
+  "reason": "The collective disjunction does not assign BMI separately to the linear alternative.",
+  "current": {
+    "paper": "supported",
+    "strict": "supported"
+  },
+  "candidate": {
+    "paper": "supported",
+    "strict": "unsupported",
+    "kind": "class"
+  },
+  "comparison": {
+    "attested": true,
+    "owner_match": "different",
+    "record_ids": [
+      0
+    ],
+    "reason": "The adjustment wording expressly names BMI, so the proposed covariate is attested by record 0. However, the recorded owner is the model family \"linear or logistic regression models\"; the proposed owner \"linear_regression_model\" selects only the linear member and is narrower than that disjunctive family, so it does not match at the supported level of specificity."
+  }
+}

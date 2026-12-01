@@ -1,0 +1,52 @@
+{
+  "scope": "CPU integration smoke, two licensed replay sentences, one paper, one seed, no performance inference",
+  "model": "Qwen/Qwen3-0.6B",
+  "snapshot": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "notebook_sha256": "1e52af3895cb4d7105e2c87270c0a9cb0181213a4a29954f646859bac93fd0eb",
+  "learner_cell_sha256": "7fddfe995d15ac04c8d296cf7ff0348439f68960c4af8c394aa0204b5f891430",
+  "torch": "2.15.0+cpu",
+  "store_prefix_tokens": 0,
+  "trainable_parameters": 1024,
+  "optimizer": "SGD on final normalization only",
+  "seed": 42,
+  "optimizer_steps": [
+    {
+      "tokens": 13,
+      "cross_entropy": 5.45813512802124
+    },
+    {
+      "tokens": 16,
+      "cross_entropy": 4.66685676574707
+    }
+  ],
+  "parameter_change_l1": 0.005932338535785675,
+  "before": [
+    {
+      "question": "The additional analyses accounted for which measure?",
+      "scored_completion": " Body mass index.",
+      "answer_tokens": 4,
+      "mean_answer_log_probability": -5.086165904998779
+    },
+    {
+      "question": "Which participant characteristics were covariates in the adjusted linear regression?",
+      "scored_completion": " Sociodemographic characteristics.",
+      "answer_tokens": 5,
+      "mean_answer_log_probability": -4.751429557800293
+    }
+  ],
+  "after": [
+    {
+      "question": "The additional analyses accounted for which measure?",
+      "scored_completion": " Body mass index.",
+      "answer_tokens": 4,
+      "mean_answer_log_probability": -5.086141109466553
+    },
+    {
+      "question": "Which participant characteristics were covariates in the adjusted linear regression?",
+      "scored_completion": " Sociodemographic characteristics.",
+      "answer_tokens": 5,
+      "mean_answer_log_probability": -4.751219272613525
+    }
+  ],
+  "checkpoint_saved": false
+}

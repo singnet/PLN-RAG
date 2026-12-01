@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T08:49:55.365573+00:00",
+  "image": "sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa",
+  "revisions": {
+    "off": "80191c18702a44341848a002995c539e53bfe384",
+    "frozen": "80191c18702a44341848a002995c539e53bfe384",
+    "revised": "68696012b77a937d742480bdc070a94ac0701fed"
+  },
+  "senf_analysis_scope_hints": {
+    "off": false,
+    "frozen": true,
+    "revised": true
+  },
+  "files": {
+    "pubmed_pilot/adjustment_membership/protocol.md": "fe337a49ac6cc16414b11a4351149f968ba6728e88504ee74f2e98232b7ded09",
+    "pubmed_pilot/adjustment_membership/order.json": "48e030c8876aa30feea16dfa0e772a9515c84f9de53e51aca85f35667abfa002",
+    "pubmed_pilot/adjustment_membership/screen.py": "826e02e4db8bf3b3e70ec5deebf4a61fde4d1e01dbb6c2563414621ba6f2e9e1",
+    "pubmed_pilot/adjustment_membership/adjudicate.txt": "8ac077312288a0ac819221be33bc857cdd16b43adc45a67e5e0fdce6322cf398",
+    "pubmed_pilot/adjustment_membership/hint.patch": "a28d9c36c957fcfe99059a9c97561e14697c8d221820860ef3a5967996b7d9be",
+    "pubmed_pilot/adjustment_membership/run_capture.py": "0659c9ee78534efe62fc343fd7fd6561b8561223354b18ab739cb86bcec523a5",
+    "pubmed_pilot/adjustment_membership/controls.jsonl": "1763b6810961b791f9a9ac23e9ea6118a657069063292d8bfa2b705833788944",
+    "pubmed_pilot/adjustment_membership/development.jsonl": "f0fb1265934298fe53fa4021f856262ff19e8345ade353f2e477051068aea44d",
+    "pubmed_pilot/scope_followup/fresh/candidate/protocol.json": "4f9f0f18ea1e7508086077dc43dd6cf348d4f2008a6678321b583fbe4ee96aca",
+    "pubmed_pilot/sample_size_pilot/evaluator.py": "61e56b096618f3cda716db7da4f920988ec9a50d154e3fa21974b41d9fb511c1"
+  }
+}

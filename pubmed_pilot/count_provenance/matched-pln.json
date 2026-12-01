@@ -1,0 +1,843 @@
+{
+  "rule": "(: source_join (Implication (Premises (FromPaper $f $p) (CountObservation $f $k $g $n)) (Conclusions (PaperCount $p $k $g $n))) (STV 1 1))",
+  "fresh": {
+    "32629949": {
+      "a": {
+        "premises": [
+          {
+            "frame": "F2.2",
+            "accepted": "(: f4d_participant_count (ParticipantCount feel4diabete (PointMass 2110)) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_2 (FromPaper e_F2_2 pmid_32629949) (STV 1 1))",
+            "observation": "(: obs_e_F2_2 (CountObservation e_F2_2 participants feel4diabete 2110) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper participants feel4diabete 2110) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32629949 other_stage feel4diabete 2110) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32629949 participants feel4diabete 2110) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_2 obs_e_F2_2)) (PaperCount pmid_32629949 participants feel4diabete 2110) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32629949 participants other_group 2110) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 1,
+        "negative": 3
+      },
+      "b": {
+        "premises": [
+          {
+            "frame": "F2.2",
+            "accepted": "(: f4d_participant_count (ParticipantCount feel4diabete (PointMass 2110)) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_2 (FromPaper e_F2_2 pmid_32629949) (STV 1 1))",
+            "observation": "(: obs_e_F2_2 (CountObservation e_F2_2 participants feel4diabete 2110) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper participants feel4diabete 2110) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32629949 other_stage feel4diabete 2110) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32629949 participants feel4diabete 2110) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_2 obs_e_F2_2)) (PaperCount pmid_32629949 participants feel4diabete 2110) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32629949 participants other_group 2110) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 1,
+        "negative": 3
+      }
+    },
+    "33586840": {
+      "a": {
+        "premises": [],
+        "skipped": [],
+        "queries": [],
+        "positive": 0,
+        "negative": 0
+      },
+      "b": {
+        "premises": [],
+        "skipped": [],
+        "queries": [],
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "33723649": {
+      "a": {
+        "premises": [],
+        "skipped": [
+          "F3.1",
+          "F3.2",
+          "F3.3"
+        ],
+        "queries": [],
+        "positive": 0,
+        "negative": 0
+      },
+      "b": {
+        "premises": [],
+        "skipped": [
+          "F3.1",
+          "F3.2",
+          "F3.3"
+        ],
+        "queries": [],
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "34360143": {
+      "a": {
+        "premises": [
+          {
+            "frame": "F1.18",
+            "accepted": "(: study_participant (ParticipantCount study1 (PointMass 65.0)) (STV 1.0 1.0))",
+            "source": "(: src_e_F1_18 (FromPaper e_F1_18 pmid_34360143) (STV 1 1))",
+            "observation": "(: obs_e_F1_18 (CountObservation e_F1_18 participants study1 65) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F1.19",
+            "accepted": "(: intervention_group_size (GroupSize intervention_group (PointMass 32.0)) (STV 1.0 1.0))",
+            "source": "(: src_e_F1_19 (FromPaper e_F1_19 pmid_34360143) (STV 1 1))",
+            "observation": "(: obs_e_F1_19 (CountObservation e_F1_19 group_size intervention_group 32) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F1.20",
+            "accepted": "(: control_group_size (GroupSize control_group (PointMass 33.0)) (STV 1.0 1.0))",
+            "source": "(: src_e_F1_20 (FromPaper e_F1_20 pmid_34360143) (STV 1 1))",
+            "observation": "(: obs_e_F1_20 (CountObservation e_F1_20 group_size control_group 33) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper group_size control_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper group_size intervention_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper participants study1 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size control_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size control_group 33) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F1_20 obs_e_F1_20)) (PaperCount pmid_34360143 group_size control_group 33) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size control_group 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size intervention_group 32) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F1_19 obs_e_F1_19)) (PaperCount pmid_34360143 group_size intervention_group 32) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size intervention_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size intervention_group 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size other_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size other_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 other_stage control_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 other_stage intervention_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 other_stage study1 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants other_group 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants study1 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants study1 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants study1 65) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F1_18 obs_e_F1_18)) (PaperCount pmid_34360143 participants study1 65) (STV 1.0 0.999700089698173))"
+            ]
+          }
+        ],
+        "positive": 3,
+        "negative": 15
+      },
+      "b": {
+        "premises": [
+          {
+            "frame": "F1.18",
+            "accepted": "(: study_participant (ParticipantCount study1 (PointMass 65.0)) (STV 1.0 1.0))",
+            "source": "(: src_e_F1_18 (FromPaper e_F1_18 pmid_34360143) (STV 1 1))",
+            "observation": "(: obs_e_F1_18 (CountObservation e_F1_18 participants study1 65) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F1.19",
+            "accepted": "(: intervention_group_size (GroupSize intervention_group (PointMass 32.0)) (STV 1.0 1.0))",
+            "source": "(: src_e_F1_19 (FromPaper e_F1_19 pmid_34360143) (STV 1 1))",
+            "observation": "(: obs_e_F1_19 (CountObservation e_F1_19 group_size intervention_group 32) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F1.20",
+            "accepted": "(: control_group_size (GroupSize control_group (PointMass 33.0)) (STV 1.0 1.0))",
+            "source": "(: src_e_F1_20 (FromPaper e_F1_20 pmid_34360143) (STV 1 1))",
+            "observation": "(: obs_e_F1_20 (CountObservation e_F1_20 group_size control_group 33) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper group_size control_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper group_size intervention_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper participants study1 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size control_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size control_group 33) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F1_20 obs_e_F1_20)) (PaperCount pmid_34360143 group_size control_group 33) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size control_group 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size intervention_group 32) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F1_19 obs_e_F1_19)) (PaperCount pmid_34360143 group_size intervention_group 32) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size intervention_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size intervention_group 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size other_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 group_size other_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 other_stage control_group 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 other_stage intervention_group 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 other_stage study1 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants other_group 65) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants study1 32) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants study1 33) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_34360143 participants study1 65) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F1_18 obs_e_F1_18)) (PaperCount pmid_34360143 participants study1 65) (STV 1.0 0.999700089698173))"
+            ]
+          }
+        ],
+        "positive": 3,
+        "negative": 15
+      }
+    },
+    "35382779": {
+      "a": {
+        "premises": [],
+        "skipped": [],
+        "queries": [],
+        "positive": 0,
+        "negative": 0
+      },
+      "b": {
+        "premises": [],
+        "skipped": [],
+        "queries": [],
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "36882002": {
+      "a": {
+        "premises": [
+          {
+            "frame": "F3.10",
+            "accepted": "(: s11_coaching_count (ParticipantCount coaching_group 40) (STV 1.0 1.0))",
+            "source": "(: src_e_F3_10 (FromPaper e_F3_10 pmid_36882002) (STV 1 1))",
+            "observation": "(: obs_e_F3_10 (CountObservation e_F3_10 participants coaching_group 40) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F3.11",
+            "accepted": "(: s11_control_count (ParticipantCount control_group 48) (STV 1.0 1.0))",
+            "source": "(: src_e_F3_11 (FromPaper e_F3_11 pmid_36882002) (STV 1 1))",
+            "observation": "(: obs_e_F3_11 (CountObservation e_F3_11 participants control_group 48) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper participants coaching_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper participants control_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 other_stage coaching_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 other_stage control_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants coaching_group 40) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F3_10 obs_e_F3_10)) (PaperCount pmid_36882002 participants coaching_group 40) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants coaching_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants control_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants control_group 48) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F3_11 obs_e_F3_11)) (PaperCount pmid_36882002 participants control_group 48) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants other_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants other_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 2,
+        "negative": 8
+      },
+      "b": {
+        "premises": [
+          {
+            "frame": "F3.10",
+            "accepted": "(: s11_coaching_count (ParticipantCount coaching_group 40) (STV 1.0 1.0))",
+            "source": "(: src_e_F3_10 (FromPaper e_F3_10 pmid_36882002) (STV 1 1))",
+            "observation": "(: obs_e_F3_10 (CountObservation e_F3_10 participants coaching_group 40) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F3.11",
+            "accepted": "(: s11_control_count (ParticipantCount control_group 48) (STV 1.0 1.0))",
+            "source": "(: src_e_F3_11 (FromPaper e_F3_11 pmid_36882002) (STV 1 1))",
+            "observation": "(: obs_e_F3_11 (CountObservation e_F3_11 participants control_group 48) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper participants coaching_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper participants control_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 other_stage coaching_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 other_stage control_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants coaching_group 40) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F3_10 obs_e_F3_10)) (PaperCount pmid_36882002 participants coaching_group 40) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants coaching_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants control_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants control_group 48) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F3_11 obs_e_F3_11)) (PaperCount pmid_36882002 participants control_group 48) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants other_group 40) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36882002 participants other_group 48) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 2,
+        "negative": 8
+      }
+    }
+  },
+  "development": {
+    "32106087": {
+      "a": {
+        "premises": [
+          {
+            "frame": "F2.5",
+            "accepted": "(: depressive_group_size (GroupSize patient_with_depressive_symptom (PointMass 695)) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_5 (FromPaper e_F2_5 pmid_32106087) (STV 1 1))",
+            "observation": "(: obs_e_F2_5 (CountObservation e_F2_5 group_size patient_with_depressive_symptom 695) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F2.6",
+            "accepted": "(: control_group_size (GroupSize control_without_psychiatric_diagnosis (PointMass 410)) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_6 (FromPaper e_F2_6 pmid_32106087) (STV 1 1))",
+            "observation": "(: obs_e_F2_6 (CountObservation e_F2_6 group_size control_without_psychiatric_diagnosis 410) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper group_size control_without_psychiatric_diagnosis 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper group_size patient_with_depressive_symptom 695) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size control_without_psychiatric_diagnosis 410) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_6 obs_e_F2_6)) (PaperCount pmid_32106087 group_size control_without_psychiatric_diagnosis 410) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size control_without_psychiatric_diagnosis 695) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size other_group 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size other_group 695) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size patient_with_depressive_symptom 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size patient_with_depressive_symptom 695) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_5 obs_e_F2_5)) (PaperCount pmid_32106087 group_size patient_with_depressive_symptom 695) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 other_stage control_without_psychiatric_diagnosis 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 other_stage patient_with_depressive_symptom 695) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 2,
+        "negative": 8
+      },
+      "b": {
+        "premises": [
+          {
+            "frame": "F2.5",
+            "accepted": "(: depressive_group_size (GroupSize patient_with_depressive_symptom (PointMass 695)) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_5 (FromPaper e_F2_5 pmid_32106087) (STV 1 1))",
+            "observation": "(: obs_e_F2_5 (CountObservation e_F2_5 group_size patient_with_depressive_symptom 695) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F2.6",
+            "accepted": "(: control_group_size (GroupSize control_without_psychiatric_diagnosis (PointMass 410)) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_6 (FromPaper e_F2_6 pmid_32106087) (STV 1 1))",
+            "observation": "(: obs_e_F2_6 (CountObservation e_F2_6 group_size control_without_psychiatric_diagnosis 410) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper group_size control_without_psychiatric_diagnosis 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper group_size patient_with_depressive_symptom 695) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size control_without_psychiatric_diagnosis 410) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_6 obs_e_F2_6)) (PaperCount pmid_32106087 group_size control_without_psychiatric_diagnosis 410) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size control_without_psychiatric_diagnosis 695) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size other_group 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size other_group 695) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size patient_with_depressive_symptom 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 group_size patient_with_depressive_symptom 695) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_5 obs_e_F2_5)) (PaperCount pmid_32106087 group_size patient_with_depressive_symptom 695) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 other_stage control_without_psychiatric_diagnosis 410) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_32106087 other_stage patient_with_depressive_symptom 695) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 2,
+        "negative": 8
+      }
+    },
+    "36600934": {
+      "a": {
+        "premises": [
+          {
+            "frame": "F2.5",
+            "accepted": "(: eligible_count (EligibleCount present_study 4680) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_5 (FromPaper e_F2_5 pmid_36600934) (STV 1 1))",
+            "observation": "(: obs_e_F2_5 (CountObservation e_F2_5 eligible present_study 4680) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F2.6",
+            "accepted": "(: included_count (IncludedCount present_study 4654) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_6 (FromPaper e_F2_6 pmid_36600934) (STV 1 1))",
+            "observation": "(: obs_e_F2_6 (CountObservation e_F2_6 included present_study 4654) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper eligible present_study 4680) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper included present_study 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 eligible other_group 4680) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 eligible present_study 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 eligible present_study 4680) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_5 obs_e_F2_5)) (PaperCount pmid_36600934 eligible present_study 4680) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 included other_group 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 included present_study 4654) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_6 obs_e_F2_6)) (PaperCount pmid_36600934 included present_study 4654) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 included present_study 4680) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 other_stage present_study 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 other_stage present_study 4680) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 2,
+        "negative": 8
+      },
+      "b": {
+        "premises": [
+          {
+            "frame": "F2.5",
+            "accepted": "(: eligible_count (EligibleCount present_study 4680) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_5 (FromPaper e_F2_5 pmid_36600934) (STV 1 1))",
+            "observation": "(: obs_e_F2_5 (CountObservation e_F2_5 eligible present_study 4680) (STV 1.0 1.0))"
+          },
+          {
+            "frame": "F2.6",
+            "accepted": "(: included_count (IncludedCount present_study 4654) (STV 1.0 1.0))",
+            "source": "(: src_e_F2_6 (FromPaper e_F2_6 pmid_36600934) (STV 1 1))",
+            "observation": "(: obs_e_F2_6 (CountObservation e_F2_6 included present_study 4654) (STV 1.0 1.0))"
+          }
+        ],
+        "skipped": [],
+        "queries": [
+          {
+            "query": "(: $proof (PaperCount other_paper eligible present_study 4680) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount other_paper included present_study 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 eligible other_group 4680) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 eligible present_study 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 eligible present_study 4680) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_5 obs_e_F2_5)) (PaperCount pmid_36600934 eligible present_study 4680) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 included other_group 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 included present_study 4654) $tv)",
+            "expected": true,
+            "traces": [
+              "(: (source_join (conjunction src_e_F2_6 obs_e_F2_6)) (PaperCount pmid_36600934 included present_study 4654) (STV 1.0 0.999700089698173))"
+            ]
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 included present_study 4680) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 other_stage present_study 4654) $tv)",
+            "expected": false,
+            "traces": []
+          },
+          {
+            "query": "(: $proof (PaperCount pmid_36600934 other_stage present_study 4680) $tv)",
+            "expected": false,
+            "traces": []
+          }
+        ],
+        "positive": 2,
+        "negative": 8
+      }
+    }
+  }
+}

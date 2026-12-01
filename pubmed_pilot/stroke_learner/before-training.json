@@ -1,0 +1,28 @@
+{
+  "34675015": {
+    "typed_triple": [
+      "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 1.38 in the initial adjusted model (95% CI 0.92 to 2.08).",
+      "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 0.85 after additional adjustment for comorbidities (95% CI 0.51 to 1.40)."
+    ],
+    "senf": [
+      "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 1.38 in the initial adjusted model (95% CI 0.92 to 2.08).",
+      "Among men with ischaemic stroke, the hazard ratio for one-year all-cause mortality in non-Western versus Danish-born men was 0.85 after additional adjustment for comorbidities (95% CI 0.51 to 1.40)."
+    ]
+  },
+  "38907183": {
+    "typed_triple": [
+      "The reported odds ratio for the association between PCOS and lower Mediterranean diet adherence was 0.86."
+    ],
+    "senf": [
+      "The reported odds ratio for the association between PCOS and lower Mediterranean diet adherence was 0.86 (95% CI 0.76 to 0.98)."
+    ]
+  },
+  "35818308": {
+    "typed_triple": [
+      "In the raw model, the odds ratio for ADHD associated with potential acid load was 1.098."
+    ],
+    "senf": [
+      "In the raw model, the odds ratio for ADHD associated with potential acid load was 1.098 (95% CI 1.072 to 1.125)."
+    ]
+  }
+}

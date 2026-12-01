@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-27T08:19:08.609062+00:00",
+  "added": [
+    "F3.6",
+    "F3.8",
+    "F3.10",
+    "F3.12",
+    "F3.14",
+    "F3.16",
+    "F3.18"
+  ],
+  "hashes": {
+    "comparison_scope.md": "c6896e03ad189cc769282cae1cbd44f366187696a8f503605a5a21de0a7d024c",
+    "union_check.py": "178b4b204598e17837d97799ff8065e1b3ee22dec0aaa5e76c08290f1cdde26c",
+    "scoring.txt": "da9507399b90c02c861916d5b821cabece506eadd1de9a2288c1762605c31c25",
+    "fidelity.txt": "21c8a5654cf50f257f5cb34674a042f2d554d80659f9c714ab0cbf615b908a21",
+    "34012495.packet.json": "eb1a6fc3b5cf05a548f8293b18610f9f619bcfa15c38655b6a37b37678559017"
+  }
+}

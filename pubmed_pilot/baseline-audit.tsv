@@ -1,0 +1,16 @@
+pmid	family	batch	atom_id	source_anchor	decision	category	rationale
+20724214	design	1	study_type	This is a cross-sectional	usable		Names the study and design.
+31978864	design	1	study_type	This was a cross-sectional study	usable		Names the study and design.
+39718197	design	1	design_cross_sectional	cross-sectional online study	usable		Names the study and design.
+26825862	design	1	study_design	cross-sectional population-based analysis	usable		HasStudyDesign links the reported analysis to current_study.
+35545760	design	1	fact3	In this cross-sectional study	needs_correction	unbound_roles	The accepted method atom lists the design among a sequence of tokens without binding the study to a design type.
+35783581	design	1	design_isa	A cross-sectional, secondary data analysis	unavailable	no_frame	The correct design atom reached acceptance but its batch has no persisted frame in the original capture.
+33713556	design	1	study_design	enrolled in this cross-sectional study	usable		Names the study and design.
+20724214	sleep	2	daytime_sleepiness_shorter_weekday_tst	shorter total sleep time (TST) on weekdays	usable		Direction and weekday are explicit; the study argument links to the subject and location atoms.
+20724214	sleep	2	daytime_sleepiness_longer_weekend_tst	longer TST on weekends	usable		Direction and weekend are explicit, with the same study argument.
+23674938	sleep	3	sleep_somnolence_assoc	Sleep duration was inversely associated with daytime somnolence	needs_correction	lost_qualifier	Negative sign retained. The two arguments carry neither the sampled population nor the modeling context.
+31978864	sleep	2	short_higher_ess_rule	On average, ESS score was higher in subjects with short and long sleep	derivation_required		The numbers support the short-versus-normal comparison. The stored conclusion depends on comparing distribution objects; it is not a direct observation of the difference in means.
+31978864	sleep	2	long_higher_ess_rule	On average, ESS score was higher in subjects with short and long sleep	derivation_required		The corresponding long-versus-normal comparison also needs an explicit comparison of means.
+23674938	error_probe	1	sleep_somnolence_rule	However this hypothesis has never been explored.	needs_correction	lost_qualifier	A hypothesized pathway is represented as a person-level implication without hypothesis status.
+39718197	error_probe	3	conclusion_hearing_support_corr	in older adults with low levels of psychological distress	needs_correction	lost_qualifier	The conclusion atom drops the low-distress condition even though a separate earlier rule contains it.
+35783581	error_probe	3	slow_gait_speed_rule	≤0.8m/s	needs_correction	lost_qualifier	The strict greater-than comparison drops equality at the slow-gait threshold.

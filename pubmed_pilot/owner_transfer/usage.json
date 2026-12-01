@@ -1,0 +1,23 @@
+{
+  "selector/calls/checker": {
+    "responses": 6,
+    "usd": "0.058479920"
+  },
+  "interpretation/calls/compare": {
+    "responses": 12,
+    "usd": "0.323403329"
+  },
+  "interpretation/calls/owners": {
+    "responses": 6,
+    "usd": "0.105504235"
+  },
+  "interpretation/calls/checker": {
+    "responses": 13,
+    "usd": "0.250342256"
+  },
+  "extraction": {
+    "responses": 20,
+    "usd": "1.681737107",
+    "missing": 0
+  }
+}

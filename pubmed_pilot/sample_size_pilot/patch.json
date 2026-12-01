@@ -1,0 +1,13 @@
+{
+  "predicate": "SampleSize",
+  "arity": 2,
+  "roles": [
+    "SampleScope",
+    "ReportedSize"
+  ],
+  "definitions": {
+    "SampleScope": "The study, cohort, wave, procedure or other sample-bearing context to which this atom attaches the size.",
+    "ReportedSize": "The sample-size quantity attributed to that context, with the value or expression exactly as supplied."
+  },
+  "limits": "Apply only to the exact case-sensitive binary predicate. Preserve order, units, numeric expression, assertion status and scope as supplied. The count does not establish unique participants, enrollment, an analysis denominator, or the counted unit. Do not infer that a subsample is the whole study, add component counts, or infer an exact count from a percentage. Missing or reversed arguments and mistaken source attribution require a separate correction."
+}

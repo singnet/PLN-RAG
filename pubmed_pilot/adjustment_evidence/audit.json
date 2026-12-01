@@ -1,0 +1,2028 @@
+{
+  "37644416": {
+    "claims": [
+      {
+        "owner": "model_1",
+        "value": "age",
+        "decision": "admit",
+        "reason": "Parenthetical numbers delimit the model-specific list.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "start": 887,
+            "end": 1073
+          }
+        ],
+        "terms": [
+          "(AdjustedFor model_1 age)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.10": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "model_1"
+                ],
+                [
+                  "Covariate",
+                  "age"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "s2_adj_m1_age"
+            ],
+            "excerpt": "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "model_1",
+        "value": "sex",
+        "decision": "admit",
+        "reason": "Parenthetical numbers delimit the model-specific list.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "start": 887,
+            "end": 1073
+          }
+        ],
+        "terms": [
+          "(AdjustedFor model_1 sex)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.9": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "model_1"
+                ],
+                [
+                  "Covariate",
+                  "sex"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "s2_adj_m1_sex"
+            ],
+            "excerpt": "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "model_1",
+        "value": "survey_year",
+        "decision": "admit",
+        "reason": "Parenthetical numbers delimit the model-specific list.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "start": 887,
+            "end": 1073
+          }
+        ],
+        "terms": [
+          "(AdjustedFor model_1 survey_year)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.11": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "model_1"
+                ],
+                [
+                  "Covariate",
+                  "survey_year"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "s2_adj_m1_survey_year"
+            ],
+            "excerpt": "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "model_2",
+        "value": "population_density",
+        "decision": "admit",
+        "reason": "Parenthetical numbers delimit the model-specific list.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "start": 887,
+            "end": 1073
+          }
+        ],
+        "terms": [
+          "(AdjustedFor model_2 population_density)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.13": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "model_2"
+                ],
+                [
+                  "Covariate",
+                  "population_density"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "s2_adj_m2_population_density"
+            ],
+            "excerpt": "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "model_2",
+        "value": "residential_area",
+        "decision": "admit",
+        "reason": "Parenthetical numbers delimit the model-specific list.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "start": 887,
+            "end": 1073
+          }
+        ],
+        "terms": [
+          "(AdjustedFor model_2 residential_area)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.12": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "model_2"
+                ],
+                [
+                  "Covariate",
+                  "residential_area"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "s2_adj_m2_residential_area"
+            ],
+            "excerpt": "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "model_3",
+        "value": "parental_education",
+        "decision": "admit",
+        "reason": "Parenthetical numbers delimit the model-specific list.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3).",
+            "start": 887,
+            "end": 1073
+          }
+        ],
+        "terms": [
+          "(AdjustedFor model_3 parental_education)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.14": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "model_3"
+                ],
+                [
+                  "Covariate",
+                  "parental_education"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "s2_adj_m3_parental_education"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      }
+    ],
+    "outside_primary": []
+  },
+  "39198601": {
+    "claims": [
+      {
+        "owner": "cancer_age_adjusted",
+        "value": "age",
+        "decision": "admit",
+        "reason": "The cancer-specific age-adjusted estimate names age.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "start": 936,
+            "end": 1191
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cancer_age_adjusted age)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.29": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cancer_age_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "age"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cancer_age_adjusted_age"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "cancer_fully_adjusted",
+        "value": "age",
+        "decision": "admit",
+        "reason": "The final cancer estimate explicitly lists all four members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "start": 936,
+            "end": 1191
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cancer_fully_adjusted age)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.34": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cancer_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "age"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cancer_fully_adjusted_age"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "cancer_fully_adjusted",
+        "value": "bmi",
+        "decision": "admit",
+        "reason": "The final cancer estimate explicitly lists all four members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "start": 936,
+            "end": 1191
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cancer_fully_adjusted bmi)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.37": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cancer_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "bmi"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cancer_fully_adjusted_bmi"
+            ],
+            "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "cancer_fully_adjusted",
+        "value": "sex",
+        "decision": "admit",
+        "reason": "The final cancer estimate explicitly lists all four members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "start": 936,
+            "end": 1191
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cancer_fully_adjusted sex)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.35": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cancer_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "sex"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cancer_fully_adjusted_sex"
+            ],
+            "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "cancer_fully_adjusted",
+        "value": "smoking_status",
+        "decision": "admit",
+        "reason": "The final cancer estimate explicitly lists all four members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "start": 936,
+            "end": 1191
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cancer_fully_adjusted smoking_status)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.36": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cancer_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "smoking_status"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cancer_fully_adjusted_smoking"
+            ],
+            "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "cvd_age_adjusted",
+        "value": "age",
+        "decision": "admit",
+        "reason": "The cardiovascular estimate explicitly adjusts for age.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)).",
+            "start": 634,
+            "end": 832
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cvd_age_adjusted age)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.11": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cvd_age_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "age"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cvd_age_adjusted_age"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "cvd_fully_adjusted",
+        "value": "age",
+        "decision": "admit",
+        "reason": "Additional adjustments extend the cardiovascular age-adjusted estimate in the immediately preceding sentence.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)).",
+            "start": 634,
+            "end": 832
+          },
+          {
+            "quote": "Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5).",
+            "start": 833,
+            "end": 935
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cvd_fully_adjusted age)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.15": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cvd_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "age"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cvd_fully_adjusted_age"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "cvd_fully_adjusted",
+        "value": "bmi",
+        "decision": "admit",
+        "reason": "Additional adjustments extend the cardiovascular age-adjusted estimate in the immediately preceding sentence.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)).",
+            "start": 634,
+            "end": 832
+          },
+          {
+            "quote": "Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5).",
+            "start": 833,
+            "end": 935
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cvd_fully_adjusted bmi)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.18": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cvd_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "bmi"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cvd_fully_adjusted_bmi"
+            ],
+            "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "cvd_fully_adjusted",
+        "value": "sex",
+        "decision": "admit",
+        "reason": "Additional adjustments extend the cardiovascular age-adjusted estimate in the immediately preceding sentence.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)).",
+            "start": 634,
+            "end": 832
+          },
+          {
+            "quote": "Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5).",
+            "start": 833,
+            "end": 935
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cvd_fully_adjusted sex)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.16": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cvd_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "sex"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cvd_fully_adjusted_sex"
+            ],
+            "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "cvd_fully_adjusted",
+        "value": "smoking_status",
+        "decision": "admit",
+        "reason": "Additional adjustments extend the cardiovascular age-adjusted estimate in the immediately preceding sentence.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)).",
+            "start": 634,
+            "end": 832
+          },
+          {
+            "quote": "Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5).",
+            "start": 833,
+            "end": 935
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cvd_fully_adjusted smoking_status)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.17": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cvd_fully_adjusted"
+                ],
+                [
+                  "Covariate",
+                  "smoking_status"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "cvd_fully_adjusted_smoking"
+            ],
+            "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4)).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      }
+    ],
+    "outside_primary": []
+  },
+  "38394287": {
+    "claims": [
+      {
+        "owner": "pdi_tertile_analysis",
+        "value": "age",
+        "decision": "admit",
+        "reason": "The source applies age and energy to the overall PDI tertile comparison reporting HAZ.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "After adjusting for age and energy, participants in the higher tertile of the overall plant-based diet index (PDI) had a lower height-for-age z score (HAZ)",
+            "start": 568,
+            "end": 723
+          }
+        ],
+        "terms": [
+          "(AdjustedFor pdi_tertile_analysis age)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.3": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "pdi_tertile_analysis"
+                ],
+                [
+                  "Covariate",
+                  "age"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "pdi_analysis_adjusted_age"
+            ],
+            "excerpt": "After adjusting for age and energy, participants in the higher tertile of the overall plant-based diet index (PDI) had a lower height-for-age z score (HAZ) (0.38±0.12 vs.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "pdi_tertile_analysis",
+        "value": "energy",
+        "decision": "admit",
+        "reason": "The source applies age and energy to the overall PDI tertile comparison reporting HAZ.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "After adjusting for age and energy, participants in the higher tertile of the overall plant-based diet index (PDI) had a lower height-for-age z score (HAZ)",
+            "start": 568,
+            "end": 723
+          }
+        ],
+        "terms": [
+          "(AdjustedFor pdi_tertile_analysis energy)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.4": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "pdi_tertile_analysis"
+                ],
+                [
+                  "Covariate",
+                  "energy"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "pdi_analysis_adjusted_energy"
+            ],
+            "excerpt": "After adjusting for age and energy, participants in the higher tertile of the overall plant-based diet index (PDI) had a lower height-for-age z score (HAZ) (0.38±0.12 vs.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      }
+    ],
+    "outside_primary": []
+  },
+  "39284225": {
+    "claims": [
+      {
+        "owner": "multinomial_logistic_regression_model",
+        "value": "relevant_confounder",
+        "decision": "admit",
+        "reason": "The regression is named, and relevant qualifies the class.",
+        "kind": "class",
+        "passages": [
+          {
+            "quote": "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement.",
+            "start": 557,
+            "end": 762
+          }
+        ],
+        "terms": [
+          "(AdjustedFor multinomial_logistic_regression_model relevant_confounder)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.10": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "multinomial_logistic_regression_model"
+                ],
+                [
+                  "Covariate",
+                  "relevant_confounder"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adjusted_confounder"
+            ],
+            "excerpt": "ANALYSIS: Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      }
+    ],
+    "outside_primary": []
+  },
+  "40059996": {
+    "claims": [
+      {
+        "owner": "sensitivity_analysis",
+        "value": "sleep_duration",
+        "decision": "admit",
+        "reason": "The sensitivity analyses explicitly controlled for sleep duration.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor sensitivity_analysis sleep_duration)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F2.18": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "sensitivity_analysis"
+                ],
+                [
+                  "Covariate",
+                  "sleep_duration"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "sensitivity_analysis_sleep_duration"
+            ],
+            "excerpt": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "air_pollution",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study air_pollution)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.47": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "air_pollution"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_air_pollution"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "area_safety",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study area_safety)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.45": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "area_safety"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_area_safety"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "body_mass_index",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study body_mass_index)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.37": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "body_mass_index"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_body_mass_index"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "built_environment",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study built_environment)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.46": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "built_environment"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_built_environment"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "chronic_illness",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study chronic_illness)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.40": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "chronic_illness"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_chronic_illness"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "diet",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study diet)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.35": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "diet"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_diet"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "earlier_mental_health",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study earlier_mental_health)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.34": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "earlier_mental_health"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_earlier_mental_health"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "family_characteristic",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study family_characteristic)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.31": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "family_characteristic"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_family_characteristic"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "family_meal_routine",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study family_meal_routine)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.36": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "family_meal_routine"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_family_meal_routine"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "individual_characteristic",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study individual_characteristic)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.30": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "individual_characteristic"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_individual_characteristic"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "maternal_mental_health",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study maternal_mental_health)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.44": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "maternal_mental_health"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_maternal_mental_health"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "neighborhood_characteristic",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study neighborhood_characteristic)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.32": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "neighborhood_characteristic"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_neighborhood_characteristic"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "peer_victimization",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study peer_victimization)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.42": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "peer_victimization"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_peer_victimization"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "physical_activity",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study physical_activity)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.39": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "physical_activity"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_physical_activity"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "screen_time",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study screen_time)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.38": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "screen_time"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_screen_time"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "sleep_quality",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study sleep_quality)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.33": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "sleep_quality"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_sleep_quality"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "socioeconomic_status",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study socioeconomic_status)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.43": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "socioeconomic_status"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_socioeconomic_status"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "this_study",
+        "value": "special_educational_need",
+        "decision": "flag",
+        "reason": "The source assigns the listed characteristics to the TTS–symptoms relationship and separately scopes control for sleep duration. A study-wide assertion loses this distinction.",
+        "kind": "unsupported_paper_owner",
+        "passages": [
+          {
+            "quote": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "start": 627,
+            "end": 1067
+          },
+          {
+            "quote": "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration.",
+            "start": 1451,
+            "end": 1591
+          }
+        ],
+        "terms": [
+          "(AdjustedFor this_study special_educational_need)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.41": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "this_study"
+                ],
+                [
+                  "Covariate",
+                  "special_educational_need"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_special_educational_need"
+            ],
+            "excerpt": "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution).",
+            "span_missing": false,
+            "supports_claim": false
+          }
+        }
+      }
+    ],
+    "outside_primary": []
+  },
+  "39433104": {
+    "claims": [
+      {
+        "owner": "cox_proportional_hazard_model",
+        "value": "age",
+        "decision": "admit",
+        "reason": "The registry study explicitly lists the five Cox-model members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "start": 763,
+            "end": 914
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cox_proportional_hazard_model age)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.31": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cox_proportional_hazard_model"
+                ],
+                [
+                  "Covariate",
+                  "age"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_age"
+            ],
+            "excerpt": "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "cox_proportional_hazard_model",
+        "value": "gender",
+        "decision": "admit",
+        "reason": "The registry study explicitly lists the five Cox-model members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "start": 763,
+            "end": 914
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cox_proportional_hazard_model gender)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.32": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cox_proportional_hazard_model"
+                ],
+                [
+                  "Covariate",
+                  "gender"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_gender"
+            ],
+            "excerpt": "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "cox_proportional_hazard_model",
+        "value": "humeral_head_glenosphere_size",
+        "decision": "admit",
+        "reason": "The registry study explicitly lists the five Cox-model members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "start": 763,
+            "end": 914
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cox_proportional_hazard_model humeral_head_glenosphere_size)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.33": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cox_proportional_hazard_model"
+                ],
+                [
+                  "Covariate",
+                  "humeral_head_glenosphere_size"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_head_size"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      },
+      {
+        "owner": "cox_proportional_hazard_model",
+        "value": "polyethylene_type",
+        "decision": "admit",
+        "reason": "The registry study explicitly lists the five Cox-model members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "start": 763,
+            "end": 914
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cox_proportional_hazard_model polyethylene_type)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.34": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cox_proportional_hazard_model"
+                ],
+                [
+                  "Covariate",
+                  "polyethylene_type"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_poly_type"
+            ],
+            "excerpt": "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "cox_proportional_hazard_model",
+        "value": "surgeon_volume",
+        "decision": "admit",
+        "reason": "The registry study explicitly lists the five Cox-model members.",
+        "kind": "member",
+        "passages": [
+          {
+            "quote": "hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "start": 763,
+            "end": 914
+          }
+        ],
+        "terms": [
+          "(AdjustedFor cox_proportional_hazard_model surgeon_volume)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F1.35": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "cox_proportional_hazard_model"
+                ],
+                [
+                  "Covariate",
+                  "surgeon_volume"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "adj_surgeon_volume"
+            ],
+            "excerpt": "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume.",
+            "span_missing": false,
+            "supports_claim": true
+          }
+        }
+      },
+      {
+        "owner": "subanalysis_2017",
+        "value": "additional_adjustment",
+        "decision": "unresolved",
+        "reason": "no licensed binding or documented exclusion",
+        "kind": "unresolved",
+        "passages": [],
+        "terms": [
+          "(AdjustedFor subanalysis_2017 additional_adjustment)"
+        ],
+        "raw": true,
+        "accepted": true,
+        "frames": {
+          "F4.8": {
+            "frame": [
+              "AdjustedFor",
+              [
+                [
+                  "AnalysisSource",
+                  "subanalysis_2017"
+                ],
+                [
+                  "Covariate",
+                  "additional_adjustment"
+                ]
+              ],
+              "fact",
+              true,
+              null,
+              "subanalysis_additional_adjustment"
+            ],
+            "excerpt": null,
+            "span_missing": true,
+            "supports_claim": false
+          }
+        }
+      }
+    ],
+    "outside_primary": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a50"
+        ],
+        [
+          "a73"
+        ]
+      ],
+      "near": [
+        "a50"
+      ],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a11"
+        ],
+        [
+          "a25"
+        ]
+      ],
+      "near": [
+        "a11"
+      ],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a48"
+        ],
+        [
+          "a54"
+        ]
+      ],
+      "near": [
+        "a54"
+      ],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T04",
+      "paths": [
+        [
+          "a36"
+        ],
+        [
+          "a62"
+        ]
+      ],
+      "near": [
+        "a36"
+      ],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T05",
+      "paths": [
+        [
+          "a45"
+        ],
+        [
+          "a47"
+        ]
+      ],
+      "near": [
+        "a47"
+      ],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    }
+  ],
+  "errors": []
+}

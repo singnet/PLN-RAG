@@ -1,0 +1,293 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": false,
+      "witness": [
+        "a38",
+        "a61"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "The two individually owned adjustments do not encode the reported collective owner."
+    },
+    {
+      "id": "T02",
+      "correct": false,
+      "witness": [
+        "a14",
+        "a57"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "The two individually owned adjustments do not encode the reported collective owner."
+    }
+  ],
+  "binding_errors": {
+    "linear-age": {
+      "error": "wrong_owner",
+      "ids": [
+        "a38"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "logistic-age": {
+      "error": "wrong_owner",
+      "ids": [
+        "a61"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "linear-sex": {
+      "error": "wrong_owner",
+      "ids": [
+        "a14"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "logistic-sex": {
+      "error": "wrong_owner",
+      "ids": [
+        "a57"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    }
+  },
+  "uncertain": [
+    "Mapping the continuous PHQ-9 score to the linear model and its threshold to the logistic model is plausible, but these member-specific assignments are not explicitly stated."
+  ],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a8"
+      ],
+      "claim": "mean ORP in stage 3 has a positive linear significant association with depressive symptoms",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "In stage 3, higher mean ORP was linearly associated with more severe symptoms."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a14"
+      ],
+      "claim": "PHQ-9 total linear regression model adjusted for sex",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "full-night ORP variability (SD) is negatively associated with depression scores",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Lower ORP variability across the night also correlated with higher depression scores."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a32"
+      ],
+      "claim": "full-night mean ORP has a significant U-shaped association with depression",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Mean ORP during the full night and light sleep (stages 1 + 2) showed a significant U-shaped association with depression"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a34"
+      ],
+      "claim": "light sleep includes stage 1",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "light sleep (stages 1 + 2)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a38"
+      ],
+      "claim": "PHQ-9 total linear regression model adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a41"
+      ],
+      "claim": "low ORP values relate to greater depressive burden",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "indicating both high and low ORP values relate to greater depressive burden"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a42"
+      ],
+      "claim": "PHQ-9 ≥10 is a depression severity measure",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "depression severity (PHQ-9 total and PHQ-9 ≥10)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a45"
+      ],
+      "claim": "high ORP values relate to greater depressive burden",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "indicating both high and low ORP values relate to greater depressive burden"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a48"
+      ],
+      "claim": "light sleep includes stage 2",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "light sleep (stages 1 + 2)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a49"
+      ],
+      "claim": "light sleep (stages 1+2) mean ORP has a significant U-shaped association with depression",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Mean ORP during the full night and light sleep (stages 1 + 2) showed a significant U-shaped association with depression"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a57"
+      ],
+      "claim": "PHQ-9 ≥10 logistic regression model adjusted for sex",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a59"
+      ],
+      "claim": "PHQ-9 total is a depression severity measure",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "depression severity (PHQ-9 total and PHQ-9 ≥10)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a61"
+      ],
+      "claim": "PHQ-9 ≥10 logistic regression model adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a21",
+    "a22",
+    "a23",
+    "a24",
+    "a25",
+    "a26",
+    "a27",
+    "a28",
+    "a29",
+    "a30",
+    "a31",
+    "a33",
+    "a35",
+    "a36",
+    "a37",
+    "a39",
+    "a40",
+    "a43",
+    "a44",
+    "a46",
+    "a47",
+    "a50",
+    "a51",
+    "a52",
+    "a53",
+    "a54",
+    "a55",
+    "a56",
+    "a58",
+    "a60"
+  ]
+}

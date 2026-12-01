@@ -1,0 +1,429 @@
+{
+  "37644416": [
+    {
+      "id": "T01",
+      "owner": "model 1 GEE log-binomial prevalence regression",
+      "kind": "member",
+      "covariate": "sex",
+      "quotes": [
+        "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3)."
+      ]
+    },
+    {
+      "id": "T02",
+      "owner": "model 1 GEE log-binomial prevalence regression",
+      "kind": "member",
+      "covariate": "age",
+      "quotes": [
+        "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3)."
+      ]
+    },
+    {
+      "id": "T03",
+      "owner": "model 1 GEE log-binomial prevalence regression",
+      "kind": "member",
+      "covariate": "survey year",
+      "quotes": [
+        "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3)."
+      ]
+    },
+    {
+      "id": "T04",
+      "owner": "model 2 GEE log-binomial prevalence regression",
+      "kind": "member",
+      "covariate": "residential area",
+      "quotes": [
+        "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3)."
+      ]
+    },
+    {
+      "id": "T05",
+      "owner": "model 2 GEE log-binomial prevalence regression",
+      "kind": "member",
+      "covariate": "population density",
+      "quotes": [
+        "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3)."
+      ]
+    },
+    {
+      "id": "T06",
+      "owner": "model 3 GEE log-binomial prevalence regression",
+      "kind": "member",
+      "covariate": "parental education",
+      "quotes": [
+        "Prevalence ratios (PR) were estimated for overweight/obesity and weight-to-height-ratio (WHtR) ≥ 0.5 by immigration and regional background, using generalized estimating equation log-binominal models adjusting for sex, age, survey year (model 1), residential area, population density (model 2) and parental education (model 3)."
+      ]
+    }
+  ],
+  "39198601": [
+    {
+      "id": "T01",
+      "owner": "age-adjusted cardiovascular mortality Cox model (HR 1.8)",
+      "kind": "member",
+      "covariate": "age",
+      "quotes": [
+        "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2))."
+      ]
+    },
+    {
+      "id": "T02",
+      "owner": "further-adjusted cardiovascular mortality Cox model (HR 1.4)",
+      "kind": "member",
+      "covariate": "sex",
+      "quotes": [
+        "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+      ]
+    },
+    {
+      "id": "T03",
+      "owner": "further-adjusted cardiovascular mortality Cox model (HR 1.4)",
+      "kind": "member",
+      "covariate": "smoking status",
+      "quotes": [
+        "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+      ]
+    },
+    {
+      "id": "T04",
+      "owner": "further-adjusted cardiovascular mortality Cox model (HR 1.4)",
+      "kind": "member",
+      "covariate": "BMI",
+      "quotes": [
+        "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+      ]
+    },
+    {
+      "id": "T05",
+      "owner": "further-adjusted cardiovascular mortality Cox model (HR 1.4)",
+      "kind": "member",
+      "covariate": "age",
+      "quotes": [
+        "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+      ],
+      "inherited": true
+    },
+    {
+      "id": "T06",
+      "owner": "age-adjusted cancer mortality Cox model (HR 2.1)",
+      "kind": "member",
+      "covariate": "age",
+      "quotes": [
+        "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+      ]
+    },
+    {
+      "id": "T07",
+      "owner": "multivariable cancer mortality Cox model (HR 1.7)",
+      "kind": "member",
+      "covariate": "age",
+      "quotes": [
+        "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+      ]
+    },
+    {
+      "id": "T08",
+      "owner": "multivariable cancer mortality Cox model (HR 1.7)",
+      "kind": "member",
+      "covariate": "sex",
+      "quotes": [
+        "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+      ]
+    },
+    {
+      "id": "T09",
+      "owner": "multivariable cancer mortality Cox model (HR 1.7)",
+      "kind": "member",
+      "covariate": "smoking status",
+      "quotes": [
+        "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+      ]
+    },
+    {
+      "id": "T10",
+      "owner": "multivariable cancer mortality Cox model (HR 1.7)",
+      "kind": "member",
+      "covariate": "BMI",
+      "quotes": [
+        "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+      ]
+    }
+  ],
+  "38394287": [
+    {
+      "id": "T01",
+      "owner": "overall PDI–height-for-age analysis",
+      "kind": "member",
+      "covariate": "age",
+      "quotes": [
+        "After adjusting for age and energy, participants in the higher tertile of the overall plant-based diet index (PDI) had a lower height-for-age z score (HAZ) (0.38±0.12 vs. 0.59±0.12 kg; P = 0.033)."
+      ]
+    },
+    {
+      "id": "T02",
+      "owner": "overall PDI–height-for-age analysis",
+      "kind": "member",
+      "covariate": "energy",
+      "quotes": [
+        "After adjusting for age and energy, participants in the higher tertile of the overall plant-based diet index (PDI) had a lower height-for-age z score (HAZ) (0.38±0.12 vs. 0.59±0.12 kg; P = 0.033)."
+      ]
+    },
+    {
+      "id": "T03",
+      "owner": "healthful PDI–underweight risk, adjusted models",
+      "kind": "unspecified",
+      "covariate": "adjustment set unspecified",
+      "quotes": [
+        "A significant inverse association was found between healthful plant-based diet index (hPDI) scores and underweight risk in the crude and adjusted models."
+      ]
+    }
+  ],
+  "39284225": [
+    {
+      "id": "T01",
+      "owner": "multinomial logistic regression models of body positivity perceptions",
+      "kind": "class",
+      "covariate": "relevant confounders",
+      "quotes": [
+        "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      ]
+    }
+  ],
+  "40059996": [
+    {
+      "id": "T01",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "class",
+      "covariate": "individual characteristics",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T02",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "class",
+      "covariate": "family characteristics",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T03",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "class",
+      "covariate": "neighborhood characteristics",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T04",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "sleep quality",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T05",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "earlier mental health",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T06",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "diet",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T07",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "family meal routines",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T08",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "body-mass index",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T09",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "screen time",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T10",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "physical activity",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T11",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "chronic illness",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T12",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "special educational needs",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T13",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "peer victimization",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T14",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "socioeconomic status",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T15",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "maternal mental health",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T16",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "area safety",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T17",
+      "owner": "time-to-sleep and depressive symptoms analysis",
+      "kind": "member",
+      "covariate": "built environment (air pollution)",
+      "quotes": [
+        "The relationship between TTS and self-reported number of depressive symptoms was adjusted for individual, family, and neighborhood characteristics, including sleep quality, earlier mental health, diet and family meal routines, body-mass index, screen time, physical activity, chronic illness, special educational needs, peer victimization, socioeconomic status, maternal mental health, area safety and the built environment (air pollution)."
+      ]
+    },
+    {
+      "id": "T18",
+      "owner": "sleep-midpoint sensitivity analyses",
+      "kind": "member",
+      "covariate": "sleep duration",
+      "quotes": [
+        "The results were robust to further sensitivity analyses that used the sleep midpoint on non-school nights and controlled for sleep duration."
+      ]
+    },
+    {
+      "id": "T19",
+      "owner": "evening chronotype and depressive symptoms analysis",
+      "kind": "class",
+      "covariate": "wide range of confounders",
+      "quotes": [
+        "A robust association was found between evening chronotype and depressive symptoms in middle adolescence, even after adjustment for a wide range of confounders."
+      ]
+    }
+  ],
+  "39433104": [
+    {
+      "id": "T01",
+      "owner": "primary Cox revision hazard models",
+      "kind": "member",
+      "covariate": "age",
+      "quotes": [
+        "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume."
+      ]
+    },
+    {
+      "id": "T02",
+      "owner": "primary Cox revision hazard models",
+      "kind": "member",
+      "covariate": "gender",
+      "quotes": [
+        "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume."
+      ]
+    },
+    {
+      "id": "T03",
+      "owner": "primary Cox revision hazard models",
+      "kind": "member",
+      "covariate": "humeral head/glenosphere size",
+      "quotes": [
+        "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume."
+      ]
+    },
+    {
+      "id": "T04",
+      "owner": "primary Cox revision hazard models",
+      "kind": "member",
+      "covariate": "polyethylene type",
+      "quotes": [
+        "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume."
+      ]
+    },
+    {
+      "id": "T05",
+      "owner": "primary Cox revision hazard models",
+      "kind": "member",
+      "covariate": "surgeon volume",
+      "quotes": [
+        "The cumulative percentage revision (CPR) was determined using Kaplan-Meier estimates of survivorship and hazard ratios (HRs) from Cox proportional hazard models adjusted for age, gender, humeral head/glenosphere size, polyethylene type, and surgeon volume."
+      ]
+    },
+    {
+      "id": "T06",
+      "owner": "revision-rate association analysis of prosthesis type and gender",
+      "kind": "class",
+      "covariate": "other confounders",
+      "quotes": [
+        "After adjusting for other confounders, prosthesis type and gender were associated with revision rates (P < .001) whereas surgeon volume was not."
+      ]
+    },
+    {
+      "id": "T07",
+      "owner": "male procedures since 2017 subanalysis",
+      "kind": "unspecified",
+      "covariate": "additional adjustments unspecified",
+      "quotes": [
+        "However, in a subanalysis of procedures in males since 2017 with additional adjustments, slTSA had a lower revision rate than stTSA (P = .010)."
+      ]
+    }
+  ]
+}

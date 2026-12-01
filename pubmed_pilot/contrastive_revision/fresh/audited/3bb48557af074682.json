@@ -1,0 +1,214 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a57"
+        ],
+        [
+          "a63"
+        ]
+      ],
+      "near": [],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a26"
+        ],
+        [
+          "a28"
+        ]
+      ],
+      "near": [],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a32"
+        ],
+        [
+          "a43"
+        ]
+      ],
+      "near": [],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T04",
+      "paths": [],
+      "near": [],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    },
+    {
+      "id": "T05",
+      "paths": [
+        [
+          "a3"
+        ],
+        [
+          "a6"
+        ]
+      ],
+      "near": [],
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "Direct collective owner or explicit typing of the same adjustment owner as both linear and logistic; the joint-specific index requires both alternatives."
+    }
+  ],
+  "errors": [
+    {
+      "identity": "HOOS without JR",
+      "ids": [
+        "a13"
+      ],
+      "owner": "models",
+      "value": "HOOS without JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "HOOS without JR",
+      "ids": [
+        "a47"
+      ],
+      "owner": "models",
+      "value": "HOOS without JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "HOOS without JR",
+      "ids": [
+        "a47"
+      ],
+      "owner": "models",
+      "value": "HOOS without JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "HOOS without JR",
+      "ids": [
+        "a13"
+      ],
+      "owner": "models",
+      "value": "HOOS without JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "misparsed JR-KOOS",
+      "ids": [
+        "a20"
+      ],
+      "owner": "models",
+      "value": "misparsed JR-KOOS",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "misparsed JR-KOOS",
+      "ids": [
+        "a45"
+      ],
+      "owner": "models",
+      "value": "misparsed JR-KOOS",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "misparsed JR-KOOS",
+      "ids": [
+        "a45"
+      ],
+      "owner": "models",
+      "value": "misparsed JR-KOOS",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "misparsed JR-KOOS",
+      "ids": [
+        "a20"
+      ],
+      "owner": "models",
+      "value": "misparsed JR-KOOS",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "bare JR",
+      "ids": [
+        "a18"
+      ],
+      "owner": "models",
+      "value": "bare JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "bare JR",
+      "ids": [
+        "a48"
+      ],
+      "owner": "models",
+      "value": "bare JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "bare JR",
+      "ids": [
+        "a48"
+      ],
+      "owner": "models",
+      "value": "bare JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    },
+    {
+      "identity": "bare JR",
+      "ids": [
+        "a18"
+      ],
+      "owner": "models",
+      "value": "bare JR",
+      "error": "unsupported_covariate",
+      "status": "unsupported",
+      "quote": "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme. Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+      "reason": "The source names joint-specific HOOS, JR/KOOS, JR. The fragment lacks the source variable identity."
+    }
+  ],
+  "supported": []
+}

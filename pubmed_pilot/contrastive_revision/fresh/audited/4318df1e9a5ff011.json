@@ -1,0 +1,548 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a35"
+        ]
+      ],
+      "near": [],
+      "quote": "model 1 [adjusted for age, sex, and body mass index]",
+      "reason": "Model 1 explicitly adjusts for age."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a4"
+        ]
+      ],
+      "near": [],
+      "quote": "model 1 [adjusted for age, sex, and body mass index]",
+      "reason": "Model 1 explicitly adjusts for sex."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a23"
+        ]
+      ],
+      "near": [],
+      "quote": "model 1 [adjusted for age, sex, and body mass index]",
+      "reason": "Model 1 explicitly adjusts for body mass index."
+    },
+    {
+      "id": "T04",
+      "paths": [
+        [
+          "a39"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]",
+      "reason": "Model 2 includes all model 1 factors, which include age."
+    },
+    {
+      "id": "T05",
+      "paths": [
+        [
+          "a109"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]",
+      "reason": "Model 2 includes all model 1 factors, which include sex."
+    },
+    {
+      "id": "T06",
+      "paths": [
+        [
+          "a86"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]",
+      "reason": "Model 2 includes all model 1 factors, which include body mass index."
+    },
+    {
+      "id": "T07",
+      "paths": [
+        [
+          "a110"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]",
+      "reason": "Model 2 explicitly adds smoking status."
+    },
+    {
+      "id": "T08",
+      "paths": [
+        [
+          "a66"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]",
+      "reason": "Model 2 explicitly adds history of diabetes."
+    },
+    {
+      "id": "T09",
+      "paths": [
+        [
+          "a106"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]",
+      "reason": "Model 2 explicitly adds mean arterial pressure."
+    },
+    {
+      "id": "T10",
+      "paths": [
+        [
+          "a1"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 includes model 2 factors, which include model 1 factors including age."
+    },
+    {
+      "id": "T11",
+      "paths": [
+        [
+          "a11"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 includes model 2 factors, which include model 1 factors including sex."
+    },
+    {
+      "id": "T12",
+      "paths": [
+        [
+          "a69"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 includes model 2 factors, which include model 1 factors including body mass index."
+    },
+    {
+      "id": "T13",
+      "paths": [
+        [
+          "a32"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 includes model 2 factors, which include smoking status."
+    },
+    {
+      "id": "T14",
+      "paths": [
+        [
+          "a19"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 includes model 2 factors, which include history of diabetes."
+    },
+    {
+      "id": "T15",
+      "paths": [
+        [
+          "a44"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 includes model 2 factors, which include mean arterial pressure."
+    },
+    {
+      "id": "T16",
+      "paths": [
+        [
+          "a50"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 explicitly adds calcium."
+    },
+    {
+      "id": "T17",
+      "paths": [
+        [
+          "a77"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 explicitly adds phosphorus."
+    },
+    {
+      "id": "T18",
+      "paths": [
+        [
+          "a20"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 explicitly adds intact parathyroid hormone."
+    },
+    {
+      "id": "T19",
+      "paths": [
+        [
+          "a8"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 explicitly adds fibroblast growth factor 23 level."
+    },
+    {
+      "id": "T20",
+      "paths": [
+        [
+          "a76"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]",
+      "reason": "Model 3 explicitly adds calcium-based phosphate binder use."
+    },
+    {
+      "id": "T21",
+      "paths": [
+        [
+          "a58"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 includes model 2 factors, which include model 1 factors including age."
+    },
+    {
+      "id": "T22",
+      "paths": [
+        [
+          "a97"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 includes model 2 factors, which include model 1 factors including sex."
+    },
+    {
+      "id": "T23",
+      "paths": [
+        [
+          "a56"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 includes model 2 factors, which include model 1 factors including body mass index."
+    },
+    {
+      "id": "T24",
+      "paths": [
+        [
+          "a41"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 includes model 2 factors, which include smoking status."
+    },
+    {
+      "id": "T25",
+      "paths": [
+        [
+          "a72"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 includes model 2 factors, which include history of diabetes."
+    },
+    {
+      "id": "T26",
+      "paths": [
+        [
+          "a81"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 includes model 2 factors, which include mean arterial pressure."
+    },
+    {
+      "id": "T27",
+      "paths": [
+        [
+          "a18"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 explicitly adds fibroblast growth factor 23 level."
+    },
+    {
+      "id": "T28",
+      "paths": [
+        [
+          "a90"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]",
+      "reason": "Target model 3 explicitly adds calcium-based phosphate binder use."
+    },
+    {
+      "id": "T29",
+      "paths": [],
+      "near": [
+        "a99"
+      ],
+      "quote": "Progression of CAC was associated with a higher risk of all-cause death (model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]; model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]; model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]) and the composite of all-cause death and nonfatal CV events (model 1: HR, 1.98 [95% CI, 1.19-3.31]; model 2: HR, 1.91 [95% CI, 1.14-3.21]; model 3: HR, 1.95 [95% CI, 1.14-3.33]) after adjusting for all confounding factors except the presence of baseline calcification.",
+      "reason": "The complete qualified class requires the positive all-confounding-factors assertion as well as the exception."
+    },
+    {
+      "id": "T30",
+      "paths": [
+        [
+          "a47"
+        ]
+      ],
+      "near": [],
+      "quote": "model 1 [adjusted for age, sex, and body mass index]: hazard ratio [HR], 1.97 [95% CI, 1.16-3.33]",
+      "reason": "Model 1 HR for all-cause death is 1.97."
+    },
+    {
+      "id": "T31",
+      "paths": [
+        [
+          "a40"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2 [adjusted for all factors in model 1 plus smoking status, history of diabetes, and mean arterial pressure]: HR, 1.89 [95% CI, 1.11-3.21]",
+      "reason": "Model 2 HR for all-cause death is 1.89."
+    },
+    {
+      "id": "T32",
+      "paths": [
+        [
+          "a60"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3 [adjusted for all factors in model 2 plus calcium, phosphorus, intact parathyroid hormone, and fibroblast growth factor 23 levels and calcium-based phosphate binder use]: HR, 1.92 [95% CI, 1.11-3.31]",
+      "reason": "Model 3 HR for all-cause death is 1.92."
+    },
+    {
+      "id": "T33",
+      "paths": [
+        [
+          "a103"
+        ]
+      ],
+      "near": [],
+      "quote": "model 1: HR, 1.98 [95% CI, 1.19-3.31]",
+      "reason": "Model 1 HR for composite outcome is 1.98."
+    },
+    {
+      "id": "T34",
+      "paths": [
+        [
+          "a51"
+        ]
+      ],
+      "near": [],
+      "quote": "model 2: HR, 1.91 [95% CI, 1.14-3.21]",
+      "reason": "Model 2 HR for composite outcome is 1.91."
+    },
+    {
+      "id": "T35",
+      "paths": [
+        [
+          "a54"
+        ]
+      ],
+      "near": [],
+      "quote": "model 3: HR, 1.95 [95% CI, 1.14-3.33]",
+      "reason": "Model 3 HR for composite outcome is 1.95."
+    }
+  ],
+  "errors": [
+    {
+      "identity": "coronary-OR-endpoint-2.73",
+      "ids": [
+        "a2"
+      ],
+      "owner": "mineral target achievement",
+      "value": "2.73",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-2.76",
+      "ids": [
+        "a5"
+      ],
+      "owner": "mineral target achievement",
+      "value": "2.76",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-2.19",
+      "ids": [
+        "a6"
+      ],
+      "owner": "mineral target achievement",
+      "value": "2.19",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-2.69",
+      "ids": [
+        "a13"
+      ],
+      "owner": "mineral target achievement",
+      "value": "2.69",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-3.71",
+      "ids": [
+        "a31"
+      ],
+      "owner": "mineral target achievement",
+      "value": "3.71",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-3.62",
+      "ids": [
+        "a34"
+      ],
+      "owner": "mineral target achievement",
+      "value": "3.62",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-4.81",
+      "ids": [
+        "a46"
+      ],
+      "owner": "mineral target achievement",
+      "value": "4.81",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-4.75",
+      "ids": [
+        "a65"
+      ],
+      "owner": "mineral target achievement",
+      "value": "4.75",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    },
+    {
+      "identity": "coronary-OR-endpoint-1.72",
+      "ids": [
+        "a80"
+      ],
+      "owner": "mineral target achievement",
+      "value": "1.72",
+      "error": "endpoint",
+      "status": "unsupported",
+      "quote": "Among the 3 targets of calcium, phosphorus, and iPTH, patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels.",
+      "reason": "The observed OR is for coronary artery calcification progression. The atom assigns it to general vascular calcification progression, which also covers other measured anatomical sites."
+    }
+  ],
+  "supported": [
+    {
+      "ids": [
+        "a2",
+        "a5",
+        "a6",
+        "a13",
+        "a31",
+        "a34",
+        "a46",
+        "a65",
+        "a80"
+      ],
+      "owner": "target achievement models",
+      "value": "odds ratios for CAC progression by number of targets achieved",
+      "quote": "patients who achieved no target levels (model 1: odds ratio [OR], 4.75 [95% CI, 2.65-8.52]; model 2: OR, 4.81 [95% CI, 2.67-8.66]; model 3 [for this analysis, adjusted for all factors in model 2 plus fibroblast growth factor 23 level and calcium-based phosphate binder use]: OR, 2.76 [95% CI, 1.48-5.16]), 1 target level (model 1: OR, 3.71 [95% CI, 2.35-5.88]; model 2: OR, 3.62 [95% CI, 2.26-5.78]; model 3: OR, 2.19 [95% CI, 1.33-3.61]), or 2 target levels (model 1: OR, 2.73 [95% CI, 1.74-4.26]; model 2: OR, 2.69 [95% CI, 1.71-4.25]; model 3: OR, 1.72 [95% CI, 1.06-2.79]) had higher odds of CAC progression compared with patients who achieved all 3 target levels",
+      "reason": "All OR values match the source exactly."
+    },
+    {
+      "ids": [
+        "a3",
+        "a61",
+        "a88",
+        "a98"
+      ],
+      "owner": "cdcs",
+      "value": "progression rates",
+      "quote": "progression of total VC was observed in 86.5% of patients; 69.6% of patients had CAC progression, 72.4% had AAC progression, and 33.4% had CVC progression",
+      "reason": "Progression rates match the source."
+    },
+    {
+      "ids": [
+        "a59",
+        "a101"
+      ],
+      "owner": "cdcs",
+      "value": "common risk factors",
+      "quote": "Common risk factors for VC progression at the 3 different anatomical sites were older age and higher fibroblast growth factor 23 levels",
+      "reason": "Common risk factors match the source."
+    },
+    {
+      "ids": [
+        "a62"
+      ],
+      "owner": "cdcs",
+      "value": "consistent target achievement associated with lower risk",
+      "quote": "Consistent achievement of serum calcium, phosphorus, and iPTH target levels was associated with a lower risk of CAC progression",
+      "reason": "Conclusion statement matches the source."
+    }
+  ],
+  "initial_dialysis_flags": []
+}

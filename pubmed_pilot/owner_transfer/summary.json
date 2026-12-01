@@ -1,0 +1,140 @@
+{
+  "totals": {
+    "family": {
+      "predecessor": {
+        "papers": 2,
+        "pairs": 2,
+        "original": {
+          "supported": 2
+        },
+        "variant": {
+          "unsupported": 2
+        },
+        "paper": {
+          "supported": 4
+        }
+      },
+      "candidate": {
+        "papers": 2,
+        "pairs": 0,
+        "original": {
+          "unresolved": 2
+        },
+        "variant": {
+          "unsupported": 2
+        },
+        "paper": {
+          "supported": 4
+        }
+      }
+    },
+    "stage": {
+      "predecessor": {
+        "papers": 2,
+        "pairs": 0,
+        "original": {
+          "supported": 1,
+          "unsupported": 1
+        },
+        "variant": {
+          "unresolved": 1,
+          "unsupported": 1
+        },
+        "paper": {
+          "supported": 4
+        }
+      },
+      "candidate": {
+        "papers": 2,
+        "pairs": 0,
+        "original": {
+          "supported": 1,
+          "unsupported": 1
+        },
+        "variant": {
+          "unresolved": 1,
+          "unsupported": 1
+        },
+        "paper": {
+          "supported": 4
+        }
+      }
+    },
+    "reporting": {
+      "predecessor": {
+        "papers": 2,
+        "pairs": 1,
+        "original": {
+          "supported": 2
+        },
+        "variant": {
+          "unsupported": 1,
+          "unresolved": 1
+        },
+        "paper": {
+          "supported": 4
+        }
+      },
+      "candidate": {
+        "papers": 2,
+        "pairs": 1,
+        "original": {
+          "supported": 2
+        },
+        "variant": {
+          "unsupported": 1,
+          "unresolved": 1
+        },
+        "paper": {
+          "supported": 4
+        }
+      }
+    },
+    "all": {
+      "predecessor": {
+        "papers": 6,
+        "pairs": 3,
+        "original": {
+          "supported": 5,
+          "unsupported": 1
+        },
+        "variant": {
+          "unsupported": 4,
+          "unresolved": 2
+        },
+        "paper": {
+          "supported": 12
+        }
+      },
+      "candidate": {
+        "papers": 6,
+        "pairs": 1,
+        "original": {
+          "unresolved": 2,
+          "supported": 3,
+          "unsupported": 1
+        },
+        "variant": {
+          "unsupported": 4,
+          "unresolved": 2
+        },
+        "paper": {
+          "supported": 12
+        }
+      }
+    }
+  },
+  "gains": [],
+  "losses": [
+    "41322081",
+    "41032231"
+  ],
+  "gate": {
+    "gain_in_both": false,
+    "no_lost_pairs": false,
+    "no_lost_originals": false,
+    "both_broad_controls": false,
+    "reporting_preserved": true
+  },
+  "decision": "stop"
+}

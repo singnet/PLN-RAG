@@ -1,0 +1,10 @@
+pmid	studies	source_targets	accepted_exact_atoms	exact_frames	faithful_positional	x_labeled_pairs	y_labeled_pairs	x_faithful	y_faithful	additional_faithful	corrected_errors	new_unsupported	wrong_fillers	lost_faithful	collateral_changes	missing_targets	alternative_atoms	unreadable_batches
+29358266	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+41464400	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+30315130	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+34271880	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+40209209	1	4	4	4	4	0	4	4	4	0	0	0	0	0	0	0	0	0
+35151629	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+29176275	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+31834945	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+TOTAL	8	4	4	4	4	0	4	4	4	0	0	0	0	0	0	0	0	0

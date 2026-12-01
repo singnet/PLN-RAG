@@ -1,0 +1,20 @@
+{
+  "off": {
+    "batches": 22,
+    "readable_frames": 292,
+    "logical_draws": 22,
+    "provider_responses": 22
+  },
+  "frozen": {
+    "batches": 22,
+    "readable_frames": 376,
+    "logical_draws": 22,
+    "provider_responses": 22
+  },
+  "revised": {
+    "batches": 22,
+    "readable_frames": 403,
+    "logical_draws": 22,
+    "provider_responses": 22
+  }
+}

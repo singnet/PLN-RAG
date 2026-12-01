@@ -1,0 +1,7 @@
+pmid	complete	batches	missing_batches	all_frames	targets	binding_a	binding_b	paper_a	paper_b	missing_targets	gain_binding	lost_binding	eligible_frames	new_mapping_frames	correct_roles_a	correct_roles_b	wrong_roles_a	wrong_roles_b	output_frames	linked_correct	missing_link	wrong_link	unsupported_a	unsupported_b
+35382779	1	3	0	63	3	3	3	3	3	0	0	0	0	0	0	0	0	0	3	0	0	3	0	0
+36882002	1	4	0	67	2	2	2	2	2	0	0	0	2	2	0	2	0	0	2	2	0	0	0	0
+33723649	1	4	0	71	3	3	3	3	3	0	0	0	0	0	0	0	0	0	3	3	0	0	0	0
+33586840	1	3	0	32	3	1	1	1	1	2	0	0	0	0	0	0	0	0	1	0	0	1	0	0
+34360143	1	3	0	44	3	3	3	3	3	0	0	0	3	3	0	3	0	0	3	3	0	0	0	0
+32629949	1	2	0	45	1	1	1	1	1	0	0	0	1	1	0	1	0	0	1	1	0	0	0	0

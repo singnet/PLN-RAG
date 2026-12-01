@@ -1,0 +1,186 @@
+{
+  "baseline": {
+    "35392499": {
+      "logical": 2,
+      "responses": 2,
+      "extra_responses": 0,
+      "prompt_tokens": 29989,
+      "completion_tokens": 9956,
+      "cached_tokens": 26368,
+      "usd": 0.163857949,
+      "finish_reasons": {
+        "stop": 2
+      },
+      "providers": {
+        "Wafer": 2
+      }
+    },
+    "38697154": {
+      "logical": 5,
+      "responses": 5,
+      "extra_responses": 0,
+      "prompt_tokens": 77734,
+      "completion_tokens": 20708,
+      "cached_tokens": 65920,
+      "usd": 0.343155382,
+      "finish_reasons": {
+        "stop": 5
+      },
+      "providers": {
+        "Wafer": 5
+      }
+    },
+    "41425189": {
+      "logical": 4,
+      "responses": 4,
+      "extra_responses": 0,
+      "prompt_tokens": 61629,
+      "completion_tokens": 24839,
+      "cached_tokens": 52736,
+      "usd": 0.406800501,
+      "finish_reasons": {
+        "stop": 4
+      },
+      "providers": {
+        "Wafer": 4
+      }
+    },
+    "40759939": {
+      "logical": 5,
+      "responses": 5,
+      "extra_responses": 0,
+      "prompt_tokens": 75613,
+      "completion_tokens": 22311,
+      "cached_tokens": 65920,
+      "usd": 0.36847886900000004,
+      "finish_reasons": {
+        "stop": 5
+      },
+      "providers": {
+        "Wafer": 5
+      }
+    },
+    "41308281": {
+      "logical": 2,
+      "responses": 2,
+      "extra_responses": 0,
+      "prompt_tokens": 29552,
+      "completion_tokens": 4807,
+      "cached_tokens": 26368,
+      "usd": 0.081407088,
+      "finish_reasons": {
+        "stop": 2
+      },
+      "providers": {
+        "Wafer": 2
+      }
+    },
+    "38907183": {
+      "logical": 4,
+      "responses": 4,
+      "extra_responses": 0,
+      "prompt_tokens": 60902,
+      "completion_tokens": 13518,
+      "cached_tokens": 52736,
+      "usd": 0.22555327,
+      "finish_reasons": {
+        "stop": 4
+      },
+      "providers": {
+        "Wafer": 4
+      }
+    }
+  },
+  "examples": {
+    "35392499": {
+      "logical": 2,
+      "responses": 2,
+      "extra_responses": 0,
+      "prompt_tokens": 32394,
+      "completion_tokens": 1201,
+      "cached_tokens": 29696,
+      "usd": 0.024142586,
+      "finish_reasons": {
+        "stop": 2
+      },
+      "providers": {
+        "Wafer": 2
+      }
+    },
+    "38697154": {
+      "logical": 5,
+      "responses": 5,
+      "extra_responses": 0,
+      "prompt_tokens": 86402,
+      "completion_tokens": 12393,
+      "cached_tokens": 72576,
+      "usd": 0.21143493,
+      "finish_reasons": {
+        "stop": 5
+      },
+      "providers": {
+        "Wafer": 5
+      }
+    },
+    "41425189": {
+      "logical": 4,
+      "responses": 4,
+      "extra_responses": 0,
+      "prompt_tokens": 67601,
+      "completion_tokens": 14422,
+      "cached_tokens": 59392,
+      "usd": 0.24103556099999998,
+      "finish_reasons": {
+        "stop": 4
+      },
+      "providers": {
+        "Wafer": 4
+      }
+    },
+    "40759939": {
+      "logical": 5,
+      "responses": 5,
+      "extra_responses": 0,
+      "prompt_tokens": 84708,
+      "completion_tokens": 14082,
+      "cached_tokens": 74240,
+      "usd": 0.238198084,
+      "finish_reasons": {
+        "stop": 5
+      },
+      "providers": {
+        "Wafer": 5
+      }
+    },
+    "41308281": {
+      "logical": 2,
+      "responses": 2,
+      "extra_responses": 0,
+      "prompt_tokens": 32714,
+      "completion_tokens": 3027,
+      "cached_tokens": 29696,
+      "usd": 0.053407546,
+      "finish_reasons": {
+        "stop": 2
+      },
+      "providers": {
+        "Wafer": 2
+      }
+    },
+    "38907183": {
+      "logical": 4,
+      "responses": 4,
+      "extra_responses": 0,
+      "prompt_tokens": 66592,
+      "completion_tokens": 6547,
+      "cached_tokens": 59392,
+      "usd": 0.114881184,
+      "finish_reasons": {
+        "stop": 4
+      },
+      "providers": {
+        "Wafer": 4
+      }
+    }
+  }
+}

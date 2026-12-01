@@ -1,0 +1,611 @@
+diff --git a/config.py b/config.py
+index 1c52c2d..d8d5b0d 100644
+--- a/config.py
++++ b/config.py
+@@ -93,6 +93,7 @@ class Settings(BaseSettings):
+     senf_context_top_k: int = 10
+     senf_session_max_frames: int = 200
+     senf_use_vector_context: bool = True
++    senf_collective_model_hints: bool = False
+     senf_analysis_scope_hints: bool = False
+     senf_role_registry: Literal["baseline", "comparison_v1", "pubmed_count_base", "pubmed_count_expanded"] = "baseline"
+     senf_exemplar_enabled: bool = True
+diff --git a/core/service.py b/core/service.py
+index 0d7a7bf..61e7647 100644
+--- a/core/service.py
++++ b/core/service.py
+@@ -109,7 +109,7 @@ class PLNRAGService:
+                     added, rejected_reasoner = self._reasoner.add_statements_report(valid)
+                     rejected.extend(rejected_reasoner)
+                     all_atoms.extend(added)
+-                    metadata, prepared = self._prepare_parser_ingest(parse_result, added)
++                    metadata, prepared = self._prepare_parser_ingest(parse_result, added, text)
+                     if added:
+                         self._vector_store.store(
+                             batch_text,
+@@ -145,7 +145,7 @@ class PLNRAGService:
+                     added, rejected_reasoner = self._reasoner.add_statements_report(valid)
+                     rejected.extend(rejected_reasoner)
+                     all_atoms.extend(added)
+-                    metadata, prepared = self._prepare_parser_ingest(parse_result, added)
++                    metadata, prepared = self._prepare_parser_ingest(parse_result, added, text)
+ 
+                     # 5. Store in vector DB for future context retrieval
+                     if added:
+@@ -496,14 +496,13 @@ class PLNRAGService:
+         return self._reasoner.query(query)
+ 
+     def _prepare_parser_ingest(
+-        self, parse_result, added: List[str]
++        self, parse_result, added: List[str], document: str = ""
+     ) -> tuple[dict | None, bool]:
+         prepare = getattr(self._parser, "prepare_ingest", None)
+         if not callable(prepare):
+             return parse_result.metadata or None, True
+         try:
+             metadata = prepare(parse_result, added)
+-            return (metadata if isinstance(metadata, dict) else None), True
+         except Exception as exc:
+             if getattr(exc, "fail_closed", False):
+                 raise
+@@ -511,6 +510,14 @@ class PLNRAGService:
+             parse_result.parser_state = None
+             return None, False
+ 
++        enrich = getattr(self._parser, "add_document_evidence", None)
++        if document and isinstance(metadata, dict) and callable(enrich):
++            try:
++                enrich(metadata, document)
++            except Exception:
++                logger.warning("document evidence unavailable for prepared record", exc_info=True)
++        return (metadata if isinstance(metadata, dict) else None), True
++
+     def _commit_parser_ingest(self, parse_result) -> None:
+         commit = getattr(self._parser, "commit_ingest", None)
+         if not callable(commit):
+diff --git a/parsers/canonical_senf_pln_parser.py b/parsers/canonical_senf_pln_parser.py
+index 502caeb..64ea513 100644
+--- a/parsers/canonical_senf_pln_parser.py
++++ b/parsers/canonical_senf_pln_parser.py
+@@ -12,6 +12,7 @@ from core.senf.bridge import executable_bridge_atoms
+ from core.senf.exemplars import score_exemplars
+ from core.senf.feature_binding import apply_feature_bindings, bind_features
+ from core.senf.feature_provider import create_feature_provider, provide_features
++from core.senf.adjustment_readout import KEY as ADJUSTMENT_KEY, adjustment_readout
+ from core.senf.features import CoreferenceEvidence, ExactSpan, FeatureBatch, SpanFeature
+ from core.senf.extractor import SENFExtractor
+ from core.senf.identity import resolve_identity
+@@ -245,6 +246,16 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
+                 "analysis_source. Do not invent a model, distribute a paper-wide adjustment, "
+                 "or treat a measured variable, stratifier or matching factor as an adjustment."
+             )
++        if (not is_query and get_settings().senf_collective_model_hints
++                and any(re.search(r"\b(?:and|or)\b[^.;:]{1,60}\bmodels\b", sentence, re.I)
++                        and _ADJUSTMENT_CUE.search(sentence) for sentence in sentences)):
++            hints.append(
++                "; For explicitly coordinated model names with one shared adjustment list, "
++                "use one collective owner symbol preserving both names and their conjunction. "
++                "Emit (AdjustedFor collective_owner covariate) and "
++                "(ModelFamilyMember collective_owner named_model) for each named model. "
++                "Do not distribute the shared adjustment to individual models."
++            )
+         return sentences, hints
+ 
+     def __init__(self):
+@@ -369,6 +380,13 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
+         }
+         return parse_result.metadata
+ 
++    def add_document_evidence(self, metadata: dict, document: str) -> None:
++        payload = metadata.get(SENF_PAYLOAD_KEY)
++        if payload:
++            readout = adjustment_readout(payload, document)
++            if readout:
++                metadata[ADJUSTMENT_KEY] = readout
++
+     def commit_ingest(self, parse_result: ParseResult) -> None:
+         senf = parse_result.parser_state
+         parse_result.parser_state = None
+diff --git a/storage/vector_store.py b/storage/vector_store.py
+index 6b80a98..9517d29 100644
+--- a/storage/vector_store.py
++++ b/storage/vector_store.py
+@@ -4,6 +4,7 @@ import httpx
+ from typing import List, Tuple
+ from config import get_settings
+ from core.senf import SENF_PAYLOAD_KEY
++from core.senf.adjustment_readout import KEY as ADJUSTMENT_KEY
+ 
+ 
+ logger = logging.getLogger(__name__)
+@@ -152,6 +153,13 @@ class VectorStore:
+ 
+         return context, vector
+ 
++    @staticmethod
++    def _senf_record(payload: dict) -> dict:
++        record = {key: payload.get(key) for key in (SENF_PAYLOAD_KEY, "nl", "pln")}
++        if ADJUSTMENT_KEY in payload:
++            record[ADJUSTMENT_KEY] = payload[ADJUSTMENT_KEY]
++        return record
++
+     def retrieve_senf_context(self, text: str, top_k: int) -> List[dict]:
+         """Return SENF records with their stored NL/PLN provenance.
+ 
+@@ -180,11 +188,7 @@ class VectorStore:
+             payload = item.get("payload", {})
+             blob = payload.get(SENF_PAYLOAD_KEY)
+             if isinstance(blob, dict):
+-                records.append({
+-                    SENF_PAYLOAD_KEY: blob,
+-                    "nl": payload.get("nl"),
+-                    "pln": payload.get("pln"),
+-                })
++                records.append(self._senf_record(payload))
+         return records
+ 
+     def retrieve_senf_branch_context(self, branch_id: str, limit: int) -> List[dict]:
+@@ -213,11 +217,7 @@ class VectorStore:
+         for item in resp.json().get("result", {}).get("points", []):
+             payload = item.get("payload", {})
+             if isinstance(payload.get(SENF_PAYLOAD_KEY), dict):
+-                records.append({
+-                    SENF_PAYLOAD_KEY: payload[SENF_PAYLOAD_KEY],
+-                    "nl": payload.get("nl"),
+-                    "pln": payload.get("pln"),
+-                })
++                records.append(self._senf_record(payload))
+         return records
+ 
+     def reset(self):
+diff --git a/core/senf/adjustment_evidence.py b/core/senf/adjustment_evidence.py
+new file mode 100644
+index 0000000..8a87735
+--- /dev/null
++++ b/core/senf/adjustment_evidence.py
+@@ -0,0 +1,227 @@
++"""Conservative source forms for collective models and staged hazard estimates.
++
++Offsets are Unicode code points in the original document. Candidate text is
++always resolved back to that document, including when a preceding sentence
++supplies the endpoint. Unsupported source constructions produce no binding.
++"""
++import re
++
++HR = re.compile(r"(?:\[HR\]|\bHR\b)\s*[,=:]?\s*(\d+(?:\.\d+)?)\b", re.I)
++ADJUST = re.compile(r"\b(?:adjusted for|adjusting for|adjustment for|adjustment of the model to include)\s+", re.I)
++CONTINUATION = re.compile(r"^(?:However, this association|These results remained)\b", re.I)
++
++
++def sentences(document):
++    return [s.strip() for s in re.split(r"(?<=[.!?])\s+|\n+", document) if s.strip()]
++
++
++def region(document, quotes):
++    spans = []
++    for quote in quotes:
++        start = document.find(quote)
++        if start < 0 or not quote:
++            return {"status": "missing", "spans": []}
++        if document.find(quote, start + 1) >= 0:
++            return {"status": "ambiguous", "spans": []}
++        if spans and start < spans[-1]["end"]:
++            return {"status": "ambiguous", "spans": []}
++        spans.append({"start": start, "end": start + len(quote), "text": quote})
++    return {"status": "supported" if spans else "missing", "spans": spans}
++
++
++def _anchor(document, unit, start, end):
++    offset = document.index(unit)
++    return {"start": offset + start, "end": offset + end, "text": unit[start:end]}
++
++
++def words(text):
++    return re.sub(r"[-_]", " ", text.lower())
++
++
++def phrase(symbol, text):
++    return bool(re.search(r"\b" + re.escape(words(symbol)) + r"s?\b", words(text)))
++
++
++def _choose(document, matches):
++    if len(matches) != 1:
++        return {"status": "ambiguous" if matches else "missing", "spans": []}
++    quotes, details = matches[0]
++    parsed = region(document, quotes)
++    return {**details, **parsed} if parsed["status"] == "supported" else parsed
++
++
++def family_evidence(document, owner, members, covariate):
++    """Require the plural owner, a direct adjustment, and named member contrasts."""
++    units = sentences(document)
++    matches = []
++    for i, unit in enumerate(units):
++        cue = ADJUST.search(unit)
++        if not cue:
++            continue
++        subject = re.search(r"\b" + re.escape(words(owner)) + r"s\b", words(unit[:cue.start()]))
++        if not subject:
++            continue
++        intervening = unit[subject.end():cue.start()].strip()
++        # Bound the dependency to a direct modifier or the same methods clause.
++        if intervening and not re.fullmatch(r"were used to [^,;:]+,", intervening, re.I):
++            continue
++        adjustment = unit[cue.end():].rstrip(".")
++        # Lists can share a final head, e.g. "demographic, cultural, and ... covariates".
++        if re.search(r"\b(?:except|excluding|without|not)\b", adjustment, re.I):
++            continue
++        if not phrase(covariate, adjustment):
++            modifier, _, head = words(covariate).rpartition(" ")
++            if not (modifier and re.fullmatch(r"[\w ,\-]+", adjustment)
++                    and re.search(r"(?:^|,\s*(?:and )?)" + re.escape(modifier) + r",", words(adjustment))
++                    and words(adjustment).endswith(head + "s")):
++                continue
++        owner_words = unit[subject.start():subject.end()]
++        member_words = [words(m).split() for m in members]
++        # Recover the shared suffix of two coordinated names. For named
++        # interaction terms, "model" belongs to the preceding "models using".
++        if len(member_words) != 2:
++            continue
++        a, b = member_words
++        tail = []
++        while a and b and a[-1] == b[-1]:
++            tail.insert(0, a.pop())
++            b.pop()
++        if not a or not b or not tail:
++            continue
++        for j in range(i, min(i + 2, len(units))):
++            suffix = tail if j == i else tail[:-1] if tail[-1] == "model" else tail
++            if j != i and not re.search(r"\bmodels using\b", units[j], re.I):
++                continue
++            options = [" ".join(left) + r" (?:and|or|versus) " + " ".join(right + suffix)
++                       for left, right in ((a, b), (b, a))]
++            found = re.search(r"\b(?:" + "|".join(options) + r")s?\b", words(units[j]))
++            if found:
++                matches.append((units[i:j+1], {"owner_words": owner_words,
++                                               "member_words": units[j][found.start():found.end()],
++                                               "adjustment_words": adjustment,
++                                               "anchors": {
++                                                   "owner": _anchor(document, unit, *subject.span()),
++                                                   "members": _anchor(document, units[j], *found.span()),
++                                                   "adjustment": _anchor(document, unit, cue.end(),
++                                                                         cue.end() + len(adjustment))}}))
++    return _choose(document, matches)
++
++
++def _direct_members(adjustment, covariates):
++    text = re.sub(r"\bof any\b", "of", words(adjustment))
++    # In a coordinated modifier list, repeat the shared head for each member.
++    # Only a single hyphenated shared modifier is movable. Keep the source
++    # wording intact in the readout, including its coordination.
++    shared = re.fullmatch(r"(\w+) and (\w+) (\w+-\w+) ([\w ]+)", adjustment.lower())
++    if shared:
++        text += " " + " and ".join(f"{words(shared[3])} {m} {shared[4]}" for m in shared.groups()[:2])
++    return [cov for cov in covariates if phrase(cov, text)]
++
++
++def _adjustment(prefix):
++    cues = list(ADJUST.finditer(prefix))
++    if not cues:
++        return None
++    cue = cues[-1]
++    if re.search(r"\b(?:never|not|without)\s+(?:being\s+)?$", prefix[:cue.start()], re.I):
++        return None
++    # The next independent clause describes the outcome, outside the covariate list.
++    adjustment = re.split(r",\s*(?:individuals|participants|patients|subjects)\b|\(", prefix[cue.end():],
++                    maxsplit=1, flags=re.I)[0].strip(" ,")
++    if re.search(r"\b(?:except|excluding|without|not)\b|;", adjustment, re.I):
++        return None
++    return adjustment
++
++
++def _endpoint_forms(endpoint, units):
++    """Permit a slash-composite abbreviation only with a source definition."""
++    parts = words(endpoint).split()
++    forms = {words(endpoint): None}
++    for i in range(2, len(parts)):
++        name = " ".join(parts[:i])
++        acronym = "".join(p[0] for p in parts[:i]).upper()
++        definition = re.compile(r"\b" + re.escape(name) + r" \(" + acronym + r"\)", re.I)
++        for unit in units:
++            if definition.search(unit):
++                forms[acronym.lower() + "/" + " ".join(parts[i:])] = unit
++                break
++    return forms
++
++
++def _endpoint(prefix, forms):
++    label = re.search(r"(?:\(|;)\s*([\w /-]+):\s*$", prefix)
++    if label:
++        return words(label[1].strip())
++    for form in forms:
++        if re.search(r"\b" + re.escape(form) + r"\s*\((?:hazard ratio\s*)?$", words(prefix)):
++            return form
++    return None
++
++
++def stage_evidence(document, endpoint, value, covariates):
++    matches = []
++    units = sentences(document)
++    forms = _endpoint_forms(endpoint, units)
++    for i, unit in enumerate(units):
++        estimates = list(HR.finditer(unit))
++        for k, hr in enumerate(estimates):
++            if hr[1] != value:
++                continue
++            before = unit[:hr.start()]
++            local = unit[estimates[k-1].end() if k else 0:hr.start()]
++            previous = units[i-1] if i and CONTINUATION.match(unit) else ""
++            quotes = [previous, unit] if previous else [unit]
++            label = _endpoint(local, forms)
++            source_form = label
++            if label and label not in forms:
++                earlier_labels = [_endpoint(previous[:m.start()], forms) for m in HR.finditer(previous)]
++                # The abbreviated endpoint in a continuation must have an expanded
++                # antecedent at an earlier point estimate, with exactly one HR
++                # site for the standalone abbreviation (exclude slash composites).
++                sites = re.findall(r"(?<![/\w])" + re.escape(label) +
++                                   r"\s*\((?:hazard ratio\s*)?(?:\[HR\]|HR\b)", words(previous), re.I)
++                if not (words(endpoint) in earlier_labels and words(endpoint).endswith(" " + label)
++                        and len(sites) == 1):
++                    continue
++                source_form = words(endpoint)
++            elif not label:
++                if previous:
++                    previous_labels = {_endpoint(previous[:m.start()], forms) for m in HR.finditer(previous)}
++                    previous_labels.discard(None)
++                    if len(previous_labels) != 1:
++                        continue
++                    antecedents = list(HR.finditer(previous))
++                    # A second estimate can carry the endpoint forward only via
++                    # an explicit relative clause. A competing endpoint blocks it.
++                    if len(antecedents) > 1 and not (len(antecedents) == 2 and
++                            re.search(r"\), which remained[^();]+(?:\([^()]*?)?$",
++                                      previous[antecedents[0].end():antecedents[1].start()], re.I)):
++                        continue
++                    source_form = previous_labels.pop()
++                elif re.search(r"\bwhich remained\b", local, re.I):
++                    source_form = _endpoint(unit[:estimates[0].start()], forms)
++                if source_form not in forms:
++                    continue
++            if forms.get(source_form) and forms[source_form] not in quotes:
++                quotes = [forms[source_form], *quotes]
++            if k and not ADJUST.search(local) and not re.search(r"\b(?:or|and) the composite of\b|;[^;]+:\s*$", local, re.I):
++                continue
++            adjustment = _adjustment(before)
++            if not adjustment:
++                continue
++            direct = _direct_members(adjustment, covariates)
++            if not direct:
++                continue
++            prior_members = []
++            if previous and re.search(r"\b(?:further|additional) adjustment\b", before, re.I):
++                prior_words = _adjustment(previous)
++                if prior_words:
++                    prior_members = _direct_members(prior_words, covariates)
++            if set(covariates) != set(direct + prior_members):
++                continue
++            start = before.rindex(adjustment)
++            anchors = {"estimate": _anchor(document, unit, *hr.span()),
++                       "adjustment": _anchor(document, unit, start, start + len(adjustment))}
++            matches.append((quotes, {"estimate_words": hr[0], "adjustment_words": adjustment, "anchors": anchors,
++                                     "direct_covariates": direct, "endpoint_label": label or source_form}))
++    return _choose(document, matches)
+diff --git a/core/senf/adjustment_readout.py b/core/senf/adjustment_readout.py
+new file mode 100644
+index 0000000..bf396f1
+--- /dev/null
++++ b/core/senf/adjustment_readout.py
+@@ -0,0 +1,113 @@
++"""Source-backed adjustment readouts beside the original, unchanged SENF payload."""
++from collections import defaultdict
++from hashlib import sha256
++
++from core.senf.adjustment_evidence import family_evidence, stage_evidence
++from core.statement_validation import parse_expression, render_expression
++
++KEY = "senf_adjustments"
++ARITY = {"AdjustedFor": 2, "UsesModel": 2, "IsA": 2, "ModelFamilyMember": 2, "HazardRatio": 3}
++
++
++def _facts(payload):
++    entities = {e["entity_id"]: e["canonical_symbol"] for e in payload["entities"]}
++    frames = {f["frame_id"]: f for f in payload["frames"]}
++    by_atom = defaultdict(list)
++    for frame in frames.values():
++        by_atom[frame["source_atom_id"]].append(frame)
++
++    def agrees(frame, body):
++        if not isinstance(body, list) or not body or frame["predicate_head"] != body[0]:
++            return False
++        if (frame["polarity"] is not True or frame["modality"] or frame["clause_role"] != "fact"
++                or frame["context"]["branch_id"] != "actual_root" or len(frame["roles"]) != len(body)-1):
++            return False
++        for pos, (role, term) in enumerate(zip(frame["roles"], body[1:])):
++            f = role["filler"]
++            if role["position"] != pos:
++                return False
++            if f["type"] == "frame_ref":
++                child = frames.get(f["frame_id"])
++                if not child or child["source_atom_id"] != frame["source_atom_id"] or not agrees(child, term):
++                    return False
++            elif f["type"] == "entity_ref":
++                if entities.get(f["entity_id"]) != term:
++                    return False
++            elif f["type"] == "kind_ref":
++                if f["canonical_symbol"] != term:
++                    return False
++            elif f["type"] == "value_ref":
++                if render_expression(term) != f["value"]:
++                    return False
++            else:
++                return False
++        return True
++
++    facts = defaultdict(list)
++    for atom in payload["source_atoms"]:
++        expr = parse_expression(atom)
++        if not isinstance(expr, list) or len(expr) != 4 or expr[0] != ":":
++            continue
++        _, atom_id, body, _ = expr
++        if not isinstance(body, list) or not body or not isinstance(body[0], str):
++            continue
++        if ARITY.get(body[0]) != len(body)-1:
++            continue
++        roots = [f for f in by_atom[atom_id] if agrees(f, body)]
++        if len(roots) == 1:
++            frame = roots[0]
++            provenance = {"frame_id": frame["frame_id"], "source_atom_id": atom_id, "atom": atom,
++                          "source_unit_id": frame["context"]["source_unit_id"]}
++            facts[body[0]].append((body[1:], [r["filler"] for r in frame["roles"]], provenance))
++    return facts
++
++
++def adjustment_readout(payload, document):
++    """Return only verified bindings or explicit missing/ambiguous evidence records."""
++    heads = {f["predicate_head"] for f in payload["frames"]}
++    if "AdjustedFor" not in heads or not heads.intersection({"IsA", "ModelFamilyMember", "HazardRatio"}):
++        return None
++    facts = _facts(payload)
++    adjustments = defaultdict(list)
++    for (owner, cov), fillers, src in facts["AdjustedFor"]:
++        if all(f["type"] == "entity_ref" for f in fillers):
++            adjustments[(owner, fillers[0]["entity_id"])].append((cov, src))
++
++    bindings = []
++    for (owner, entity), claims in adjustments.items():
++        usage = [src for args, fs, src in facts["UsesModel"] if fs[1].get("entity_id") == entity]
++        members = [(args[0], src) for args, fs, src in facts["IsA"]
++                   if usage and fs[1].get("canonical_symbol") == owner and fs[0]["type"] == "entity_ref"]
++        members.extend((args[1], src) for args, fs, src in facts["ModelFamilyMember"]
++                       if fs[0].get("entity_id") == entity and fs[1]["type"] == "entity_ref")
++        if members:
++            names = sorted({name for name, _ in members})
++            for cov, src in claims:
++                evidence = family_evidence(document, owner, names, cov)
++                bindings.append({"type": "family_adjustment", "owner": owner, "owner_entity": entity,
++                                 "members": names, "covariate": cov, "parsed_region": evidence,
++                                 "sources": [src, *usage, *(s for _, s in members)]})
++
++        for (first, second, point), fs, src in facts["HazardRatio"]:
++            if not (isinstance(point, list) and len(point) == 2 and point[0] == "PointMass"):
++                continue
++            if fs[0].get("entity_id") == entity and fs[1]["type"] == "entity_ref":
++                endpoint, exposure = second, None
++            elif (fs[1].get("entity_id") == entity and fs[0]["type"] == "frame_ref"
++                  and isinstance(first, list) and len(first) == 3 and first[0] == "Association"
++                  and all(isinstance(s, str) for s in first[1:])):
++                exposure, endpoint = first[1:]
++            else:
++                continue
++            covariates = [cov for cov, _ in claims]
++            evidence = stage_evidence(document, endpoint, point[1], covariates)
++            bindings.append({"type": "stage_estimate", "owner": owner, "owner_entity": entity,
++                             "endpoint": endpoint, "exposure": exposure, "estimate": point[1],
++                             "covariates": covariates, "sources": [src, *(s for _, s in claims)],
++                             "parsed_region": evidence})
++    if bindings:
++        supported = [b for b in bindings if b["parsed_region"]["status"] == "supported"]
++        unresolved = [b for b in bindings if b["parsed_region"]["status"] != "supported"]
++        return {"version": 1, "document_sha256": sha256(document.encode()).hexdigest(),
++                "records": supported, "unresolved": unresolved}
++    return None
+diff --git a/tests/test_adjustment_readout.py b/tests/test_adjustment_readout.py
+new file mode 100644
+index 0000000..cee5178
+--- /dev/null
++++ b/tests/test_adjustment_readout.py
+@@ -0,0 +1,93 @@
++"""Source-only counterexamples for the saved adjustment readout."""
++from core.senf.adjustment_evidence import family_evidence, region, stage_evidence
++from core.senf.adjustment_readout import adjustment_readout
++from core.senf.extractor import extract_senf
++from core.senf.types import senf_to_payload
++
++FIRST = ("In models adjusted for age, individuals were at higher risk for symptomatic HF "
++         "(hazard ratio [HR], 1.90) or the composite of HF/cardiovascular death (HR, 1.71).")
++NEXT = "These results remained significant after further adjustment of the model to include smoking (HF: HR, 1.89)."
++MORT = ("Those who avoided health care had an increased adjusted risk of all-cause mortality "
++        "(hazard ratio [HR] 1.30), which remained nearly identical after adjustment for disease "
++        "(HR 1.20, 95% CI = 0.93 to 1.54).")
++HEALTH = "However, this association attenuated after additional adjustment for age (HR 0.93, 95% CI = 0.71 to 1.20)."
++FAMILY = "Associations were examined using Poisson and linear regression models adjusted for age."
++OWNER = "poisson_and_linear_regression_model"
++MEMBERS = ["poisson_regression_model", "linear_regression_model"]
++
++
++def payload(document, terms):
++    atoms = [f"(: a{i} {term} (STV 1.0 1.0))" for i, term in enumerate(terms)]
++    return senf_to_payload(extract_senf("doc:s1", document, atoms))
++
++
++def test_family_requires_collective_and_member_evidence():
++    terms = [f"(AdjustedFor {OWNER} age)", *(f"(ModelFamilyMember {OWNER} {m})" for m in MEMBERS)]
++    source = payload(FAMILY, terms)
++    record, = adjustment_readout(source, FAMILY)["records"]
++    assert record["members"] == sorted(MEMBERS)
++    assert record["owner"] == OWNER
++    assert record["parsed_region"]["owner_words"] == "Poisson and linear regression models"
++    assert {s["atom"] for s in record["sources"]} == set(source["source_atoms"])
++    assert family_evidence(FAMILY, MEMBERS[0], MEMBERS, "age")["status"] == "missing"
++    separate = payload(FAMILY, [f"(AdjustedFor {member} age)" for member in MEMBERS])
++    assert adjustment_readout(separate, FAMILY) is None
++
++
++def test_family_does_not_attach_other_analysis_or_infer_negated_adjustment():
++    for clause in ("but the sensitivity model was", "were not"):
++        doc = FAMILY.replace("models adjusted", f"models {clause} adjusted")
++        assert family_evidence(doc, OWNER, MEMBERS, "age")["status"] == "missing"
++
++
++def test_stages_require_matching_direct_covariate_endpoint_and_anchor():
++    doc = FIRST + "\n" + NEXT
++    first = stage_evidence(doc, "symptomatic_hf", "1.90", ["age"])
++    later = stage_evidence(doc, "symptomatic_hf", "1.89", ["age", "smoking"])
++    assert first["direct_covariates"] == ["age"]
++    assert later["direct_covariates"] == ["smoking"]
++    assert [doc[s["start"]:s["end"]] for s in later["spans"]] == [FIRST, NEXT]
++    for point, covs in [("1.90", ["age", "smoking"]), ("1.89", ["age"]), ("1.71", ["age"])]:
++        assert stage_evidence(doc, "symptomatic_hf", point, covs)["status"] == "missing"
++    assert stage_evidence(NEXT, "symptomatic_hf", "1.89", ["smoking"])["status"] == "missing"
++
++
++def test_nested_hr_joins_by_model_and_frame_identity_and_ignores_ci_bounds():
++    doc = MORT + " " + HEALTH
++    terms = ["(HazardRatio (Association avoidance all_cause_mortality) ncd_model (PointMass 1.20))",
++             "(AdjustedFor ncd_model disease)",
++             "(HazardRatio (Association avoidance all_cause_mortality) health_model (PointMass 0.93))",
++             "(AdjustedFor health_model age)"]
++    source = payload(doc, terms)
++    rows = adjustment_readout(source, doc)["records"]
++    assert {(r["owner"], r["estimate"], tuple(r["parsed_region"]["direct_covariates"])) for r in rows} == {
++        ("ncd_model", "1.20", ("disease",)), ("health_model", "0.93", ("age",))}
++    assert stage_evidence(MORT, "all_cause_mortality", "0.93", ["disease"])["status"] == "missing"
++    assert stage_evidence(HEALTH, "all_cause_mortality", "0.93", ["age"])["status"] == "missing"
++    frames = [f for f in source["frames"] if f["predicate_head"] == "HazardRatio"]
++    frames[0]["roles"][0]["filler"] = frames[1]["roles"][0]["filler"]
++    assert [r["owner"] for r in adjustment_readout(source, doc)["records"]] == ["health_model"]
++
++
++def test_ambiguous_spans_do_not_resolve_to_first_occurrence():
++    assert family_evidence(FAMILY + " " + FAMILY, OWNER, MEMBERS, "age")["status"] == "ambiguous"
++    assert region("x y x", ["x"]) == {"status": "ambiguous", "spans": []}
++    assert region("x y", ["z"]) == {"status": "missing", "spans": []}
++    assert region("x y", ["y", "x"])["status"] == "ambiguous"
++
++
++def test_collective_generation_hint_is_opt_in_and_ingest_only(monkeypatch):
++    from config import get_settings
++    from parsers.canonical_senf_pln_parser import CanonicalSENFPLNParser
++    parser = object.__new__(CanonicalSENFPLNParser)
++
++    def hinted(text, query=False):
++        _, hints = parser._build_parser_inputs_batch([text], [], query, [])
++        return any("ModelFamilyMember" in h for h in hints)
++
++    monkeypatch.setattr(get_settings(), "senf_collective_model_hints", False)
++    assert not hinted(FAMILY)
++    monkeypatch.setattr(get_settings(), "senf_collective_model_hints", True)
++    assert hinted(FAMILY)
++    assert not hinted(FAMILY, query=True)
++    assert not hinted("The regression was adjusted for age.")

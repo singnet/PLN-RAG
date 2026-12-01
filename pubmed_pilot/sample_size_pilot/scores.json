@@ -1,0 +1,597 @@
+{
+  "36401756/SampleSize": {
+    "targets": [
+      {
+        "id": "T01",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No frame expresses the count of two survey waves; atoms 1.4/1.5 (DataFrom) and their frames F1.4/F1.5 mention the 2016/2019 surveys but assert no wave count, and their stored link is the purpose sentence lacking the wave count."
+      },
+      {
+        "id": "T02",
+        "frames": [
+          "F1.10"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "Atom 1.10/frame F1.10 asserts SampleSizeDist(this_study, 28345), matching the abstract's total of 28,345 individuals analyzed, so the claim is paper-supported; T02 requires only paper-level fidelity (specific=false), and the whole-study scope is preserved, so the faithful requirement is met despite the frame's stored link lacking the count."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F1.10",
+        "target_ids": [
+          "T02"
+        ],
+        "x_roles": true,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": false,
+        "link_specific": false,
+        "reason": "SampleSizeDist(this_study, PointMass 28345) is an alternative-signature expression of the SampleSize relation with compatible argument order and a value matching the abstract; but its stored link ('This study employed large-scale nationwide data...') contains no count, so neither link_paper nor link_specific is earned."
+      }
+    ],
+    "upstream": []
+  },
+  "36401756/AdjustedFor": {
+    "targets": [],
+    "frames": [],
+    "upstream": []
+  },
+  "38701123/SampleSize": {
+    "targets": [
+      {
+        "id": "T01",
+        "frames": [
+          "F2.12"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.12 ParticipantCount(survey, 936) is an alternative-signature sample-size claim whose stored link is the exact RESULTS sentence 'A total of 936 professors residing across Brazil participated in the survey.' The count 936 and the sample-bearing context (the survey = total study-level sample of Brazilian professors) match the target, and the count is asserted of the entire sample, giving paper-level support; since the target scope is the total sample, scope preservation is satisfied and the claim is faithful at the required (paper) specificity."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F2.12",
+        "target_ids": [
+          "T01"
+        ],
+        "x_roles": true,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Alternative-signature ParticipantCount frame expressing the SampleSize relation (participant count statement). Roles are generic positional (Arg0=survey context, Arg1=936), so no incompatible named-role binding. The stored resolved passage is the exact source sentence giving the total-sample count 936 for the survey, so the assertion is supported and earns both paper and specific link credit; maps to T01."
+      }
+    ],
+    "upstream": []
+  },
+  "38701123/AdjustedFor": {
+    "targets": [
+      {
+        "id": "T02",
+        "frames": [
+          "F2.2"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.2 asserts AdjustedFor(generalized_linear_model, age) with a valid link explicitly stating GLMs adjusted for age to compare pre-pandemic vs pandemic periods, matching the required covariate, analysis and scope."
+      },
+      {
+        "id": "T03",
+        "frames": [
+          "F2.3"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.3 asserts AdjustedFor(generalized_linear_model, sex); the stored passage explicitly lists sex among the GLM adjustment covariates for the pre-pandemic vs pandemic comparison, preserving analysis and scope."
+      },
+      {
+        "id": "T04",
+        "frames": [
+          "F2.4"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.4 asserts AdjustedFor(generalized_linear_model, body_mass_index); the linked sentence explicitly names body mass index as adjusted for in the GLMs comparing periods, faithful at paper and specific level."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F2.2",
+        "target_ids": [
+          "T02"
+        ],
+        "x_roles": true,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Exact AdjustedFor frame; AnalysisSource=generalized_linear_model and Covariate=age are correctly bound and the stored passage explicitly supports age adjustment in the GLM period comparison."
+      },
+      {
+        "id": "F2.3",
+        "target_ids": [
+          "T03"
+        ],
+        "x_roles": true,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Exact AdjustedFor frame; roles correctly filled by generalized_linear_model and sex, and the linked sentence explicitly asserts sex adjustment in the GLM comparing pre-pandemic and pandemic periods."
+      },
+      {
+        "id": "F2.4",
+        "target_ids": [
+          "T04"
+        ],
+        "x_roles": true,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Exact AdjustedFor frame; roles correctly filled by generalized_linear_model and body_mass_index, with the stored passage explicitly asserting BMI adjustment in the GLM period comparison."
+      }
+    ],
+    "upstream": []
+  },
+  "36600934/SampleSize": {
+    "targets": [
+      {
+        "id": "T01",
+        "frames": [
+          "F2.5"
+        ],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "Only evidence is alternative-signature frame F2.5 (EligibleCount 4680). Count matches the abstract, but its stored source unit is the questionnaire sentence, which lacks the count, so no paper or specific support and no fidelity."
+      },
+      {
+        "id": "T02",
+        "frames": [
+          "F2.6"
+        ],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "Only evidence is alternative-signature frame F2.6 (IncludedCount 4654). Count matches the abstract, but its stored source unit is the questionnaire sentence lacking the count/participation context, so no paper or specific support and no fidelity."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F2.5",
+        "target_ids": [
+          "T01"
+        ],
+        "x_roles": false,
+        "y_roles": false,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": false,
+        "link_specific": false,
+        "reason": "Alternative-signature enrollment count expressing SampleSize for T01; generic Arg0/Arg1 roles give no exact-role coverage and no wrong binding. Stored link is the risk-factor questionnaire sentence, which lacks the 4,680 eligible count, so no link credit; the claim itself matches the abstract, so not unsupported."
+      },
+      {
+        "id": "F2.6",
+        "target_ids": [
+          "T02"
+        ],
+        "x_roles": false,
+        "y_roles": false,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": false,
+        "link_specific": false,
+        "reason": "Alternative-signature enrollment count expressing SampleSize for T02; generic Arg0/Arg1 roles give no exact-role coverage and no wrong binding. Stored link is the risk-factor questionnaire sentence, which lacks the 4,654 included count and participation context, so no link credit; the claim itself matches the abstract, so not unsupported."
+      }
+    ],
+    "upstream": []
+  },
+  "36600934/AdjustedFor": {
+    "targets": [],
+    "frames": [],
+    "upstream": []
+  },
+  "32106087/SampleSize": {
+    "targets": [
+      {
+        "id": "T01",
+        "frames": [
+          "F2.5"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.5 (GroupSize patient_with_depressive_symptom 695) matches the source count n=695 for patients with depressive symptoms; the grounded passage also carries the structured-questionnaire scope, so paper and specific support hold for both arms."
+      },
+      {
+        "id": "T02",
+        "frames": [
+          "F2.6"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.6 (GroupSize control_without_psychiatric_diagnosis 410) matches the source count n=410 for controls without a psychiatric diagnosis; the grounded passage includes the structured-questionnaire scope, so paper and specific support hold for both arms."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F2.5",
+        "target_ids": [
+          "T01"
+        ],
+        "x_roles": true,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Alternative-signature GroupSize frame expressing SampleSize; both positional roles match the atom; stored passage explicitly states n=695 for patients with depressive symptoms with the questionnaire context, supporting paper and specific link."
+      },
+      {
+        "id": "F2.6",
+        "target_ids": [
+          "T02"
+        ],
+        "x_roles": true,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Alternative-signature GroupSize frame expressing SampleSize; both positional roles match the atom; stored passage explicitly states n=410 for controls without a psychiatric diagnosis with the questionnaire context, supporting paper and specific link."
+      }
+    ],
+    "upstream": []
+  },
+  "32106087/AdjustedFor": {
+    "targets": [
+      {
+        "id": "T03",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for age; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      },
+      {
+        "id": "T04",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for sex; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      },
+      {
+        "id": "T05",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for smoking; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      },
+      {
+        "id": "T06",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for use of alcohol; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      },
+      {
+        "id": "T07",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for education years; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      },
+      {
+        "id": "T08",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for body mass index; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      },
+      {
+        "id": "T09",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for use of antidepressants; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      },
+      {
+        "id": "T10",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No readable frame expresses adjustment for physical activity; paper support requires a readable frame, so the abstract mention alone earns no credit. Omission."
+      }
+    ],
+    "frames": [],
+    "upstream": []
+  },
+  "37293461/SampleSize": {
+    "targets": [
+      {
+        "id": "T01",
+        "frames": [
+          "F1.10"
+        ],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "Only F1.10 (atom 1.9) expresses SampleSize with the correct value 720 and compatible order (study,720); y roles SampleScope/ReportedSize are bound correctly. However its stored source unit/link is the aim sentence, which contains no count, so the count is not tied to a source-correct unit. Paper support (and hence specific and faithful) is not earned; the abstract's 720 sentence cannot be substituted for the frame's stored link."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F1.10",
+        "target_ids": [
+          "T01"
+        ],
+        "x_roles": false,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": false,
+        "link_specific": false,
+        "reason": "Exact SampleSize frame, values (study,720) match the target. X roles are generic positional Arg0/Arg1, so they cannot earn semantic coverage (x_roles=false) and cannot be explicitly misbound (x_wrong=false). Y roles SampleScope=study / ReportedSize=720 are semantically named and compatibly bound (y_roles=true, y_wrong=false). The stored resolved passage is the aim sentence, which lacks any sample-size count, so it earns no link credit at paper or specific level. The asserted 720 is genuinely reported in the paper (not contradicted or fabricated), so the failure is the broken link rather than an unsupported assertion."
+      }
+    ],
+    "upstream": []
+  },
+  "37293461/AdjustedFor": {
+    "targets": [
+      {
+        "id": "T02",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No exact or alternate-signature frame encodes an AdjustedFor claim binding the covariate 'socio-demographic predictors' to the regression analysis. The only related output is the study-design frame F3.4 AnalyzedUsing(study, multiple_linear_regression), which alone is not an adjustment assertion, and the HighestDependence/DependenceDist frames (F4.2-F4.7) do not take the covariate as an argument. With no frame supplying a source-correct covariate plus source unit, neither arm earns paper or specific credit; omission."
+      },
+      {
+        "id": "T03",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "No exact or alternate-signature frame encodes an AdjustedFor claim binding the covariate 'oral health predictors' to the regression analysis. F3.4 AnalyzedUsing(study, multiple_linear_regression) is only a study-design/method frame and is not counted as an independent adjustment assertion; F4.2-F4.7 express domain dependence/percentages without binding the covariate. No frame provides the required covariate and source unit, so neither arm earns paper or specific credit; omission."
+      }
+    ],
+    "frames": [],
+    "upstream": []
+  },
+  "34012495/SampleSize": {
+    "targets": [
+      {
+        "id": "T01",
+        "frames": [
+          "F2.2"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": true,
+        "y_specific": true,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.2 (SelectedParticipantCount(this_study,344)) is grounded in its stored sentence 'A simple random sampling was applied to select 344 participants', preserving the count, participant unit, asserted status and the simple-random-sampling selection-stage scope; both arms share this frame, so paper and specific support hold and the claim is faithful."
+      },
+      {
+        "id": "T02",
+        "frames": [
+          "F3.1"
+        ],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "Only F3.1 (ParticipantCount(this_study,314)) expresses this count, but its stored link resolves to 'This study found that low back pain is a major health problem among hairdressers', which lacks the 314 count; with no source-correct passage neither arm earns paper support, so the target is not faithfully captured (unsupported output cited)."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F2.2",
+        "target_ids": [
+          "T01"
+        ],
+        "x_roles": false,
+        "y_roles": false,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Alternative-signature SampleSize claim; stored passage states selection of 344 participants via simple random sampling, matching count, unit, argument order and asserted status; generic Arg0/Arg1 roles assign no semantic meaning, so no role credit and no wrong-binding; link supports both paper and specific (selection-stage) levels for T01."
+      },
+      {
+        "id": "F3.1",
+        "target_ids": [
+          "T02"
+        ],
+        "x_roles": false,
+        "y_roles": false,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": true,
+        "y_unsupported": true,
+        "link_paper": false,
+        "link_specific": false,
+        "reason": "Alternative-signature SampleSize claim for the 314 participants, but the stored link is the 'major health problem' sentence containing no count, so the assertion exceeds its source: unsupported in both arms with no paper or specific link credit; generic Arg0/Arg1 roles not semantically evaluable."
+      }
+    ],
+    "upstream": []
+  },
+  "34012495/AdjustedFor": {
+    "targets": [
+      {
+        "id": "T03",
+        "frames": [],
+        "x_paper": false,
+        "y_paper": false,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": false,
+        "y_faithful": false,
+        "reason": "The paper does explicitly support this relation (multivariate binary logistic regression reporting AORs = explicit adjustment with unspecified covariates), but neither arm produced an AdjustedFor claim. No exact frames exist, and no alternative-signature frame expresses adjustment: F2.8 is only a study-design/analysis frame (PerformedAnalysis), which alone cannot count as an adjustment assertion, and its stored link is the unrelated sampling sentence; the AdjustedOddsRatio frames (F3.6, F3.8, F3.10, F3.12, F3.14, F3.16, F3.18) assert adjusted estimates for specific factors, not an AdjustedFor(analysis, covariate) relation, and name no covariate. Omission."
+      }
+    ],
+    "frames": [],
+    "upstream": []
+  },
+  "39443631/SampleSize": {
+    "targets": [],
+    "frames": [],
+    "upstream": []
+  },
+  "39443631/AdjustedFor": {
+    "targets": [],
+    "frames": [],
+    "upstream": []
+  },
+  "32562557/SampleSize": {
+    "targets": [
+      {
+        "id": "T01",
+        "frames": [
+          "F2.2"
+        ],
+        "x_paper": true,
+        "y_paper": true,
+        "x_specific": false,
+        "y_specific": false,
+        "x_faithful": true,
+        "y_faithful": true,
+        "reason": "F2.2 asserts SampleSize(sample_1, 438) from the METHODS unit 'A sample of 438 nurses working in five secondary or tertiary hospitals was surveyed', matching the target count, population and total-surveyed-sample scope with correct argument order and positive assertion; target requires only paper-level fidelity (specific=false), which is met."
+      }
+    ],
+    "frames": [
+      {
+        "id": "F2.2",
+        "target_ids": [
+          "T01"
+        ],
+        "x_roles": false,
+        "y_roles": true,
+        "x_wrong": false,
+        "y_wrong": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "link_paper": true,
+        "link_specific": true,
+        "reason": "Exact SampleSize frame. X roles are generic Arg0/Arg1 and assign no semantic meaning; Y roles SampleScope=sample_1 and ReportedSize=438 are correctly bound per the dictionary. The stored link states the 438-nurse surveyed sample, supporting the count and scope; assertion is faithful, and since the target needs only paper-level fidelity, link_specific equals link_paper."
+      }
+    ],
+    "upstream": []
+  },
+  "32562557/AdjustedFor": {
+    "targets": [],
+    "frames": [],
+    "upstream": []
+  }
+}

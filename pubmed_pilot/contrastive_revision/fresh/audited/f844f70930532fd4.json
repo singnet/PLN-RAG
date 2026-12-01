@@ -1,0 +1,94 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [
+        [
+          "a20"
+        ],
+        [
+          "a32"
+        ]
+      ],
+      "near": [
+        "a20"
+      ],
+      "quote": "components of CHA2DS2-VASc score",
+      "reason": "p0 names the CHA2DS2-VASc components among the multivariate Cox adjustment covariates; plural a32 matches exactly, singular a20 is only a near variant."
+    },
+    {
+      "id": "T02",
+      "paths": [
+        [
+          "a16"
+        ]
+      ],
+      "near": [],
+      "quote": "left atrial diameter",
+      "reason": "p0 explicitly lists left atrial diameter as a covariate in the same multivariate Cox model."
+    },
+    {
+      "id": "T03",
+      "paths": [
+        [
+          "a17"
+        ]
+      ],
+      "near": [],
+      "quote": "oral anticoagulant prescription at baseline",
+      "reason": "p0 explicitly lists baseline oral anticoagulant prescription as adjusted for in the multivariate Cox model."
+    },
+    {
+      "id": "T04",
+      "paths": [
+        [
+          "a5"
+        ]
+      ],
+      "near": [],
+      "quote": "type of AF",
+      "reason": "p0 lists type of AF among the adjustment covariates; AF is the source abbreviation for atrial fibrillation."
+    },
+    {
+      "id": "T05",
+      "paths": [
+        [
+          "a2",
+          "a34"
+        ]
+      ],
+      "near": [
+        "a33"
+      ],
+      "quote": "unadjusted hazard ratio (HR), 1.91",
+      "reason": "p1 gives an explicitly unadjusted HR 1.91 for ischaemic stroke/SE in the high-RWT group, and a2 defines high RWT as above the median versus the remaining/low group; a33 lacks the estimate and crude label."
+    },
+    {
+      "id": "T06",
+      "paths": [
+        [
+          "a2",
+          "a6"
+        ]
+      ],
+      "near": [
+        "a33"
+      ],
+      "quote": "adjusted HR, 1.81",
+      "reason": "p1/p0 report adjusted HR 1.81 from the multivariate Cox model for the same endpoint, with a2 fixing the above-median contrast; a33 has no point estimate or adjusted model."
+    },
+    {
+      "id": "T07",
+      "paths": [
+        [
+          "a22"
+        ]
+      ],
+      "near": [],
+      "quote": "ordinal RWT quartiles stratified the incidence of ischaemic stroke/SE",
+      "reason": "p2 directly states Kaplan-Meier analysis in which ordinal RWT quartiles stratified ischaemic stroke/SE incidence."
+    }
+  ],
+  "errors": [],
+  "ancillary_flags": []
+}

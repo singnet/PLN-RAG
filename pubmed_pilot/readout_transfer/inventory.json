@@ -1,0 +1,397 @@
+[
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "gender",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T01"
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "age",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T02"
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "PA level",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T03"
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "financial well-being",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T04"
+  },
+  {
+    "pmid": "41285125",
+    "stratum": "family",
+    "owner": "multivariable linear regression models",
+    "endpoint": "positive mental health scores versus nature exposure",
+    "stage": "collective adjustment",
+    "covariate": "positive mental health at baseline",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 538,
+        "end": 762,
+        "text": "Multivariable linear regression models assessed the relationship between nature exposure and positive mental health scores, controlling for gender, age, PA level, financial well-being, and positive mental health at baseline."
+      }
+    ],
+    "id": "T05"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "race",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T06"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "education level",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T07"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "smoking status",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T08"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "alcohol intake",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T09"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "body mass index",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T10"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "physical activity level",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T11"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "first, fixed covariates",
+    "covariate": "age at menarche",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T12"
+  },
+  {
+    "pmid": "40749780",
+    "stratum": "family",
+    "owner": "all Cox regression models",
+    "endpoint": "osteoporosis versus fertility factors",
+    "stage": "then, time-varying covariate",
+    "covariate": "age at natural menopause",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 960,
+        "end": 1420,
+        "text": "Cox regression models were used to estimate the hazard ratios (HRs) and 95% confidence intervals (CIs) for the associations between fertility factors and osteoporosis, taking into account clustering within each cohort. All models were first adjusted for fixed covariates, including race, education level, smoking status, alcohol intake, body mass index, physical activity level, and age at menarche, and then time-varying covariate of age at natural menopause."
+      }
+    ],
+    "id": "T13"
+  },
+  {
+    "pmid": "41148145",
+    "stratum": "family",
+    "owner": "logistic regression models for dietary-factor associations",
+    "endpoint": "Parkinson's disease versus dietary factors",
+    "stage": "subsequent adjustment",
+    "covariate": "other known non-dietary risk/protective factors",
+    "estimate": null,
+    "passages": [
+      {
+        "start": 640,
+        "end": 815,
+        "text": "Logistic regression models were used to assess the associations between these factors and PD, while non-dietary factors were subsequently included in the model for comparison."
+      },
+      {
+        "start": 1094,
+        "end": 1202,
+        "text": "These associations remained significant after adjusting for other known non-dietary risk/protective factors."
+      }
+    ],
+    "id": "T14"
+  },
+  {
+    "pmid": "33983438",
+    "stratum": "stage",
+    "owner": "African American versus White patients with nonmetastatic TNBC",
+    "endpoint": "breast cancer mortality",
+    "stage": "sociodemographic and county-level factors",
+    "estimate": "1.28",
+    "passages": [
+      {
+        "start": 1180,
+        "end": 1419,
+        "text": "Using logistic regression analysis and competing risk regression analysis, we estimated odds ratios (ORs) of receipt of treatment and hazard ratios (HRs) of breast cancer mortality in African American patients compared with White patients."
+      },
+      {
+        "start": 1858,
+        "end": 2126,
+        "text": "The HR of breast cancer mortality was 1.28 (95% CI, 1.18-1.38) for African American individuals after adjustment for sociodemographic and county-level factors. Further adjustment for clinicopathological and treatment factors reduced the HR to 1.16 (95% CI, 1.06-1.25)."
+      }
+    ],
+    "id": "T15"
+  },
+  {
+    "pmid": "33983438",
+    "stratum": "stage",
+    "owner": "African American versus White patients with nonmetastatic TNBC",
+    "endpoint": "breast cancer mortality",
+    "stage": "further clinicopathological and treatment factors",
+    "estimate": "1.16",
+    "passages": [
+      {
+        "start": 1180,
+        "end": 1419,
+        "text": "Using logistic regression analysis and competing risk regression analysis, we estimated odds ratios (ORs) of receipt of treatment and hazard ratios (HRs) of breast cancer mortality in African American patients compared with White patients."
+      },
+      {
+        "start": 1858,
+        "end": 2126,
+        "text": "The HR of breast cancer mortality was 1.28 (95% CI, 1.18-1.38) for African American individuals after adjustment for sociodemographic and county-level factors. Further adjustment for clinicopathological and treatment factors reduced the HR to 1.16 (95% CI, 1.06-1.25)."
+      }
+    ],
+    "id": "T16"
+  },
+  {
+    "pmid": "37898163",
+    "stratum": "stage",
+    "owner": "increment in HOMA-IR among nondiabetic older persons",
+    "endpoint": "mortality",
+    "stage": "basic adjustment: age, sex, Charlson index and number of medications",
+    "estimate": "0.66",
+    "passages": [
+      {
+        "start": 1069,
+        "end": 1240,
+        "text": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+      },
+      {
+        "start": 1250,
+        "end": 1617,
+        "text": "A 1-logaritmic unit increment in HOMA-IR increased the risk of functional decline after basic adjustment [odds ratio (95% confidence interval): 1.41 (1.09-1.83), P = .009]. This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+      },
+      {
+        "start": 1618,
+        "end": 1881,
+        "text": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+      }
+    ],
+    "id": "T17"
+  },
+  {
+    "pmid": "37898163",
+    "stratum": "stage",
+    "owner": "increment in HOMA-IR among nondiabetic older persons",
+    "endpoint": "mortality",
+    "stage": "basic plus total fat mass",
+    "estimate": "0.74",
+    "passages": [
+      {
+        "start": 1069,
+        "end": 1240,
+        "text": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+      },
+      {
+        "start": 1250,
+        "end": 1617,
+        "text": "A 1-logaritmic unit increment in HOMA-IR increased the risk of functional decline after basic adjustment [odds ratio (95% confidence interval): 1.41 (1.09-1.83), P = .009]. This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+      },
+      {
+        "start": 1618,
+        "end": 1881,
+        "text": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+      }
+    ],
+    "id": "T18"
+  },
+  {
+    "pmid": "37898163",
+    "stratum": "stage",
+    "owner": "increment in HOMA-IR among nondiabetic older persons",
+    "endpoint": "mortality",
+    "stage": "basic plus trunk fat mass (alternative to total fat mass)",
+    "estimate": "0.80",
+    "passages": [
+      {
+        "start": 1069,
+        "end": 1240,
+        "text": "Multivariate regression models analyzed the effect of HOMA-IR on outcomes, with age, sex, Charlson index, and number of medications included in the basic adjustment model."
+      },
+      {
+        "start": 1250,
+        "end": 1617,
+        "text": "A 1-logaritmic unit increment in HOMA-IR increased the risk of functional decline after basic adjustment [odds ratio (95% confidence interval): 1.41 (1.09-1.83), P = .009]. This significant association was lost when further adjusted for total fat mass [1.14 (0.86-1.50)] and trunk fat mass [1.03 (0.77-1.37)], which accounted for 62.92% and 91.49% of the association."
+      },
+      {
+        "start": 1618,
+        "end": 1881,
+        "text": "HOMA-IR was inversely associated with mortality risk [hazard ratio 0.66 (0.49-0.87), P = .0037], an association lost after adjustment for total fat mass [0.74 (0.55-1.01)] and trunk fat mass [0.80 (0.58-1.09)], accounting for 29.05% and 45.78% of the association."
+      }
+    ],
+    "id": "T19"
+  },
+  {
+    "pmid": "34675015",
+    "stratum": "stage",
+    "owner": "non-Western men versus Danish-born men",
+    "endpoint": "all-cause 1-year mortality after ischaemic stroke",
+    "stage": "initially adjusted, variables unspecified",
+    "estimate": "1.38",
+    "passages": [
+      {
+        "start": 1127,
+        "end": 1404,
+        "text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+      }
+    ],
+    "id": "T20"
+  },
+  {
+    "pmid": "34675015",
+    "stratum": "stage",
+    "owner": "non-Western men versus Danish-born men",
+    "endpoint": "all-cause 1-year mortality after ischaemic stroke",
+    "stage": "additional adjustment for comorbidities",
+    "estimate": "0.85",
+    "passages": [
+      {
+        "start": 1127,
+        "end": 1404,
+        "text": "All-cause 1-year mortality hazard was higher but not significantly different in non-Western men (adjusted HR=1.38; 95% CI 0.92 to 2.08) compared with Danish-born men and additional adjustment for comorbidities reduced the HR to 0.85 (0.51 to 1.40) among ischaemic stroke cases."
+      }
+    ],
+    "id": "T21"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "29358266": {
+    "claims": []
+  },
+  "41464400": {
+    "claims": []
+  },
+  "30315130": {
+    "claims": []
+  },
+  "34271880": {
+    "claims": []
+  },
+  "40209209": {
+    "claims": [
+      {
+        "key": "multiple_regression_analysis|age",
+        "source_ids": [
+          "40209209-T01"
+        ],
+        "exact_frame_ids": [
+          "2/c5927bc8:s2:f18"
+        ],
+        "alternative_atom_ids": [],
+        "x_faithful": true,
+        "y_faithful": true,
+        "x_pair_correct": false,
+        "y_pair_correct": true,
+        "x_wrong_binding": false,
+        "y_wrong_binding": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+        "judgment": "Exact frame f18 asserts AdjustedFor(this_study, age) as a positive fact whose clause span (645-769) is exactly the multiple-regression sentence, matching target T01's covariate (age), explicit assertion status, and analysis-level scope with no exposure-outcome pairing. The x arm binds Arg0=this_study and Arg1=age in the predicate's source-grounded positional order (analysis source first, covariate second), so it is faithful; however its role names are only positional (Arg0/Arg1), not explicit semantic role names, so x_pair_correct is false. The y arm labels the same fillers AnalysisSource and Covariate, both source-correct per the supplied dictionary (this_study as the analysis source, at study-level granularity rather than naming the regression analysis itself; age as the adjustment variable), so y_pair_correct is true. No wrong binding and nothing asserted beyond the source; scope is preserved as analysis-wide.",
+        "upstream": "none"
+      },
+      {
+        "key": "multiple_regression_analysis|sex",
+        "source_ids": [
+          "40209209-T02"
+        ],
+        "exact_frame_ids": [
+          "2/c5927bc8:s2:f19"
+        ],
+        "alternative_atom_ids": [],
+        "x_faithful": true,
+        "y_faithful": true,
+        "x_pair_correct": false,
+        "y_pair_correct": true,
+        "x_wrong_binding": false,
+        "y_wrong_binding": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+        "judgment": "Exact frame f19 asserts AdjustedFor(this_study, sex) as a positive fact grounded in the multiple-regression sentence, matching target T02's covariate (sex), explicit assertion status, and analysis-level scope. The x arm's positional fillers Arg0=this_study, Arg1=sex follow the predicate's source-grounded argument order and are faithful, but the role names are positional only, so x_pair_correct is false. The y arm assigns explicit roles AnalysisSource=this_study and Covariate=sex, both source-correct per the dictionary, so y_pair_correct is true. No wrong binding, nothing beyond the source; the analysis source is realized as 'this_study' rather than the named regression analysis, a granularity note only, with scope unchanged.",
+        "upstream": "none"
+      },
+      {
+        "key": "multiple_regression_analysis|BMI",
+        "source_ids": [
+          "40209209-T03"
+        ],
+        "exact_frame_ids": [
+          "2/c5927bc8:s2:f20"
+        ],
+        "alternative_atom_ids": [],
+        "x_faithful": true,
+        "y_faithful": true,
+        "x_pair_correct": false,
+        "y_pair_correct": true,
+        "x_wrong_binding": false,
+        "y_wrong_binding": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+        "judgment": "Exact frame f20 asserts AdjustedFor(this_study, bmi) as a positive fact grounded in the multiple-regression sentence, matching target T03's covariate (BMI), explicit assertion status, and analysis-level scope. The x arm's positional fillers Arg0=this_study, Arg1=bmi are in the source-grounded order and faithful, but carry only positional role names, so x_pair_correct is false. The y arm's explicit roles AnalysisSource=this_study and Covariate=bmi are source-correct per the dictionary, so y_pair_correct is true. No wrong binding and no content beyond the source; analysis-source granularity ('this_study' vs the named regression analysis) noted without scope loss.",
+        "upstream": "none"
+      },
+      {
+        "key": "multiple_regression_analysis|comorbidities",
+        "source_ids": [
+          "40209209-T04"
+        ],
+        "exact_frame_ids": [
+          "2/c5927bc8:s2:f21"
+        ],
+        "alternative_atom_ids": [],
+        "x_faithful": true,
+        "y_faithful": true,
+        "x_pair_correct": false,
+        "y_pair_correct": true,
+        "x_wrong_binding": false,
+        "y_wrong_binding": false,
+        "x_unsupported": false,
+        "y_unsupported": false,
+        "passage": "Multiple regression analysis was performed to investigate independent associations after adjusting for age, sex, BMI, and comorbidities.",
+        "judgment": "Exact frame f21 asserts AdjustedFor(this_study, comorbidity) as a positive fact grounded in the multiple-regression sentence, matching target T04's covariate (comorbidities), explicit assertion status, and analysis-level scope. The x arm's positional fillers Arg0=this_study, Arg1=comorbidity follow the source-grounded order and are faithful, but use positional role names only, so x_pair_correct is false. The y arm's explicit roles AnalysisSource=this_study and Covariate=comorbidity are source-correct per the dictionary, so y_pair_correct is true. No wrong binding, nothing beyond the source; 'this_study' as analysis source is a granularity note only, scope preserved. No other supplied atoms (e.g., MeasuredWith, AssociatedWith, 'independent associations' in batch 3) express covariate-specific adjustment, so there are no alternative signatures to link or flag.",
+        "upstream": "none"
+      }
+    ]
+  },
+  "35151629": {
+    "claims": []
+  },
+  "29176275": {
+    "claims": []
+  },
+  "31834945": {
+    "claims": []
+  }
+}

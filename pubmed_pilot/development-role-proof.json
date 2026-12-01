@@ -1,0 +1,227 @@
+{
+  "epworth": {
+    "baseline": {
+      "premises": [
+        "(: ess_short_higher (HigherAverageESS study_1 short_sleep_duration normal_sleep_duration) (STV 1.0 1.0))",
+        "(: ess_long_higher (HigherAverageESS study_1 long_sleep_duration normal_sleep_duration) (STV 1.0 1.0))",
+        "(: study1_type (IsA study_1 cross_sectional_study) (STV 1.0 1.0))"
+      ],
+      "rule": "(: comparison_design (Implication (Premises (IsA $s cross_sectional_study) (HigherAverageESS $s $g $r)) (Conclusions (CrossSectionalESSComparison $s $g $r))) (STV 1.0 1.0))",
+      "rehearsal": [
+        "In this study, the short sleep duration group had a higher mean Epworth score than the normal sleep duration group.",
+        "In this study, the long sleep duration group had a higher mean Epworth score than the normal sleep duration group."
+      ],
+      "proofs": {
+        "(: $proof (CrossSectionalESSComparison study_1 short_sleep_duration normal_sleep_duration) $tv)": [
+          "(: (comparison_design (conjunction study1_type ess_short_higher)) (CrossSectionalESSComparison study_1 short_sleep_duration normal_sleep_duration) (STV 1.0 0.999700089698173))"
+        ],
+        "(: $proof (CrossSectionalESSComparison study_1 long_sleep_duration normal_sleep_duration) $tv)": [
+          "(: (comparison_design (conjunction study1_type ess_long_higher)) (CrossSectionalESSComparison study_1 long_sleep_duration normal_sleep_duration) (STV 1.0 0.999700089698173))"
+        ],
+        "(: $proof (CrossSectionalESSComparison study_1 normal_sleep_duration short_sleep_duration) $tv)": [],
+        "(: $proof (CrossSectionalESSComparison other_study short_sleep_duration normal_sleep_duration) $tv)": []
+      }
+    },
+    "comparison_v1": {
+      "premises": [
+        "(: ess_short_higher (HigherAverageESS study_1 short_sleep_duration normal_sleep_duration) (STV 1.0 1.0))",
+        "(: ess_long_higher (HigherAverageESS study_1 long_sleep_duration normal_sleep_duration) (STV 1.0 1.0))",
+        "(: study1_type (IsA study_1 cross_sectional_study) (STV 1.0 1.0))"
+      ],
+      "rule": "(: comparison_design (Implication (Premises (IsA $s cross_sectional_study) (HigherAverageESS $s $g $r)) (Conclusions (CrossSectionalESSComparison $s $g $r))) (STV 1.0 1.0))",
+      "rehearsal": [
+        "In this study, the short sleep duration group had a higher mean Epworth score than the normal sleep duration group.",
+        "In this study, the long sleep duration group had a higher mean Epworth score than the normal sleep duration group."
+      ],
+      "proofs": {
+        "(: $proof (CrossSectionalESSComparison study_1 short_sleep_duration normal_sleep_duration) $tv)": [
+          "(: (comparison_design (conjunction study1_type ess_short_higher)) (CrossSectionalESSComparison study_1 short_sleep_duration normal_sleep_duration) (STV 1.0 0.999700089698173))"
+        ],
+        "(: $proof (CrossSectionalESSComparison study_1 long_sleep_duration normal_sleep_duration) $tv)": [
+          "(: (comparison_design (conjunction study1_type ess_long_higher)) (CrossSectionalESSComparison study_1 long_sleep_duration normal_sleep_duration) (STV 1.0 0.999700089698173))"
+        ],
+        "(: $proof (CrossSectionalESSComparison study_1 normal_sleep_duration short_sleep_duration) $tv)": [],
+        "(: $proof (CrossSectionalESSComparison other_study short_sleep_duration normal_sleep_duration) $tv)": []
+      }
+    }
+  },
+  "identity": {
+    "kimi-k3-dev": {
+      "39718197": {
+        "symbols": [
+          "anxiety",
+          "demographic_variable",
+          "depression",
+          "high",
+          "loneliness",
+          "low",
+          "objective_listening_ability",
+          "objective_speech_in_noise_performance",
+          "perceived_social_support",
+          "psychological_distress",
+          "questionnaire",
+          "social_isolation",
+          "speech_in_noise_task",
+          "subjective_self_rated_hearing",
+          "subjective_self_reported_hearing",
+          "this_study"
+        ],
+        "multi_symbol_clusters": []
+      },
+      "32811454": {
+        "symbols": [
+          "accelerometer_data_collection_protocol",
+          "accurate_accelerometer_posture_measure",
+          "act_am",
+          "act_am_consenter",
+          "act_am_method_protocol",
+          "act_am_non_consenter",
+          "act_study",
+          "actigraph",
+          "activpal",
+          "age_65_plus",
+          "biennial",
+          "consent_rate",
+          "data",
+          "day_7",
+          "dementia",
+          "demographic_factor",
+          "device_based_pattern_metric_mean_ci",
+          "device_wear_consent_characteristic",
+          "device_wear_consent_selection_bias",
+          "health",
+          "inverse_probability_response_weight",
+          "kaiser_permanente_washington",
+          "linear_regression_model",
+          "obtain_data",
+          "older_adult",
+          "older_adult_cut_point",
+          "physical_activity",
+          "physical_behavior",
+          "physical_behavior_health_hypothesis",
+          "physical_behavior_measure",
+          "regular_biennial_visit",
+          "researcher",
+          "sitting",
+          "sitting_time",
+          "study",
+          "this_paper",
+          "wear_time"
+        ],
+        "multi_symbol_clusters": []
+      }
+    },
+    "batching-kimi/units-4": {
+      "39718197": {
+        "symbols": [
+          "depression_and_anxiety",
+          "high",
+          "loneliness",
+          "loneliness_and_social_isolation",
+          "low",
+          "objective_listening_ability",
+          "objective_speech_in_noise_perception",
+          "objective_speech_listening_ability",
+          "older_adult_no_treated_hearing_loss",
+          "perceived_social_support",
+          "questionnaire",
+          "social_isolation",
+          "speech_in_noise_task",
+          "study_1",
+          "subjective_self_rated_hearing",
+          "subjective_self_report"
+        ],
+        "multi_symbol_clusters": []
+      },
+      "32811454": {
+        "symbols": [
+          "7day",
+          "accelerometer_data_collection_protocol",
+          "accurate_accelerometer_measure",
+          "act",
+          "act_am",
+          "act_am_method_protocol",
+          "actigraph",
+          "activpal",
+          "biennial_assessment",
+          "concurrent_posture_measure",
+          "consent_rate",
+          "consenting_participant",
+          "consenting_participant_characteristic",
+          "device_based_pattern_metric_mean",
+          "device_wear_consent_selection_bias",
+          "feasibility_of_two_device_wear",
+          "inverse_probability_of_response_weight",
+          "kaiser_permanente_washington",
+          "light_intensity_activity",
+          "linear_regression_model",
+          "moderate_to_vigorous_intensity_activity",
+          "non_consenting_participant",
+          "non_consenting_participant_characteristic",
+          "non_hispanic_white",
+          "older_adult",
+          "older_adult_cut_point",
+          "older_adult_physical_activity_pattern",
+          "physical_activity",
+          "physical_behavior_measure",
+          "post_secondary_education",
+          "regular_biennial_visit",
+          "sedentary_time",
+          "sitting_pattern",
+          "sitting_time",
+          "standing_time",
+          "stepping_time",
+          "testing_hypothesis_about_physical_behavior_and_health_in_older_adult",
+          "this_data",
+          "this_paper",
+          "wear_time_and_demographic_factor"
+        ],
+        "multi_symbol_clusters": [
+          [
+            "act",
+            "act_am"
+          ]
+        ]
+      }
+    },
+    "batching-kimi/units-8": {
+      "39718197": {
+        "symbols": [
+          "anxiety_depression",
+          "hearing_loneliness_study",
+          "high_anxiety_depression",
+          "loneliness",
+          "low_anxiety_depression",
+          "no_treated_hearing_loss",
+          "objective_speech_in_noise_perception",
+          "online",
+          "self_rated_hearing",
+          "social_isolation",
+          "social_support"
+        ],
+        "multi_symbol_clusters": []
+      },
+      "32811454": {
+        "symbols": [
+          "act",
+          "act_am",
+          "actigraph",
+          "activpal",
+          "device",
+          "older_adult",
+          "physical_activity",
+          "sedentary_time",
+          "study",
+          "sub",
+          "two_device_wear"
+        ],
+        "multi_symbol_clusters": [
+          [
+            "act",
+            "act_am"
+          ]
+        ]
+      }
+    }
+  }
+}

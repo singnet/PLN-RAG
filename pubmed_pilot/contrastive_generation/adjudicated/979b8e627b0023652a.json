@@ -1,0 +1,259 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a38",
+        "a7",
+        "a52",
+        "a18",
+        "a54"
+      ],
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "reason": "The shared adjustment owner itself is linked to both regression types and the two mental-health associations. Collective scope is recoverable despite coarse use of IsA."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a55",
+        "a7",
+        "a52",
+        "a18",
+        "a54"
+      ],
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "reason": "The shared adjustment owner itself is linked to both regression types and the two mental-health associations. Collective scope is recoverable despite coarse use of IsA."
+    },
+    {
+      "id": "T03",
+      "correct": true,
+      "witness": [
+        "a33",
+        "a7",
+        "a52",
+        "a18",
+        "a54"
+      ],
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "reason": "The shared adjustment owner itself is linked to both regression types and the two mental-health associations. Collective scope is recoverable despite coarse use of IsA."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a38"
+      ],
+      "claim": "regression analysis adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted for age, sex, and time since death"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a55"
+      ],
+      "claim": "regression analysis adjusted for sex",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted for age, sex, and time since death"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a33"
+      ],
+      "claim": "regression analysis adjusted for time since death",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "adjusted for age, sex, and time since death"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a56"
+      ],
+      "claim": "adjusted odds ratio point estimate 0.83 for resilience with psychological distress",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "0.83, 95% CI: 0.74, 0.93"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a14"
+      ],
+      "claim": "adjusted odds ratio CI 0.74 to 0.93 for resilience with psychological distress",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "0.83, 95% CI: 0.74, 0.93"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a28"
+      ],
+      "claim": "p value 0.002 for adjusted resilience psychological distress estimate",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "0.74, 0.93, p"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a57"
+      ],
+      "claim": "adjusted odds ratio point estimate 0.73 for resilience with prolonged grief disorder",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "0.73, 95% CI: 0.58, 0.92"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a48"
+      ],
+      "claim": "adjusted odds ratio CI 0.58 to 0.92 for resilience with prolonged grief disorder",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "0.73, 95% CI: 0.58, 0.92"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a37"
+      ],
+      "claim": "p value 0.008 for adjusted resilience prolonged grief disorder estimate",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "0.58, 0.92, p"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a19"
+      ],
+      "claim": "adjusted beta point estimate -7.37 for high risk of poverty with resilience",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "-7.37, 95% CI: -11.21, -3.54"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a44"
+      ],
+      "claim": "adjusted beta CI -11.21 to -3.54 for high risk of poverty with resilience",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "-7.37, 95% CI: -11.21, -3.54"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a36"
+      ],
+      "claim": "p value below 0.001 for adjusted poverty resilience estimate",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "-11.21, -3.54; p"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a5"
+      ],
+      "claim": "adjusted analyses confirmed the bereaved versus CCS resilience difference",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "with adjusted analyses confirming this finding"
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a6",
+    "a7",
+    "a8",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a20",
+    "a21",
+    "a22",
+    "a23",
+    "a24",
+    "a25",
+    "a26",
+    "a27",
+    "a29",
+    "a30",
+    "a31",
+    "a32",
+    "a34",
+    "a35",
+    "a39",
+    "a40",
+    "a41",
+    "a42",
+    "a43",
+    "a45",
+    "a46",
+    "a47",
+    "a49",
+    "a50",
+    "a51",
+    "a52",
+    "a53",
+    "a54",
+    "a58",
+    "a59",
+    "a60"
+  ]
+}

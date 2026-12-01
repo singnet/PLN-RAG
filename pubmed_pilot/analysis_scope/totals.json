@@ -1,0 +1,14 @@
+{
+  "specific": 3,
+  "direct": 2,
+  "analyses_distinct": 5,
+  "wrong_comparator": 0,
+  "explicit_exclusion": 2,
+  "paper_or_ambiguous": 2,
+  "potential_propagation": 0,
+  "has_adjustment_record": 5,
+  "sentence_support": 3,
+  "scoped_record_linked": 1,
+  "safe_binding": 3,
+  "complete": 1
+}

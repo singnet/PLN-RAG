@@ -1,0 +1,514 @@
+{
+  "177ec7cabcaaa581": {
+    "pmid": "36014915",
+    "claim": "(AdjustedFor study age)",
+    "passages": [
+      "The results were adjusted for age, daily energy intake, and DXA lean mass."
+    ],
+    "context_sha": "5508f1cc6b3aae81d07a511fc4a045d4eb04e8016b875b226924ef5c5d79ee98",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "The results"
+        ],
+        "adjustment_words": [
+          "were adjusted for age, daily energy intake, and DXA lean mass"
+        ],
+        "description": "The results reported in the paper generally"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 is a paper-wide results owner and explicitly states the results were adjusted for age; the proposed 'study' owner matches the same paper-wide/results reporting level rather than a narrower model."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null
+  },
+  "1a40b96b84c32990": {
+    "pmid": "41032231",
+    "claim": "(AdjustedFor fib4_only_linear_regression_model antidepressant_use)",
+    "passages": [
+      "Associations were examined using Poisson and linear regression models adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use.",
+      "depressive symptoms were found to be associated with MASLD, independent of metabolic risk factors and antidepressant use"
+    ],
+    "context_sha": "8a7643acc767f383910e7b7124165a51e88dec7fa30664db957e89e4354b0e96",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Poisson and linear regression models"
+        ],
+        "adjustment_words": [
+          "adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use"
+        ],
+        "description": "Poisson and linear regression models used to examine associations"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "depressive symptoms were found to be associated with MASLD"
+        ],
+        "adjustment_words": [
+          "independent of metabolic risk factors and antidepressant use"
+        ],
+        "description": "reported estimate of the association between depressive symptoms and MASLD"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The covariate antidepressant_use is expressly identified in record 0 ('adjusted for ... antidepressant use'), so the adjustment wording is attested. However, record 0's owner is the model family 'Poisson and linear regression models' (a disjunction/family). The proposed owner 'fib4_only_linear_regression_model' selects one specific single member (a FIB4-only linear regression), which is narrower than the recorded family and cannot be equated with the disjunction; a specifically selected single alternative is not the family. Record 1 is a results-level report of the depressive symptoms-MASLD association and does not identify the proposed FIB4 linear regression model."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "unknown"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "unknown"
+    },
+    "resolution": null
+  },
+  "3a5bf234f5fb54f3": {
+    "pmid": "38860394",
+    "claim": "(AdjustedFor further_adjusted_model prior_myocardial_infarction)",
+    "passages": [
+      "These results remained significant after further adjustment of the model to include prior myocardial infarction (HF: HR, 1.89, P=0.01; HF/cardiovascular death: HR, 1.68, P=0.02)."
+    ],
+    "context_sha": "88eef9460239bdadb24aa02bd292d79ca6bfb574eadf8826a9ae5350afcbd906",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "the model"
+        ],
+        "adjustment_words": [
+          "further adjustment of the model to include prior myocardial infarction"
+        ],
+        "description": "the model (singular), further adjusted to include prior myocardial infarction"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The record expressly states further adjustment of the singular model to include prior myocardial infarction, matching the proposed covariate and the further-adjusted model owner."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null
+  },
+  "423b20fcd3a92a8e": {
+    "pmid": "38860394",
+    "claim": "(AdjustedFor hf_risk_factor_adjusted_model prior_myocardial_infarction)",
+    "passages": [
+      "These results remained significant after further adjustment of the model to include prior myocardial infarction (HF: HR, 1.89, P=0.01; HF/cardiovascular death: HR, 1.68, P=0.02)."
+    ],
+    "context_sha": "88eef9460239bdadb24aa02bd292d79ca6bfb574eadf8826a9ae5350afcbd906",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "the model"
+        ],
+        "adjustment_words": [
+          "further adjustment of the model to include prior myocardial infarction"
+        ],
+        "description": "the model (singular), further adjusted to include prior myocardial infarction"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "unknown",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 expressly states further adjustment of the model to include prior myocardial infarction, so the proposed covariate is attested. Its owner is only the generic singular \"the model\"; the record does not name \"hf_risk_factor_adjusted_model\" or a clear synonym/family, and no contrast excludes that model, so the specific owner identity cannot be confirmed from the supplied evidence."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "resolution": null
+  },
+  "4497848b5258af00": {
+    "pmid": "37284215",
+    "claim": "(AdjustedFor french_nationwide_cohort_2013_2018 parity)",
+    "passages": [
+      "A 2013-2018 French nationwide cohort study comparing maternal vascular morbidities in 3 groups of single pregnancies was conducted",
+      "Results were adjusted for maternal characteristics and infertility (age, parity, smoking, obesity, history of diabetes or hypertension, endometriosis, polycystic ovary syndrome and premature ovarian insufficiency)."
+    ],
+    "context_sha": "07e8967fe6650409f84f64ed3817e26b2bbf1b50fe42cba508c514b67f88e883",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "Results"
+        ],
+        "adjustment_words": [
+          "were adjusted for maternal characteristics and infertility (age, parity, smoking, obesity, history of diabetes or hypertension, endometriosis, polycystic ovary syndrome and premature ovarian insufficiency)"
+        ],
+        "description": "The study's reported results overall, stated as general reporting of the adjustment."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The record's adjustment wording expressly lists 'parity' among the adjusted covariates, so the proposed covariate is attested. The owner is recorded at the paper_wide level as 'Results', an explicit study-level/results-level reporting owner, which is legitimate as recorded. The proposed owner 'french_nationwide_cohort_2013_2018' identifies the study itself, matching the paper-wide results reporting at the supported level of specificity; no narrower model-specific owner is recorded or implied."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "resolution": null
+  },
+  "59441977b27ecfa5": {
+    "pmid": "41322081",
+    "claim": "(AdjustedFor generalized_logistic_regression_model demographic_covariate)",
+    "passages": [
+      "Generalized logistic regression models were used to test whether MVPA moderated the association between central obesity and T2DM, adjusting for demographic, cultural, and health-related covariates."
+    ],
+    "context_sha": "293615f7e7dfeb3bc86faba8029ccbc94d0632babeb63e1927fa252585b66417",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Generalized logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for demographic, cultural, and health-related covariates"
+        ],
+        "description": "Generalized logistic regression models testing whether MVPA moderated the association between central obesity and T2DM"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording expressly includes \"demographic ... covariates,\" the same qualified class as demographic_covariate. The recorded owner is the generalized logistic regression model family, and the proposed singular label denotes that same analysis method/family rather than a specifically selected alternative."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "resolution": {
+      "reason": "The spelling matches the family, but the available accepted context does not distinguish a collective referent from a single model.",
+      "evidence": {
+        "family_wording": [
+          "Generalized logistic regression models"
+        ]
+      }
+    }
+  },
+  "9f43f33b7cd568d8": {
+    "pmid": "41032231",
+    "claim": "(AdjustedFor poisson_and_linear_regression_model antidepressant_use)",
+    "passages": [
+      "Associations were examined using Poisson and linear regression models adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use.",
+      "depressive symptoms were found to be associated with MASLD, independent of metabolic risk factors and antidepressant use"
+    ],
+    "context_sha": "8a7643acc767f383910e7b7124165a51e88dec7fa30664db957e89e4354b0e96",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Poisson and linear regression models"
+        ],
+        "adjustment_words": [
+          "adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use"
+        ],
+        "description": "Poisson and linear regression models used to examine associations"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "depressive symptoms were found to be associated with MASLD"
+        ],
+        "adjustment_words": [
+          "independent of metabolic risk factors and antidepressant use"
+        ],
+        "description": "reported estimate of the association between depressive symptoms and MASLD"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 is the model-family source whose owner_words are 'Poisson and linear regression models' and whose adjustment wording expressly lists 'antidepressant use' among the adjusted covariates, so the proposed covariate is attested. The proposed owner 'poisson_and_linear_regression_model' is a symbolic label denoting that same Poisson-and-linear-regression analysis family collectively, matching record 0 at the supported model_family level (not narrowing to one member). Record 1 also mentions antidepressant use, but its owner is a reported depressive-symptoms/MASLD estimate, not the proposed model family, so it is not the attributing record for this claim."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "resolution": {
+      "reason": "The spelling matches the family, but the available accepted context does not distinguish a collective referent from a single model.",
+      "evidence": {
+        "family_wording": [
+          "Poisson and linear regression models"
+        ]
+      }
+    }
+  },
+  "b397125a682b5b2c": {
+    "pmid": "36014915",
+    "claim": "(AdjustedFor anp_only_regression_model age)",
+    "passages": [
+      "The results were adjusted for age, daily energy intake, and DXA lean mass."
+    ],
+    "context_sha": "5508f1cc6b3aae81d07a511fc4a045d4eb04e8016b875b226924ef5c5d79ee98",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "The results"
+        ],
+        "adjustment_words": [
+          "were adjusted for age, daily energy intake, and DXA lean mass"
+        ],
+        "description": "The results reported in the paper generally"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 expressly states the results were adjusted for age, so the covariate is attested. However, the recorded owner is the paper-wide/results-level owner \"The results,\" not the specific anp_only_regression_model; a generic results-level owner cannot be equated with that named model from this evidence."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null
+  },
+  "cad54f12679d8052": {
+    "pmid": "38697627",
+    "claim": "(AdjustedFor self_perceived_health_adjusted_model mental_and_physical_self_perceived_health_factors)",
+    "passages": [
+      "Cox proportional hazards models assessed the risk of all-cause mortality among respondents who avoided health care because of the COVID-19 pandemic.",
+      "However, this association attenuated after additional adjustment for mental and physical self-perceived health factors (HR 0.93, 95% CI = 0.71 to 1.20)."
+    ],
+    "context_sha": "f1df3ddced4ba45a258c556ce4eea35a03579b1971ae26a021c4f2c6f2978a31",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Cox proportional hazards models",
+          "the risk of all-cause mortality among respondents who avoided health care because of the COVID-19 pandemic",
+          "this association"
+        ],
+        "adjustment_words": [
+          "this association attenuated after additional adjustment for mental and physical self-perceived health factors"
+        ],
+        "description": "Cox proportional hazards models assessing all-cause mortality risk among respondents who avoided health care because of the COVID-19 pandemic, later referred to as this association."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording 'this association attenuated after additional adjustment for mental and physical self-perceived health factors' expressly identifies the proposed covariate (mental and physical self-perceived health factors), so the adjustment is attested in record 0. However, the recorded owner of that adjusted analysis is the Cox proportional hazards models (assessing all-cause mortality risk among respondents who avoided health care because of the COVID-19 pandemic). The proposed owner 'self_perceived_health_adjusted_model' is a descriptive label derived from the covariate itself and does not identify the Cox proportional hazards model family at the supported level of specificity, so the owner is different."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "resolution": null
+  },
+  "d432011a84c1808d": {
+    "pmid": "37284215",
+    "claim": "(AdjustedFor offspring_vascular_risk_model parity)",
+    "passages": [
+      "A 2013-2018 French nationwide cohort study comparing maternal vascular morbidities in 3 groups of single pregnancies was conducted",
+      "Results were adjusted for maternal characteristics and infertility (age, parity, smoking, obesity, history of diabetes or hypertension, endometriosis, polycystic ovary syndrome and premature ovarian insufficiency)."
+    ],
+    "context_sha": "07e8967fe6650409f84f64ed3817e26b2bbf1b50fe42cba508c514b67f88e883",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "Results"
+        ],
+        "adjustment_words": [
+          "were adjusted for maternal characteristics and infertility (age, parity, smoking, obesity, history of diabetes or hypertension, endometriosis, polycystic ovary syndrome and premature ovarian insufficiency)"
+        ],
+        "description": "The study's reported results overall, stated as general reporting of the adjustment."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "unknown",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording expressly lists 'parity' among the maternal characteristics adjusted for, so the covariate is attested. However, the only recorded owner is a paper-wide results-level reporting owner ('Results'); it does not identify the specific model 'offspring_vascular_risk_model'. Because the proposed owner is an identified model and the record leaves the model-level owner unidentified, the owner match cannot be confirmed or refuted from the evidence."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "resolution": null
+  },
+  "d730d7076ad8b2db": {
+    "pmid": "38697627",
+    "claim": "(AdjustedFor ncd_adjusted_model mental_and_physical_self_perceived_health_factors)",
+    "passages": [
+      "Cox proportional hazards models assessed the risk of all-cause mortality among respondents who avoided health care because of the COVID-19 pandemic.",
+      "However, this association attenuated after additional adjustment for mental and physical self-perceived health factors (HR 0.93, 95% CI = 0.71 to 1.20)."
+    ],
+    "context_sha": "f1df3ddced4ba45a258c556ce4eea35a03579b1971ae26a021c4f2c6f2978a31",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Cox proportional hazards models",
+          "the risk of all-cause mortality among respondents who avoided health care because of the COVID-19 pandemic",
+          "this association"
+        ],
+        "adjustment_words": [
+          "this association attenuated after additional adjustment for mental and physical self-perceived health factors"
+        ],
+        "description": "Cox proportional hazards models assessing all-cause mortality risk among respondents who avoided health care because of the COVID-19 pandemic, later referred to as this association."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording expressly names the proposed covariate: 'this association attenuated after additional adjustment for mental and physical self-perceived health factors' matches mental_and_physical_self_perceived_health_factors, so the covariate is attested in record 0. However, the recorded owner is the Cox proportional hazards model(s) for all-cause mortality among respondents who avoided health care because of COVID-19 ('this association'). The proposed owner 'ncd_adjusted_model' is not named in the record and is not a synonym or family label for Cox proportional hazards models, so it does not identify the recorded owner."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "resolution": null
+  },
+  "efb9b8fda9520a3c": {
+    "pmid": "41322081",
+    "claim": "(AdjustedFor study demographic_covariate)",
+    "passages": [
+      "Generalized logistic regression models were used to test whether MVPA moderated the association between central obesity and T2DM, adjusting for demographic, cultural, and health-related covariates."
+    ],
+    "context_sha": "293615f7e7dfeb3bc86faba8029ccbc94d0632babeb63e1927fa252585b66417",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Generalized logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for demographic, cultural, and health-related covariates"
+        ],
+        "description": "Generalized logistic regression models testing whether MVPA moderated the association between central obesity and T2DM"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording \"adjusting for demographic, cultural, and health-related covariates\" expressly identifies demographic covariates, so the proposed covariate is attested. However, the proposed owner \"study\" is generic, while the recorded owner is the identified model family \"Generalized logistic regression models\" (level model_family). A generic study is different from an identified model family even if no other model is discussed, and the record does not record a study-level reporting owner."
+    },
+    "predecessor": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    },
+    "resolution": null
+  }
+}

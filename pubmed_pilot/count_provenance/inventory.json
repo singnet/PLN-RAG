@@ -1,0 +1,176 @@
+{
+  "studies": [
+    {
+      "pmid": "35382779",
+      "recruitment": "Beijing Aier-Intech Eye Hospital, Beijing, China; retrospective case series of patients with high myopic astigmatism (≥2 D) treated with FS-LASIK with cyclotorsion compensation or SMILE with stringent head positioning",
+      "targets": [
+        {
+          "id": "T01",
+          "scope": "study",
+          "stage_or_group": "enrolled overall sample",
+          "count": "94",
+          "unit": "patients",
+          "quote": "The study enrolled 94 patients (41eyes in an FS-LASIK with compensation of cyclotorsion group and 53 eyes in a SMILE with stringent head positioning control group.",
+          "cluster": "recruitment"
+        },
+        {
+          "id": "T02",
+          "scope": "group",
+          "stage_or_group": "FS-LASIK with compensation of cyclotorsion group",
+          "count": "41",
+          "unit": "eyes",
+          "quote": "41eyes in an FS-LASIK with compensation of cyclotorsion group",
+          "cluster": "analysis"
+        },
+        {
+          "id": "T03",
+          "scope": "group",
+          "stage_or_group": "SMILE with stringent head positioning control group",
+          "count": "53",
+          "unit": "eyes",
+          "quote": "53 eyes in a SMILE with stringent head positioning control group",
+          "cluster": "analysis"
+        }
+      ]
+    },
+    {
+      "pmid": "36882002",
+      "recruitment": "First- and third-year undergraduate speech-language-hearing therapist (SLHT) students in Japan; prospective cohort study with a coaching group (students enrolled in 2021) and a control group (students enrolled in 2020), observed April to September 2020 and April to September 2021.",
+      "targets": [
+        {
+          "id": "T01",
+          "scope": "Intervention group receiving coaching theory-based classes",
+          "stage_or_group": "Coaching group (students enrolled in 2021)",
+          "count": "40",
+          "unit": "participants",
+          "quote": "The coaching and control groups comprised 40 and 48 participants, respectively.",
+          "cluster": "recruitment list"
+        },
+        {
+          "id": "T02",
+          "scope": "Control group receiving remedial education classes",
+          "stage_or_group": "Control group (students enrolled in 2020)",
+          "count": "48",
+          "unit": "participants",
+          "quote": "The coaching and control groups comprised 40 and 48 participants, respectively.",
+          "cluster": "recruitment list"
+        }
+      ]
+    },
+    {
+      "pmid": "33723649",
+      "recruitment": "Adults aged 18 years or older with type 2 diabetes in Southern Brazil during the COVID-19 pandemic, enrolled in a controlled randomized trial of a multidisciplinary telehealth intervention (teleintervention group vs. control group).",
+      "targets": [
+        {
+          "id": "T01",
+          "scope": "study",
+          "stage_or_group": "overall sample - agreed to participate",
+          "count": "91",
+          "unit": "people",
+          "quote": "A total of 91 individuals agreed to participate",
+          "cluster": "recruitment"
+        },
+        {
+          "id": "T02",
+          "scope": "group",
+          "stage_or_group": "intervention group (multidisciplinary telehealth intervention)",
+          "count": "46",
+          "unit": "people",
+          "quote": "46 intervention group",
+          "cluster": "analysis"
+        },
+        {
+          "id": "T03",
+          "scope": "group",
+          "stage_or_group": "control group",
+          "count": "45",
+          "unit": "people",
+          "quote": "45 control group",
+          "cluster": "analysis"
+        }
+      ]
+    },
+    {
+      "pmid": "33586840",
+      "recruitment": "Urban hairdressers and control subjects from Ahmedabad and New Delhi metropolis, India; cross-sectional prevalence study of work-related musculoskeletal disorders (WMSDs) with univariate analysis",
+      "targets": [
+        {
+          "id": "T01",
+          "scope": "study",
+          "stage_or_group": "overall study subjects",
+          "count": "768",
+          "unit": "people",
+          "quote": "This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India.",
+          "cluster": "analysis"
+        },
+        {
+          "id": "T02",
+          "scope": "group",
+          "stage_or_group": "hairdressers",
+          "count": "384",
+          "unit": "people",
+          "quote": "This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India.",
+          "cluster": "analysis"
+        },
+        {
+          "id": "T03",
+          "scope": "group",
+          "stage_or_group": "control subjects",
+          "count": "384",
+          "unit": "people",
+          "quote": "This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India.",
+          "cluster": "analysis"
+        }
+      ]
+    },
+    {
+      "pmid": "34360143",
+      "recruitment": "Community-dwelling elderly in Seoul, South Korea; quasi-experimental study using a pretest-posttest control group design; intervention was a cognitive/exercise dual-task program",
+      "targets": [
+        {
+          "id": "T01",
+          "scope": "study",
+          "stage_or_group": "overall included sample",
+          "count": "65",
+          "unit": "people",
+          "quote": "The study included a total of 65 elderly participants (intervention: n = 32, control: n = 33) in Seoul, South Korea.",
+          "cluster": "recruitment"
+        },
+        {
+          "id": "T02",
+          "scope": "group",
+          "stage_or_group": "intervention group (cognitive/exercise dual-task program)",
+          "count": "32",
+          "unit": "people",
+          "quote": "intervention: n = 32",
+          "cluster": "recruitment"
+        },
+        {
+          "id": "T03",
+          "scope": "group",
+          "stage_or_group": "control group",
+          "count": "33",
+          "unit": "people",
+          "quote": "control: n = 33",
+          "cluster": "recruitment"
+        }
+      ]
+    },
+    {
+      "pmid": "32629949",
+      "recruitment": "Feel4Diabetes study: high-risk parents from families at risk of type 2 diabetes, recruited via a school and community-based cluster randomized intervention in Belgium, Bulgaria, Finland, Greece, Hungary and Spain (2016-2018)",
+      "targets": [
+        {
+          "id": "T01",
+          "scope": "study",
+          "stage_or_group": "overall sample participating in baseline and 12-month follow-up measurements",
+          "count": "2110",
+          "unit": "people (parents)",
+          "quote": "In total, 2110 high-risk parents participated in the baseline and 12-month follow-up examination measurements.",
+          "cluster": "analysis"
+        }
+      ]
+    }
+  ],
+  "utc": "2026-11-30T07:19:04.575523+00:00"
+}

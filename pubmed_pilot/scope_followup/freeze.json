@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-30T08:14:53.368821+00:00",
+  "parent": "f4afdadc9463675efde3938dbf359c3bc0fe0321",
+  "commit": "80191c18702a44341848a002995c539e53bfe384",
+  "image": "sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa",
+  "files": {
+    "pubmed_pilot/scope_followup/protocol.md": "c1ab8ad55772c95a6bd1b775e5097d0b4859ce7a15f9323317bb7addba239b0b",
+    "pubmed_pilot/scope_followup/fetch.py": "8f91a702fc2a9dfc62625e1fc7497862414724726df9cb36c9a15a84f19b5d91",
+    "pubmed_pilot/scope_followup/score.py": "24de34b2944f7c97febfb786b8d5ab2ee9144080501f79b88f6dcc57f4b1c373",
+    "pubmed_pilot/scope_followup/run_capture.py": "f66becb3d276fadc7fb1aa0070dd2e2d2aa18c6509f46c77b0fd387ca1be07a1",
+    "pubmed_pilot/scope_followup/binding.txt": "1f9f750ff8585cdeebadaa1745605a69f4ef604c64e12ea8087a764cce442e16",
+    "pubmed_pilot/scope_followup/citation.txt": "51de1845699d976c385f6ee78936b949ac28062b13d579c43592d3fbf8dc93c8",
+    "pubmed_pilot/analysis_scope/selection.json": "66f16d29ff3b3d8b66ec877a6aa51cd6532d4538ac017d8aba4057d83eb6374d",
+    "pubmed_pilot/sample_size_pilot/evaluator.py": "61e56b096618f3cda716db7da4f920988ec9a50d154e3fa21974b41d9fb511c1",
+    "pubmed_pilot/analysis_scope/capture/protocol.json": "20ccae0ff5fc32fad68529fbf917bff0c80cfb1c5a62a5d672cee8fc0528619c"
+  },
+  "baseline_hint": false,
+  "candidate_hint": true
+}

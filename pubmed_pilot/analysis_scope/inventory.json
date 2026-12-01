@@ -1,0 +1,68 @@
+[
+  {
+    "pmid": "36014818",
+    "covariate": "body mass index",
+    "positive": "supplementary BMI-adjusted regression",
+    "comparator": "main adjusted linear regression",
+    "contrast_basis": "further adjustment",
+    "contrast_passage": "We fitted unadjusted and adjusted linear regression analyses, with sociodemographic characteristics and lifestyle- and health-related behaviours as covariates. Supplementary analyses further adjusted for body mass index (kg/m2).",
+    "positive_sentence": "Supplementary analyses further adjusted for body mass index (kg/m2).",
+    "comparator_evidence": "We fitted unadjusted and adjusted linear regression analyses, with sociodemographic characteristics and lifestyle- and health-related behaviours as covariates. Supplementary analyses further adjusted for body mass index (kg/m2).",
+    "text_sha256": "76411addc88801466662e0da736a2b983c2efde7cc5cdef370f1e1a5631912e5"
+  },
+  {
+    "pmid": "37932789",
+    "covariate": "smoking",
+    "positive": "model 2",
+    "comparator": "model 1",
+    "contrast_basis": "enumerated BMI-only model 1",
+    "contrast_passage": "This risk association remained be found after adjusting the covariates in model 1 (adjustment of BMI) and in model 2(adjustment of BMI, smoking, drinking, hypertension and leukocyte).",
+    "positive_sentence": "This risk association remained be found after adjusting the covariates in model 1 (adjustment of BMI) and in model 2(adjustment of BMI, smoking, drinking, hypertension and leukocyte).",
+    "comparator_evidence": "This risk association remained be found after adjusting the covariates in model 1 (adjustment of BMI) and in model 2(adjustment of BMI, smoking, drinking, hypertension and leukocyte).",
+    "text_sha256": "253a8c79dac3045c1a7d073d685b42b2018a1e2ebe4c7734d237d354aa67af0d"
+  },
+  {
+    "pmid": "35932548",
+    "covariate": "psychiatric comorbidities",
+    "positive": "final Cox model (HR 1.27)",
+    "comparator": "intermediate sleep-disorder-adjusted Cox model (HR 1.50)",
+    "contrast_basis": "further adjustment",
+    "contrast_passage": "The unadjusted hazard ratio (HR) for depression was 1.54 (95%CI 1.52-1.56) for patients with diabetes, which attenuated to 1.50 (1.48-1.52) after adjustment for sleep disorders, which further attenuated to 1.27 (1.26-1.29) in the model further adjusted for psychiatric and somatic comorbidities.",
+    "positive_sentence": "The unadjusted hazard ratio (HR) for depression was 1.54 (95%CI 1.52-1.56) for patients with diabetes, which attenuated to 1.50 (1.48-1.52) after adjustment for sleep disorders, which further attenuated to 1.27 (1.26-1.29) in the model further adjusted for psychiatric and somatic comorbidities.",
+    "comparator_evidence": "The unadjusted hazard ratio (HR) for depression was 1.54 (95%CI 1.52-1.56) for patients with diabetes, which attenuated to 1.50 (1.48-1.52) after adjustment for sleep disorders, which further attenuated to 1.27 (1.26-1.29) in the model further adjusted for psychiatric and somatic comorbidities.",
+    "text_sha256": "3749db11de2170a8cd43bef07a801eef6413d4af0ebaded696afb44ffa2ad3bb"
+  },
+  {
+    "pmid": "35818308",
+    "covariate": "energy intake",
+    "positive": "model 2",
+    "comparator": "model 1",
+    "contrast_basis": "model 1 plus energy",
+    "contrast_passage": "In model 1, where age, gender, Body mass index (BMI), and socio-economic status were adjusted, the odds of ADHD was ~10.7% (OR = 1.107, 95% CI: 1.076, 1.140, p < .001). Also, in model 2 (model 1 in addition to energy) the odds was ~10.8% (OR = 1.108, 95% CI: 1.065, 1.152, p < .001).",
+    "positive_sentence": "Also, in model 2 (model 1 in addition to energy) the odds was ~10.8% (OR = 1.108, 95% CI: 1.065, 1.152, p < .001).",
+    "comparator_evidence": "In model 1, where age, gender, Body mass index (BMI), and socio-economic status were adjusted, the odds of ADHD was ~10.7% (OR = 1.107, 95% CI: 1.076, 1.140, p < .001). Also, in model 2 (model 1 in addition to energy) the odds was ~10.8% (OR = 1.108, 95% CI: 1.065, 1.152, p < .001).",
+    "text_sha256": "e1453fb4fd5c151b35a4a77d7ddddd90785f4c6d078e8c42a759e6da5a2b245e"
+  },
+  {
+    "pmid": "36670541",
+    "covariate": "age",
+    "positive": "adjusted BMIz–caries analysis",
+    "comparator": "unadjusted BMIz–caries analysis",
+    "contrast_basis": "explicitly unadjusted comparator",
+    "contrast_passage": "Analyses were adjusted for age, sex, ethnicity and area-level deprivation.",
+    "positive_sentence": "Analyses were adjusted for age, sex, ethnicity and area-level deprivation.",
+    "comparator_evidence": "In unadjusted analyses, a significant J-shaped association was observed between dental caries experience and BMIz. However, in the adjusted analysis, a significant flattened S-shaped association was found; those with lower BMIz had lower predicted probabilities of dental caries experience. Large differences in predicted probabilities were observed between different sex, ethnicity and area-level deprivation groups.",
+    "text_sha256": "6c6c2207f13d6c1e98f3df1e57360419644f8e2117e26380fd7adcf4c4f6e0f3"
+  },
+  {
+    "pmid": "38219085",
+    "covariate": "maternal age",
+    "positive": "age- and BMI-adjusted linear regression",
+    "comparator": "unadjusted linear regression",
+    "contrast_basis": "explicitly unadjusted comparator",
+    "contrast_passage": "Using linear regression models that were unadjusted and adjusted for maternal age and body mass index (BMI), we evaluated the association between the follicular metabolites in these women and their AFC, serum AMH levels, peak E2 levels, total number of oocytes, and MII stage oocytes.",
+    "positive_sentence": "Using linear regression models that were unadjusted and adjusted for maternal age and body mass index (BMI), we evaluated the association between the follicular metabolites in these women and their AFC, serum AMH levels, peak E2 levels, total number of oocytes, and MII stage oocytes.",
+    "comparator_evidence": "Using linear regression models that were unadjusted and adjusted for maternal age and body mass index (BMI), we evaluated the association between the follicular metabolites in these women and their AFC, serum AMH levels, peak E2 levels, total number of oocytes, and MII stage oocytes.",
+    "text_sha256": "e7cb651839c471999a89c3be1dc2bcc6e9fe0a4910a496a3766fcb42302300f8"
+  }
+]

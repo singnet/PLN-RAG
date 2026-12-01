@@ -1,0 +1,27 @@
+{
+  "prompts": {
+    "examples": {
+      "actual_prompts": 22,
+      "finish_stop": 22
+    },
+    "baseline": {
+      "actual_prompts": 22,
+      "finish_stop": 22
+    }
+  },
+  "evaluation": {
+    "blind-scores-calls": {
+      "packets": 34,
+      "responses": 64,
+      "validation_redraws": 30,
+      "usd": 2.8527078710000002
+    },
+    "blind-links-calls": {
+      "packets": 12,
+      "responses": 23,
+      "validation_redraws": 11,
+      "usd": 0.338724957
+    }
+  },
+  "final_witness_link_differences": []
+}

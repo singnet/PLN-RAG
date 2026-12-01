@@ -1,0 +1,244 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": true,
+      "witness": [
+        "a17"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Regression analysis explicitly adjusted for age."
+    },
+    {
+      "id": "T02",
+      "correct": true,
+      "witness": [
+        "a44"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Regression analysis explicitly adjusted for smoking."
+    },
+    {
+      "id": "T03",
+      "correct": true,
+      "witness": [
+        "a32"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Regression analysis explicitly adjusted for waist-hip ratio."
+    },
+    {
+      "id": "T04",
+      "correct": true,
+      "witness": [
+        "a34"
+      ],
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "reason": "Regression analysis explicitly adjusted for BMI."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a17"
+      ],
+      "claim": "PCOS regression analysis adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a44"
+      ],
+      "claim": "PCOS regression analysis adjusted for smoking",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a32"
+      ],
+      "claim": "PCOS regression analysis adjusted for waist-hip ratio",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a34"
+      ],
+      "claim": "PCOS regression analysis adjusted for BMI",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "after adjusting for age, smoking, waist-hip ratio, and body mass index (BMI)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a41"
+      ],
+      "claim": "Adjusted OR 1.09 for PCOS-mental health problems association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "PCOS is associated with mental health problems indicated by a higher GHQ score (OR: 1.09; 95% CI: 1.03; 1.16"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a6"
+      ],
+      "claim": "95% CI 1.03-1.16 for PCOS-mental health association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "OR: 1.09; 95% CI: 1.03; 1.16"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a15"
+      ],
+      "claim": "PCOS-mental health association significant in regression",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "OR: 1.09; 95% CI: 1.03; 1.16"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a10"
+      ],
+      "claim": "Adjusted OR 0.86 for PCOS-lower Mediterranean diet adherence",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "lower adherence to the MD diet (OR: 0.86; 95% CI: 0.76; 0.98"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a18"
+      ],
+      "claim": "95% CI 0.76-0.98 for PCOS-MD adherence association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "OR: 0.86; 95% CI: 0.76; 0.98"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a45"
+      ],
+      "claim": "PCOS-MD adherence association significant in regression",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "OR: 0.86; 95% CI: 0.76; 0.98"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a42"
+      ],
+      "claim": "Adjusted OR 1.06 for PCOS-PMS association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "pre-menstrual syndrome, especially the physical symptoms (OR: 1.06; 95% CI: 1.003; 1.12"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a26"
+      ],
+      "claim": "95% CI 1.003-1.12 for PCOS-PMS association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "OR: 1.06; 95% CI: 1.003; 1.12"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a20"
+      ],
+      "claim": "PCOS-PMS association significant in regression",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "OR: 1.06; 95% CI: 1.003; 1.12"
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a7",
+    "a8",
+    "a9",
+    "a11",
+    "a12",
+    "a13",
+    "a14",
+    "a16",
+    "a19",
+    "a21",
+    "a22",
+    "a23",
+    "a24",
+    "a25",
+    "a27",
+    "a28",
+    "a29",
+    "a30",
+    "a31",
+    "a33",
+    "a35",
+    "a36",
+    "a37",
+    "a38",
+    "a39",
+    "a40",
+    "a43",
+    "a46"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "analysis/baseline": {
+    "targets": 4,
+    "positive": 2,
+    "wrong_analysis": 0,
+    "omitted": 1,
+    "generic_only": 1,
+    "unsupported_covariate_frames": 0,
+    "sentence_support": 3,
+    "bound_and_supported": 2
+  },
+  "analysis/candidate": {
+    "targets": 4,
+    "positive": 4,
+    "wrong_analysis": 0,
+    "omitted": 0,
+    "generic_only": 0,
+    "unsupported_covariate_frames": 0,
+    "sentence_support": 3,
+    "bound_and_supported": 3
+  },
+  "limited passage/baseline": {
+    "targets": 1,
+    "positive": 1,
+    "wrong_analysis": 0,
+    "omitted": 0,
+    "generic_only": 0,
+    "unsupported_covariate_frames": 0,
+    "sentence_support": 1,
+    "bound_and_supported": 1
+  },
+  "limited passage/candidate": {
+    "targets": 1,
+    "positive": 1,
+    "wrong_analysis": 0,
+    "omitted": 0,
+    "generic_only": 0,
+    "unsupported_covariate_frames": 0,
+    "sentence_support": 1,
+    "bound_and_supported": 1
+  },
+  "paper/baseline": {
+    "targets": 1,
+    "positive": 1,
+    "wrong_analysis": 0,
+    "omitted": 0,
+    "generic_only": 0,
+    "unsupported_covariate_frames": 0,
+    "sentence_support": 1,
+    "bound_and_supported": 1
+  },
+  "paper/candidate": {
+    "targets": 1,
+    "positive": 0,
+    "wrong_analysis": 0,
+    "omitted": 1,
+    "generic_only": 0,
+    "unsupported_covariate_frames": 7,
+    "sentence_support": 0,
+    "bound_and_supported": 0
+  }
+}

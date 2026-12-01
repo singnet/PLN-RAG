@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "id": "T01",
+      "level": "shared",
+      "used": [
+        "q1",
+        "q2"
+      ],
+      "clauses": [
+        "multiple linear and logistic regression analyses",
+        "models were adjusted for sex, insurance, education"
+      ],
+      "excerpts": [
+        "Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme."
+      ]
+    },
+    {
+      "id": "T02",
+      "level": "shared",
+      "used": [
+        "q1",
+        "q2"
+      ],
+      "clauses": [
+        "multiple linear and logistic regression analyses",
+        "models were adjusted for sex, insurance, education"
+      ],
+      "excerpts": [
+        "Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme."
+      ]
+    },
+    {
+      "id": "T03",
+      "level": "shared",
+      "used": [
+        "q1",
+        "q2"
+      ],
+      "clauses": [
+        "multiple linear and logistic regression analyses",
+        "models were adjusted for sex, insurance, education"
+      ],
+      "excerpts": [
+        "Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme."
+      ]
+    },
+    {
+      "id": "T05",
+      "level": "shared",
+      "used": [
+        "q1",
+        "q2"
+      ],
+      "clauses": [
+        "multiple linear and logistic regression analyses",
+        "models were adjusted for sex, insurance, education"
+      ],
+      "excerpts": [
+        "Models were adjusted for sex, insurance, education, HOOS, JR/KOOS, JR, and discussion of joint replacement with a doctor.",
+        "Multiple linear and logistic regression analyses were conducted to determine the association between race/ethnicity and the importance of each theme."
+      ]
+    }
+  ]
+}

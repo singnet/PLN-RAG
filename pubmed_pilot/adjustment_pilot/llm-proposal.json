@@ -1,0 +1,8 @@
+{
+  "predicate": "AdjustedFor",
+  "arity": 2,
+  "roles": ["AnalysisSource", "Covariate"],
+  "meaning_by_role": {"AnalysisSource": "analysis_source", "Covariate": "adjustment_variable"},
+  "scope": "exact_signature",
+  "basis": "The first filler identifies the paper or study reporting the adjusted analysis. The second identifies a variable used in adjustment. Preserve argument order and the source atom. Do not distribute the adjustment to every result in the paper."
+}

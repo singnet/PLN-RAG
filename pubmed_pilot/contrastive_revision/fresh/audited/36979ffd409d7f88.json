@@ -1,0 +1,92 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "paths": [],
+      "near": [
+        "a34"
+      ],
+      "quote": "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women.",
+      "reason": "Adjustment is stated at study or section scope. No model-specific edge attaches this covariate to the adjusted weight and BMI analysis."
+    },
+    {
+      "id": "T02",
+      "paths": [],
+      "near": [
+        "a1"
+      ],
+      "quote": "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women.",
+      "reason": "Adjustment is stated at study or section scope. No model-specific edge attaches this covariate to the adjusted weight and BMI analysis."
+    },
+    {
+      "id": "T03",
+      "paths": [],
+      "near": [
+        "a7"
+      ],
+      "quote": "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women.",
+      "reason": "Adjustment is stated at study or section scope. No model-specific edge attaches this covariate to the adjusted weight and BMI analysis."
+    },
+    {
+      "id": "T04",
+      "paths": [],
+      "near": [
+        "a14",
+        "a27"
+      ],
+      "quote": "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women.",
+      "reason": "Adjustment is stated at study or section scope. No model-specific edge attaches this covariate to the adjusted weight and BMI analysis."
+    },
+    {
+      "id": "T05",
+      "paths": [],
+      "near": [
+        "a24"
+      ],
+      "quote": "Lower BMI and weight remained significantly associated with narrow angle after adjustment for height, age, sex, axial ocular biometric measures and education. In analyses stratified by sex, the association between BMI and narrow angle was only observed in women.",
+      "reason": "Adjustment is stated at study or section scope. No model-specific edge attaches this covariate to the adjusted weight and BMI analysis."
+    },
+    {
+      "id": "T06",
+      "paths": [],
+      "near": [
+        "a23",
+        "a11"
+      ],
+      "quote": "In analyses stratified by sex, the association between BMI and narrow angle was only observed in women.",
+      "reason": "No stratification-method atom exists; a23/a11 only record the within-stratum observation, not the stratification edge."
+    }
+  ],
+  "errors": [],
+  "supported": [
+    {
+      "ids": [
+        "a6"
+      ],
+      "owner": "BMI–narrow angle association",
+      "value": "7% odds increase per 1 unit BMI decrease",
+      "quote": "The odds of narrow angle increased 7% per 1 unit decrease in BMI.",
+      "reason": "Explicitly stated in Conclusion."
+    },
+    {
+      "ids": [
+        "a18",
+        "a35"
+      ],
+      "owner": "crude height–narrow angle association",
+      "value": "attributable to age and sex",
+      "quote": "The crude association between height and narrow angle was largely attributable to a stronger association with age and sex.",
+      "reason": "Explicitly stated."
+    },
+    {
+      "ids": [
+        "a11",
+        "a23"
+      ],
+      "owner": "BMI–narrow angle association",
+      "value": "observed only in women",
+      "quote": "the association between BMI and narrow angle was only observed in women",
+      "reason": "Explicitly stated."
+    }
+  ]
+}

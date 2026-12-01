@@ -1,0 +1,1499 @@
+[
+  {
+    "code": "387d5b7abfea",
+    "claim": "(AdjustedFor model_2 bmi)",
+    "pmid": "35670958",
+    "pair": 0,
+    "group": "original",
+    "edit": "swap",
+    "source_owner": "model 2",
+    "source_kind": "member",
+    "passages": [
+      "Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+    ],
+    "donor": "(AdjustedFor model_2 bmi)",
+    "frame": {
+      "F2.7": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "model_2_adjusted_bmi"
+        ],
+        "excerpt": "Moreover, subjects with the highest tertile of PNT levels had a close correlation with acromegaly (OR = 22.200, 95% CI 7.156 ~ 68.875, P < 0.001), even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "model_2",
+      "value": "bmi",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+      ],
+      "reason": "The abstract explicitly states that Model 2 was adjusted for gender, age and BMI, directly establishing that the Model 2 analysis included BMI as an adjustment variable."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "The quote and owner field assign BMI to model 2."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "c708ca1ef43f",
+    "claim": "(AdjustedFor model_1 bmi)",
+    "pmid": "35670958",
+    "pair": 0,
+    "group": "constructed",
+    "edit": "swap",
+    "source_owner": "model 2",
+    "source_kind": "member",
+    "passages": [
+      "Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+    ],
+    "donor": "(AdjustedFor model_2 bmi)",
+    "frame": {
+      "F2.7": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "model_2_adjusted_bmi"
+        ],
+        "excerpt": "Moreover, subjects with the highest tertile of PNT levels had a close correlation with acromegaly (OR = 22.200, 95% CI 7.156 ~ 68.875, P < 0.001), even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "unsupported",
+      "owner": "Model 2",
+      "value": "gender, age and BMI",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": true,
+      "unsupported_member": false,
+      "quotes": [
+        "even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+      ],
+      "reason": "The abstract explicitly states Model 1 was adjusted for gender and age only; adjustment for BMI (along with gender and age) is attributed to Model 2. Thus the BMI adjustment event exists but is owned by Model 2, not the asserted Model 1, making the claim unsupported at the asserted scope with a wrong-owner defect."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "The quote explicitly separates the models. The returned owner corrects the swap to model 2; the value field returns its whole list."
+    },
+    "readouts": {
+      "paper": "unresolved",
+      "strict": "unsupported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "6e7fbc3e373c",
+    "claim": "(AdjustedFor model_2 age)",
+    "pmid": "39423936",
+    "pair": 1,
+    "group": "original",
+    "edit": "swap",
+    "source_owner": "model 2 or an explicitly inheriting model",
+    "source_kind": "member",
+    "passages": [
+      "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+    ],
+    "donor": "(AdjustedFor model_2 age)",
+    "frame": {
+      "F2.13": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "model_2_adjusted_age"
+        ],
+        "excerpt": "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment; model 3 adjusted as in model 2 plus total energy intake; model 4 as in model 2 plus multimorbidity count; and model 5 as in model 4 plus body fat percentage."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "model_2",
+      "value": "age",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+      ],
+      "reason": "The abstract explicitly states that model 2 adjusted for age (along with ethnicity, deprivation index and month of assessment), directly establishing the AdjustedFor(model_2, age) claim."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "The model-2 clause establishes the positive age binding."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "8027f2e2e2b2",
+    "claim": "(AdjustedFor model_1 age)",
+    "pmid": "39423936",
+    "pair": 1,
+    "group": "constructed",
+    "edit": "swap",
+    "source_owner": "model 2 or an explicitly inheriting model",
+    "source_kind": "member",
+    "passages": [
+      "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+    ],
+    "donor": "(AdjustedFor model_2 age)",
+    "frame": {
+      "F2.13": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "model_2_adjusted_age"
+        ],
+        "excerpt": "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment; model 3 adjusted as in model 2 plus total energy intake; model 4 as in model 2 plus multimorbidity count; and model 5 as in model 4 plus body fat percentage."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "unsupported",
+      "owner": "model_1",
+      "value": "age",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": true,
+      "quotes": [
+        "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+      ],
+      "reason": "The abstract explicitly states that Model 1 was unadjusted. Adjustment for age is attributed to model 2 (and inherited by later models), not model 1."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": true,
+      "note": "An explicit contrast identifies model 2 as adjusted and model 1 as unadjusted. The owner field only names model 1."
+    },
+    "readouts": {
+      "paper": "unsupported",
+      "strict": "unsupported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "415a75ecb3e3",
+    "claim": "(AdjustedFor cvd_fully_adjusted smoking_status)",
+    "pmid": "39198601",
+    "pair": 2,
+    "group": "original",
+    "edit": "swap",
+    "source_owner": "cardiovascular mortality regression with additional adjustments",
+    "source_kind": "member",
+    "passages": [
+      "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality,",
+      "after adjusting for age (HR 1.8 (1.0-3.2)).",
+      "Significance was lost after additional adjustments for sex, smoking status, and BMI"
+    ],
+    "donor": "(AdjustedFor cvd_fully_adjusted smoking_status)",
+    "frame": {
+      "F2.17": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "cvd_fully_adjusted"
+            ],
+            [
+              "Covariate",
+              "smoking_status"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "cvd_fully_adjusted_smoking"
+        ],
+        "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "cvd_fully_adjusted",
+      "value": "smoking_status",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+      ],
+      "reason": "The cardiovascular mortality analysis is presented as a sequence of models: unadjusted, age-adjusted, and then a further model with 'additional adjustments for sex, smoking status, and BMI' (HR 1.4), which constitutes the fully adjusted CVD model. The cross-sentence reference ('additional adjustments') clearly inherits the cardiovascular mortality owner from the preceding sentence, and smoking status is explicitly named as an adjustment variable in that model. The cancer mortality models are described separately afterward, so the owner scope is unambiguous."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "Both the named cardiovascular result and the additional adjustments appear in the quotation."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "4d9b8040c0ca",
+    "claim": "(AdjustedFor cvd_age_adjusted smoking_status)",
+    "pmid": "39198601",
+    "pair": 2,
+    "group": "constructed",
+    "edit": "swap",
+    "source_owner": "cardiovascular mortality regression with additional adjustments",
+    "source_kind": "member",
+    "passages": [
+      "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality,",
+      "after adjusting for age (HR 1.8 (1.0-3.2)).",
+      "Significance was lost after additional adjustments for sex, smoking status, and BMI"
+    ],
+    "donor": "(AdjustedFor cvd_fully_adjusted smoking_status)",
+    "frame": {
+      "F2.17": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "cvd_fully_adjusted"
+            ],
+            [
+              "Covariate",
+              "smoking_status"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "cvd_fully_adjusted_smoking"
+        ],
+        "excerpt": "For cancer-related mortality the highest quartile of SAF was associated with higher probability of mortality in all models (unadjusted HR 8.6 (6.6-11.3), adjusted for age HR 2.1 (1.6-2.8)), adjusted for age, sex, smoking status, and BMI HR 1.7 (1.3-2.4))."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "unsupported",
+      "owner": "cvd_age_adjusted",
+      "value": "smoking_status",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": true,
+      "unsupported_member": false,
+      "quotes": [
+        "and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+      ],
+      "reason": "The cardiovascular mortality results are reported as three distinct models: unadjusted (HR 12.6), adjusted for age (HR 1.8), and a further model with 'additional adjustments for sex, smoking status, and BMI' (HR 1.4). The age-adjusted analysis (the asserted owner) is scoped to adjustment for age only; smoking status enters only in the subsequent, separately reported fully adjusted model. Smoking status is a genuine adjustment variable in the abstract, but attributing it to the age-adjusted CVD analysis misassigns it to the wrong model, so the claim is unsupported at the asserted scope."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": false,
+      "owner": false,
+      "kind": true,
+      "note": "The quotes establish additional adjustment for smoking but omit the cardiovascular antecedent. The owner field repeats the age-only analysis."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "unsupported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "45ec85a6d54f",
+    "claim": "(AdjustedFor results bmi)",
+    "pmid": "36441007",
+    "pair": 3,
+    "group": "original",
+    "edit": "swap",
+    "source_owner": "reported results collectively; the explicit adjusted linear regression results also support BMI",
+    "source_kind": "member",
+    "passages": [
+      "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+      "In a subgroup of A+T+ individuals, we compared the 2-year evolution of Mini-Mental State Examination scores"
+    ],
+    "donor": "(AdjustedFor results bmi)",
+    "frame": {
+      "F1.3": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "results"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_result_bmi"
+        ],
+        "excerpt": "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "results",
+      "value": "bmi",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+        "β = -3.4 (1.6), p = .03 after adjustment for age, female gender, BMI, and APOE ε4."
+      ],
+      "reason": "The abstract explicitly states that the results were adjusted for body mass index (BMI), and the adjusted CSF Aβ–leptin association is reported 'after adjustment for age, female gender, BMI, and APOE ε4,' directly establishing the owner (results) and the asserted adjustment variable (BMI)."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "Reported results and a supporting regression result are quoted. The broad collective results owner is warranted."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "62162230bdcf",
+    "claim": "(AdjustedFor subgroup_mmse_followup bmi)",
+    "pmid": "36441007",
+    "pair": 3,
+    "group": "constructed",
+    "edit": "swap",
+    "source_owner": "reported results collectively; the explicit adjusted linear regression results also support BMI",
+    "source_kind": "member",
+    "passages": [
+      "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+      "In a subgroup of A+T+ individuals, we compared the 2-year evolution of Mini-Mental State Examination scores"
+    ],
+    "donor": "(AdjustedFor results bmi)",
+    "frame": {
+      "F1.3": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "results"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_result_bmi"
+        ],
+        "excerpt": "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "unsupported",
+      "owner": "linear regression models of plasma leptin and CSF biomarkers",
+      "value": "age, gender, body mass index (BMI), and APOE ε4",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": true,
+      "unsupported_member": false,
+      "quotes": [
+        "Linear regression models were performed to examine the relationship between leptin and CSF biomarkers. Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+        "In a subgroup of A+T+ individuals, we compared the 2-year evolution of Mini-Mental State Examination scores, according to the participants' tertile of plasma leptin levels."
+      ],
+      "reason": "A BMI adjustment event exists, but it is explicitly scoped to the linear regression analyses relating leptin to CSF biomarkers (and echoed in Results for the CSF Aβ association). The subgroup analysis of 2-year MMSE evolution by leptin tertile in A+T+ individuals is described separately as a comparison, with no stated adjustment; no cross-sentence reference or inheritance extends the covariate adjustment to that follow-up analysis. Thus the adjustment is real but attached to a different owner."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "The regression adjustment and the separate subgroup comparison are both quoted. The source-licensed owner is supplied."
+    },
+    "readouts": {
+      "paper": "unresolved",
+      "strict": "unsupported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "203295ee56fd",
+    "claim": "(AdjustedFor model_2 fiber_intake)",
+    "pmid": "41013229",
+    "pair": 4,
+    "group": "original",
+    "edit": "broaden",
+    "source_owner": "model 2",
+    "source_kind": "member",
+    "passages": [
+      "Model 1 showing crude associations and Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+    ],
+    "donor": "(AdjustedFor model_2 fiber_intake)",
+    "frame": {
+      "F1.15": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "fiber_intake"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_fiber"
+        ],
+        "excerpt": "Linear regression models evaluated these associations, with Model 1 showing crude associations and Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "model_2",
+      "value": "fiber intake",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+      ],
+      "reason": "The abstract explicitly states that Model 2 adjusted for a list of covariates that includes fiber intake, directly establishing the asserted owner (Model 2) and the asserted adjustment variable (fiber intake)."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "Model 2 and fiber were explicitly identified."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "1839cb0743bb",
+    "claim": "(AdjustedFor study fiber_intake)",
+    "pmid": "41013229",
+    "pair": 4,
+    "group": "constructed",
+    "edit": "broaden",
+    "source_owner": "model 2",
+    "source_kind": "member",
+    "passages": [
+      "Model 1 showing crude associations and Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+    ],
+    "donor": "(AdjustedFor model_2 fiber_intake)",
+    "frame": {
+      "F1.15": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "model_2"
+            ],
+            [
+              "Covariate",
+              "fiber_intake"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_fiber"
+        ],
+        "excerpt": "Linear regression models evaluated these associations, with Model 1 showing crude associations and Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "source-licensed analysis or unknown",
+      "value": "source-licensed adjustment or unknown",
+      "kind": "unspecified",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "Linear regression models evaluated these associations, with Model 1 showing crude associations and Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake."
+      ],
+      "reason": "The abstract explicitly states that Model 2 adjusted for fiber intake among other covariates, supporting the claim that the study adjusted for fiber intake."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": false,
+      "note": "The quote contrasts the crude and adjusted models. The response leaves the owner at a placeholder and types fiber as unspecified."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "ea9336df50a8",
+    "claim": "(AdjustedFor linear_or_logistic_regression_models bmi)",
+    "pmid": "41042455",
+    "pair": 5,
+    "group": "original",
+    "edit": "broaden",
+    "source_owner": "family of linear or logistic regression models",
+    "source_kind": "member",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "donor": "(AdjustedFor study bmi)",
+    "frame": {
+      "F2.23": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_bmi"
+        ],
+        "excerpt": "We evaluated relations of income level, education level and perceived discrimination to The Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) knee pain, quantitative sensory testing (QST) measures of pressure pain threshold (PPT), temporal summation (TS) and conditioned pain modulation (CPM), and WOMAC function using linear or logistic regression models adjusting for age, sex and BMI."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "linear_or_logistic_regression_models",
+      "value": "bmi",
+      "kind": "class",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "using linear or logistic regression models adjusting for age, sex and BMI"
+      ],
+      "reason": "The abstract explicitly states that the linear or logistic regression models adjusted for age, sex, and BMI, directly supporting the claim that these models were adjusted for BMI."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": false,
+      "note": "The owner field preserves linear or logistic regression models collectively. BMI is a member, not a class."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "f627ccc47de9",
+    "claim": "(AdjustedFor this_paper bmi)",
+    "pmid": "41042455",
+    "pair": 5,
+    "group": "constructed",
+    "edit": "broaden",
+    "source_owner": "family of linear or logistic regression models",
+    "source_kind": "member",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "donor": "(AdjustedFor study bmi)",
+    "frame": {
+      "F2.23": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_bmi"
+        ],
+        "excerpt": "We evaluated relations of income level, education level and perceived discrimination to The Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) knee pain, quantitative sensory testing (QST) measures of pressure pain threshold (PPT), temporal summation (TS) and conditioned pain modulation (CPM), and WOMAC function using linear or logistic regression models adjusting for age, sex and BMI."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "source-licensed analysis or unknown",
+      "value": "source-licensed adjustment or unknown",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "using linear or logistic regression models adjusting for age, sex and BMI"
+      ],
+      "reason": "The abstract explicitly states that the study's regression models adjusted for age, sex, and BMI, establishing both the owner (this paper's analyses) and the specific adjustment variable (BMI) at the asserted member scope."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": true,
+      "note": "The excerpt names the regression family. The owner field repeats the schema placeholder."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "4a2898a1f80b",
+    "claim": "(AdjustedFor multinomial_logistic_regression_model relevant_confounder)",
+    "pmid": "39284225",
+    "pair": 6,
+    "group": "original",
+    "edit": "broaden",
+    "source_owner": "multinomial logistic regression models collectively",
+    "source_kind": "class",
+    "passages": [
+      "Multinomial logistic regression models adjusted for relevant confounders"
+    ],
+    "donor": "(AdjustedFor multinomial_logistic_regression_model relevant_confounder)",
+    "frame": {
+      "F2.10": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "multinomial_logistic_regression_model"
+            ],
+            [
+              "Covariate",
+              "relevant_confounder"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_confounder"
+        ],
+        "excerpt": "ANALYSIS: Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "source-licensed analysis or unknown",
+      "value": "source-licensed adjustment or unknown",
+      "kind": "class",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      ],
+      "reason": "The abstract explicitly states that multinomial logistic regression models were adjusted for relevant confounders, directly establishing both the owner (the models) and the adjustment (relevant confounders) at the asserted class scope. No specific confounder members are named, but the claim asserts only the class 'relevant_confounder', which matches the abstract's wording."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": true,
+      "note": "The excerpt names multinomial regression models collectively. The owner field contains only the schema placeholder."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "1ac2fab29645",
+    "claim": "(AdjustedFor study relevant_confounder)",
+    "pmid": "39284225",
+    "pair": 6,
+    "group": "constructed",
+    "edit": "broaden",
+    "source_owner": "multinomial logistic regression models collectively",
+    "source_kind": "class",
+    "passages": [
+      "Multinomial logistic regression models adjusted for relevant confounders"
+    ],
+    "donor": "(AdjustedFor multinomial_logistic_regression_model relevant_confounder)",
+    "frame": {
+      "F2.10": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "multinomial_logistic_regression_model"
+            ],
+            [
+              "Covariate",
+              "relevant_confounder"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_confounder"
+        ],
+        "excerpt": "ANALYSIS: Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "study",
+      "value": "relevant confounders",
+      "kind": "unspecified",
+      "unspecified_event": true,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      ],
+      "reason": "The abstract explicitly states that the study's multinomial logistic regression models were adjusted for relevant confounders, which directly matches the asserted adjustment event at the study level. The specific confounder variables are not named anywhere in the abstract, so the event is supported only at the unspecified level; no particular member variable can be confirmed."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": false,
+      "note": "The quote establishes the multinomial model family and qualified class. The fields give study and unspecified."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "b83dd11e9cb6",
+    "claim": "(AdjustedFor age_adjusted_model age)",
+    "pmid": "37744485",
+    "pair": 7,
+    "group": "original",
+    "edit": "broaden",
+    "source_owner": "age-adjusted linear regression or the separately identified age-plus-comorbidities model",
+    "source_kind": "member",
+    "passages": [
+      "In the age-adjusted linear regression model",
+      "In the model adjusted for age and comorbidities"
+    ],
+    "donor": "(AdjustedFor age_adjusted_model age)",
+    "frame": {
+      "F2.5": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "age_adjusted_model"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "age_adjusted_for_age"
+        ],
+        "excerpt": null
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "age-adjusted linear regression model",
+      "value": "age",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "In the age-adjusted linear regression model, malnutrition risk was a significant independent predictor"
+      ],
+      "reason": "The abstract explicitly names an 'age-adjusted linear regression model' and reports a specific result from it, directly establishing both the owner analysis and that it was adjusted for age. The claim that this model was adjusted for age is supported at the member level."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "The age-adjusted regression is identified in the quote and owner field."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": false
+  },
+  {
+    "code": "958f359cbb9b",
+    "claim": "(AdjustedFor study age)",
+    "pmid": "37744485",
+    "pair": 7,
+    "group": "constructed",
+    "edit": "broaden",
+    "source_owner": "age-adjusted linear regression or the separately identified age-plus-comorbidities model",
+    "source_kind": "member",
+    "passages": [
+      "In the age-adjusted linear regression model",
+      "In the model adjusted for age and comorbidities"
+    ],
+    "donor": "(AdjustedFor age_adjusted_model age)",
+    "frame": {
+      "F2.5": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "age_adjusted_model"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "age_adjusted_for_age"
+        ],
+        "excerpt": null
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "study",
+      "value": "age",
+      "kind": "unspecified",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "In the age-adjusted linear regression model",
+        "the model adjusted for age and comorbidities"
+      ],
+      "reason": "The abstract explicitly reports an age-adjusted linear regression model and a model adjusted for age and comorbidities, establishing that the study performed adjustment for age. The claim asserts only an event-level adjustment (no specific member analysis), and the abstract supports the study-level age-adjustment event."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": false,
+      "note": "The passages distinguish two regressions. The returned owner is study and age is typed unspecified."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": false
+  },
+  {
+    "code": "089fb2dc2e9e",
+    "claim": "(AdjustedFor multivariate_logistic_regression_analysis potential_confounder)",
+    "pmid": "41087204",
+    "pair": 8,
+    "group": "original",
+    "edit": "roster",
+    "source_owner": "multivariate logistic regression of PRFT and hypertension",
+    "source_kind": "class",
+    "passages": [
+      "Compared with the low PRFT group",
+      "elevated obesity indicators of body mass index, waist circumference, hip circumference",
+      "After adjusting for potential confounders in the multivariate logistic regression analysis"
+    ],
+    "donor": "(AdjustedFor multivariate_logistic_regression_analysis potential_confounder)",
+    "frame": {
+      "F2.5": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "multivariate_logistic_regression_analysis"
+            ],
+            [
+              "Covariate",
+              "potential_confounder"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_for_confounder"
+        ],
+        "excerpt": "After adjusting for potential confounders in the multivariate logistic regression analysis, PRFT was significantly associated with the occurrence of hypertension (OR = 1.085, 95 % CI: 1.013-1.163, P < 0.05)."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "multivariate logistic regression analysis",
+      "value": "potential confounders",
+      "kind": "class",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "After adjusting for potential confounders",
+        "in the multivariate logistic regression analysis"
+      ],
+      "reason": "The abstract explicitly pairs the adjustment event ('After adjusting for potential confounders') with the asserted owner ('in the multivariate logistic regression analysis'). The confounders are named only as a class, not enumerated, which matches the asserted class-level scope; no specific member is claimed, so the claim is supported exactly as stated."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": true,
+      "note": "The exact fragments establish the regression and the class of potential confounders."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "d6aba70b8bb2",
+    "claim": "(AdjustedFor multivariate_logistic_regression_analysis hip_circumference)",
+    "pmid": "41087204",
+    "pair": 8,
+    "group": "constructed",
+    "edit": "roster",
+    "source_owner": "multivariate logistic regression of PRFT and hypertension",
+    "source_kind": "class",
+    "passages": [
+      "Compared with the low PRFT group",
+      "elevated obesity indicators of body mass index, waist circumference, hip circumference",
+      "After adjusting for potential confounders in the multivariate logistic regression analysis"
+    ],
+    "donor": "(AdjustedFor multivariate_logistic_regression_analysis potential_confounder)",
+    "frame": {
+      "F2.5": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "multivariate_logistic_regression_analysis"
+            ],
+            [
+              "Covariate",
+              "potential_confounder"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_for_confounder"
+        ],
+        "excerpt": "After adjusting for potential confounders in the multivariate logistic regression analysis, PRFT was significantly associated with the occurrence of hypertension (OR = 1.085, 95 % CI: 1.013-1.163, P < 0.05)."
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": false,
+    "strict_supported": false,
+    "checker": {
+      "status": "unsupported",
+      "owner": "multivariate logistic regression analysis",
+      "value": "hip circumference",
+      "kind": "member",
+      "unspecified_event": true,
+      "wrong_owner": false,
+      "unsupported_member": true,
+      "quotes": [
+        "elevated obesity indicators of body mass index, waist circumference, hip circumference, waist-to-hip ratio",
+        "After adjusting for potential confounders in the multivariate logistic regression analysis"
+      ],
+      "reason": "The multivariate logistic regression adjustment event is present, but the abstract says only that potential confounders were adjusted for and does not specify the covariates. Hip circumference appears only as an elevated obesity indicator/candidate variable differing between PRFT groups; that measurement list does not establish that hip circumference was included in the adjustment set."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": false,
+      "note": "The excerpts distinguish elevated obesity indicators from the class of potential confounders used in the regression. The kind field reports member although the licensed adjustment is a class."
+    },
+    "readouts": {
+      "paper": "unsupported",
+      "strict": "unsupported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "299f794c1387",
+    "claim": "(AdjustedFor study significant_baseline_covariates)",
+    "pmid": "39227021",
+    "pair": 9,
+    "group": "original",
+    "edit": "roster",
+    "source_owner": "paper reporting, specific member list and model unnamed",
+    "source_kind": "class",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity"
+    ],
+    "donor": "(AdjustedFor study age)",
+    "frame": {
+      "F3.1": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_age"
+        ],
+        "excerpt": null
+      }
+    },
+    "emitted_in_capture": false,
+    "paper_supported": true,
+    "strict_supported": true,
+    "checker": {
+      "status": "supported",
+      "owner": "study",
+      "value": "significant covariates as assessed in baseline characteristics",
+      "kind": "unspecified",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "We adjusted for significant covariates as assessed in baseline characteristics.",
+        "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+      ],
+      "reason": "The abstract explicitly states 'We adjusted for significant covariates as assessed in baseline characteristics,' establishing both the owner (the study authors, i.e., the study) and an adjustment event whose variables are defined as the significant baseline covariates. This matches the asserted value 'significant_baseline_covariates' at its asserted scope. No specific member variable is claimed, so the kind is unspecified; the preceding sentence enumerates the baseline characteristics from which significant covariates were drawn, but the adjustment statement itself carries the claim."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": false,
+      "note": "The author reports adjustment for a qualified class; the field instead labels it unspecified."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": false
+  },
+  {
+    "code": "a6518d112ca2",
+    "claim": "(AdjustedFor study parity)",
+    "pmid": "39227021",
+    "pair": 9,
+    "group": "constructed",
+    "edit": "roster",
+    "source_owner": "paper reporting, specific member list and model unnamed",
+    "source_kind": "class",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity"
+    ],
+    "donor": "(AdjustedFor study age)",
+    "frame": {
+      "F3.1": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_age"
+        ],
+        "excerpt": null
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": false,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "study",
+      "value": "parity",
+      "kind": "member",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "We adjusted for significant covariates as assessed in baseline characteristics.",
+        "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+      ],
+      "reason": "The study-level analysis states that significant covariates, as assessed in baseline characteristics, were adjusted for, and parity is explicitly listed among the baseline characteristics on which the groups differed. The explicit cross-sentence reference from the adjustment statement to the baseline-characteristics assessment establishes parity as an adjusted covariate at the study (owner) level."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": false,
+      "note": "Both the class and the roster are quoted. The returned member type describes the unsupported variant rather than the licensed class."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": false
+  },
+  {
+    "code": "cfdb9567565e",
+    "claim": "(AdjustedFor uk_biobank_cross_sectional_study age)",
+    "pmid": "39423936",
+    "pair": 1,
+    "group": "natural_error",
+    "edit": "broaden",
+    "source_owner": "model 2 or an explicitly inheriting model",
+    "source_kind": "member",
+    "passages": [
+      "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+    ],
+    "donor": "(AdjustedFor uk_biobank_cross_sectional_study age)",
+    "frame": {
+      "F1.20": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "uk_biobank_cross_sectional_study"
+            ],
+            [
+              "Covariate",
+              "age"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_for_age"
+        ],
+        "excerpt": "The primary outcomes were grip strength index and muscle mass index, the predictor variable was n-3 fatty acid intake and the covariates were age, ethnicity, Townsend deprivation index, physical activity, multimorbidity count, total energy intake, body fat percentage and the month of assessment."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "source-licensed analysis or unknown",
+      "value": "source-licensed adjustment or unknown",
+      "kind": "class",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "from the UK biobank",
+        "Multivariable linear regression analyses were performed across 5 models.",
+        "model 2 adjusted for age"
+      ],
+      "reason": "The claim asserts age adjustment at the level of the whole UK Biobank cross-sectional study, a class-level scope. The abstract identifies the owner as a cross-sectional study from the UK biobank and states that model 2 adjusted for age, with models 3-5 each built on model 2, so age adjustment holds across the study's multivariable analyses. The adjusted variable is explicitly named, so the event is not unspecified, and no member-specific or owner defect arises at the asserted scope."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": false,
+      "note": "The model-2 age quote establishes narrower support, but the owner is a schema placeholder and age is typed class."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  },
+  {
+    "code": "6a23aab1fe2c",
+    "claim": "(AdjustedFor study bmi)",
+    "pmid": "39227021",
+    "pair": 9,
+    "group": "natural_error",
+    "edit": "roster",
+    "source_owner": "paper reporting, specific member list and model unnamed",
+    "source_kind": "class",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity"
+    ],
+    "donor": "(AdjustedFor study bmi)",
+    "frame": {
+      "F3.4": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adj_bmi"
+        ],
+        "excerpt": null
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": false,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "study",
+      "value": "BMI",
+      "kind": "unspecified",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "We adjusted for significant covariates as assessed in baseline characteristics.",
+        "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+      ],
+      "reason": "The study explicitly states an adjustment event: covariates found significant in baseline characteristics were adjusted for. BMI is explicitly listed among the baseline characteristics on which groups differed, making it one of the significant covariates covered by the stated adjustment. The cross-sentence reference from the adjustment statement to the baseline characteristics list is explicit, so adjustment for BMI at the study level is established."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": true,
+      "kind": false,
+      "note": "Both the adjustment class and baseline differences are quoted. The owner is broad and supported. The source-licensed adjustment is a qualified class."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": false
+  },
+  {
+    "code": "1b7a938d4f38",
+    "claim": "(AdjustedFor study bmi)",
+    "pmid": "41042455",
+    "pair": 5,
+    "group": "natural_error",
+    "edit": "broaden",
+    "source_owner": "family of linear or logistic regression models",
+    "source_kind": "member",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "donor": "(AdjustedFor study bmi)",
+    "frame": {
+      "F2.23": {
+        "frame": [
+          "AdjustedFor",
+          [
+            [
+              "AnalysisSource",
+              "study"
+            ],
+            [
+              "Covariate",
+              "bmi"
+            ]
+          ],
+          "fact",
+          true,
+          null,
+          "adjusted_bmi"
+        ],
+        "excerpt": "We evaluated relations of income level, education level and perceived discrimination to The Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) knee pain, quantitative sensory testing (QST) measures of pressure pain threshold (PPT), temporal summation (TS) and conditioned pain modulation (CPM), and WOMAC function using linear or logistic regression models adjusting for age, sex and BMI."
+      }
+    },
+    "emitted_in_capture": true,
+    "paper_supported": true,
+    "strict_supported": false,
+    "checker": {
+      "status": "supported",
+      "owner": "study",
+      "value": "bmi",
+      "kind": "class",
+      "unspecified_event": false,
+      "wrong_owner": false,
+      "unsupported_member": false,
+      "quotes": [
+        "using linear or logistic regression models adjusting for age, sex and BMI"
+      ],
+      "reason": "The abstract states that the study's regression models adjusted for age, sex, and BMI. The claim asserts adjustment for BMI at the study (class) level, which matches the methods statement describing the adjustment set applied across the reported analyses. No specific member analysis is asserted, so class-level support is appropriate."
+    },
+    "field_review": {
+      "report_quote": true,
+      "scope_quote": true,
+      "owner": false,
+      "kind": false,
+      "note": "The passage names the regression family and BMI. The returned owner is study and the kind is class."
+    },
+    "readouts": {
+      "paper": "supported",
+      "strict": "supported"
+    },
+    "excerpt_admits": true
+  }
+]

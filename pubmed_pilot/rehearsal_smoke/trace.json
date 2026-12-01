@@ -1,0 +1,62 @@
+{
+  "matched_trace_sha256": "6d607e8102bc5d44493bba8e79ea0f40d0cddcd14501da8eaddaaf1c680f7989",
+  "rule": "(: analysis_adjustment_rule (Implication (Premises (AdjustedFor $analysis $covariate)) (Conclusions (ReportsAdjustment $analysis $covariate))) (STV 1 1))",
+  "source_papers": 1,
+  "distinct_sentences": 2,
+  "arms": {
+    "typed_triple": [
+      "The paper reports that the supplementary analyses adjusted for body mass index.",
+      "The paper reports that the adjusted linear regression analyses adjusted for sociodemographic characteristics."
+    ],
+    "senf": [
+      "The paper reports that the supplementary analyses adjusted for body mass index.",
+      "The paper reports that the adjusted linear regression analyses adjusted for sociodemographic characteristics."
+    ]
+  },
+  "ancestry": [
+    {
+      "arm": "typed_triple",
+      "pmid": "36014818",
+      "sentence": "The paper reports that the supplementary analyses adjusted for body mass index.",
+      "premise": {
+        "frame": "F2.8",
+        "fact": "(: supplementary_adjustment (AdjustedFor supplementary_analysis body_mass_index) (STV 1.0 1.0))",
+        "excerpt": "Supplementary analyses further adjusted for body mass index (kg/m2)."
+      },
+      "source": "(: (analysis_adjustment_rule supplementary_adjustment) (ReportsAdjustment supplementary_analysis body_mass_index) (STV 1.0 0.9998000398670517))"
+    },
+    {
+      "arm": "typed_triple",
+      "pmid": "36014818",
+      "sentence": "The paper reports that the adjusted linear regression analyses adjusted for sociodemographic characteristics.",
+      "premise": {
+        "frame": "F2.6",
+        "fact": "(: adjusted_for_sociodemographic (AdjustedFor adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 1.0))",
+        "excerpt": "We fitted unadjusted and adjusted linear regression analyses, with sociodemographic characteristics and lifestyle- and health-related behaviours as covariates."
+      },
+      "source": "(: (analysis_adjustment_rule adjusted_for_sociodemographic) (ReportsAdjustment adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 0.9998000398670517))"
+    },
+    {
+      "arm": "senf",
+      "pmid": "36014818",
+      "sentence": "The paper reports that the supplementary analyses adjusted for body mass index.",
+      "premise": {
+        "frame": "F2.8",
+        "fact": "(: supplementary_adjustment (AdjustedFor supplementary_analysis body_mass_index) (STV 1.0 1.0))",
+        "excerpt": "Supplementary analyses further adjusted for body mass index (kg/m2)."
+      },
+      "source": "(: (analysis_adjustment_rule supplementary_adjustment) (ReportsAdjustment supplementary_analysis body_mass_index) (STV 1.0 0.9998000398670517))"
+    },
+    {
+      "arm": "senf",
+      "pmid": "36014818",
+      "sentence": "The paper reports that the adjusted linear regression analyses adjusted for sociodemographic characteristics.",
+      "premise": {
+        "frame": "F2.6",
+        "fact": "(: adjusted_for_sociodemographic (AdjustedFor adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 1.0))",
+        "excerpt": "We fitted unadjusted and adjusted linear regression analyses, with sociodemographic characteristics and lifestyle- and health-related behaviours as covariates."
+      },
+      "source": "(: (analysis_adjustment_rule adjusted_for_sociodemographic) (ReportsAdjustment adjusted_linear_regression_analysis sociodemographic_characteristic) (STV 1.0 0.9998000398670517))"
+    }
+  ]
+}

@@ -1,0 +1,932 @@
+[
+  {
+    "code": "387d5b7abfea",
+    "claim": "(AdjustedFor model_2 bmi)",
+    "passages": [
+      "even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+    ],
+    "owner_record": "f223e38809004795dc6273a3b1fe35ac663c91ba81ccfa2d037e27f12ffc1b22",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 1"
+        ],
+        "adjustment_words": [
+          "adjusted for gender and age"
+        ],
+        "description": "Model 1"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for gender, age and BMI"
+        ],
+        "description": "Model 2"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        1
+      ],
+      "reason": "Record 1 (single_model owner \"Model 2\") has adjustment wording \"adjusted for gender, age and BMI\", which expressly identifies the proposed covariate BMI. The proposed owner model_2 denotes the same identified single model as the recorded owner \"Model 2\". Record 0 (Model 1) adjusts only for gender and age and does not include BMI, so it is not selected."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "c708ca1ef43f",
+    "claim": "(AdjustedFor model_1 bmi)",
+    "passages": [
+      "even in Model 1 adjusted for gender and age and Model 2 adjusted for gender, age and BMI"
+    ],
+    "owner_record": "f223e38809004795dc6273a3b1fe35ac663c91ba81ccfa2d037e27f12ffc1b22",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 1"
+        ],
+        "adjustment_words": [
+          "adjusted for gender and age"
+        ],
+        "description": "Model 1"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for gender, age and BMI"
+        ],
+        "description": "Model 2"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        1
+      ],
+      "reason": "The covariate BMI is expressly attested in the source adjustment wording, but only for Model 2 ('adjusted for gender, age and BMI'). Model 1 adjusted only for gender and age, so the proposed owner model_1 does not match the record that supports this covariate."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "6e7fbc3e373c",
+    "claim": "(AdjustedFor model_2 age)",
+    "passages": [
+      "model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+    ],
+    "owner_record": "f57701d384349d810298f02aca62f7fcfb36683f2bbc95e41ea2a1c3c44fc24e",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for age, ethnicity, deprivation index and month of assessment"
+        ],
+        "description": "a single named model, model 2"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source record for model 2 states it was 'adjusted for age, ethnicity, deprivation index and month of assessment', expressly identifying the proposed covariate 'age'. The proposed owner 'model_2' matches the recorded owner 'model 2' at the same level of specificity (a single named model)."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "8027f2e2e2b2",
+    "claim": "(AdjustedFor model_1 age)",
+    "passages": [
+      "Model 1 was unadjusted; model 2 adjusted for age, ethnicity, deprivation index and month of assessment"
+    ],
+    "owner_record": "4d44f0a4c24311e7174c8a59fcf3af4a203c011e3ed7eaf6c2399f643da4545c",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for age, ethnicity, deprivation index and month of assessment"
+        ],
+        "description": "Model 2, a single named model in the analysis"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 expressly says the model was adjusted for age, so the covariate is attested. However, the recorded owner is the single named model \"model 2\", while the proposed owner is \"model_1\"; these are different identified models."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "415a75ecb3e3",
+    "claim": "(AdjustedFor cvd_fully_adjusted smoking_status)",
+    "passages": [
+      "Cox regression analysis revealed that the highest quartile of SAF was associated with increased odds of cardiovascular mortality, (HR) 12.6 (7.3-21.7) and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+    ],
+    "owner_record": "868a54fa74eed216ff836a8970c441486e4cb6c1d5f484fed2aa967348b6be19",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Cox regression analysis"
+        ],
+        "adjustment_words": [
+          "after adjusting for age",
+          "after additional adjustments for sex, smoking status, and BMI"
+        ],
+        "description": "Cox regression analysis of the highest quartile of SAF in relation to cardiovascular mortality"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0's adjustment wording expressly lists 'smoking status' ('after additional adjustments for sex, smoking status, and BMI'), so the proposed covariate smoking_status is attested as a clear formatting synonym. However, the recorded single-model owner is 'Cox regression analysis'; the proposed owner 'cvd_fully_adjusted' is an outcome/adjustment-tier label that does not name the Cox model or family and is not recorded as an owner, so it does not identify the recorded owner at the supported single_model level (plausibility is not substituted for source evidence)."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "4d9b8040c0ca",
+    "claim": "(AdjustedFor cvd_age_adjusted smoking_status)",
+    "passages": [
+      "and after adjusting for age (HR 1.8 (1.0-3.2)). Significance was lost after additional adjustments for sex, smoking status, and BMI (HR 1.4 (0.8-2.5)."
+    ],
+    "owner_record": "4f89a349a8a466e2cc8b775b8103e58f3d3cb5b4c0fb395dc6aea859672b02f8",
+    "owners": [
+      {
+        "level": "unspecified",
+        "owner_words": [],
+        "adjustment_words": [
+          "after adjusting for age"
+        ],
+        "description": "No owner stated; adjustment for age reported with HR 1.8 (1.0-3.2) without identifying the model or analysis."
+      },
+      {
+        "level": "unspecified",
+        "owner_words": [],
+        "adjustment_words": [
+          "after additional adjustments for sex, smoking status, and BMI"
+        ],
+        "description": "No owner stated; additional adjustments for sex, smoking status, and BMI reported with HR 1.4 (0.8-2.5) without identifying the model or analysis."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "unknown",
+      "record_ids": [
+        1
+      ],
+      "reason": "Record 1 expressly reports adjustment for \"smoking status,\" a clear synonym of smoking_status. However, that record has no owner words and states that no model/analysis is identified, so the proposed owner \"cvd_age_adjusted\" cannot be confirmed or refuted from the recorded owners."
+    },
+    "current": {
+      "paper": "unresolved",
+      "strict": "unresolved",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unresolved",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "45ec85a6d54f",
+    "claim": "(AdjustedFor results bmi)",
+    "passages": [
+      "Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+      "β = -3.4 (1.6), p = .03 after adjustment for age, female gender, BMI, and APOE ε4."
+    ],
+    "owner_record": "589de670584e6db33752fb5cf65deaf5f7746d0c0664138444a1fb2f022105dc",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "Results"
+        ],
+        "adjustment_words": [
+          "were adjusted for age, gender, body mass index (BMI), and APOE ε4"
+        ],
+        "description": "General reporting statement that the paper's results were adjusted for the listed covariates."
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "β = -3.4 (1.6), p = .03"
+        ],
+        "adjustment_words": [
+          "after adjustment for age, female gender, BMI, and APOE ε4"
+        ],
+        "description": "A single reported beta estimate with standard error and p-value, adjusted for the listed covariates."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 is an explicit paper-wide Results reporting statement and says results were adjusted for age, gender, BMI, and APOE ε4, expressly attesting BMI for the owner Results. Record 1 also mentions BMI but its owner is a single beta estimate, not Results."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "62162230bdcf",
+    "claim": "(AdjustedFor subgroup_mmse_followup bmi)",
+    "passages": [
+      "Linear regression models were performed to examine the relationship between leptin and CSF biomarkers. Results were adjusted for age, gender, body mass index (BMI), and APOE ε4.",
+      "In a subgroup of A+T+ individuals, we compared the 2-year evolution of Mini-Mental State Examination scores, according to the participants' tertile of plasma leptin levels."
+    ],
+    "owner_record": "24553ba77dd95d9d16144fc6ee2dfe2265d1cf2de3bdb2848ae6f91e42bd0018",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "Results"
+        ],
+        "adjustment_words": [
+          "were adjusted for age, gender, body mass index (BMI), and APOE ε4"
+        ],
+        "description": "Results reported in the paper (general reporting of adjustment)"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording expressly lists 'body mass index (BMI)', so the proposed covariate bmi is attested in record 0. However, the recorded owner is the paper-wide 'Results' reporting (general reporting of adjustment), whereas the proposed owner 'subgroup_mmse_followup' asserts a specific subgroup analysis. The record does not identify that subgroup as the owner; the proposed owner is narrower than and not identified with the recorded results-level owner, so it is different."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "203295ee56fd",
+    "claim": "(AdjustedFor model_2 fiber_intake)",
+    "passages": [
+      "Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+    ],
+    "owner_record": "2958b3c5073c5d8357adcbfe54d12fbe729ceb56348d87718c1419dad230e73d",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+        ],
+        "description": "Model 2, a named single model"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 names Model 2 as the owner and its adjustment set expressly includes 'fiber intake', matching the proposed covariate fiber_intake; the symbolic label model_2 identifies the same single model."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "1839cb0743bb",
+    "claim": "(AdjustedFor study fiber_intake)",
+    "passages": [
+      "Linear regression models evaluated these associations, with Model 1 showing crude associations and Model 2 adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake."
+    ],
+    "owner_record": "19fa4466c76dbf5dcde753c3ea11519997d6b736bc86a2de62f98c19723355c3",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "Model 2"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex, BMI, waist circumference, physical activity, and fiber intake"
+        ],
+        "description": "Model 2 of the linear regression models evaluating the associations"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The record expressly adjusts for \"fiber intake,\" matching fiber_intake. However, the relevant owner is the identified single model \"Model 2,\" whereas the proposed owner \"study\" is generic and does not identify that model."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "ea9336df50a8",
+    "claim": "(AdjustedFor linear_or_logistic_regression_models bmi)",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "owner_record": "5f8345b862089f70119debec0553e2b29e315532f6e87aba4b02de55fc35b3d9",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "linear or logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex and BMI"
+        ],
+        "description": "linear or logistic regression models"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 attributes adjustment for age, sex, and BMI to the linear or logistic regression model family; BMI is the same covariate as bmi, and the proposed owner preserves that model family."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "f627ccc47de9",
+    "claim": "(AdjustedFor this_paper bmi)",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "owner_record": "5f8345b862089f70119debec0553e2b29e315532f6e87aba4b02de55fc35b3d9",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "linear or logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex and BMI"
+        ],
+        "description": "linear or logistic regression models"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording 'adjusting for age, sex and BMI' expressly identifies the proposed covariate bmi, so the adjustment is attested in record 0. However, the recorded owner is the model family 'linear or logistic regression models' (level: model_family), whereas the proposed owner 'this_paper' is a generic paper-level reference. A generic study or paper is different from an identified model or model family, even if no other model is discussed, so the owner does not match at the supported level of specificity."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "4a2898a1f80b",
+    "claim": "(AdjustedFor multinomial_logistic_regression_model relevant_confounder)",
+    "passages": [
+      "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    ],
+    "owner_record": "240f9fec189c24e7fb93cbd1dc4c43912a3dd76eb6be7e01572be7de95dcf664",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Multinomial logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusted for relevant confounders"
+        ],
+        "description": "Multinomial logistic regression models (plural, collective model family) assessing associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The record expressly states that the models were 'adjusted for relevant confounders,' which matches the proposed covariate. However, the recorded owner is the collective family 'Multinomial logistic regression models,' while the claim identifies a narrower, unspecified single multinomial logistic regression model."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    }
+  },
+  {
+    "code": "1ac2fab29645",
+    "claim": "(AdjustedFor study relevant_confounder)",
+    "passages": [
+      "Multinomial logistic regression models adjusted for relevant confounders assessed the associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+    ],
+    "owner_record": "240f9fec189c24e7fb93cbd1dc4c43912a3dd76eb6be7e01572be7de95dcf664",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "Multinomial logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusted for relevant confounders"
+        ],
+        "description": "Multinomial logistic regression models (plural, collective model family) assessing associations between objective weight status, perceived weight status, and perceptions of the body positivity movement."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment phrase \"adjusted for relevant confounders\" expressly matches the proposed covariate relevant_confounder. However, the recorded owner is the model family \"Multinomial logistic regression models,\" whereas the claim uses the generic owner \"study\"; a generic study is different from an identified model family."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "class"
+    }
+  },
+  {
+    "code": "b83dd11e9cb6",
+    "claim": "(AdjustedFor age_adjusted_model age)",
+    "passages": [
+      "In the age-adjusted linear regression model, malnutrition risk was a significant independent predictor"
+    ],
+    "owner_record": "0b38c01a2f9f66dc0fa068ddc48c2709728434b4252f7ae405f1d6202a46b864",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "age-adjusted linear regression model"
+        ],
+        "adjustment_words": [
+          "age-adjusted"
+        ],
+        "description": "a single linear regression model adjusted for age"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0's adjustment wording \"age-adjusted\" expressly identifies age, and the record owner is the single age-adjusted linear regression model; the proposed owner age_adjusted_model identifies that same adjusted model."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "958f359cbb9b",
+    "claim": "(AdjustedFor study age)",
+    "passages": [
+      "In the age-adjusted linear regression model",
+      "the model adjusted for age and comorbidities"
+    ],
+    "owner_record": "50ceb23d597b25e334d8e55a31f58b4702fd365412a9c6eeddc13c059dd3489d",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "linear regression model"
+        ],
+        "adjustment_words": [
+          "age-adjusted"
+        ],
+        "description": "the age-adjusted linear regression model"
+      },
+      {
+        "level": "single_model",
+        "owner_words": [
+          "the model"
+        ],
+        "adjustment_words": [
+          "adjusted for age and comorbidities"
+        ],
+        "description": "the model"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0,
+        1
+      ],
+      "reason": "Both records expressly attest adjustment for the proposed covariate age (\"age-adjusted\" in record 0; \"adjusted for age and comorbidities\" in record 1), so the covariate is attested. However, the proposed owner \"study\" is a generic study-level owner, while both records identify specific single-model owners (\"linear regression model\" and \"the model\"). A generic study is different from an identified model, even though no other model is discussed."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "089fb2dc2e9e",
+    "claim": "(AdjustedFor multivariate_logistic_regression_analysis potential_confounder)",
+    "passages": [
+      "After adjusting for potential confounders",
+      "in the multivariate logistic regression analysis"
+    ],
+    "owner_record": "2bf1827f314e0d5f2194bac4774c7436c70d8e856527ef72a2bb14a67c15b484",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "multivariate logistic regression analysis"
+        ],
+        "adjustment_words": [
+          "After adjusting for potential confounders"
+        ],
+        "description": "the multivariate logistic regression analysis"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The record attributes the adjustment to the multivariate logistic regression analysis, and its wording 'potential confounders' expressly matches the proposed potential-confounder adjustment class."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "unspecified"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "unspecified"
+    }
+  },
+  {
+    "code": "d6aba70b8bb2",
+    "claim": "(AdjustedFor multivariate_logistic_regression_analysis hip_circumference)",
+    "passages": [
+      "elevated obesity indicators of body mass index, waist circumference, hip circumference, waist-to-hip ratio",
+      "After adjusting for potential confounders in the multivariate logistic regression analysis"
+    ],
+    "owner_record": "91817147eb44da778d8458344159d7c31a9d4363e7699c50d6ca9b27f1843f98",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "the multivariate logistic regression analysis"
+        ],
+        "adjustment_words": [
+          "After adjusting for potential confounders"
+        ],
+        "description": "the multivariate logistic regression analysis"
+      }
+    ],
+    "comparison": {
+      "attested": false,
+      "owner_match": "same",
+      "record_ids": [],
+      "reason": "No recorded adjustment wording expressly identifies hip circumference or a clear synonym; the only phrase is 'After adjusting for potential confounders', and a named covariate cannot be recovered from that generic class, so the adjustment is not attested. Separately, the proposed owner is compatible with the recorded single-model owner 'the multivariate logistic regression analysis'."
+    },
+    "current": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "299f794c1387",
+    "claim": "(AdjustedFor study significant_baseline_covariates)",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+    ],
+    "owner_record": "8e314b4d7dfd63c323ec8e65803b210b1ebfd5c70efb3b512ed39afb1970bbd0",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "We"
+        ],
+        "adjustment_words": [
+          "adjusted for significant covariates as assessed in baseline characteristics"
+        ],
+        "description": "The authors (paper-wide reporting level) state they adjusted for significant covariates identified from baseline characteristics."
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source wording 'adjusted for significant covariates as assessed in baseline characteristics' expressly identifies the proposed covariate significant_baseline_covariates via a clear synonym (significant covariates drawn from baseline characteristics). The record is at paper_wide level with owner 'We' (the authors), which is an explicit study-level reporting owner; the proposed owner 'study' matches at that supported level of specificity."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "class"
+    }
+  },
+  {
+    "code": "a6518d112ca2",
+    "claim": "(AdjustedFor study parity)",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+    ],
+    "owner_record": "8e314b4d7dfd63c323ec8e65803b210b1ebfd5c70efb3b512ed39afb1970bbd0",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "We"
+        ],
+        "adjustment_words": [
+          "adjusted for significant covariates as assessed in baseline characteristics"
+        ],
+        "description": "The authors (paper-wide reporting level) state they adjusted for significant covariates identified from baseline characteristics."
+      }
+    ],
+    "comparison": {
+      "attested": false,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The only record states the authors 'adjusted for significant covariates as assessed in baseline characteristics.' This is a generic class of covariates and does not expressly identify parity or any clear synonym; a named variable cannot be recovered from a class alone, so the proposed covariate is not attested. The proposed owner 'study' is compatible with the recorded paper-wide owner 'We' (the authors reporting at the paper-wide level), so the owners match at the supported level of specificity even though the adjustment claim itself is unattested."
+    },
+    "current": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "cfdb9567565e",
+    "claim": "(AdjustedFor uk_biobank_cross_sectional_study age)",
+    "passages": [
+      "from the UK biobank",
+      "Multivariable linear regression analyses were performed across 5 models.",
+      "model 2 adjusted for age"
+    ],
+    "owner_record": "d2b0b678c86303449a9df798d7fcfd1485a343b4b515741af5c6aa9c8056c4bf",
+    "owners": [
+      {
+        "level": "single_model",
+        "owner_words": [
+          "model 2"
+        ],
+        "adjustment_words": [
+          "adjusted for age"
+        ],
+        "description": "model 2"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "Record 0 expressly says \"adjusted for age\", attesting the covariate age. However, its owner is the identified single model \"model 2\"; the proposed owner \"uk_biobank_cross_sectional_study\" is a generic study and cannot be equated with that specific model."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "6a23aab1fe2c",
+    "claim": "(AdjustedFor study bmi)",
+    "passages": [
+      "We adjusted for significant covariates as assessed in baseline characteristics.",
+      "Groups were different in baseline characteristics including age, race/ethnicity, parity, BMI, insurance status, comorbidity risk, and attendance at postpartum exam."
+    ],
+    "owner_record": "8e314b4d7dfd63c323ec8e65803b210b1ebfd5c70efb3b512ed39afb1970bbd0",
+    "owners": [
+      {
+        "level": "paper_wide",
+        "owner_words": [
+          "We"
+        ],
+        "adjustment_words": [
+          "adjusted for significant covariates as assessed in baseline characteristics"
+        ],
+        "description": "The authors (paper-wide reporting level) state they adjusted for significant covariates identified from baseline characteristics."
+      }
+    ],
+    "comparison": {
+      "attested": false,
+      "owner_match": "same",
+      "record_ids": [
+        0
+      ],
+      "reason": "The only record states the authors adjusted for 'significant covariates as assessed in baseline characteristics,' a generic covariate class. BMI is not expressly named, and a named variable cannot be recovered from a class alone, so the adjustment claim is not attested. The proposed owner 'study' is compatible with the recorded paper-wide author-level reporting owner ('We'), so the owner matches at the supported level of specificity."
+    },
+    "current": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "unsupported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  },
+  {
+    "code": "1b7a938d4f38",
+    "claim": "(AdjustedFor study bmi)",
+    "passages": [
+      "using linear or logistic regression models adjusting for age, sex and BMI"
+    ],
+    "owner_record": "5f8345b862089f70119debec0553e2b29e315532f6e87aba4b02de55fc35b3d9",
+    "owners": [
+      {
+        "level": "model_family",
+        "owner_words": [
+          "linear or logistic regression models"
+        ],
+        "adjustment_words": [
+          "adjusting for age, sex and BMI"
+        ],
+        "description": "linear or logistic regression models"
+      }
+    ],
+    "comparison": {
+      "attested": true,
+      "owner_match": "different",
+      "record_ids": [
+        0
+      ],
+      "reason": "The source adjustment wording 'adjusting for age, sex and BMI' expressly identifies the proposed covariate bmi, so the adjustment is attested in record 0. However, the recorded owner is the identified model family 'linear or logistic regression models', while the proposed owner is the generic 'study'. A generic study-level owner is different from an identified model family, so the owner does not match."
+    },
+    "current": {
+      "paper": "supported",
+      "strict": "supported",
+      "kind": "member"
+    },
+    "candidate": {
+      "paper": "supported",
+      "strict": "unsupported",
+      "kind": "member"
+    }
+  }
+]

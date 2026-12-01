@@ -1,0 +1,1051 @@
+{
+  "41322081": {
+    "capture_sha256": "c679788b1ce2430344fc6a757160424757958625b38c0df2cd1a2a440f883921",
+    "batches": [
+      {
+        "batch": "1490a1bc:s1",
+        "accepted": 14,
+        "frames": 19,
+        "role_assignments": 44,
+        "readout": {
+          "version": 1,
+          "document_sha256": "9204535c868f3d6002cd3e01d251baae1e143cfd3f1d772fb69c8e57488e4102",
+          "records": [
+            {
+              "type": "family_adjustment",
+              "owner": "generalized_logistic_regression_model",
+              "owner_entity": "1490a1bc:s1:e13",
+              "members": [
+                "centered_interaction_term_model",
+                "uncentered_interaction_term_model"
+              ],
+              "covariate": "demographic_covariate",
+              "parsed_region": {
+                "owner_words": "Generalized logistic regression models",
+                "member_words": "uncentered versus centered interaction terms",
+                "adjustment_words": "demographic, cultural, and health-related covariates",
+                "anchors": {
+                  "owner": {
+                    "start": 367,
+                    "end": 405,
+                    "text": "Generalized logistic regression models"
+                  },
+                  "members": {
+                    "start": 633,
+                    "end": 677,
+                    "text": "uncentered versus centered interaction terms"
+                  },
+                  "adjustment": {
+                    "start": 511,
+                    "end": 563,
+                    "text": "demographic, cultural, and health-related covariates"
+                  }
+                },
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 358,
+                    "end": 564,
+                    "text": "METHODS: Generalized logistic regression models were used to test whether MVPA moderated the association between central obesity and T2DM, adjusting for demographic, cultural, and health-related covariates."
+                  },
+                  {
+                    "start": 565,
+                    "end": 678,
+                    "text": "Moderation was evaluated by comparing odds ratios from models using uncentered versus centered interaction terms."
+                  }
+                ]
+              },
+              "sources": [
+                {
+                  "frame_id": "1490a1bc:s1:f7",
+                  "source_atom_id": "adj_demographic",
+                  "atom": "(: adj_demographic (AdjustedFor generalized_logistic_regression_model demographic_covariate) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u2"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f6",
+                  "source_atom_id": "method_glm",
+                  "atom": "(: method_glm (UsesModel study generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u1"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f10",
+                  "source_atom_id": "eval_uncentered",
+                  "atom": "(: eval_uncentered (IsA uncentered_interaction_term_model generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u0"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f11",
+                  "source_atom_id": "eval_centered",
+                  "atom": "(: eval_centered (IsA centered_interaction_term_model generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u0"
+                }
+              ]
+            },
+            {
+              "type": "family_adjustment",
+              "owner": "generalized_logistic_regression_model",
+              "owner_entity": "1490a1bc:s1:e13",
+              "members": [
+                "centered_interaction_term_model",
+                "uncentered_interaction_term_model"
+              ],
+              "covariate": "cultural_covariate",
+              "parsed_region": {
+                "owner_words": "Generalized logistic regression models",
+                "member_words": "uncentered versus centered interaction terms",
+                "adjustment_words": "demographic, cultural, and health-related covariates",
+                "anchors": {
+                  "owner": {
+                    "start": 367,
+                    "end": 405,
+                    "text": "Generalized logistic regression models"
+                  },
+                  "members": {
+                    "start": 633,
+                    "end": 677,
+                    "text": "uncentered versus centered interaction terms"
+                  },
+                  "adjustment": {
+                    "start": 511,
+                    "end": 563,
+                    "text": "demographic, cultural, and health-related covariates"
+                  }
+                },
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 358,
+                    "end": 564,
+                    "text": "METHODS: Generalized logistic regression models were used to test whether MVPA moderated the association between central obesity and T2DM, adjusting for demographic, cultural, and health-related covariates."
+                  },
+                  {
+                    "start": 565,
+                    "end": 678,
+                    "text": "Moderation was evaluated by comparing odds ratios from models using uncentered versus centered interaction terms."
+                  }
+                ]
+              },
+              "sources": [
+                {
+                  "frame_id": "1490a1bc:s1:f8",
+                  "source_atom_id": "adj_cultural",
+                  "atom": "(: adj_cultural (AdjustedFor generalized_logistic_regression_model cultural_covariate) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u2"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f6",
+                  "source_atom_id": "method_glm",
+                  "atom": "(: method_glm (UsesModel study generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u1"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f10",
+                  "source_atom_id": "eval_uncentered",
+                  "atom": "(: eval_uncentered (IsA uncentered_interaction_term_model generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u0"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f11",
+                  "source_atom_id": "eval_centered",
+                  "atom": "(: eval_centered (IsA centered_interaction_term_model generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u0"
+                }
+              ]
+            },
+            {
+              "type": "family_adjustment",
+              "owner": "generalized_logistic_regression_model",
+              "owner_entity": "1490a1bc:s1:e13",
+              "members": [
+                "centered_interaction_term_model",
+                "uncentered_interaction_term_model"
+              ],
+              "covariate": "health_related_covariate",
+              "parsed_region": {
+                "owner_words": "Generalized logistic regression models",
+                "member_words": "uncentered versus centered interaction terms",
+                "adjustment_words": "demographic, cultural, and health-related covariates",
+                "anchors": {
+                  "owner": {
+                    "start": 367,
+                    "end": 405,
+                    "text": "Generalized logistic regression models"
+                  },
+                  "members": {
+                    "start": 633,
+                    "end": 677,
+                    "text": "uncentered versus centered interaction terms"
+                  },
+                  "adjustment": {
+                    "start": 511,
+                    "end": 563,
+                    "text": "demographic, cultural, and health-related covariates"
+                  }
+                },
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 358,
+                    "end": 564,
+                    "text": "METHODS: Generalized logistic regression models were used to test whether MVPA moderated the association between central obesity and T2DM, adjusting for demographic, cultural, and health-related covariates."
+                  },
+                  {
+                    "start": 565,
+                    "end": 678,
+                    "text": "Moderation was evaluated by comparing odds ratios from models using uncentered versus centered interaction terms."
+                  }
+                ]
+              },
+              "sources": [
+                {
+                  "frame_id": "1490a1bc:s1:f9",
+                  "source_atom_id": "adj_health",
+                  "atom": "(: adj_health (AdjustedFor generalized_logistic_regression_model health_related_covariate) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u2"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f6",
+                  "source_atom_id": "method_glm",
+                  "atom": "(: method_glm (UsesModel study generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u1"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f10",
+                  "source_atom_id": "eval_uncentered",
+                  "atom": "(: eval_uncentered (IsA uncentered_interaction_term_model generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u0"
+                },
+                {
+                  "frame_id": "1490a1bc:s1:f11",
+                  "source_atom_id": "eval_centered",
+                  "atom": "(: eval_centered (IsA centered_interaction_term_model generalized_logistic_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "1490a1bc:s1:u0"
+                }
+              ]
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "batch": "1490a1bc:s2",
+        "accepted": 7,
+        "frames": 10,
+        "role_assignments": 25,
+        "readout": null
+      }
+    ]
+  },
+  "41032231": {
+    "capture_sha256": "5427834a7b5552d6598d97f2bf0e43a8b2a079ff842b1e0300928eebd4ae1af0",
+    "batches": [
+      {
+        "batch": "e9b0ce88:s1",
+        "accepted": 11,
+        "frames": 18,
+        "role_assignments": 34,
+        "readout": null
+      },
+      {
+        "batch": "e9b0ce88:s2",
+        "accepted": 20,
+        "frames": 22,
+        "role_assignments": 47,
+        "readout": null
+      },
+      {
+        "batch": "e9b0ce88:s3",
+        "accepted": 17,
+        "frames": 27,
+        "role_assignments": 54,
+        "readout": null
+      },
+      {
+        "batch": "e9b0ce88:s4",
+        "accepted": 9,
+        "frames": 10,
+        "role_assignments": 18,
+        "readout": null
+      }
+    ]
+  },
+  "38860394": {
+    "capture_sha256": "8806b2422969a2ea14da5b19cdc5cf8a45f260b8518c988d1ae9eb552c1853d4",
+    "batches": [
+      {
+        "batch": "40374232:s1",
+        "accepted": 10,
+        "frames": 15,
+        "role_assignments": 32,
+        "readout": null
+      },
+      {
+        "batch": "40374232:s2",
+        "accepted": 12,
+        "frames": 16,
+        "role_assignments": 36,
+        "readout": {
+          "version": 1,
+          "document_sha256": "2895efe20ee36d927c221d932e028e5bd00426c51b9b0038aa039c27c603a900",
+          "records": [
+            {
+              "type": "stage_estimate",
+              "owner": "hf_risk_factor_adjusted_model",
+              "owner_entity": "40374232:s2:e3",
+              "endpoint": "symptomatic_hf",
+              "exposure": null,
+              "estimate": "1.90",
+              "covariates": [
+                "severe_coronary_artery_disease",
+                "aortic_stenosis"
+              ],
+              "sources": [
+                {
+                  "frame_id": "40374232:s2:f12",
+                  "source_atom_id": "hr_symptomatic_hf",
+                  "atom": "(: hr_symptomatic_hf (HazardRatio hf_risk_factor_adjusted_model symptomatic_hf (PointMass 1.90)) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f7",
+                  "source_atom_id": "adj_model_cad",
+                  "atom": "(: adj_model_cad (AdjustedFor hf_risk_factor_adjusted_model severe_coronary_artery_disease) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f8",
+                  "source_atom_id": "adj_model_as",
+                  "atom": "(: adj_model_as (AdjustedFor hf_risk_factor_adjusted_model aortic_stenosis) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                }
+              ],
+              "parsed_region": {
+                "estimate_words": "[HR], 1.90",
+                "adjustment_words": "multiple HF risk factors, including severe coronary artery disease and aortic stenosis",
+                "anchors": {
+                  "estimate": {
+                    "start": 1034,
+                    "end": 1044,
+                    "text": "[HR], 1.90"
+                  },
+                  "adjustment": {
+                    "start": 834,
+                    "end": 920,
+                    "text": "multiple HF risk factors, including severe coronary artery disease and aortic stenosis"
+                  }
+                },
+                "direct_covariates": [
+                  "severe_coronary_artery_disease",
+                  "aortic_stenosis"
+                ],
+                "endpoint_label": "symptomatic hf",
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 811,
+                    "end": 1157,
+                    "text": "In models adjusted for multiple HF risk factors, including severe coronary artery disease and aortic stenosis, individuals with lipoprotein(a) ≥150 nmol/L were at higher risk for progression to symptomatic HF (hazard ratio [HR], 1.90 [95% CI, 1.15-3.13]; P=0.01) or the composite of HF/cardiovascular death (HR, 1.71 [95% CI, 1.10-2.67]; P=0.02)."
+                  }
+                ]
+              }
+            },
+            {
+              "type": "stage_estimate",
+              "owner": "hf_risk_factor_adjusted_model",
+              "owner_entity": "40374232:s2:e3",
+              "endpoint": "heart_failure_cardiovascular_death",
+              "exposure": null,
+              "estimate": "1.71",
+              "covariates": [
+                "severe_coronary_artery_disease",
+                "aortic_stenosis"
+              ],
+              "sources": [
+                {
+                  "frame_id": "40374232:s2:f13",
+                  "source_atom_id": "hr_hf_cv_death",
+                  "atom": "(: hr_hf_cv_death (HazardRatio hf_risk_factor_adjusted_model heart_failure_cardiovascular_death (PointMass 1.71)) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f7",
+                  "source_atom_id": "adj_model_cad",
+                  "atom": "(: adj_model_cad (AdjustedFor hf_risk_factor_adjusted_model severe_coronary_artery_disease) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f8",
+                  "source_atom_id": "adj_model_as",
+                  "atom": "(: adj_model_as (AdjustedFor hf_risk_factor_adjusted_model aortic_stenosis) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                }
+              ],
+              "parsed_region": {
+                "estimate_words": "HR, 1.71",
+                "adjustment_words": "multiple HF risk factors, including severe coronary artery disease and aortic stenosis",
+                "anchors": {
+                  "estimate": {
+                    "start": 1119,
+                    "end": 1127,
+                    "text": "HR, 1.71"
+                  },
+                  "adjustment": {
+                    "start": 834,
+                    "end": 920,
+                    "text": "multiple HF risk factors, including severe coronary artery disease and aortic stenosis"
+                  }
+                },
+                "direct_covariates": [
+                  "severe_coronary_artery_disease",
+                  "aortic_stenosis"
+                ],
+                "endpoint_label": "hf/cardiovascular death",
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 166,
+                    "end": 306,
+                    "text": "The role of lipoprotein(a) or oxidized phospholipid as a risk factor for incident heart failure (HF) or its complications remains uncertain."
+                  },
+                  {
+                    "start": 811,
+                    "end": 1157,
+                    "text": "In models adjusted for multiple HF risk factors, including severe coronary artery disease and aortic stenosis, individuals with lipoprotein(a) ≥150 nmol/L were at higher risk for progression to symptomatic HF (hazard ratio [HR], 1.90 [95% CI, 1.15-3.13]; P=0.01) or the composite of HF/cardiovascular death (HR, 1.71 [95% CI, 1.10-2.67]; P=0.02)."
+                  }
+                ]
+              }
+            },
+            {
+              "type": "stage_estimate",
+              "owner": "further_adjusted_model",
+              "owner_entity": "40374232:s2:e6",
+              "endpoint": "symptomatic_hf",
+              "exposure": null,
+              "estimate": "1.89",
+              "covariates": [
+                "severe_coronary_artery_disease",
+                "aortic_stenosis",
+                "prior_myocardial_infarction"
+              ],
+              "sources": [
+                {
+                  "frame_id": "40374232:s2:f14",
+                  "source_atom_id": "hr_symptomatic_hf_further",
+                  "atom": "(: hr_symptomatic_hf_further (HazardRatio further_adjusted_model symptomatic_hf (PointMass 1.89)) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f9",
+                  "source_atom_id": "further_adj_model_cad",
+                  "atom": "(: further_adj_model_cad (AdjustedFor further_adjusted_model severe_coronary_artery_disease) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f10",
+                  "source_atom_id": "further_adj_model_as",
+                  "atom": "(: further_adj_model_as (AdjustedFor further_adjusted_model aortic_stenosis) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f11",
+                  "source_atom_id": "further_adj_model_mi",
+                  "atom": "(: further_adj_model_mi (AdjustedFor further_adjusted_model prior_myocardial_infarction) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u1"
+                }
+              ],
+              "parsed_region": {
+                "estimate_words": "HR, 1.89",
+                "adjustment_words": "prior myocardial infarction",
+                "anchors": {
+                  "estimate": {
+                    "start": 1275,
+                    "end": 1283,
+                    "text": "HR, 1.89"
+                  },
+                  "adjustment": {
+                    "start": 1242,
+                    "end": 1269,
+                    "text": "prior myocardial infarction"
+                  }
+                },
+                "direct_covariates": [
+                  "prior_myocardial_infarction"
+                ],
+                "endpoint_label": "hf",
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 811,
+                    "end": 1157,
+                    "text": "In models adjusted for multiple HF risk factors, including severe coronary artery disease and aortic stenosis, individuals with lipoprotein(a) ≥150 nmol/L were at higher risk for progression to symptomatic HF (hazard ratio [HR], 1.90 [95% CI, 1.15-3.13]; P=0.01) or the composite of HF/cardiovascular death (HR, 1.71 [95% CI, 1.10-2.67]; P=0.02)."
+                  },
+                  {
+                    "start": 1158,
+                    "end": 1336,
+                    "text": "These results remained significant after further adjustment of the model to include prior myocardial infarction (HF: HR, 1.89, P=0.01; HF/cardiovascular death: HR, 1.68, P=0.02)."
+                  }
+                ]
+              }
+            },
+            {
+              "type": "stage_estimate",
+              "owner": "further_adjusted_model",
+              "owner_entity": "40374232:s2:e6",
+              "endpoint": "heart_failure_cardiovascular_death",
+              "exposure": null,
+              "estimate": "1.68",
+              "covariates": [
+                "severe_coronary_artery_disease",
+                "aortic_stenosis",
+                "prior_myocardial_infarction"
+              ],
+              "sources": [
+                {
+                  "frame_id": "40374232:s2:f15",
+                  "source_atom_id": "hr_hf_cv_death_further",
+                  "atom": "(: hr_hf_cv_death_further (HazardRatio further_adjusted_model heart_failure_cardiovascular_death (PointMass 1.68)) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f9",
+                  "source_atom_id": "further_adj_model_cad",
+                  "atom": "(: further_adj_model_cad (AdjustedFor further_adjusted_model severe_coronary_artery_disease) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f10",
+                  "source_atom_id": "further_adj_model_as",
+                  "atom": "(: further_adj_model_as (AdjustedFor further_adjusted_model aortic_stenosis) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u0"
+                },
+                {
+                  "frame_id": "40374232:s2:f11",
+                  "source_atom_id": "further_adj_model_mi",
+                  "atom": "(: further_adj_model_mi (AdjustedFor further_adjusted_model prior_myocardial_infarction) (STV 1.0 1.0))",
+                  "source_unit_id": "40374232:s2:u1"
+                }
+              ],
+              "parsed_region": {
+                "estimate_words": "HR, 1.68",
+                "adjustment_words": "prior myocardial infarction",
+                "anchors": {
+                  "estimate": {
+                    "start": 1318,
+                    "end": 1326,
+                    "text": "HR, 1.68"
+                  },
+                  "adjustment": {
+                    "start": 1242,
+                    "end": 1269,
+                    "text": "prior myocardial infarction"
+                  }
+                },
+                "direct_covariates": [
+                  "prior_myocardial_infarction"
+                ],
+                "endpoint_label": "hf/cardiovascular death",
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 166,
+                    "end": 306,
+                    "text": "The role of lipoprotein(a) or oxidized phospholipid as a risk factor for incident heart failure (HF) or its complications remains uncertain."
+                  },
+                  {
+                    "start": 811,
+                    "end": 1157,
+                    "text": "In models adjusted for multiple HF risk factors, including severe coronary artery disease and aortic stenosis, individuals with lipoprotein(a) ≥150 nmol/L were at higher risk for progression to symptomatic HF (hazard ratio [HR], 1.90 [95% CI, 1.15-3.13]; P=0.01) or the composite of HF/cardiovascular death (HR, 1.71 [95% CI, 1.10-2.67]; P=0.02)."
+                  },
+                  {
+                    "start": 1158,
+                    "end": 1336,
+                    "text": "These results remained significant after further adjustment of the model to include prior myocardial infarction (HF: HR, 1.89, P=0.01; HF/cardiovascular death: HR, 1.68, P=0.02)."
+                  }
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "batch": "40374232:s3",
+        "accepted": 7,
+        "frames": 13,
+        "role_assignments": 26,
+        "readout": null
+      }
+    ]
+  },
+  "38697627": {
+    "capture_sha256": "6f7070f909f5500c85305d90296f8e768894694006773072af4187c99e6acd8f",
+    "batches": [
+      {
+        "batch": "1ef242c7:s1",
+        "accepted": 8,
+        "frames": 11,
+        "role_assignments": 20,
+        "readout": null
+      },
+      {
+        "batch": "1ef242c7:s2",
+        "accepted": 17,
+        "frames": 19,
+        "role_assignments": 45,
+        "readout": {
+          "version": 1,
+          "document_sha256": "953dec371b92319cae4efe920841a9e7b9879ffa2736b04385fdc67ccf8175c4",
+          "records": [
+            {
+              "type": "stage_estimate",
+              "owner": "ncd_adjusted_model",
+              "owner_entity": "1ef242c7:s2:e14",
+              "endpoint": "all_cause_mortality",
+              "exposure": "healthcare_avoidance",
+              "estimate": "1.20",
+              "covariates": [
+                "history_of_non_communicable_disease"
+              ],
+              "sources": [
+                {
+                  "frame_id": "1ef242c7:s2:f14",
+                  "source_atom_id": "hr_ncd_adjusted_model",
+                  "atom": "(: hr_ncd_adjusted_model (HazardRatio (Association healthcare_avoidance all_cause_mortality) ncd_adjusted_model (PointMass 1.20)) (STV 1.0 1.0))",
+                  "source_unit_id": "1ef242c7:s2:u0"
+                },
+                {
+                  "frame_id": "1ef242c7:s2:f16",
+                  "source_atom_id": "adjustment_ncd",
+                  "atom": "(: adjustment_ncd (AdjustedFor ncd_adjusted_model history_of_non_communicable_disease) (STV 1.0 1.0))",
+                  "source_unit_id": "1ef242c7:s2:u0"
+                }
+              ],
+              "parsed_region": {
+                "estimate_words": "HR 1.20",
+                "adjustment_words": "history of any non-communicable disease",
+                "anchors": {
+                  "estimate": {
+                    "start": 1470,
+                    "end": 1477,
+                    "text": "HR 1.20"
+                  },
+                  "adjustment": {
+                    "start": 1429,
+                    "end": 1468,
+                    "text": "history of any non-communicable disease"
+                  }
+                },
+                "direct_covariates": [
+                  "history_of_non_communicable_disease"
+                ],
+                "endpoint_label": "all cause mortality",
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 1221,
+                    "end": 1502,
+                    "text": "Those who avoided health care had an increased adjusted risk of all-cause mortality (hazard ratio [HR] 1.30, 95% confidence interval [CI] = 1.01 to 1.67), which remained nearly identical after adjustment for history of any non-communicable disease (HR 1.20, 95% CI = 0.93 to 1.54)."
+                  }
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "batch": "1ef242c7:s3",
+        "accepted": 15,
+        "frames": 23,
+        "role_assignments": 50,
+        "readout": {
+          "version": 1,
+          "document_sha256": "953dec371b92319cae4efe920841a9e7b9879ffa2736b04385fdc67ccf8175c4",
+          "records": [
+            {
+              "type": "stage_estimate",
+              "owner": "self_perceived_health_adjusted_model",
+              "owner_entity": "1ef242c7:s3:e2",
+              "endpoint": "all_cause_mortality",
+              "exposure": "healthcare_avoidance",
+              "estimate": "0.93",
+              "covariates": [
+                "self_perceived_mental_health_factor",
+                "self_perceived_physical_health_factor"
+              ],
+              "sources": [
+                {
+                  "frame_id": "1ef242c7:s3:f1",
+                  "source_atom_id": "self_health_model_hr",
+                  "atom": "(: self_health_model_hr (HazardRatio (Association healthcare_avoidance all_cause_mortality) self_perceived_health_adjusted_model (PointMass 0.93)) (STV 1.0 1.0))",
+                  "source_unit_id": "1ef242c7:s3:u0"
+                },
+                {
+                  "frame_id": "1ef242c7:s3:f3",
+                  "source_atom_id": "mental_health_adjustment",
+                  "atom": "(: mental_health_adjustment (AdjustedFor self_perceived_health_adjusted_model self_perceived_mental_health_factor) (STV 1.0 1.0))",
+                  "source_unit_id": "1ef242c7:s3:u0"
+                },
+                {
+                  "frame_id": "1ef242c7:s3:f4",
+                  "source_atom_id": "physical_health_adjustment",
+                  "atom": "(: physical_health_adjustment (AdjustedFor self_perceived_health_adjusted_model self_perceived_physical_health_factor) (STV 1.0 1.0))",
+                  "source_unit_id": "1ef242c7:s3:u0"
+                }
+              ],
+              "parsed_region": {
+                "estimate_words": "HR 0.93",
+                "adjustment_words": "mental and physical self-perceived health factors",
+                "anchors": {
+                  "estimate": {
+                    "start": 1623,
+                    "end": 1630,
+                    "text": "HR 0.93"
+                  },
+                  "adjustment": {
+                    "start": 1572,
+                    "end": 1621,
+                    "text": "mental and physical self-perceived health factors"
+                  }
+                },
+                "direct_covariates": [
+                  "self_perceived_mental_health_factor",
+                  "self_perceived_physical_health_factor"
+                ],
+                "endpoint_label": "all cause mortality",
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 1221,
+                    "end": 1502,
+                    "text": "Those who avoided health care had an increased adjusted risk of all-cause mortality (hazard ratio [HR] 1.30, 95% confidence interval [CI] = 1.01 to 1.67), which remained nearly identical after adjustment for history of any non-communicable disease (HR 1.20, 95% CI = 0.93 to 1.54)."
+                  },
+                  {
+                    "start": 1503,
+                    "end": 1655,
+                    "text": "However, this association attenuated after additional adjustment for mental and physical self-perceived health factors (HR 0.93, 95% CI = 0.71 to 1.20)."
+                  }
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    ]
+  },
+  "41032231_opt_in": {
+    "capture_sha256": "6bd619a5b2564b7a0fdd24aec5711a0fd83c9a77c450e09fde06ddb43939cdb7",
+    "batches": [
+      {
+        "batch": "28edad0a:s1",
+        "accepted": 9,
+        "frames": 15,
+        "role_assignments": 27,
+        "readout": null
+      },
+      {
+        "batch": "28edad0a:s2",
+        "accepted": 11,
+        "frames": 14,
+        "role_assignments": 31,
+        "readout": {
+          "version": 1,
+          "document_sha256": "fccd47477946f314634fdb63ac955c4bce5085cd42d400423be0ae603de1f3ab",
+          "records": [
+            {
+              "type": "family_adjustment",
+              "owner": "poisson_and_linear_regression_model",
+              "owner_entity": "28edad0a:s2:e1",
+              "members": [
+                "linear_regression_model",
+                "poisson_regression_model"
+              ],
+              "covariate": "demographic",
+              "parsed_region": {
+                "owner_words": "Poisson and linear regression models",
+                "member_words": "Poisson and linear regression models",
+                "adjustment_words": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use",
+                "anchors": {
+                  "owner": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "members": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "adjustment": {
+                    "start": 576,
+                    "end": 651,
+                    "text": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use"
+                  }
+                },
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 493,
+                    "end": 652,
+                    "text": "Associations were examined using Poisson and linear regression models adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use."
+                  }
+                ]
+              },
+              "sources": [
+                {
+                  "frame_id": "28edad0a:s2:f3",
+                  "source_atom_id": "adj_demographic",
+                  "atom": "(: adj_demographic (AdjustedFor poisson_and_linear_regression_model demographic) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f1",
+                  "source_atom_id": "fam_poisson",
+                  "atom": "(: fam_poisson (ModelFamilyMember poisson_and_linear_regression_model poisson_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f2",
+                  "source_atom_id": "fam_linear",
+                  "atom": "(: fam_linear (ModelFamilyMember poisson_and_linear_regression_model linear_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                }
+              ]
+            },
+            {
+              "type": "family_adjustment",
+              "owner": "poisson_and_linear_regression_model",
+              "owner_entity": "28edad0a:s2:e1",
+              "members": [
+                "linear_regression_model",
+                "poisson_regression_model"
+              ],
+              "covariate": "lifestyle_factor",
+              "parsed_region": {
+                "owner_words": "Poisson and linear regression models",
+                "member_words": "Poisson and linear regression models",
+                "adjustment_words": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use",
+                "anchors": {
+                  "owner": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "members": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "adjustment": {
+                    "start": 576,
+                    "end": 651,
+                    "text": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use"
+                  }
+                },
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 493,
+                    "end": 652,
+                    "text": "Associations were examined using Poisson and linear regression models adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use."
+                  }
+                ]
+              },
+              "sources": [
+                {
+                  "frame_id": "28edad0a:s2:f4",
+                  "source_atom_id": "adj_lifestyle",
+                  "atom": "(: adj_lifestyle (AdjustedFor poisson_and_linear_regression_model lifestyle_factor) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f1",
+                  "source_atom_id": "fam_poisson",
+                  "atom": "(: fam_poisson (ModelFamilyMember poisson_and_linear_regression_model poisson_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f2",
+                  "source_atom_id": "fam_linear",
+                  "atom": "(: fam_linear (ModelFamilyMember poisson_and_linear_regression_model linear_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                }
+              ]
+            },
+            {
+              "type": "family_adjustment",
+              "owner": "poisson_and_linear_regression_model",
+              "owner_entity": "28edad0a:s2:e1",
+              "members": [
+                "linear_regression_model",
+                "poisson_regression_model"
+              ],
+              "covariate": "metabolic_syndrome",
+              "parsed_region": {
+                "owner_words": "Poisson and linear regression models",
+                "member_words": "Poisson and linear regression models",
+                "adjustment_words": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use",
+                "anchors": {
+                  "owner": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "members": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "adjustment": {
+                    "start": 576,
+                    "end": 651,
+                    "text": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use"
+                  }
+                },
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 493,
+                    "end": 652,
+                    "text": "Associations were examined using Poisson and linear regression models adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use."
+                  }
+                ]
+              },
+              "sources": [
+                {
+                  "frame_id": "28edad0a:s2:f5",
+                  "source_atom_id": "adj_metabolic_syndrome",
+                  "atom": "(: adj_metabolic_syndrome (AdjustedFor poisson_and_linear_regression_model metabolic_syndrome) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f1",
+                  "source_atom_id": "fam_poisson",
+                  "atom": "(: fam_poisson (ModelFamilyMember poisson_and_linear_regression_model poisson_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f2",
+                  "source_atom_id": "fam_linear",
+                  "atom": "(: fam_linear (ModelFamilyMember poisson_and_linear_regression_model linear_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                }
+              ]
+            },
+            {
+              "type": "family_adjustment",
+              "owner": "poisson_and_linear_regression_model",
+              "owner_entity": "28edad0a:s2:e1",
+              "members": [
+                "linear_regression_model",
+                "poisson_regression_model"
+              ],
+              "covariate": "antidepressant_use",
+              "parsed_region": {
+                "owner_words": "Poisson and linear regression models",
+                "member_words": "Poisson and linear regression models",
+                "adjustment_words": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use",
+                "anchors": {
+                  "owner": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "members": {
+                    "start": 526,
+                    "end": 562,
+                    "text": "Poisson and linear regression models"
+                  },
+                  "adjustment": {
+                    "start": 576,
+                    "end": 651,
+                    "text": "demographics, lifestyle factors, metabolic syndrome, and antidepressant use"
+                  }
+                },
+                "status": "supported",
+                "spans": [
+                  {
+                    "start": 493,
+                    "end": 652,
+                    "text": "Associations were examined using Poisson and linear regression models adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use."
+                  }
+                ]
+              },
+              "sources": [
+                {
+                  "frame_id": "28edad0a:s2:f6",
+                  "source_atom_id": "adj_antidepressant_use",
+                  "atom": "(: adj_antidepressant_use (AdjustedFor poisson_and_linear_regression_model antidepressant_use) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f1",
+                  "source_atom_id": "fam_poisson",
+                  "atom": "(: fam_poisson (ModelFamilyMember poisson_and_linear_regression_model poisson_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                },
+                {
+                  "frame_id": "28edad0a:s2:f2",
+                  "source_atom_id": "fam_linear",
+                  "atom": "(: fam_linear (ModelFamilyMember poisson_and_linear_regression_model linear_regression_model) (STV 1.0 1.0))",
+                  "source_unit_id": "28edad0a:s2:u0"
+                }
+              ]
+            }
+          ],
+          "unresolved": []
+        }
+      },
+      {
+        "batch": "28edad0a:s3",
+        "accepted": 13,
+        "frames": 15,
+        "role_assignments": 29,
+        "readout": null
+      },
+      {
+        "batch": "28edad0a:s4",
+        "accepted": 12,
+        "frames": 15,
+        "role_assignments": 26,
+        "readout": null
+      }
+    ]
+  },
+  "regression_checks": {
+    "41322081": {
+      "removed_evidence": "Moderation was evaluated by comparing odds ratios from models using uncentered versus centered interaction terms.",
+      "missing_bindings": 3,
+      "supported_bindings": 0,
+      "kind": "constructed evidence-deletion control",
+      "old_selector_supported": 0,
+      "old_selector_missing": 3
+    },
+    "41032231": {
+      "removed_evidence": "Associations were examined using Poisson and linear regression models adjusted for demographics, lifestyle factors, metabolic syndrome, and antidepressant use.",
+      "missing_bindings": 4,
+      "supported_bindings": 0,
+      "kind": "constructed evidence-deletion control",
+      "old_selector_supported": 4,
+      "old_selector_missing": 0
+    },
+    "38860394": {
+      "removed_evidence": "In models adjusted for multiple HF risk factors, including severe coronary artery disease and aortic stenosis, individuals with lipoprotein(a) ≥150 nmol/L were at higher risk for progression to symptomatic HF (hazard ratio [HR], 1.90 [95% CI, 1.15-3.13]; P=0.01) or the composite of HF/cardiovascular death (HR, 1.71 [95% CI, 1.10-2.67]; P=0.02).",
+      "missing_bindings": 4,
+      "supported_bindings": 0,
+      "kind": "constructed evidence-deletion control",
+      "old_selector_supported": 0,
+      "old_selector_missing": 4
+    },
+    "38697627": {
+      "removed_evidence": "Those who avoided health care had an increased adjusted risk of all-cause mortality (hazard ratio [HR] 1.30, 95% confidence interval [CI] = 1.01 to 1.67), which remained nearly identical after adjustment for history of any non-communicable disease (HR 1.20, 95% CI = 0.93 to 1.54).",
+      "missing_bindings": 2,
+      "supported_bindings": 0,
+      "kind": "constructed evidence-deletion control",
+      "old_selector_supported": 0,
+      "old_selector_missing": 2
+    }
+  }
+}

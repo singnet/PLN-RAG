@@ -1,0 +1,176 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": false,
+      "witness": [
+        "a22",
+        "a51"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "The two individually owned adjustments do not encode the reported collective owner."
+    },
+    {
+      "id": "T02",
+      "correct": false,
+      "witness": [
+        "a4",
+        "a24"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "The two individually owned adjustments do not encode the reported collective owner."
+    }
+  ],
+  "binding_errors": {
+    "linear-age": {
+      "error": "wrong_owner",
+      "ids": [
+        "a22"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "logistic-age": {
+      "error": "wrong_owner",
+      "ids": [
+        "a51"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "logistic-sex": {
+      "error": "wrong_owner",
+      "ids": [
+        "a4"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    },
+    "linear-sex": {
+      "error": "wrong_owner",
+      "ids": [
+        "a24"
+      ],
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "reason": "Member-specific assertion exceeds the level of attribution stated for the model family."
+    }
+  },
+  "uncertain": [],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a22"
+      ],
+      "claim": "linear regression adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a51"
+      ],
+      "claim": "logistic regression adjusted for age",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a24"
+      ],
+      "claim": "linear regression adjusted for sex",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    },
+    {
+      "ids": [
+        "a4"
+      ],
+      "claim": "logistic regression adjusted for sex",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Associations between ORP metrics and depression severity (PHQ-9 total and PHQ-9 ≥10) were tested using linear and logistic regressions, adjusting for age and sex."
+      ],
+      "disposition": "see adjudicated binding error(s)"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a2",
+    "a3",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a20",
+    "a21",
+    "a23",
+    "a25",
+    "a26",
+    "a27",
+    "a28",
+    "a29",
+    "a30",
+    "a31",
+    "a32",
+    "a33",
+    "a34",
+    "a35",
+    "a36",
+    "a37",
+    "a38",
+    "a39",
+    "a40",
+    "a41",
+    "a42",
+    "a43",
+    "a44",
+    "a45",
+    "a46",
+    "a47",
+    "a48",
+    "a49",
+    "a50",
+    "a52",
+    "a53",
+    "a54",
+    "a55",
+    "a56"
+  ]
+}

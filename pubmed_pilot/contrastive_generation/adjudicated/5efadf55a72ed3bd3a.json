@@ -1,0 +1,296 @@
+{
+  "targets": [
+    {
+      "id": "T01",
+      "correct": false,
+      "witness": [
+        "a35",
+        "a5",
+        "a10"
+      ],
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "reason": "Study-level method facts name the two techniques. Their owner is disconnected from the regression_analysis entity bearing the covariates."
+    },
+    {
+      "id": "T02",
+      "correct": false,
+      "witness": [
+        "a48",
+        "a5",
+        "a10"
+      ],
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "reason": "Study-level method facts name the two techniques. Their owner is disconnected from the regression_analysis entity bearing the covariates."
+    },
+    {
+      "id": "T03",
+      "correct": false,
+      "witness": [
+        "a33",
+        "a5",
+        "a10"
+      ],
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "reason": "Study-level method facts name the two techniques. Their owner is disconnected from the regression_analysis entity bearing the covariates."
+    }
+  ],
+  "binding_errors": {},
+  "uncertain": [
+    "The broad regression_analysis assignment is compatible with the passage but does not itself establish which model family it denotes."
+  ],
+  "notes": [],
+  "assertions": [
+    {
+      "ids": [
+        "a35"
+      ],
+      "claim": "regression analysis adjusted for age in the resilience-distress/PGD association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a48"
+      ],
+      "claim": "regression analysis adjusted for sex in the resilience-distress/PGD association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a33"
+      ],
+      "claim": "regression analysis adjusted for time since death in the resilience-distress/PGD association",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a26"
+      ],
+      "claim": "resilience-psychological distress analysis was adjusted",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a18"
+      ],
+      "claim": "resilience-prolonged grief disorder analysis was adjusted",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Regression analysis (linear and logistic) was used to identify factors associated with resilience, and the association of resilience with psychological distress and prolonged grief disorder (adjusted for age, sex, and time since death)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a4"
+      ],
+      "claim": "adjusted OR for resilience and psychological distress is 0.83",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Higher resilience was associated with lower likelihood to report psychological distress (adjusted OR = 0.83, 95% CI: 0.74, 0.93, p = 0.002)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a53"
+      ],
+      "claim": "95% CI for resilience-distress adjusted OR is 0.74 to 0.93",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Higher resilience was associated with lower likelihood to report psychological distress (adjusted OR = 0.83, 95% CI: 0.74, 0.93, p = 0.002)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a46"
+      ],
+      "claim": "p-value for resilience-distress adjusted association is 0.002",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Higher resilience was associated with lower likelihood to report psychological distress (adjusted OR = 0.83, 95% CI: 0.74, 0.93, p = 0.002)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a56"
+      ],
+      "claim": "adjusted OR for resilience and prolonged grief disorder is 0.73",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "prolonged grief disorder (adjusted OR = 0.73, 95% CI: 0.58, 0.92, p = 0.008)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a32"
+      ],
+      "claim": "95% CI for resilience-PGD adjusted OR is 0.58 to 0.92",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "prolonged grief disorder (adjusted OR = 0.73, 95% CI: 0.58, 0.92, p = 0.008)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a45"
+      ],
+      "claim": "p-value for resilience-PGD adjusted association is 0.008",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "prolonged grief disorder (adjusted OR = 0.73, 95% CI: 0.58, 0.92, p = 0.008)"
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a50"
+      ],
+      "claim": "poverty determinant analysis was adjusted",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "High risk of poverty was the only significant determinant of lower resilience (adjusted β = -7.37, 95% CI: -11.21, -3.54; p < 0.001)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a17"
+      ],
+      "claim": "adjusted beta for high poverty risk on lower resilience is -7.37",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "High risk of poverty was the only significant determinant of lower resilience (adjusted β = -7.37, 95% CI: -11.21, -3.54; p < 0.001)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a12"
+      ],
+      "claim": "95% CI for poverty determinant adjusted beta is -11.21 to -3.54",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "High risk of poverty was the only significant determinant of lower resilience (adjusted β = -7.37, 95% CI: -11.21, -3.54; p < 0.001)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a8"
+      ],
+      "claim": "poverty determinant p-value is below 0.001",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "High risk of poverty was the only significant determinant of lower resilience (adjusted β = -7.37, 95% CI: -11.21, -3.54; p < 0.001)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a3"
+      ],
+      "claim": "high risk of poverty was the only significant determinant of lower resilience",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "High risk of poverty was the only significant determinant of lower resilience (adjusted β = -7.37, 95% CI: -11.21, -3.54; p < 0.001)."
+      ],
+      "disposition": "initial assessment"
+    },
+    {
+      "ids": [
+        "a49"
+      ],
+      "claim": "adjusted analyses confirmed higher resilience in bereaved parents than CCS parents",
+      "status": "supported",
+      "error": "none",
+      "quotes": [
+        "Bereaved parents reported higher resilience scores than CCS parents (crude mean: 29.8 vs. 27.9; p = 0.005), with adjusted analyses confirming this finding."
+      ],
+      "disposition": "initial assessment"
+    }
+  ],
+  "off_topic": [
+    "a1",
+    "a2",
+    "a5",
+    "a6",
+    "a7",
+    "a9",
+    "a10",
+    "a11",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a19",
+    "a20",
+    "a21",
+    "a22",
+    "a23",
+    "a24",
+    "a25",
+    "a27",
+    "a28",
+    "a29",
+    "a30",
+    "a31",
+    "a34",
+    "a36",
+    "a37",
+    "a38",
+    "a39",
+    "a40",
+    "a41",
+    "a42",
+    "a43",
+    "a44",
+    "a47",
+    "a51",
+    "a52",
+    "a54",
+    "a55",
+    "a57"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checker": {
+    "provider_responses": 23,
+    "usd": "0.202631266"
+  },
+  "owners": {
+    "provider_responses": 17,
+    "usd": "0.144028876"
+  },
+  "compare": {
+    "provider_responses": 23,
+    "usd": "0.396113901"
+  }
+}
