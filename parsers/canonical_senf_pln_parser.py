@@ -245,6 +245,16 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 "analysis_source. Do not invent a model, distribute a paper-wide adjustment, "
                 "or treat a measured variable, stratifier or matching factor as an adjustment."
             )
+        if (not is_query and get_settings().senf_collective_model_hints
+                and any(re.search(r"\b(?:and|or)\b[^.;:]{1,60}\bmodels\b", sentence, re.I)
+                        and _ADJUSTMENT_CUE.search(sentence) for sentence in sentences)):
+            hints.append(
+                "; For explicitly coordinated model names with one shared adjustment list, "
+                "use one collective owner symbol preserving both names and their conjunction. "
+                "Emit (AdjustedFor collective_owner covariate) and "
+                "(ModelFamilyMember collective_owner named_model) for each named model. "
+                "Do not distribute the shared adjustment to individual models."
+            )
         return sentences, hints
 
     def __init__(self):

@@ -1069,3 +1069,22 @@ def test_document_scope_hint_requires_local_adjustment_and_a_documented_contrast
     assert parser.context_for_document_batch("This study adjusted for age.", batch, context) == context
     assert parser.context_for_document_batch(doc, batch, context)[-1].startswith("; This document")
     assert context == ["existing context"]
+
+
+def test_collective_generation_hint_is_opt_in_and_ingest_only(monkeypatch):
+    from config import get_settings
+    from parsers.canonical_senf_pln_parser import CanonicalSENFPLNParser
+    parser = object.__new__(CanonicalSENFPLNParser)
+
+    family = "Associations were examined using Poisson and linear regression models adjusted for age."
+
+    def hinted(text, query=False):
+        _, hints = parser._build_parser_inputs_batch([text], [], query, [])
+        return any("ModelFamilyMember" in h for h in hints)
+
+    monkeypatch.setattr(get_settings(), "senf_collective_model_hints", False)
+    assert not hinted(family)
+    monkeypatch.setattr(get_settings(), "senf_collective_model_hints", True)
+    assert hinted(family)
+    assert not hinted(family, query=True)
+    assert not hinted("The regression was adjusted for age.")

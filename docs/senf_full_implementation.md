@@ -1,5 +1,50 @@
 # SENF Full Implementation Map
 
+## PubMed pilot release
+
+The selected NSDT configuration uses the inherited canonical DSPy program (`data/simba_canonical_pln.json`, SHA-256 `98453b8d866ff0158c7850df7ebc30c733537d19a4b4558d3e85ef9e7047754e`), ordinary SENF frames with sentence evidence, and beam TransWeave. Select `PARSER=canonical_senf_pln` for SENF ingestion. The application's general parser default is `canonical_pln`. The pilot used `openrouter/moonshotai/kimi-k3`, four text units per batch and a 2,000-character cap. The two extraction hints default to false. Some frozen comparisons deliberately enabled the analysis hint for both arms.
+
+| Option | Effect |
+|---|---|
+| `SENF_ROLE_REGISTRY=baseline` | Inherited default role dictionary. Unmapped signatures use positional roles. |
+| `comparison_v1` | Experimental named roles for GreaterThan/2 and HigherAverageESS/3. |
+| `pubmed_count_base` | Adds AdjustedFor/2 and SampleSize/2 to the inherited roles. |
+| `pubmed_count_expanded` | Extends the count base with EligibleCount, IncludedCount, GroupSize, SampleSizeDist, ParticipantCount and SelectedParticipantCount, each at arity two. |
+| `SENF_ANALYSIS_SCOPE_HINTS=true` | Enables the model-ownership cues at revision `80191c1`. Inspect source scope and class membership before using a claim. |
+| `SENF_COLLECTIVE_MODEL_HINTS=true` | Enables the frozen ingest-only cue for coordinated model families. Live validation of this separate hint was limited to an inspected example. |
+
+Count and adjustment citation repairs run in the extractor independently of role names. Four inspected count links cover 768 study subjects, 94 patients, 41 FS-LASIK eyes and 53 SMILE eyes. The two subgroup counts of 384 were absent from extraction. Positional claims can already be source-faithful. New role names earn representation coverage separately from a new claim or proof. The owner checker remains an offline audit tool.
+
+The six-paper validation recovered 15/21 source targets and 15/16 targets recoverable from the accepted facts with either readout. Five misses originated in extraction and one in the supporting passage. The owner-first checker passed one of six unseen exact-attribution pairs versus three for its predecessor. On the five-paper prompt comparison the inherited program recovered 50/58 bindings, the revised examples 49/58. The stroke rehearsal exercise produced identical text in both representations and established an integration control. These results give no basis for promoting the deferred readout, changing the generation default, or claiming a learner advantage.
+
+### Revisions and evidence
+
+The comparison base is `4aa9fb779c53c057f2a39f060c848b2f207cc5a6` on `senf-full-transweave`. The selected implementation descends from the PubMed decoder and comparison roles at `651e89e10bdc71e16deef5f817c6dc9128a8d19f`, count repair at `f4afdadc9463675efde3938dbf359c3bc0fe0321`, and scope/link repair at `80191c18702a44341848a002995c539e53bfe384`.
+
+| Published branch | Contents |
+|---|---|
+| `nsdt/senf-pubmed-final` | Selected runtime, compact inspected count fixture, and read-only replay tools. |
+| `nsdt/senf-adjustment-membership` at `68696012b77a937d742480bdc070a94ac0701fed` | Deferred revision of the opt-in membership and scope hint. |
+| `nsdt/senf-readout-frozen` at `2e276562755ec4767f2932e628f40ad0673d5599` | Exact seven implementation/test files pinned by the deterministic readout freeze, including its collective extraction option. |
+| `nsdt/senf-pilot-evidence` at `20baf76db5335a58eb09bdb7403d84488fe64513` | Original proposals, frozen optional DSPy programs, offline checkers and prompts, study tables, judgments and pilot reports. Start at `pubmed_pilot/ARCHIVE.md`. |
+
+Full external fixtures live in the original research workspace's `pubmed_pilot/`. The evidence branch retains a curated subset under the same paths. The original run directories, raw provider responses, blinding packets and model checkpoints are external to the runtime release. Capture hashes identify the historical artifacts even when the original extractor omitted a frame.
+
+### Verify from a checkout
+
+From the checkout root, use the pilot runtime with Python, DSPy, Pydantic and the repository's pinned PeTTa/PeTTaChainer dependencies installed. The recorded local Docker image ID is `sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa`. Mount the checkout at `/app` and use `/app` as the working directory. For the extended commands, mount the complete external pilot directory read-only at `/pilot`. The test suite uses local fixtures and an offline placeholder key.
+
+```sh
+export OPENAI_API_KEY=offline PYTHONDONTWRITEBYTECODE=1
+python3 -m pytest -q -p no:cacheprovider tests
+python3 scripts/replay_senf_pubmed.py
+python3 scripts/replay_senf_pubmed.py --pilot /pilot
+python3 scripts/verify_senf_pilot_seals.py /pilot
+SENF_ROLE_REGISTRY=pubmed_count_expanded python3 scripts/replay_senf_readout.py /pilot
+```
+
+The count replay verifies the original atoms, frame contents and roles across 95 frames, then checks the four repaired citations against their reviewed passages. The six-paper replay prepares and revalidates the original records under the registry used for that capture. To test both real retrieval APIs, repeat the last command with `--qdrant` and set `QDRANT_URL` to a reachable Qdrant service. It creates and removes unique temporary collections with fixed vectors. The offline replays require no live generation, paid requests or Ollama embeddings.
+
 ## Scope
 
 This document maps the practical, finite SENF and TransWeave work proposed in

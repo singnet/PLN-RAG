@@ -1,0 +1,190 @@
+{
+  "review_sha256": "02b5d9455cd19dba659c2f98d964e8af236d79df234fb9a5693ac55de38a7b57",
+  "batches": [
+    {
+      "pmid": "33586840",
+      "source": "count_provenance/capture/33586840/8add0a7b22b445409fbc912df52ee892/ingest.json",
+      "input_sha256": "bac39915e0ac7e2f15e833864a12f7c7f3155a8968f5de2a5d23efa7409d7f19",
+      "sentence_id": "b94a4fca:s1",
+      "text": "OBJECTIVES: Ergonomic hazards account for a substantial proportion of work-related diseases and injuries among hairdressers. Awkward posture during work, repetitive movements, prolonged standing, and long working periods to carry out work activities cause mechanical load on the joints and work-related musculoskeletal disorders (WMSDs). This study investigated the musculoskeletal problems among urban hairdressers and associated risk factors. METHODS: This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India. Univariate statistical analysis was carried out along with 95% confidence interval for effect estimates.",
+      "source_atoms": [
+        "(: hazard_account_rule (Implication (Premises (ExposedTo $w ergonomic_hazard)) (Conclusions (RiskOf $w work_related_disease))) (STV 0.9 0.8))",
+        "(: hazard_injury_rule (Implication (Premises (ExposedTo $w ergonomic_hazard)) (Conclusions (RiskOf $w work_related_injury))) (STV 0.9 0.8))",
+        "(: posture_load_rule (Implication (Premises (HasRiskFactor $w awkward_posture)) (Conclusions (HasMechanicalLoadOn $w joint))) (STV 0.9 0.8))",
+        "(: load_wmsd_rule (Implication (Premises (HasMechanicalLoadOn $w joint)) (Conclusions (Develops $w wmsds))) (STV 0.9 0.8))",
+        "(: movement_wmsd_rule (Implication (Premises (HasRiskFactor $w repetitive_movement)) (Conclusions (Develops $w wmsds))) (STV 0.9 0.8))",
+        "(: standing_wmsd_rule (Implication (Premises (HasRiskFactor $w prolonged_standing)) (Conclusions (Develops $w wmsds))) (STV 0.9 0.8))",
+        "(: hour_wmsd_rule (Implication (Premises (HasRiskFactor $w long_working_period)) (Conclusions (Develops $w wmsds))) (STV 0.9 0.8))",
+        "(: study_investigate (Investigates study_1 wmsd_prevalence_among_hairdresser) (STV 1.0 1.0))",
+        "(: study_location (ConductedIn study_1 india_metropolis) (STV 1.0 1.0))",
+        "(: study_subject_count (StudySubjectCount study_1 768) (STV 1.0 1.0))",
+        "(: study_method (UsesAnalysis study_1 univariate_statistical_analysis) (STV 1.0 1.0))"
+      ],
+      "frame_count": 18,
+      "checks": [
+        {
+          "frame_id": "b94a4fca:s1:f16",
+          "span": {
+            "start": 445,
+            "end": 621
+          },
+          "unit_id": "b94a4fca:s1:u3",
+          "quote": "METHODS: This study investigates the prevalence of WMSDs among 768 study subjects (384 hairdressers and control subjects each) from Ahmedabad and New Delhi metropolis in India."
+        }
+      ],
+      "preserved_payload_sha256": "408fc8132f264941f56bc472a4f1bd6911f956f2c04c3aa4317532378cf47380"
+    },
+    {
+      "pmid": "33586840",
+      "source": "count_provenance/capture/33586840/8add0a7b22b445409fbc912df52ee892/ingest.json",
+      "input_sha256": "bac39915e0ac7e2f15e833864a12f7c7f3155a8968f5de2a5d23efa7409d7f19",
+      "sentence_id": "b94a4fca:s2",
+      "text": "RESULTS: Findings reveal that the nearly half of the hairdressers suffered from knee and foot pain (49.5%), followed by lower back pain (39.8%) and upper back pain (38.8%). The neck pain and shoulder pain were reported by more than 25% hairdressers. The odds of developing neck pain (OR = 2.04; 95% CI 1.37-3.06) and shoulder pain (OR = 1.85; 95% CI 1.25-2.73) were significantly higher than control. The female hairdressers were more likely to experience work-related musculoskeletal disorder (OR = 2.63; 95% CI 1.18-5.86) than male counterparts.",
+      "source_atoms": [
+        "(: knee_foot_pain_prevalence (SuffersFrom hairdresser knee_and_foot_pain) (STV 0.495 0.9))",
+        "(: lower_back_pain_prevalence (SuffersFrom hairdresser lower_back_pain) (STV 0.398 0.9))",
+        "(: upper_back_pain_prevalence (SuffersFrom hairdresser upper_back_pain) (STV 0.388 0.9))",
+        "(: neck_pain_prevalence (SuffersFrom hairdresser neck_pain) (STV 0.3 0.6))",
+        "(: shoulder_pain_prevalence (SuffersFrom hairdresser shoulder_pain) (STV 0.3 0.6))",
+        "(: hairdresser_neck_pain_risk (RiskOf hairdresser neck_pain) (STV 0.9 0.8))",
+        "(: hairdresser_shoulder_pain_risk (RiskOf hairdresser shoulder_pain) (STV 0.9 0.8))",
+        "(: female_hairdresser_wmsd (Develops female_hairdresser wmsds) (STV 0.72 0.8))"
+      ],
+      "frame_count": 8,
+      "checks": [],
+      "preserved_payload_sha256": "aeb10a4e086f794308f51f436a958d1af86e0a958b1fba6ab651cfa5d449f3c4"
+    },
+    {
+      "pmid": "33586840",
+      "source": "count_provenance/capture/33586840/8add0a7b22b445409fbc912df52ee892/ingest.json",
+      "input_sha256": "bac39915e0ac7e2f15e833864a12f7c7f3155a8968f5de2a5d23efa7409d7f19",
+      "sentence_id": "b94a4fca:s3",
+      "text": "Hairdressers within the age of 18-35 years had significantly higher occurrence of musculoskeletal disorders with longer duration of working hours at the workplace. Longer daily work hours (>12 hours) posed significantly higher risk (OR = 2.47; 95% CI 1.39-4.38) of experiencing MSD for hairdressers. CONCLUSION: A very large proportion of hairdressers suffered with work-related musculoskeletal disorders. The long daily working hours and gender of the hairdresser are associated with increased risk of developing WMSDs.",
+      "source_atoms": [
+        "(: long_hour_risk_factor (HasRiskFactor hairdressers long_working_period) (STV 0.95 0.9))",
+        "(: young_age_group (IsA hairdressers age_group_18_35) (STV 0.8 0.7))",
+        "(: hairdresser_wmsd_conclusion (SuffersFrom hairdressers wmsds) (STV 0.7 0.7))",
+        "(: female_gender_risk_factor (HasRiskFactor female_hairdresser female_gender) (STV 0.9 0.8))",
+        "(: gender_wmsd_rule (Implication (Premises (HasRiskFactor $w female_gender)) (Conclusions (Develops $w wmsds))) (STV 0.9 0.8))"
+      ],
+      "frame_count": 6,
+      "checks": [],
+      "preserved_payload_sha256": "fe2f6bff7e26bc23a72f795aa5c4ed099247465770d8e3b00beeddb9e35a3107"
+    },
+    {
+      "pmid": "35382779",
+      "source": "count_provenance/capture/35382779/5ce84a0170a94267a2d4e58538e19c07/ingest.json",
+      "input_sha256": "dad8bb97ba2c36df3a0492d19a645355724951adf6438b2033a25b7f4cf49ccf",
+      "sentence_id": "ad560bba:s1",
+      "text": "BACKGROUND: The purpose of this study was to compare the astigmatic correction by vector analysis in patients with high myopic astigmatism after femtosecond laser-assisted laser in situ keratomileusis (FS-LASIK) with cyclotorsion compensation or small-incision lenticule extraction (SMILE) with stringent head positioning. SETTING: Beijing Aier-Intech Eye Hospital, Beijing, China. DESIGN: A retrospective case series. METHODS: Patients who had correction of myopic astigmatism of 2 diopters (D) or more treated with either FS-LASIK with cyclotorsion compensation or SMILE with stringent head positioning were included.",
+      "source_atoms": [
+        "(: study_fact (IsA this_study study) (STV 1.0 1.0))",
+        "(: purpose_fact (HasPurpose this_study compare_astigmatic_correction) (STV 1.0 1.0))",
+        "(: compare_proc1 (ComparedProcedure this_study fs_lasik_cyclotorsion_compensation) (STV 1.0 1.0))",
+        "(: compare_proc2 (ComparedProcedure this_study smile_stringent_head_positioning) (STV 1.0 1.0))",
+        "(: analysis_fact (AnalysisMethod this_study vector_analysis) (STV 1.0 1.0))",
+        "(: population_fact (StudyPopulation this_study high_myopic_astigmatism_patient) (STV 1.0 1.0))",
+        "(: setting_fact (Setting this_study beijing_aier_intech_eye_hospital) (STV 1.0 1.0))",
+        "(: hospital_fact (IsA beijing_aier_intech_eye_hospital eye_hospital) (STV 1.0 1.0))",
+        "(: location_fact (LocatedIn beijing_aier_intech_eye_hospital beijing_china) (STV 1.0 1.0))",
+        "(: design_fact (IsA this_study retrospective_case_series) (STV 1.0 1.0))",
+        "(: inclusion_rule_fs_lasik (Implication (Premises (HasMyopicAstigmatismAtLeast $p 2.0) (TreatedWith $p fs_lasik_cyclotorsion_compensation)) (Conclusions (IncludedIn $p this_study))) (STV 1.0 1.0))",
+        "(: inclusion_rule_smile (Implication (Premises (HasMyopicAstigmatismAtLeast $p 2.0) (TreatedWith $p smile_stringent_head_positioning)) (Conclusions (IncludedIn $p this_study))) (STV 1.0 1.0))"
+      ],
+      "frame_count": 16,
+      "checks": [],
+      "preserved_payload_sha256": "ff9fbd5415a4fc2152f69f3dcecba8a28a2bbf50c9420c5b4471c0ff3640bb52"
+    },
+    {
+      "pmid": "35382779",
+      "source": "count_provenance/capture/35382779/5ce84a0170a94267a2d4e58538e19c07/ingest.json",
+      "input_sha256": "dad8bb97ba2c36df3a0492d19a645355724951adf6438b2033a25b7f4cf49ccf",
+      "sentence_id": "ad560bba:s2",
+      "text": "The results of vision and refraction were analyzed and compared between groups with the right eye. RESULTS: The study enrolled 94 patients (41eyes in an FS-LASIK with compensation of cyclotorsion group and 53 eyes in a SMILE with stringent head positioning control group. The mean preoperative manifest cylinder was -2.65 ± 0.77D in the FS-LASIK group and 2.51 ± 0.56D in the SMILE group (P = 0.302). At 12 months, there was no significant between-group difference in uncorrected distance visual acuity (UDVA, P = 0.274) and postoperative spherical equivalent (SEQ) (P = 0.107).",
+      "source_atoms": [
+        "(: vision_analyzed (AnalyzedOutcome this_study vision) (STV 1.0 1.0))",
+        "(: refraction_analyzed (AnalyzedOutcome this_study refraction) (STV 1.0 1.0))",
+        "(: compared_right_eye (ComparedBetweenGroups this_study right_eye) (STV 1.0 1.0))",
+        "(: fs_group_proc (GroupProcedure fs_lasik_group fs_lasik_cyclotorsion_compensation) (STV 1.0 1.0))",
+        "(: smile_group_proc (GroupProcedure smile_group smile_stringent_head_positioning) (STV 1.0 1.0))",
+        "(: enrolled_patient (EnrolledPatientCount this_study (PointMass 94.0)) (STV 1.0 1.0))",
+        "(: fs_lasik_eye (EnrolledEyeCount fs_lasik_group (PointMass 41.0)) (STV 1.0 1.0))",
+        "(: smile_eye (EnrolledEyeCount smile_group (PointMass 53.0)) (STV 1.0 1.0))",
+        "(: fs_preop_cyl (MeanPreopManifestCylinderDist fs_lasik_group (ParticleFromNormal -2.65 0.77)) (STV 1.0 1.0))",
+        "(: smile_preop_cyl (MeanPreopManifestCylinderDist smile_group (ParticleFromNormal 2.51 0.56)) (STV 1.0 1.0))",
+        "(: preop_cyl_pvalue (PValue this_study preop_manifest_cylinder (PointMass 0.302)) (STV 1.0 1.0))",
+        "(: followup_time (FollowUpTime this_study month_12) (STV 1.0 1.0))",
+        "(: udva_no_sig_diff (NoSignificantBetweenGroupDifference this_study udva) (STV 1.0 1.0))",
+        "(: udva_pvalue (PValue this_study udva (PointMass 0.274)) (STV 1.0 1.0))",
+        "(: seq_no_sig_diff (NoSignificantBetweenGroupDifference this_study postoperative_spherical_equivalent) (STV 1.0 1.0))",
+        "(: seq_pvalue (PValue this_study postoperative_spherical_equivalent (PointMass 0.107)) (STV 1.0 1.0))"
+      ],
+      "frame_count": 18,
+      "checks": [
+        {
+          "frame_id": "ad560bba:s2:f5",
+          "span": {
+            "start": 99,
+            "end": 271
+          },
+          "unit_id": "ad560bba:s2:u1",
+          "quote": "RESULTS: The study enrolled 94 patients (41eyes in an FS-LASIK with compensation of cyclotorsion group and 53 eyes in a SMILE with stringent head positioning control group."
+        },
+        {
+          "frame_id": "ad560bba:s2:f6",
+          "span": {
+            "start": 99,
+            "end": 271
+          },
+          "unit_id": "ad560bba:s2:u1",
+          "quote": "RESULTS: The study enrolled 94 patients (41eyes in an FS-LASIK with compensation of cyclotorsion group and 53 eyes in a SMILE with stringent head positioning control group."
+        },
+        {
+          "frame_id": "ad560bba:s2:f7",
+          "span": {
+            "start": 99,
+            "end": 271
+          },
+          "unit_id": "ad560bba:s2:u1",
+          "quote": "RESULTS: The study enrolled 94 patients (41eyes in an FS-LASIK with compensation of cyclotorsion group and 53 eyes in a SMILE with stringent head positioning control group."
+        }
+      ],
+      "preserved_payload_sha256": "a3ab2f97d314130a248a6b0d4b477536f1728865d2d6d80e42adb71122ce97f8"
+    },
+    {
+      "pmid": "35382779",
+      "source": "count_provenance/capture/35382779/5ce84a0170a94267a2d4e58538e19c07/ingest.json",
+      "input_sha256": "dad8bb97ba2c36df3a0492d19a645355724951adf6438b2033a25b7f4cf49ccf",
+      "sentence_id": "ad560bba:s3",
+      "text": "46.3% and 24.5% of eyes in the FS-LASIK and SMILE groups were within 0.25 D were within 0.25D postoperative cylinder, respectively, and 78% and 66% of eyes in these two groups were within 0.5 D postoperative cylinder (P = 0.027, P = 0.202). The vector analysis showed comparable between-group target-induced astigmatism (TIA) (P = 0.114), surgically induced astigmatism (SIA) (P = 0.057), difference vector (DV, P = 0.069), and the angle of error (AE) (P = 0 .213) values. The index of success (IOS) was 0.18 in the FS-LASIK group and 0.24 in the SMILE group (P = 0.024), with a significant difference between the two groups. CONCLUSION: FS-LASIK with compensation of cyclotorsion showed a favorable correction of high myopic astigmatism (≥ 2.0 D) compared to SMILE with stringent head positioning at 12 months.",
+      "source_atoms": [
+        "(: fs_within_025d (PctEyesWithin fs_lasik_group 0.25 (PointMass 46.3)) (STV 1.0 1.0))",
+        "(: smile_within_025d (PctEyesWithin smile_group 0.25 (PointMass 24.5)) (STV 1.0 1.0))",
+        "(: pval_within_025d (PValue this_study within_0_25d_postoperative_cylinder (PointMass 0.027)) (STV 1.0 1.0))",
+        "(: sig_diff_within_025d (SignificantBetweenGroupDifference this_study within_0_25d_postoperative_cylinder) (STV 1.0 1.0))",
+        "(: fs_within_05d (PctEyesWithin fs_lasik_group 0.5 (PointMass 78.0)) (STV 1.0 1.0))",
+        "(: smile_within_05d (PctEyesWithin smile_group 0.5 (PointMass 66.0)) (STV 1.0 1.0))",
+        "(: pval_within_05d (PValue this_study within_0_5d_postoperative_cylinder (PointMass 0.202)) (STV 1.0 1.0))",
+        "(: no_sig_diff_within_05d (NoSignificantBetweenGroupDifference this_study within_0_5d_postoperative_cylinder) (STV 1.0 1.0))",
+        "(: no_sig_diff_tia (NoSignificantBetweenGroupDifference this_study target_induced_astigmatism) (STV 1.0 1.0))",
+        "(: pval_tia (PValue this_study target_induced_astigmatism (PointMass 0.114)) (STV 1.0 1.0))",
+        "(: no_sig_diff_sia (NoSignificantBetweenGroupDifference this_study surgically_induced_astigmatism) (STV 1.0 1.0))",
+        "(: pval_sia (PValue this_study surgically_induced_astigmatism (PointMass 0.057)) (STV 1.0 1.0))",
+        "(: no_sig_diff_dv (NoSignificantBetweenGroupDifference this_study difference_vector) (STV 1.0 1.0))",
+        "(: pval_dv (PValue this_study difference_vector (PointMass 0.069)) (STV 1.0 1.0))",
+        "(: no_sig_diff_ae (NoSignificantBetweenGroupDifference this_study angle_of_error) (STV 1.0 1.0))",
+        "(: pval_ae (PValue this_study angle_of_error (PointMass 0.213)) (STV 1.0 1.0))",
+        "(: ios_fs (IndexOfSuccess fs_lasik_group (PointMass 0.18)) (STV 1.0 1.0))",
+        "(: ios_smile (IndexOfSuccess smile_group (PointMass 0.24)) (STV 1.0 1.0))",
+        "(: pval_ios (PValue this_study index_of_success (PointMass 0.024)) (STV 1.0 1.0))",
+        "(: sig_diff_ios (SignificantBetweenGroupDifference this_study index_of_success) (STV 1.0 1.0))",
+        "(: better_ios_rule (Implication (Premises (IndexOfSuccess $g1 $ios1) (IndexOfSuccess $g2 $ios2) (GreaterThan $ios2 $ios1)) (Conclusions (BetterIndexOfSuccess $g1 $g2))) (STV 1.0 1.0))",
+        "(: higher_within_rule (Implication (Premises (PctEyesWithin $g1 $thresh $p1) (PctEyesWithin $g2 $thresh $p2) (GreaterThan $p1 $p2)) (Conclusions (HigherPctEyesWithin $g1 $g2 $thresh))) (STV 1.0 1.0))",
+        "(: conclusion_fact (FavorableCorrection fs_lasik_cyclotorsion_compensation smile_stringent_head_positioning high_myopic_astigmatism month_12) (STV 1.0 1.0))"
+      ],
+      "frame_count": 29,
+      "checks": [],
+      "preserved_payload_sha256": "99ff282336e5d4d8fb076ad0609c23b5a3abb57be0f0123b7dff3ac16e8da161"
+    }
+  ]
+}
