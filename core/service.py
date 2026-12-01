@@ -13,7 +13,7 @@ from core.statement_validation import is_valid_statement, validate_statements
 from core.answer_generator import AnswerGenerator
 from core.conceptnet import ConceptNetManager
 from storage.vector_store import VectorStore
-from api.models import IngestItemResult, ReasonResponse
+from api.models import IngestItemResult, IngestSource, ReasonResponse
 
 
 logger = logging.getLogger(__name__)
@@ -52,20 +52,26 @@ class PLNRAGService:
 
     #  Ingest
 
-    async def ingest_batch(self, texts: List[str]) -> List[IngestItemResult]:
+    async def ingest_batch(self, texts: List[str], sources: list[IngestSource] | None = None) -> List[IngestItemResult]:
         """
         Process texts sequentially so each sentence can see
         all previously ingested atoms as context.
         """
         loop = asyncio.get_running_loop()
-        return await loop.run_in_executor(None, self._ingest_batch_sync, texts)
+        return await loop.run_in_executor(None, self._ingest_batch_sync, texts, sources)
 
-    def _ingest_batch_sync(self, texts: List[str]) -> List[IngestItemResult]:
+    def _ingest_batch_sync(self, texts: List[str], sources=None) -> List[IngestItemResult]:
         with self._operation_lock:
-            return [self._ingest_single(text) for text in texts]
+            if sources is None:
+                return [self._ingest_single(text) for text in texts]
+            if len(texts) != len(sources):
+                raise ValueError("Provide one source per input document.")
+            return [self._ingest_single(text, source) for text, source in zip(texts, sources)]
 
-    def _ingest_single(self, text: str) -> IngestItemResult:
+    def _ingest_single(self, text: str, source=None) -> IngestItemResult:
         try:
+            expansion = getattr(self._parser, "role_expansion", None) if get_settings().senf_role_expansion_enabled else None
+            stored_batches = []
             all_atoms: List[str] = []
             rejected: List[dict] = []
             supports_batch_parse = (
@@ -116,6 +122,8 @@ class PLNRAGService:
                         )
                         if prepared:
                             self._commit_parser_ingest(parse_result)
+                            if expansion and metadata:
+                                stored_batches.append((batch_text, added, metadata))
             else:
                 parser_calls = chunk_count
 
@@ -154,6 +162,8 @@ class PLNRAGService:
                         )
                         if prepared:
                             self._commit_parser_ingest(parse_result)
+                            if expansion and metadata:
+                                stored_batches.append((chunk, added, metadata))
 
             if not all_atoms:
                 if parser_calls == 0:
@@ -174,6 +184,10 @@ class PLNRAGService:
                     rejected_count=len(rejected),
                     rejected_samples=[r.get("stmt", "") for r in rejected[:3] if r.get("stmt")],
                 )
+
+            if expansion and stored_batches:
+                expansion.observe(text, source, stored_batches)
+                self._parser.refresh_role_registry()
 
             return IngestItemResult(
                 text=text,

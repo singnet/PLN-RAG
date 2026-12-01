@@ -232,6 +232,11 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             registry, self._registry_sha = load_registry(Path(cfg.senf_role_registry_path))
             self._extractor = SENFExtractor(registry=registry)
             self._registry_extractors[self._registry_sha] = self._extractor
+        self.role_expansion = None
+        if cfg.senf_role_expansion_enabled:
+            from core.senf.expansion import RoleExpansion
+            self.role_expansion = RoleExpansion(cfg)
+            self.refresh_role_registry()
         self._exemplar_enabled = cfg.senf_exemplar_enabled
         self._emit_bridge_atoms = cfg.senf_emit_bridge_atoms
         self._weave_top_k = cfg.senf_weave_top_k
@@ -271,6 +276,18 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         self._vector_store = None
         self.reset()
 
+    def refresh_role_registry(self):
+        if self.role_expansion is None:
+            return
+        for sha, path in self.role_expansion.versions():
+            if sha not in self._registry_extractors:
+                registry, actual = load_registry(path)
+                if actual != sha:
+                    raise ValueError("Activated registry bytes differ from decision")
+                self._registry_extractors[sha] = SENFExtractor(registry=registry)
+            self._registry_sha = sha
+            self._extractor = self._registry_extractors[sha]
+
     def reset(self) -> None:
         self._session: List[SENF] = []
         self._sentence_counter = 0
@@ -305,6 +322,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
     def _parse_many_with_mode(
         self, texts: List[str], context: List[str], is_query: bool
     ) -> ParseResult:
+        self.refresh_role_registry()
         self._pending_ingest = None
         result = super()._parse_many_with_mode(texts, context, is_query)
         result.diagnostics = self.senf_telemetry()
@@ -1028,6 +1046,8 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         extractor = self._baseline_extractor
         if "senf_role_registry_sha256" in record:
             digest = record["senf_role_registry_sha256"]
+            if isinstance(digest, str) and digest not in self._registry_extractors:
+                self.refresh_role_registry()
             if not isinstance(digest, str) or digest not in self._registry_extractors:
                 return None
             extractor = self._registry_extractors[digest]

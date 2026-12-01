@@ -1,0 +1,10 @@
+[
+  {"id":"dev-key","kind":"synthetic","text":"Mira handed the brass key to Theo.","ordered":["theo","brass_key","mira"]},
+  {"id":"dev-ledger","kind":"synthetic","text":"The archive received the ledger from the treasurer.","ordered":["archive","ledger","treasurer"]},
+  {"id":"dev-radio","kind":"synthetic","text":"The radio was passed by Asha to Ren.","ordered":["ren","radio","asha"]},
+  {"id":"control-forward","kind":"synthetic","text":"Ada passed the camera to Lin.","ordered":["lin","camera","ada"]},
+  {"id":"control-reverse","kind":"synthetic","text":"Lin passed the camera to Ada.","ordered":["ada","camera","lin"]},
+  {"id":"https://naturalhistory.si.edu/explore/collections/hope-diamond-history","kind":"independent","text":"In 1958, Harry Winston donated the Hope Diamond to the Smithsonian Institution.","ordered":["smithsonian_institution","hope_diamond","harry_winston"]},
+  {"id":"https://www.gutenberg.org/files/10/10-h/10-h.htm#Genesis-25-34","kind":"independent","text":"Then Jacob gave Esau bread and pottage of lentiles","ordered":["esau","bread_and_pottage_of_lentiles","jacob"]},
+  {"id":"after-activation","kind":"synthetic","text":"Noor handed the lantern to Kai.","ordered":["kai","lantern","noor"]}
+]

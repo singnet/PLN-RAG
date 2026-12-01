@@ -4,6 +4,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
+import dspy
 import pytest
 
 from core.parser import ParseResult
@@ -27,7 +28,7 @@ ENTRY = RoleEntry(predicate="CustodyChange", arity=3, roles=[
 def test_proposal_binds_configured_lm_and_preserves_order():
     lm = SimpleNamespace(model="configured-model")
     predictor = Mock(return_value=SimpleNamespace(entry=ENTRY, reason="Passages identify all three participants."))
-    with patch.object(cli.dspy, "Predict", return_value=predictor):
+    with patch.object(dspy, "Predict", return_value=predictor):
         draft, _ = cli.propose(EVIDENCE, lm)
     predictor.set_lm.assert_called_once_with(lm)
     assert draft.proposal.model == lm.model
@@ -38,7 +39,7 @@ def test_proposal_binds_configured_lm_and_preserves_order():
 def test_cli_uses_parser_factory_and_never_overwrites(tmp_path, monkeypatch):
     output = tmp_path / "draft.json"
     monkeypatch.setattr("sys.argv", ["propose", str(ROOT / "tests/fixtures/senf_roles/custody-dev.json"), str(output)])
-    with patch.object(cli, "create_lm") as factory, patch.object(cli.dspy, "Predict") as predict:
+    with patch.object(cli, "create_lm") as factory, patch.object(dspy, "Predict") as predict:
         predict.return_value.return_value = SimpleNamespace(entry=None, reason="Ambiguous direction")
         assert cli.main() == 2
         assert not output.exists()
@@ -54,7 +55,7 @@ def test_cli_uses_parser_factory_and_never_overwrites(tmp_path, monkeypatch):
 def test_invalid_evidence_and_wrong_proposal_are_rejected():
     raw = json.loads(EVIDENCE)
     raw["arity"] = 4
-    with patch.object(cli.dspy, "Predict") as predict:
+    with patch.object(dspy, "Predict") as predict:
         with pytest.raises(ValueError, match="Signature mismatch"):
             cli.propose(json.dumps(raw).encode(), Mock())
         predict.assert_not_called()
@@ -114,13 +115,13 @@ def test_extension_retains_existing_entries_and_parent_records(tmp_path, monkeyp
     parent = ROOT / "data/senf_roles/pubmed.json"
     lm = SimpleNamespace(model="configured-model")
     predictor = Mock(return_value=SimpleNamespace(entry=ENTRY, reason="Consistent"))
-    with patch.object(cli.dspy, "Predict", return_value=predictor):
+    with patch.object(dspy, "Predict", return_value=predictor):
         draft, _ = cli.propose(EVIDENCE, lm, parent)
     assert draft.entries[:-1] == RoleRegistry.model_validate_json(parent.read_bytes()).entries
     assert draft.proposal.base_registry_sha256 == hashlib.sha256(parent.read_bytes()).hexdigest()
     child = tmp_path / "extended.json"
     child.write_text(draft.model_dump_json(exclude_none=True))
-    with patch.object(cli.dspy, "Predict") as predict:
+    with patch.object(dspy, "Predict") as predict:
         with pytest.raises(ValueError, match="already has a configured"):
             cli.propose(EVIDENCE, lm, child)
         predict.assert_not_called()

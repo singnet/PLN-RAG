@@ -4,8 +4,21 @@ from typing import List, Optional, Literal, Any
 
 #  Ingest 
 
+class IngestSource(BaseModel):
+    document_id: str = Field(min_length=1)
+    kind: Literal["independent", "synthetic", "unspecified"] = "unspecified"
+
+
 class IngestRequest(BaseModel):
     texts: List[str]
+    sources: Optional[List[IngestSource]] = None
+
+    @field_validator("sources")
+    @classmethod
+    def align_sources(cls, value, info):
+        if value is not None and len(value) != len(info.data.get("texts", [])):
+            raise ValueError("Provide one source per input document.")
+        return value
 
     @field_validator("texts")
     @classmethod

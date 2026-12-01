@@ -81,7 +81,8 @@ async def ingest(req: IngestRequest):
     """
     svc = get_service()
     ensure_dependencies_ready(svc)
-    results = await svc.ingest_batch(req.texts)
+    results = (await svc.ingest_batch(req.texts) if req.sources is None
+               else await svc.ingest_batch(req.texts, req.sources))
     return IngestResponse(
         processed_count=len(results),
         results=results

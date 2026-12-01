@@ -1,6 +1,6 @@
 # Drafting SENF roles with the configured NL-to-PLN model
 
-Run the following from the checkout root in the PLN-RAG Python environment. The proposal command uses the same DSPy LM factory, model ID, API key and optional base URL as NL-to-PLN. Configure `OPENAI_MODEL`, `OPENAI_API_KEY` and, if needed, `OPENAI_BASE_URL` in your normal `.env`. An environment override has the same precedence as for the parser. Only the proposal command sends the supplied evidence to the configured model.
+Run the following from the checkout root in the PLN-RAG Python environment. The proposal command uses the same DSPy LM factory, model ID, API key and optional base URL as NL-to-PLN. Configure `OPENAI_MODEL`, `OPENAI_API_KEY` and, if needed, `OPENAI_BASE_URL` in your normal `.env`. An environment override has the same precedence as for the parser. In standalone drafting mode, only the proposal command sends the supplied evidence to the configured model.
 
 ```sh
 python3 scripts/propose_senf_roles.py tests/fixtures/senf_roles/custody-dev.json custody-draft.json
@@ -25,7 +25,7 @@ When a registry is already selected, the proposal command copies its entries int
 OPENAI_API_KEY=offline python3 -m pytest -q tests/test_senf_role_proposals.py
 ```
 
-The tests exercise configured-model selection, abstention, schema validation, additive extension, ingest and recall. For a live proposal the configured provider must permit that model. Ordinary ingestion uses its usual NL-to-PLN model calls and adds no proposal calls.
+The tests exercise configured-model selection, abstention, schema validation, additive extension, ingest and recall. For a live proposal the configured provider must permit that model. With automatic expansion disabled, ingestion uses its usual NL-to-PLN model calls.
 
 ## Stress25 regression check before adopting a role expansion
 
@@ -49,4 +49,38 @@ Supply `--baseline /path/to/active-registry.json` when extending an existing reg
 | 1 | At least one previously correct answer or proof-presence judgment regressed. A gain on another query cannot cancel a loss. |
 | 2 | The comparison was incomplete, invalid, or had no baseline-correct answer to test for retention. |
 
-The decision includes the frequency of added predicate signatures in baseline ingest. Zero occurrences means the run tested for interference on unrelated queries. Domain-specific held-out tests still need to exercise the new roles. The benchmark is a standalone check available to an automation pipeline. Activating a registry remains a separate operation.
+The decision includes the frequency of added predicate signatures in baseline ingest. Zero occurrences means the run tested for interference on unrelated queries. Domain-specific held-out tests still need to exercise the new roles. The standalone command records the result. The opt-in ingestion workflow below consumes that decision to activate a candidate.
+
+## Automatic expansion during SENF ingestion
+
+Select the SENF parser and enable expansion in the service environment. Mount a durable directory for the decision database, registry versions and benchmark reports. Make the frozen tape above available to the service. The benchmark needs the same dependencies as the standalone command.
+
+```dotenv
+PARSER=canonical_senf_pln
+SENF_ROLE_EXPANSION_ENABLED=true
+SENF_ROLE_EXPANSION_DIR=data/role_expansion
+SENF_STRESS25_TAPE=/absolute/path/to/the/frozen-kimi-tape.json
+```
+
+Submit documents through ordinary `POST /ingest`. Each element of `texts` is a whole document. An optional aligned `sources` array accepts a stable `document_id` and a `kind` of `independent`, `synthetic`, or `unspecified`. Give excerpts from the same source the same document ID. Without metadata, SENF uses a normalized document-content hash and records the origin as unspecified. Source independence is declared by the caller. Exact duplicate passages and repeat documents do not increase support.
+
+After successful storage, SENF discovers top-level accepted predicate/arity pairs that produced positional frames. The first three distinct documents for each signature go to the configured NL-to-PLN model for a draft. Subsequent documents are held out from that proposal. A separate model call sees the passage, predicate, definitions and limits. It quotes evidence and identifies the fillers by role without seeing the accepted fillers or their order. SENF compares those answers with the accepted atom, keeping the passage, per-role decision and direction-sensitive swaps. These are model assessments. Normalized common-noun forms are compared using the parser's symbol normalization.
+
+A contradiction withholds the entry. An abstention, unresolved role, undistinguished pair of argument positions, or too few evaluation documents leaves it pending. The gate requires at least two distinct non-synthetic held-out documents and support for all evaluated controls. Unspecified documents count as observed inputs and should be reported separately from independently sourced documents. A model abstention on the frozen development set stays pending. After semantic success, the service invokes the Stress25 command against the exact current and candidate registry files. A regression withholds the entry. An unavailable benchmark leaves it pending and eligible for retry on a later observation. A pass activates that digest for subsequent parses. All previously activated versions remain available to retrieval after restart.
+
+Evaluation is synchronous with ingestion. The request that triggers a proposal or a replay waits for it. Configure the client timeout accordingly. Expansion is off by default. Enabled services sharing a registry use the same writable directory on a filesystem supporting POSIX locks. Give a different starting registry its own directory. Retain the directory along with the vector store when moving or backing up the service.
+
+Inspect decisions at any time with the SQLite CLI. Each record contains its split documents, draft filename, judgments, status, reason and, when run, the relative Stress25 report path. The versions table contains activated registry hashes in order.
+
+```sh
+sqlite3 data/role_expansion/decisions.sqlite3 'select signature, json_extract(record,"$.status"), json_extract(record,"$.reason") from candidates'
+```
+
+To repeat the integration demonstration, start with an empty expansion directory and a fresh `QDRANT_COLLECTION` beginning with `senf_expansion_demo_`. Set `ATOMSPACE_PATH` to a dedicated writable file. With the configuration above, run the two phases in separate processes.
+
+```sh
+python3 scripts/demo_senf_role_expansion.py ingest
+python3 scripts/demo_senf_role_expansion.py restart
+```
+
+The controlled demonstration supplies fixed upstream model outputs, including a deliberately reversed development signature. Proposal and evaluation use the configured model. To also exercise ordinary NL-to-PLN generation, run both phases with `--live-extraction` in a second fresh directory and collection. Neither mode passes a target predicate to discovery. The held-out transfer sources are the Smithsonian's Hope Diamond history and Genesis 25:34 in the King James edition. Exact passages, source URLs and synthetic controls are in `tests/fixtures/senf_roles/expansion-documents.json`.

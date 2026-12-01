@@ -20,6 +20,7 @@ GOLD = ROOT / "data/benchmarks/stress25_v1_gold.json"
 SUITE_SHA = "bf806e4317deb05ec499adf8280ac4e20903d7da8cf619fe585f11fe23b49e11"
 GOLD_SHA = "4aabb1f387a21518611adbc679627ce7a282793d78567cc8ee06744bb4ddd34f"
 SETTINGS = {
+    "SENF_ROLE_EXPANSION_ENABLED": "false",
     "ANSWER_GENERATION_ENABLED": "false", "SENF_FEATURE_PROVIDER": "none",
     "SENF_WEAVE_ENGINE": "beam", "SENF_EMIT_BRIDGE_ATOMS": "false",
     "SENF_COUNTERFACTUAL_ENABLED": "false", "QUERY_EXECUTION_POLICY": "ranked_first_proof",
@@ -82,7 +83,11 @@ def compare(baseline, candidate, ids, signatures):
         old, new = baseline[key], candidate[key]
         check(old["case"] == new["case"], f"Different inputs for {key}")
         old_query, new_query = [r["end_to_end"]["query"] for r in (old, new)]
-        atoms = [atom for part in old["end_to_end"]["ingest"] for atom in part["atoms"]]
+        exposure = {}
+        for arm, row in (("baseline", old), ("candidate", new)):
+            bodies = [parse_expression(a)[2] for part in row["end_to_end"]["ingest"] for a in part["atoms"]]
+            exposure[arm] = {f"{head}/{arity}": sum(occurrences(body, {(head, arity)}) for body in bodies)
+                             for head, arity in sorted(signatures)}
         cases[key] = {
             "answer_before": old["answer_correct"], "answer_after": new["answer_correct"],
             "proof_before": old["proof_found"], "proof_after": new["proof_found"],
@@ -91,7 +96,8 @@ def compare(baseline, candidate, ids, signatures):
             "query_before": old_query["executed_query"], "query_after": new_query["executed_query"],
             "conclusions_before": _proof_conclusions(old), "conclusions_after": _proof_conclusions(new),
             "ingest_changed": _ingest_signature(old) != _ingest_signature(new),
-            "new_signature_occurrences_in_baseline_ingest": sum(occurrences(parse_expression(a)[2], signatures) for a in atoms),
+            "new_signature_occurrences_in_baseline_ingest": sum(exposure["baseline"].values()),
+            "signature_occurrences_in_accepted_ingest": exposure,
         }
     previously_correct = [k for k, c in cases.items() if c["answer_before"]]
     losses = [k for k in previously_correct if not cases[k]["answer_after"]]
@@ -102,6 +108,8 @@ def compare(baseline, candidate, ids, signatures):
         "decision": "regression" if losses or proof_regressions else ("pass" if previously_correct else "inconclusive"),
         "baseline_correct": previously_correct, "retained": [k for k in previously_correct if k not in losses],
         "lost_answers": losses, "gained_answers": gains, "gold_proof_regressions": proof_regressions,
+        "changed_executed_queries": [k for k, c in cases.items() if c["query_before"] != c["query_after"]],
+        "changed_proof_conclusions": [k for k, c in cases.items() if c["conclusions_before"] != c["conclusions_after"]],
         "cases": cases,
     }
 

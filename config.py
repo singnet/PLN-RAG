@@ -95,6 +95,10 @@ class Settings(BaseSettings):
     senf_use_vector_context: bool = True
     senf_role_registry_path: Optional[str] = None
     senf_role_registry_history: list[str] = Field(default_factory=list)
+    senf_role_expansion_enabled: bool = False
+    senf_role_expansion_dir: str = "data/role_expansion"
+    senf_stress25_tape: str = "data/benchmarks/stress25_generation.json"
+    senf_stress25_tape_sha256: str = "eec97805976ff542a2cdc4dbadac165c69a950a95b821602d5fada343aeb0b50"
     senf_exemplar_enabled: bool = True
     senf_emit_bridge_atoms: bool = False
     senf_weave_top_k: int = Field(default=3, gt=0, le=16)
