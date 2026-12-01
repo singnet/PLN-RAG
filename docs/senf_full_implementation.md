@@ -32,7 +32,7 @@ Full external fixtures live in the original research workspace's `pubmed_pilot/`
 
 ### Verify from a checkout
 
-From the checkout root, use the pilot runtime with Python, DSPy, Pydantic and the repository's pinned PeTTa/PeTTaChainer dependencies installed. The recorded local Docker image ID is `sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa`. Mount the checkout at `/app` and use `/app` as the working directory. For the extended commands, mount the complete external pilot directory read-only at `/pilot`. The test suite uses local fixtures and an offline placeholder key.
+From the checkout root, use the pilot runtime with Python, DSPy, Pydantic and the repository's pinned PeTTa/PeTTaChainer dependencies installed. The recorded local Docker image ID is `sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa`. Bind-mount the checkout at `/app` and its tracked `data/` directory separately at `/app/data`. The image declares a nested volume there. Use `/app` as the working directory. For the extended commands, mount the complete external pilot directory read-only at `/pilot`. The test suite uses local fixtures and an offline placeholder key.
 
 ```sh
 export OPENAI_API_KEY=offline PYTHONDONTWRITEBYTECODE=1

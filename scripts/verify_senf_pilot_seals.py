@@ -78,7 +78,12 @@ def main():
             if base == "workspace":
                 if not rel.startswith("pubmed_pilot/"):
                     continue
-                target = root / Path(rel).relative_to("pubmed_pilot")
+                if rel == "pubmed_pilot/../PLN-RAG-scope/core/statement_validation.py":
+                    # This freeze recorded the unchanged parser dependency via its sibling worktree.
+                    target = Path(__file__).resolve().parents[1] / "core/statement_validation.py"
+                else:
+                    target = root / Path(rel).relative_to("pubmed_pilot")
+                    assert target.resolve().is_relative_to(root.resolve()), rel
             else:
                 target = path.parent / base / rel
                 if name.startswith("sample_size_pilot/") and "/" not in rel and rel.endswith(".packet.json"):
