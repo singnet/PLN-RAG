@@ -79,6 +79,7 @@ def test_only_additive_registry_comparisons():
 
 def test_frozen_replay_does_not_inherit_service_model_configuration(tmp_path, monkeypatch):
     from scripts.check_senf_expansion_stress25 import replay_environment
+    monkeypatch.delenv("QDRANT_URL", raising=False)
     monkeypatch.chdir(tmp_path)
     (tmp_path / ".env").write_text("QDRANT_URL=http://store:6333\nLANGEXTRACT_MODEL_URL=\n")
     monkeypatch.setenv("OPENAI_BASE_URL", "https://provider.invalid")

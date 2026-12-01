@@ -34,14 +34,17 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("phase", choices=["ingest", "restart"])
     cli.add_argument("--live-extraction", action="store_true", help="Use normal NL-to-PLN on the same documents")
+    cli.add_argument("--documents", type=Path, help="Live-only JSON array of documents with id, kind and text")
     args = cli.parse_args()
+    if args.documents and not args.live_extraction:
+        cli.error("--documents requires --live-extraction")
     cfg = get_settings()
     root = Path(cfg.senf_role_expansion_dir)
     if not cfg.senf_role_expansion_enabled or not cfg.qdrant_collection.startswith("senf_expansion_demo_"):
         cli.error("Set the expansion flag, a dedicated directory and a senf_expansion_demo_ Qdrant collection")
     if args.phase == "ingest" and (root / "decisions.sqlite3").exists():
         cli.error("Use a fresh demo directory and Qdrant collection")
-    docs = json.loads((ROOT / "tests/fixtures/senf_roles/expansion-documents.json").read_text())
+    docs = json.loads((args.documents or ROOT / "tests/fixtures/senf_roles/expansion-documents.json").read_text())
     parser = CanonicalSENFPLNParser()
     service = PLNRAGService(parser)
     try:
