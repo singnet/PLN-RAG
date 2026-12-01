@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "predicate": "AdjustedFor",
+      "arity": 2,
+      "roles": [
+        {
+          "name": "AnalysisSource",
+          "definition": "analysis_source"
+        },
+        {
+          "name": "Covariate",
+          "definition": "adjustment_variable"
+        }
+      ],
+      "limits": "The first filler identifies the paper or study reporting the adjusted analysis. The second identifies a variable used in adjustment. Preserve argument order and the source atom. Do not distribute the adjustment to every result in the paper."
+    },
+    {
+      "predicate": "SampleSize",
+      "arity": 2,
+      "roles": [
+        {
+          "name": "SampleScope",
+          "definition": "The study, cohort, wave, procedure or other sample-bearing context to which this atom attaches the size."
+        },
+        {
+          "name": "ReportedSize",
+          "definition": "The sample-size quantity attributed to that context, with the value or expression exactly as supplied."
+        }
+      ],
+      "limits": "Apply only to the exact case-sensitive binary predicate. Preserve order, units, numeric expression, assertion status and scope as supplied. The count does not establish unique participants, enrollment, an analysis denominator, or the counted unit. Do not infer that a subsample is the whole study, add component counts, or infer an exact count from a percentage. Missing or reversed arguments and mistaken source attribution require a separate correction."
+    }
+  ]
+}

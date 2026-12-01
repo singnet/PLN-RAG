@@ -1,0 +1,21 @@
+{
+  "predicate": "CustodyChange",
+  "arity": 3,
+  "examples": [
+    {
+      "source_id": "synthetic-dev-1",
+      "passage": "Mira handed the brass key to Theo.",
+      "atom": "(: e (CustodyChange theo brass_key mira) (STV 1 1))"
+    },
+    {
+      "source_id": "synthetic-dev-2",
+      "passage": "The archive received the ledger from the treasurer.",
+      "atom": "(: e (CustodyChange archive ledger treasurer) (STV 1 1))"
+    },
+    {
+      "source_id": "synthetic-dev-3",
+      "passage": "The radio was passed by Asha to Ren.",
+      "atom": "(: e (CustodyChange ren radio asha) (STV 1 1))"
+    }
+  ]
+}

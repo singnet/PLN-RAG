@@ -1,5 +1,7 @@
 # SENF Full Implementation Map
 
+For opt-in role registries, model-authored drafts and replay guidance, see [Drafting SENF roles](senf_registry_proposals.md).
+
 ## Scope
 
 This document maps the practical, finite SENF and TransWeave work proposed in

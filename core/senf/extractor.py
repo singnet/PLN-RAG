@@ -2,7 +2,7 @@ import logging
 import math
 import re
 from dataclasses import replace
-from typing import Optional
+from typing import TYPE_CHECKING, Optional
 
 from core.senf.types import (
     ACTUAL_BRANCH_ID,
@@ -32,6 +32,10 @@ logger = logging.getLogger(__name__)
 
 class _MentionLimitExceeded(RuntimeError):
     pass
+
+if TYPE_CHECKING:
+    from core.senf.role_registry import RoleRegistry
+
 
 _ROLE_REGISTRY: dict[tuple[str, int], tuple[str, ...]] = {
     ("IsA", 2): ("Instance", "Class"),
@@ -143,13 +147,9 @@ def _split_statement(statement: object) -> Optional[tuple[str, str]]:
     return (match.group(1), body_parts[0]) if body_parts else None
 
 
-def _role_name_for(head: str, arity: int, index: int) -> str:
-    override = _ROLE_REGISTRY.get((head, arity))
-    return override[index] if override and index < len(override) else f"Arg{index}"
-
-
 class SENFExtractor:
-    def __init__(self, max_mentions_per_sentence: Optional[int] = None):
+    def __init__(self, max_mentions_per_sentence: Optional[int] = None, *, registry: Optional["RoleRegistry"] = None):
+        self._roles = registry.extend(_ROLE_REGISTRY) if registry else _ROLE_REGISTRY
         if max_mentions_per_sentence is not None and max_mentions_per_sentence < 0:
             raise ValueError("max_mentions_per_sentence must be nonnegative")
         self._max_mentions = max_mentions_per_sentence
@@ -376,6 +376,7 @@ class SENFExtractor:
             return None
 
         roles = []
+        names = self._roles.get((head, len(args)))
         for index, arg in enumerate(args):
             if arg.startswith("("):
                 filler = self._walk(
@@ -394,7 +395,7 @@ class SENFExtractor:
                 filler = self._entity_ref(
                     arg, sentence_id, text, senf, occurrences, occurrence_cursors,
                 )
-            roles.append(Role(_role_name_for(head, len(args), index), filler, index))
+            roles.append(Role(names[index] if names else f"Arg{index}", filler, index))
 
         source_unit_id = self._frame_source_unit(roles, senf)
 
