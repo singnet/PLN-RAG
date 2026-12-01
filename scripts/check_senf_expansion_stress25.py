@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from benchmark_grading import ArtifactSchemaError
+from config import Settings
 from core.senf.role_registry import load_registry
 from core.statement_validation import parse_expression
 from scripts.compare_query_policies import _ingest_signature, _proof_conclusions, _rows_by_id
@@ -114,6 +115,16 @@ def compare(baseline, candidate, ids, signatures):
     }
 
 
+def replay_environment(model):
+    # Resolve deployment-specific service endpoints before isolating benchmark settings.
+    local = Settings(openai_api_key="offline")
+    app_keys = {name.upper() for name in Settings.model_fields}
+    env = {k: v for k, v in os.environ.items() if k.upper() not in app_keys}
+    return {**env, **SETTINGS, "PLNRAG_BENCHMARK_IGNORE_DOTENV": "1",
+            "QDRANT_URL": local.qdrant_url, "OLLAMA_URL": local.ollama_url,
+            "OLLAMA_MODEL": local.ollama_model, "OPENAI_MODEL": model, "OPENAI_API_KEY": "offline"}
+
+
 def run_arm(label, registry, args, env):
     folder = args.output / label
     folder.mkdir()
@@ -169,7 +180,7 @@ def main():
                 check(digest(snapshot) == expected, "Registry changed during snapshot")
                 setattr(args, name, snapshot)
         model = json.loads(args.tape.read_text())["metadata"]["openai_model"]
-        env = {**os.environ, **SETTINGS, "OPENAI_MODEL": model, "OPENAI_API_KEY": "offline"}
+        env = replay_environment(model)
         raw = {}
         indexed = {}
         for label, sha in (("baseline", old_hash), ("candidate", new_hash)):

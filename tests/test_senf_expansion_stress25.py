@@ -75,3 +75,16 @@ def test_only_additive_registry_comparisons():
     assert registry_delta(candidate, before, "p") == {("PossessedBy", 1)}
     with pytest.raises(ValueError, match="removes or redefines"):
         registry_delta(before, candidate, "q")
+
+
+def test_frozen_replay_does_not_inherit_service_model_configuration(tmp_path, monkeypatch):
+    from scripts.check_senf_expansion_stress25 import replay_environment
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / ".env").write_text("QDRANT_URL=http://store:6333\nLANGEXTRACT_MODEL_URL=\n")
+    monkeypatch.setenv("OPENAI_BASE_URL", "https://provider.invalid")
+    env = replay_environment("tape-model")
+    assert env["QDRANT_URL"] == "http://store:6333"
+    assert env["OPENAI_MODEL"] == "tape-model" and env["OPENAI_API_KEY"] == "offline"
+    assert env["SENF_ROLE_EXPANSION_ENABLED"] == "false"
+    assert env["PLNRAG_BENCHMARK_IGNORE_DOTENV"] == "1"
+    assert "LANGEXTRACT_MODEL_URL" not in env and "OPENAI_BASE_URL" not in env

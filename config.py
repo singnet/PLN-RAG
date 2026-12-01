@@ -1,5 +1,6 @@
 from pydantic_settings import BaseSettings
 from functools import lru_cache
+import os
 from pydantic import ConfigDict, Field
 from typing import Literal, Optional
 
@@ -173,4 +174,6 @@ class Settings(BaseSettings):
 
 @lru_cache
 def get_settings() -> Settings:
+    if os.environ.get("PLNRAG_BENCHMARK_IGNORE_DOTENV") == "1":
+        return Settings(_env_file=None)
     return Settings()
