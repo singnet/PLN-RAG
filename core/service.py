@@ -109,7 +109,7 @@ class PLNRAGService:
                     added, rejected_reasoner = self._reasoner.add_statements_report(valid)
                     rejected.extend(rejected_reasoner)
                     all_atoms.extend(added)
-                    metadata, prepared = self._prepare_parser_ingest(parse_result, added)
+                    metadata, prepared = self._prepare_parser_ingest(parse_result, added, text)
                     if added:
                         self._vector_store.store(
                             batch_text,
@@ -145,7 +145,7 @@ class PLNRAGService:
                     added, rejected_reasoner = self._reasoner.add_statements_report(valid)
                     rejected.extend(rejected_reasoner)
                     all_atoms.extend(added)
-                    metadata, prepared = self._prepare_parser_ingest(parse_result, added)
+                    metadata, prepared = self._prepare_parser_ingest(parse_result, added, text)
 
                     # 5. Store in vector DB for future context retrieval
                     if added:
@@ -496,20 +496,27 @@ class PLNRAGService:
         return self._reasoner.query(query)
 
     def _prepare_parser_ingest(
-        self, parse_result, added: List[str]
+        self, parse_result, added: List[str], document: str = ""
     ) -> tuple[dict | None, bool]:
         prepare = getattr(self._parser, "prepare_ingest", None)
         if not callable(prepare):
             return parse_result.metadata or None, True
         try:
             metadata = prepare(parse_result, added)
-            return (metadata if isinstance(metadata, dict) else None), True
         except Exception as exc:
             if getattr(exc, "fail_closed", False):
                 raise
             logger.warning("parser ingest preparation failed", exc_info=True)
             parse_result.parser_state = None
             return None, False
+
+        enrich = getattr(self._parser, "add_document_evidence", None)
+        if document and isinstance(metadata, dict) and callable(enrich):
+            try:
+                enrich(metadata, document)
+            except Exception:
+                logger.warning("document evidence unavailable for prepared record", exc_info=True)
+        return (metadata if isinstance(metadata, dict) else None), True
 
     def _commit_parser_ingest(self, parse_result) -> None:
         commit = getattr(self._parser, "commit_ingest", None)

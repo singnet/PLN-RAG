@@ -12,6 +12,7 @@ from core.senf.bridge import executable_bridge_atoms
 from core.senf.exemplars import score_exemplars
 from core.senf.feature_binding import apply_feature_bindings, bind_features
 from core.senf.feature_provider import create_feature_provider, provide_features
+from core.senf.adjustment_readout import KEY as ADJUSTMENT_KEY, adjustment_readout
 from core.senf.features import CoreferenceEvidence, ExactSpan, FeatureBatch, SpanFeature
 from core.senf.extractor import SENFExtractor
 from core.senf.identity import resolve_identity
@@ -245,6 +246,16 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 "analysis_source. Do not invent a model, distribute a paper-wide adjustment, "
                 "or treat a measured variable, stratifier or matching factor as an adjustment."
             )
+        if (not is_query and get_settings().senf_collective_model_hints
+                and any(re.search(r"\b(?:and|or)\b[^.;:]{1,60}\bmodels\b", sentence, re.I)
+                        and _ADJUSTMENT_CUE.search(sentence) for sentence in sentences)):
+            hints.append(
+                "; For explicitly coordinated model names with one shared adjustment list, "
+                "use one collective owner symbol preserving both names and their conjunction. "
+                "Emit (AdjustedFor collective_owner covariate) and "
+                "(ModelFamilyMember collective_owner named_model) for each named model. "
+                "Do not distribute the shared adjustment to individual models."
+            )
         return sentences, hints
 
     def __init__(self):
@@ -368,6 +379,13 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             "senf_branch_ids": [branch.branch_id for branch in senf.branches],
         }
         return parse_result.metadata
+
+    def add_document_evidence(self, metadata: dict, document: str) -> None:
+        payload = metadata.get(SENF_PAYLOAD_KEY)
+        if payload:
+            readout = adjustment_readout(payload, document)
+            if readout:
+                metadata[ADJUSTMENT_KEY] = readout
 
     def commit_ingest(self, parse_result: ParseResult) -> None:
         senf = parse_result.parser_state

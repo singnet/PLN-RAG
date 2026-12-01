@@ -4,6 +4,7 @@ import httpx
 from typing import List, Tuple
 from config import get_settings
 from core.senf import SENF_PAYLOAD_KEY
+from core.senf.adjustment_readout import KEY as ADJUSTMENT_KEY
 
 
 logger = logging.getLogger(__name__)
@@ -152,6 +153,13 @@ class VectorStore:
 
         return context, vector
 
+    @staticmethod
+    def _senf_record(payload: dict) -> dict:
+        record = {key: payload.get(key) for key in (SENF_PAYLOAD_KEY, "nl", "pln")}
+        if ADJUSTMENT_KEY in payload:
+            record[ADJUSTMENT_KEY] = payload[ADJUSTMENT_KEY]
+        return record
+
     def retrieve_senf_context(self, text: str, top_k: int) -> List[dict]:
         """Return SENF records with their stored NL/PLN provenance.
 
@@ -180,11 +188,7 @@ class VectorStore:
             payload = item.get("payload", {})
             blob = payload.get(SENF_PAYLOAD_KEY)
             if isinstance(blob, dict):
-                records.append({
-                    SENF_PAYLOAD_KEY: blob,
-                    "nl": payload.get("nl"),
-                    "pln": payload.get("pln"),
-                })
+                records.append(self._senf_record(payload))
         return records
 
     def retrieve_senf_branch_context(self, branch_id: str, limit: int) -> List[dict]:
@@ -213,11 +217,7 @@ class VectorStore:
         for item in resp.json().get("result", {}).get("points", []):
             payload = item.get("payload", {})
             if isinstance(payload.get(SENF_PAYLOAD_KEY), dict):
-                records.append({
-                    SENF_PAYLOAD_KEY: payload[SENF_PAYLOAD_KEY],
-                    "nl": payload.get("nl"),
-                    "pln": payload.get("pln"),
-                })
+                records.append(self._senf_record(payload))
         return records
 
     def reset(self):
