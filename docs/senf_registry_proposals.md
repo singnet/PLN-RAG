@@ -26,3 +26,27 @@ OPENAI_API_KEY=offline python3 -m pytest -q tests/test_senf_role_proposals.py
 ```
 
 The tests exercise configured-model selection, abstention, schema validation, additive extension, ingest and recall. For a live proposal the configured provider must permit that model. Ordinary ingestion uses its usual NL-to-PLN model calls and adds no proposal calls.
+
+## Stress25 regression check before adopting a role expansion
+
+Evaluate the candidate on held-out examples from its own domain. Then run Stress25 to check whether the proposed registry loses a general-purpose query the current registry answered correctly. Keep the suite, gold answers and generation tape fixed across proposals. Use separate development examples to draft or refine entries.
+
+Run from the checkout root in the benchmark environment with PeTTaChainer, the configured Qdrant and Ollama embedding services, and a writable `data/atomspace/` directory. The CLI requires an existing compatible SENF generation tape and its independently recorded SHA-256. The repository supplies the suite and gold. The Kimi tape used in the local custody experiment was an external benchmark artifact. The command replays the recorded NL-to-PLN calls and runs retrieval, reasoning and grading for each arm.
+
+```sh
+python3 scripts/check_senf_expansion_stress25.py \
+  --candidate custody-draft.json \
+  --tape "$STRESS25_TAPE" \
+  --tape-sha256 eec97805976ff542a2cdc4dbadac165c69a950a95b821602d5fada343aeb0b50 \
+  --output runs/custody-stress25
+```
+
+Supply `--baseline /path/to/active-registry.json` when extending an existing registry file. Omitting this option selects the inherited roles. Each invocation needs a new output directory. It saves the registry snapshots, both raw benchmark reports and a per-case `decision.json`. The runner checks the loaded registry fingerprint on every case and verifies that both arms consumed the entire tape without generation drift.
+
+| Exit | Decision |
+|---|---|
+| 0 | All previously correct answers were retained, and every previously correct proof-presence judgment still agrees with gold. |
+| 1 | At least one previously correct answer or proof-presence judgment regressed. A gain on another query cannot cancel a loss. |
+| 2 | The comparison was incomplete, invalid, or had no baseline-correct answer to test for retention. |
+
+The decision includes the frequency of added predicate signatures in baseline ingest. Zero occurrences means the run tested for interference on unrelated queries. Domain-specific held-out tests still need to exercise the new roles. The benchmark is a standalone check available to an automation pipeline. Activating a registry remains a separate operation.

@@ -747,6 +747,7 @@ async def _benchmark_case(
 
         return {
             "case": case,
+            "role_registry_sha256": getattr(parser, "role_registry_sha256", None),
             "collection": collection,
             "atomspace_path": str(atomspace_path),
             "timing": {

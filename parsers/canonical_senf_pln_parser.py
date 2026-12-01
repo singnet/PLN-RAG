@@ -317,6 +317,11 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         self._pending_ingest = None
         return result
 
+    @property
+    def role_registry_sha256(self) -> Optional[str]:
+        """Fingerprint of the active registry file, or None for inherited roles."""
+        return self._registry_sha
+
     def prepare_ingest(
         self, parse_result: ParseResult, accepted: List[str]
     ) -> Optional[dict]:
