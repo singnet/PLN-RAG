@@ -29,7 +29,7 @@ def _sample():
 def test_v7_payload_is_json_safe_and_round_trips_every_field():
     original = _sample()
     payload = senf_to_payload(original)
-    assert payload["senf_version"] == 7 == SENF_PAYLOAD_VERSION
+    assert payload["senf_version"] == 8 == SENF_PAYLOAD_VERSION
     assert json.loads(json.dumps(payload)) == payload
     assert senf_from_payload(json.loads(json.dumps(payload))) == original
 
@@ -44,7 +44,7 @@ def test_round_trip_preserves_all_reference_types():
     assert any(isinstance(filler, FrameRef) for filler in fillers)
 
 
-@pytest.mark.parametrize("version", [1, 2, 3, 4, 8, 99, "7", True, None])
+@pytest.mark.parametrize("version", [1, 2, 3, 4, 9, 99, "7", True, None])
 def test_absent_old_future_and_malformed_versions_are_unsupported(version):
     payload = senf_to_payload(_sample())
     payload["senf_version"] = version

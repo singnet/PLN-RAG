@@ -222,16 +222,17 @@ def test_failed_atom_rolls_back_constraints_and_all_graph_nodes(monkeypatch):
     assert senf.symbols() == {"alex"}
 
 
-def test_repeated_source_occurrences_get_distinct_role_refs():
+def test_repeated_surface_preserves_mentions_without_guessing_the_occurrence():
     senf = extract_senf(
         "s1",
         "one camera beside another camera",
         ["(: a (Beside camera camera) (STV 1 1))"],
     )
     refs = [role.filler for role in senf.frames[0].roles]
-    assert refs == [EntityRef("s1:e0", "s1:m0"), EntityRef("s1:e1", "s1:m1")]
-    assert refs[0].entity_id != refs[1].entity_id
-    assert refs[0].mention_id != refs[1].mention_id
+    assert refs == [EntityRef("s1:e0", None)] * 2
+    assert len(senf.entities) == 1
+    assert [m.char_span for m in senf.mentions] == [(4, 10), (26, 32)]
+    assert senf_from_payload(senf_to_payload(senf)) == senf
 
 
 def test_frame_can_reference_a_mention_from_an_earlier_source_unit():

@@ -142,7 +142,7 @@ class TestIdentityTransport:
 
         assert rendered == "(: proof_7 (Follows camera itinerary) $tv)"
 
-    def test_query_rendering_distinguishes_equal_symbols_by_entity_ref(self, parser):
+    def test_query_rendering_preserves_symbols_with_ambiguous_occurrences(self, parser):
         senf = extract_senf(
             "q1", "one camera beside another camera",
             ["(: proof_8 (Beside camera camera) $tv)"],
@@ -165,7 +165,7 @@ class TestIdentityTransport:
             "(: proof_8 (Beside camera camera) $tv)", senf, graph
         )
 
-        assert rendered == "(: proof_8 (Beside security_camera camera) $tv)"
+        assert rendered == "(: proof_8 (Beside camera camera) $tv)"
 
     def test_query_rendering_preserves_kind_value_head_and_atom_id(self, parser):
         senf = extract_senf(
@@ -381,7 +381,8 @@ class TestVectorContext:
         ]
 
         assert all(item is not None for item in recalled)
-        assert recalled[0] == recalled[1]
+        assert recalled[0].frames == recalled[1].frames
+        assert [record.representation_version for record in recalled] == [7, 8]
 
     @pytest.mark.parametrize("forgery", ["source_text", "source_atom_id"])
     def test_recalled_senf_must_match_stored_nl_and_accepted_atom_ids(

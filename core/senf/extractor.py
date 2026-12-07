@@ -154,9 +154,10 @@ class SENFExtractor:
             raise ValueError("max_mentions_per_sentence must be nonnegative")
         self._max_mentions = max_mentions_per_sentence
 
-    def extract(self, sentence_id: str, text: str, statements: list[str]) -> SENF:
+    def extract(self, sentence_id: str, text: str, statements: list[str], *, version: int = 8) -> SENF:
         senf = SENF(
             senf_id=f"senf:{sentence_id}", sentence_id=sentence_id,
+            representation_version=version,
             source_units=_segment_source_units(sentence_id, text),
             source_atoms=[" ".join(str(atom).split()) for atom in statements or []],
         )
@@ -212,19 +213,20 @@ class SENFExtractor:
                 occurrence_cursors.update(saved_cursors)
                 reason = "capped atom" if isinstance(exc, _MentionLimitExceeded) else "atom"
                 logger.debug("SENF extraction skipped %s %r: %s", reason, statement, exc)
-        referenced_mentions = {
-            role.filler.mention_id
-            for frame in senf.frames
-            for role in frame.roles
-            if isinstance(role.filler, EntityRef)
-        }
-        senf.mentions[:] = [
-            mention for mention in senf.mentions if mention.mention_id in referenced_mentions
-        ]
-        referenced_entities = {mention.entity_id for mention in senf.mentions}
-        senf.entities[:] = [
-            entity for entity in senf.entities if entity.entity_id in referenced_entities
-        ]
+        if version == 7:
+            referenced_mentions = {
+                role.filler.mention_id
+                for frame in senf.frames
+                for role in frame.roles
+                if isinstance(role.filler, EntityRef)
+            }
+            senf.mentions[:] = [
+                mention for mention in senf.mentions if mention.mention_id in referenced_mentions
+            ]
+            referenced_entities = {mention.entity_id for mention in senf.mentions}
+            senf.entities[:] = [
+                entity for entity in senf.entities if entity.entity_id in referenced_entities
+            ]
         for symbol, persistence_type, status, branch_id, interval_id in persistence_specs:
             matches = [
                 entity for entity in senf.entities if entity.canonical_symbol == symbol
@@ -397,6 +399,21 @@ class SENFExtractor:
                 )
             roles.append(Role(names[index] if names else f"Arg{index}", filler, index))
 
+        if senf.representation_version >= 8:
+            # A unique co-filler can disambiguate an occurrence in its own unit.
+            anchored_units = {
+                mention.source_unit_id for role in roles if isinstance(role.filler, EntityRef)
+                for mention in senf.mentions
+                if mention.mention_id == role.filler.mention_id and mention.char_span is not None
+            }
+            if len(anchored_units) == 1:
+                for index, role in enumerate(roles):
+                    filler = role.filler
+                    if isinstance(filler, EntityRef) and filler.mention_id is None:
+                        matches = [m for m in senf.mentions if m.entity_id == filler.entity_id
+                                   and m.char_span is not None and m.source_unit_id in anchored_units]
+                        if len(matches) == 1:
+                            roles[index] = replace(role, filler=EntityRef(filler.entity_id, matches[0].mention_id))
         source_unit_id = self._frame_source_unit(roles, senf)
 
         frame = SENFFrame(
@@ -524,7 +541,9 @@ class SENFExtractor:
                 raise _MentionLimitExceeded("atom would exceed mention cap")
             candidates = []
             for surface, span in source_occurrences:
-                entity = Entity(f"{sentence_id}:e{len(senf.entities)}", symbol)
+                if not candidates or senf.representation_version == 7:
+                    entity = Entity(f"{sentence_id}:e{len(senf.entities)}", symbol)
+                    senf.entities.append(entity)
                 mention = Mention(
                     surface=surface,
                     canonical_symbol=symbol,
@@ -537,10 +556,14 @@ class SENFExtractor:
                     source_unit_id=_source_unit_for_span(senf.source_units, span),
                     definiteness=_infer_definiteness(symbol, text, span),
                 )
-                senf.entities.append(entity)
                 senf.mentions.append(mention)
                 candidates.append((entity, mention))
             occurrences[symbol] = candidates
+        if senf.representation_version >= 8:
+            entity, mention = candidates[0]
+            occurrence = mention.mention_id if len(candidates) == 1 and mention.char_span else None
+            return EntityRef(entity.entity_id, occurrence)
+        # Historical v7 records are revalidated using their original assignment.
         cursor = occurrence_cursors.get(symbol, 0)
         occurrence_cursors[symbol] = cursor + 1
         entity, mention = candidates[cursor % len(candidates)]

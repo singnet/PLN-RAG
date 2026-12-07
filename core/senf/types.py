@@ -137,7 +137,7 @@ class AppliedCoreferenceEvidence:
 @dataclass(frozen=True)
 class EntityRef:
     entity_id: str
-    mention_id: str
+    mention_id: Optional[str]
 
 
 @dataclass(frozen=True)
@@ -228,12 +228,21 @@ class SENF:
     applied_mention_features: list[AppliedMentionFeature] = field(default_factory=list)
     coreference_evidence: list[AppliedCoreferenceEvidence] = field(default_factory=list)
 
+    representation_version: int = 8
+
     @property
     def is_empty(self) -> bool:
         return not self.frames and not self.mentions
 
     def entity(self, entity_id: str) -> Optional[Entity]:
         return next((entity for entity in self.entities if entity.entity_id == entity_id), None)
+
+    def identity_mention(self, ref: EntityRef) -> Optional[Mention]:
+        """Look up identity evidence, including a sole spanless symbol placeholder."""
+        mentions = [m for m in self.mentions if m.entity_id == ref.entity_id]
+        if ref.mention_id is None and len(mentions) == 1 and mentions[0].char_span is None:
+            return mentions[0]
+        return next((m for m in mentions if m.mention_id == ref.mention_id), None)
 
     def symbols(self) -> set[str]:
         return {entity.canonical_symbol for entity in self.entities}
@@ -269,7 +278,7 @@ class SENF:
         return tuple(self.exemplar_alternatives.get(mention.mention_id, ()))
 
 
-SENF_PAYLOAD_VERSION = 7
+SENF_PAYLOAD_VERSION = 8
 SENF_PAYLOAD_KEY = "senf"
 
 
@@ -353,8 +362,8 @@ def _filler_from_payload(blob: object) -> Filler:
         filler_type == "entity_ref"
         and isinstance(blob.get("entity_id"), str)
         and blob["entity_id"]
-        and isinstance(blob.get("mention_id"), str)
-        and blob["mention_id"]
+        and "mention_id" in blob
+        and (blob["mention_id"] is None or isinstance(blob["mention_id"], str) and blob["mention_id"])
     ):
         return EntityRef(blob["entity_id"], blob["mention_id"])
     if filler_type == "kind_ref" and isinstance(blob.get("canonical_symbol"), str) and blob["canonical_symbol"]:
@@ -369,7 +378,7 @@ def _filler_from_payload(blob: object) -> Filler:
 def senf_to_payload(senf: SENF) -> dict:
     """Serialize a SENF into the current JSON-safe payload."""
     return {
-        "senf_version": SENF_PAYLOAD_VERSION,
+        "senf_version": senf.representation_version,
         "senf_id": senf.senf_id,
         "sentence_id": senf.sentence_id,
         "entities": [
@@ -535,7 +544,7 @@ def migrate_v5_payload(blob: object) -> Optional[dict]:
         return None
     migrated = dict(blob)
     try:
-        migrated["senf_version"] = SENF_PAYLOAD_VERSION
+        migrated["senf_version"] = 7
         migrated["applied_mention_features"] = []
         migrated["coreference_evidence"] = []
         migrated["source_units"] = [dict(item) for item in blob["source_units"]]
@@ -616,14 +625,14 @@ def migrate_v6_payload(blob: object) -> Optional[dict]:
     ):
         return None
     migrated = dict(blob)
-    migrated["senf_version"] = SENF_PAYLOAD_VERSION
+    migrated["senf_version"] = 7
     migrated["applied_mention_features"] = []
     migrated["coreference_evidence"] = []
     return migrated
 
 
 def senf_from_payload(blob: object) -> Optional[SENF]:
-    """Read strict v7 or migrate strict v5/v6; all other payloads fail closed."""
+    """Read versioned SENF records or migrate strict v5/v6; all other payloads fail closed."""
     if not isinstance(blob, dict) or type(blob.get("senf_version")) is not int:
         return None
     legacy_v5 = blob["senf_version"] == 5
@@ -635,7 +644,7 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
         blob = migrate_v6_payload(blob)
         if blob is None:
             return None
-    elif blob["senf_version"] != SENF_PAYLOAD_VERSION:
+    elif blob["senf_version"] not in (7, SENF_PAYLOAD_VERSION):
         return None
     try:
         if not isinstance(blob.get("senf_id"), str) or not blob["senf_id"]:
@@ -750,6 +759,10 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
             if item["source_unit_id"] not in source_unit_ids:
                 raise ValueError("invalid mention source unit")
             span = _span_from_payload(item.get("char_span"))
+            if blob["senf_version"] >= 8 and span is None and (
+                item["source_unit_id"] is not None or item["surface"] != item["canonical_symbol"]
+            ):
+                raise ValueError("unlocated symbol has fabricated mention evidence")
             mentions.append(Mention(
                 surface=item["surface"], canonical_symbol=item["canonical_symbol"],
                 sentence_id=item["sentence_id"], entity_id=item["entity_id"],
@@ -986,10 +999,14 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
         frame_by_id = {frame.frame_id: frame for frame in frames}
         frame_refs: dict[str, list[str]] = {frame.frame_id: [] for frame in frames}
         referenced_mentions: set[str] = set()
+        referenced_entities: set[str] = set()
         source_unit_ids = {unit.source_unit_id for unit in source_units}
         for frame in frames:
             for role in frame.roles:
                 if isinstance(role.filler, EntityRef):
+                    referenced_entities.add(role.filler.entity_id)
+                    if blob["senf_version"] >= 8 and role.filler.mention_id is None and role.filler.entity_id in entity_ids:
+                        continue
                     mention = mention_by_id.get(role.filler.mention_id)
                     if mention is None or mention.entity_id != role.filler.entity_id:
                         raise ValueError("dangling entity or mention ref")
@@ -1006,7 +1023,10 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
                     frame_refs[frame.frame_id].append(child.frame_id)
             if frame.context.source_unit_id not in source_unit_ids:
                 raise ValueError("frame context references missing source unit")
-        if referenced_mentions != set(mention_by_id):
+        if blob["senf_version"] >= 8 and (referenced_entities != entity_ids
+                or len(set(entity_symbols.values())) != len(entity_ids)):
+            raise ValueError("orphan or duplicate canonical entity")
+        if blob["senf_version"] < 8 and referenced_mentions != set(mention_by_id):
             raise ValueError("orphan mention")
 
         visiting: set[str] = set()
@@ -1267,7 +1287,7 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
             source_units=source_units, constraints=parsed_constraints,
             branches=branches, validity_intervals=intervals,
             entity_persistence=persistence,
-            source_atoms=list(source_atoms),
+            source_atoms=list(source_atoms), representation_version=blob["senf_version"],
             applied_mention_features=applied_features,
             coreference_evidence=applied_coreferences,
         )

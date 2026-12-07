@@ -740,7 +740,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 for frame in query_senf.frames
                 for role in frame.roles
                 if isinstance(role.filler, EntityRef)
-                and role.filler.mention_id == query_mention.mention_id
+                and query_senf.identity_mention(role.filler) == query_mention
             }
             if positions:
                 changed = dict(parsed)
@@ -782,7 +782,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                     for role in query_frame.roles:
                         if (
                             isinstance(role.filler, EntityRef)
-                            and role.filler.mention_id == mapping.target_mention_id
+                            and query_senf.identity_mention(role.filler) == query_mentions[mapping.target_mention_id]
                         ):
                             replacements[role.position] = mapping.source_symbol
 
@@ -1032,7 +1032,8 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             if not isinstance(digest, str) or digest not in self._registry_extractors:
                 return None
             extractor = self._registry_extractors[digest]
-        expected = extractor.extract(recalled.sentence_id, source_text, accepted)
+        expected = extractor.extract(recalled.sentence_id, source_text, accepted,
+                                     version=recalled.representation_version)
         if not self._reapply_audit(expected, recalled, source_text):
             return None
         if self._exemplar_enabled:
@@ -1222,7 +1223,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         for role in sorted(frame.roles, key=lambda item: item.position):
             filler = role.filler
             if isinstance(filler, EntityRef):
-                representative = graph.resolve_entity(filler.mention_id)
+                representative = graph.resolve_entity(filler.mention_id) if filler.mention_id else filler.entity_id
                 entity = query_senf.entity(filler.entity_id)
                 rendered.append(
                     graph.entity_symbols.get(

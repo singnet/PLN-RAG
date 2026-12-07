@@ -198,14 +198,7 @@ def _predicate_cost(query_head: str, source_head: str) -> Optional[float]:
 
 
 def _mention_for(senf: SENF, ref: EntityRef) -> Optional[Mention]:
-    return next(
-        (
-            mention
-            for mention in senf.mentions
-            if mention.mention_id == ref.mention_id and mention.entity_id == ref.entity_id
-        ),
-        None,
-    )
+    return senf.identity_mention(ref)
 
 
 def _entity_symbol(senf: SENF, entity_id: str) -> str:
