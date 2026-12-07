@@ -249,6 +249,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         self._candidate_work_limit = max(
             self._candidate_limit, configured_work
         )
+        self._promotion_margin = cfg.senf_query_promotion_margin
         self._source_grounding_weight = cfg.senf_source_grounding_weight
         self._role_compat_weight = cfg.senf_role_compat_weight
         self._distortion_weight = cfg.senf_distortion_weight
@@ -591,12 +592,6 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 candidate, question, facts, conclusions, is_yes_no
             ))
             work += 1
-        plans.sort(key=lambda item: (
-            -(item.score.total if item.score.total is not None else -10**9),
-            item.weave.total_cost if item.weave else float("inf"),
-            item.query,
-        ))
-
         canonical_plans = [
             self._build_candidate_plan(
                 candidate,
@@ -608,14 +603,13 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             )
             for candidate in canonical_kept
         ]
-        selected = canonical_plans if self._emit_bridge_atoms else sorted(
-            plans[:variant_slots] + canonical_plans,
-            key=lambda item: (
-                -(item.score.total if item.score.total is not None else -10**9),
-                item.weave.total_cost if item.weave else float("inf"),
-                item.query,
-            ),
-        )
+        selected = canonical_plans
+        if not self._emit_bridge_atoms:
+            pool = canonical_plans + plans[:variant_slots]
+            order = query_scoring.senf_plan_order(
+                [plan.score for plan in pool], self._promotion_margin
+            )
+            selected = [pool[i] for i in order]
         deduped: list[_CandidatePlan] = []
         seen: set[str] = set()
         for plan in selected:

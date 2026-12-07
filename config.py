@@ -137,6 +137,7 @@ class Settings(BaseSettings):
     )
     senf_weave_require_context_match: bool = False
     # Weave-derived query scoring (C7). Zero reproduces pre-SENF ranking exactly.
+    senf_query_promotion_margin: int = Field(default=1, ge=1)
     senf_source_grounding_weight: int = 3
     senf_role_compat_weight: int = 2
     senf_distortion_weight: int = 0

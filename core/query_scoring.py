@@ -156,6 +156,20 @@ class CandidateScore:
         }
 
 
+def senf_plan_order(scores: list[CandidateScore], margin: int) -> list[int]:
+    """Promote only a positive alignment improvement over the canonical leader."""
+    if not scores:
+        return []
+    threshold = max(0, scores[0].senf) + margin
+    promoted = sorted(
+        (i for i, score in enumerate(scores)
+         if score.rejected is None and score.senf >= threshold),
+        key=lambda i: -scores[i].senf,
+    )
+    remaining = set(promoted)
+    return promoted + [i for i in range(len(scores)) if i not in remaining]
+
+
 def same_shape(left: dict, right: dict) -> bool:
     return left["head"] == right["head"] and left["arity"] == right["arity"]
 
