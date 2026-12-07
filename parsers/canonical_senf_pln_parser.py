@@ -37,6 +37,7 @@ from core.senf.temporal import (
     unwrap_contextual_query,
     wrap_contextual_statement,
 )
+from core.senf.weave import licenses_projection
 from core.senf.weave import WeaveResult, build_weaves
 from parsers.canonical_pln_parser import CanonicalPLNParser
 
@@ -628,7 +629,8 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 "candidate_count": len(deduped),
                 "candidate_predicate_maps": {
                     plan.query: [asdict(m) for w in plan.weaves if w.aligned
-                                 for m in w.predicate_maps if m.query_head != m.source_head]
+                                 for m in w.predicate_maps if m.query_head != m.source_head
+                                 and licenses_projection(m.query_head, m.source_head)]
                     for plan in deduped
                 },
                 "candidate_score_breakdown": [

@@ -1080,15 +1080,16 @@ def test_unexpected_senf_fallback_is_observable_and_benchmark_fails(parser, monk
         parser._post_filter_hook(["Is the camera smart?"], [], query, [], True)
 
 
-def test_biomedical_predicate_mapping_reaches_planner_and_checked_root(parser):
+def test_lexical_predicate_mapping_reaches_planner_and_checked_root(parser, monkeypatch):
+    from config import get_settings
     from core.answer_binding import answering_proofs
-    atom = "(: a (AssociatedWith crp disease) (STV 1 1))"
-    query = "(: $prf (LinkedTo $marker disease) $tv)"
-    parser._query_prior = (extract_senf("s", "CRP is associated with disease.", [atom]),)
-    plans = parser._plan_queries("Which marker is linked to disease?", [query], [], [atom])
-    plan = "(: $prf (AssociatedWith $marker disease) $tv)"
+    monkeypatch.setattr(get_settings(), "senf_lexical_predicates", True)
+    parser._telemetry = {}
+    atom = "(: a (Encrypts ada message) (STV 1 1))"
+    query = "(: $prf (Enciphers $person message) $tv)"
+    parser._query_prior = (extract_senf("s", "Ada encrypts the message.", [atom]),)
+    plans = parser._plan_queries("Who enciphers the message?", [query], [], [atom])
+    plan = "(: $prf (Encrypts $person message) $tv)"
     assert plan in plans
-    mapped = next(p for p in parser._candidate_plans if p.query == plan)
-    from dataclasses import asdict
-    mappings = [asdict(m) for weave in mapped.weaves for m in weave.predicate_maps]
+    mappings = parser.senf_telemetry()["candidate_predicate_maps"][plan]
     assert answering_proofs(query, plan, [atom], mappings) == [atom]

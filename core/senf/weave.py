@@ -4,6 +4,7 @@ from itertools import product
 from typing import Optional, Sequence
 
 from config import get_settings
+from core.senf.predicate_similarity import RETRIEVAL_THRESHOLD, similarity
 from core.senf.exemplars import exemplar_distance
 from core.senf.identity import IdentityEdge, IdentityGraph
 from core.senf.temporal import BranchingContextTree, TransportDecision, assess_transport
@@ -23,7 +24,6 @@ _SAFE_PREDICATE_ALIASES = frozenset({
     frozenset(("AtLocation", "LocatedIn")),
     frozenset(("LocatedAt", "LocatedIn")),
     frozenset(("IsA", "InstanceOf")),
-    frozenset(("LinkedTo", "AssociatedWith")),
 })
 
 _INVERSE_PREDICATE_PAIRS = frozenset({
@@ -196,28 +196,40 @@ def _predicate_cost(query_head: str, source_head: str) -> Optional[float]:
     pair = frozenset((query_head, source_head))
     if pair in _INVERSE_PREDICATE_PAIRS:
         return None
-    if pair in _SAFE_PREDICATE_ALIASES or (query_head, source_head) == ("Reduces", "ReducesIn"):
+    if pair in _SAFE_PREDICATE_ALIASES:
         return 0.25
+    if get_settings().senf_lexical_predicates:
+        score = max(similarity(query_head, source_head),
+                    similarity(query_head, source_head, extra_scope=True))
+        if score >= RETRIEVAL_THRESHOLD:
+            return 0.25 + 0.5 * (1 - score)
     return None
+
+
+def licenses_projection(query_head: str, source_head: str) -> bool:
+    """Overlapping verb senses can nominate a plan. Partial overlap cannot license a proof."""
+    return (query_head == source_head or frozenset((query_head, source_head)) in _SAFE_PREDICATE_ALIASES
+            or (get_settings().senf_lexical_predicates and similarity(query_head, source_head) == 1.0))
 
 
 def _role_pairs(query: SENFFrame, source: SENFFrame):
     """A directional retrieval mapping; retain any extra population in the source plan."""
     qr = sorted(query.roles, key=lambda r: r.position)
     sr = sorted(source.roles, key=lambda r: r.position)
-    scoped = (query.predicate_head, source.predicate_head) == ("Reduces", "ReducesIn")
-    if scoped:
-        if (len(qr), len(sr)) != (2, 3):
+    if len(qr) != len(sr):
+        if (not get_settings().senf_lexical_predicates or len(sr) != len(qr) + 1
+                or similarity(query.predicate_head, source.predicate_head, extra_scope=True) < RETRIEVAL_THRESHOLD):
             return None
-    elif len(qr) != len(sr):
-        return None
-    relations = {query.predicate_head, source.predicate_head}
-    if relations == {"LinkedTo", "AssociatedWith"} and len(qr) != 2:
+    elif (query.predicate_head != source.predicate_head
+          and frozenset((query.predicate_head, source.predicate_head)) not in _SAFE_PREDICATE_ALIASES
+          and similarity(query.predicate_head, source.predicate_head) < RETRIEVAL_THRESHOLD):
         return None
     if query.predicate_head != source.predicate_head:
-        by_name = {r.name: r for r in sr}
-        if all(not r.name.startswith("Arg") for r in qr + sr):
-            if not all(r.name in by_name for r in qr):
+        named = [r for r in qr + sr if not r.name.startswith("Arg")]
+        if named:
+            by_name = {r.name: r for r in sr}
+            if (len(named) != len(qr) + len(sr) or len(by_name) != len(sr)
+                    or len({r.name for r in qr}) != len(qr) or not all(r.name in by_name for r in qr)):
                 return None
             return [(r, by_name[r.name]) for r in qr]
     return list(zip(qr, sr))
@@ -507,6 +519,8 @@ def _pair_hypotheses(
     if score == 0.0:
         score = 0.3
         evidence.append("predicate_bridge")
+        if frozenset((query_frame.predicate_head, source_frame.predicate_head)) not in _SAFE_PREDICATE_ALIASES:
+            evidence.append("wordnet_verb_overlap")
 
     structural = predicate_cost
     identity = conflict = 0.0

@@ -14,7 +14,7 @@ from core.senf.types import (
     SENFFrame,
     ValueRef,
 )
-from core.senf.weave import WeaveResult
+from core.senf.weave import WeaveResult, licenses_projection
 
 
 @dataclass(frozen=True)
@@ -72,7 +72,7 @@ def weave_bridge_atoms(weave: WeaveResult) -> list[str]:
 def predicate_bridge_atoms(weave: WeaveResult) -> list[str]:
     atoms: list[str] = []
     for index, mapping in enumerate(weave.predicate_maps):
-        if mapping.source_head == mapping.query_head:
+        if mapping.source_head == mapping.query_head or not licenses_projection(mapping.query_head, mapping.source_head):
             continue
         tv = transport_truth(1.0, 1.0, mapping.cost)
         atoms.append(
@@ -208,6 +208,8 @@ def executable_bridge_atoms(
             continue
 
         # A retrieval projection or slot permutation is not a logical equivalence.
+        if not licenses_projection(query_frame.predicate_head, source_frame.predicate_head):
+            continue
         if pair.bindings:
             continue  # A ground witness cannot introduce a free conclusion variable.
         if any(m.source_frame_id == pair.source_frame_id and m.query_frame_id == pair.query_frame_id
