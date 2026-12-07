@@ -1,8 +1,14 @@
+import os
 import re
 
 
-NORMALIZATION_VERSION = 2
+# Existing stores and generation tapes can request their historical vocabulary.
+NORMALIZATION_VERSION = int(os.environ.get("PLNRAG_SYMBOL_NORMALIZATION_VERSION", "3"))
+if NORMALIZATION_VERSION not in (2, 3):
+    raise ValueError("PLNRAG_SYMBOL_NORMALIZATION_VERSION must be 2 or 3")
 
+_IRREGULAR = {"indices": "index", "mice": "mouse", "children": "child"}
+_PROTECTED_NAMES = {"united_states": "united_states", "hba1c": "hba1c", "hb_a1c": "hba1c"}
 
 # Singular nouns that already end in "s". The suffix rules below would strip that
 # "s" and invent a non-word ("diabetes" -> "diabete", "lens" -> "len",
@@ -36,6 +42,11 @@ _SINGULAR_ENDING_IN_S = frozenset(
 
 
 def singularize(word: str) -> str:
+    if NORMALIZATION_VERSION == 3:
+        if word == "kinetics":
+            return word
+        if word in _IRREGULAR:
+            return _IRREGULAR[word]
     if len(word) <= 3:
         return word
     if word in _SINGULAR_ENDING_IN_S:
@@ -50,6 +61,10 @@ def singularize(word: str) -> str:
 
 
 def pluralize(word: str) -> str:
+    if NORMALIZATION_VERSION == 3:
+        for plural, singular in _IRREGULAR.items():
+            if word == singular:
+                return plural
     if word.endswith("y") and len(word) > 2:
         return word[:-1] + "ies"
     if word.endswith(("s", "x", "z", "ch", "sh")):
@@ -61,6 +76,10 @@ def canonical_symbol(token: str, lemmatize: bool = True, protect: bool = False) 
     token = token.strip()
     if not token:
         return token
+    if NORMALIZATION_VERSION == 3:
+        protected = _PROTECTED_NAMES.get(re.sub(r"[\s_-]+", "_", token.lower()))
+        if protected:
+            return protected
     token = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", "_", token)
     token = token.replace("-", "_")
     token = re.sub(r"[^A-Za-z0-9_]", "_", token)

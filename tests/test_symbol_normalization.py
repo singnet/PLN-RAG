@@ -100,7 +100,7 @@ class TestCanonicalSymbol:
             ("IsA", "is_a"),
             ("FishEater", "fish_eater"),
             ("kebede", "kebede"),
-            ("HbA1c", "hb_a1c"),
+            ("HbA1c", "hba1c"),
             ("type 2", "type_2"),
             ("", ""),
         ],
