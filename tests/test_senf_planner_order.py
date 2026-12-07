@@ -14,6 +14,13 @@ class PlanOrderTests(unittest.TestCase):
         self.assertEqual(senf_plan_order(scores, 2), [2, 3, 0, 1, 4])
         self.assertEqual(senf_plan_order(scores, 3), list(range(5)))
 
+    def test_nested_query_keeps_its_slot(self):
+        nested = CandidateScore(unscored=True)
+        self.assertIsNone(nested.total)
+        self.assertIsNone(nested.rejected)
+        self.assertEqual(senf_plan_order([CandidateScore(), nested, CandidateScore(senf=3)], 1),
+                         [2, 1, 0])
+
     def test_recorded_control_candidates(self):
         default = Path(__file__).resolve().parents[2] / 'stage1_parser_comparison/stress'
         directory = Path(os.environ.get('STAGE1_STRESS', default))

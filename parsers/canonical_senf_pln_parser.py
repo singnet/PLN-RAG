@@ -877,7 +877,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         signals = self._senf_signals(weave)
         score = query_scoring.score_query_candidate_breakdown(
             parsed, facts, conclusions, is_yes_no, senf=signals
-        ) if parsed else query_scoring.CandidateScore(rejected="invalid_query")
+        ) if parsed else query_scoring.CandidateScore(unscored=True)
         return _CandidatePlan(
             candidate, candidate_senf, graph, weave, source, score, adapters,
             query_context, temporal_decisions, weaves,

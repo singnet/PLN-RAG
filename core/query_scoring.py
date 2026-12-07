@@ -135,10 +135,11 @@ class CandidateScore:
     senf: int = 0
     senf_components: Mapping[str, int] = field(default_factory=dict)
     rejected: Optional[str] = None
+    unscored: bool = False
 
     @property
     def total(self) -> Optional[int]:
-        if self.rejected is not None:
+        if self.unscored or self.rejected is not None:
             return None
         value = self.fact + self.conclusion + self.grounding + self.exact_fact + self.senf
         return value if value > 0 else None
@@ -153,6 +154,7 @@ class CandidateScore:
             "senf_components": dict(self.senf_components),
             "total": self.total,
             "rejected": self.rejected,
+            **({"unscored": True} if self.unscored else {}),
         }
 
 
@@ -163,11 +165,13 @@ def senf_plan_order(scores: list[CandidateScore], margin: int) -> list[int]:
     threshold = max(0, scores[0].senf) + margin
     promoted = sorted(
         (i for i, score in enumerate(scores)
-         if score.rejected is None and score.senf >= threshold),
+         if not score.unscored and score.rejected is None and score.senf >= threshold),
         key=lambda i: -scores[i].senf,
     )
-    remaining = set(promoted)
-    return promoted + [i for i in range(len(scores)) if i not in remaining]
+    promoted_set = set(promoted)
+    movable = iter(promoted + [i for i, score in enumerate(scores)
+                               if i not in promoted_set and not score.unscored])
+    return [i if score.unscored else next(movable) for i, score in enumerate(scores)]
 
 
 def same_shape(left: dict, right: dict) -> bool:
