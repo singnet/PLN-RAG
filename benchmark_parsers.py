@@ -703,6 +703,8 @@ async def _benchmark_case(
     try:
         init_started = time.perf_counter()
         parser = parser_factory()
+        if hasattr(parser, "strict_benchmark"):
+            parser.strict_benchmark = True
         parser_init_seconds = time.perf_counter() - init_started
         if generation_tape is not None:
             case_id = str(case.get("case_id") or case.get("id") or case["name"])
@@ -913,6 +915,8 @@ async def _benchmark_parser_cumulative(
 
     init_started = time.perf_counter()
     parser = parser_factory()
+    if hasattr(parser, "strict_benchmark"):
+        parser.strict_benchmark = True
     parser_init_seconds = time.perf_counter() - init_started
     service = PLNRAGService(parser)
     service.reset("all")

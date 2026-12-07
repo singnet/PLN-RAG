@@ -211,12 +211,18 @@ def _weave_summary(
     return summary
 
 
+class SENFBenchmarkError(RuntimeError):
+    fail_closed = True
+
+
 class CanonicalSENFPLNParser(CanonicalPLNParser):
     """Canonical PLN parser extended with SENF identity, exemplars, and weaves."""
 
     def __init__(self):
         super().__init__()
         cfg = get_settings()
+        self.strict_benchmark = False
+        self._canonical_fallback_count = 0
         self._threshold = cfg.senf_identity_threshold
         self._context_top_k = cfg.senf_context_top_k
         self._max_frames = cfg.senf_session_max_frames
@@ -318,7 +324,10 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         Probed by the service through `hasattr`, so the base parser reporting
         nothing needs no coordination here.
         """
-        return copy.deepcopy(self._telemetry) if self._telemetry else None
+        if not self._telemetry and not self._canonical_fallback_count:
+            return None
+        return {**copy.deepcopy(self._telemetry or {}),
+                "canonical_fallback_count": self._canonical_fallback_count}
 
     def _parse_many_with_mode(
         self, texts: List[str], context: List[str], is_query: bool
@@ -492,6 +501,13 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         except Exception as exc:
             if getattr(exc, "fail_closed", False):
                 raise
+            self._canonical_fallback_count += 1
+            self._telemetry = {"canonical_fallback_stage": "post_filter",
+                               "exception_type": type(exc).__name__}
+            self._pending_ingest = None
+            self._query_prior = ()
+            if self.strict_benchmark:
+                raise SENFBenchmarkError("SENF post_filter failed") from exc
             logger.exception("SENF identity resolution failed; using canonical_pln output")
             return statements, queries
 

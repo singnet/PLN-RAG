@@ -1066,3 +1066,29 @@ class TestFactoryRegistration:
         monkeypatch.setattr(parsers, "get_settings", lambda: type("S", (), {"parser": "nope"})())
         with pytest.raises(ValueError, match="canonical_senf_pln"):
             parsers.get_parser()
+
+
+def test_unexpected_senf_fallback_is_observable_and_benchmark_fails(parser, monkeypatch):
+    def broken(*args, **kwargs):
+        raise RuntimeError("fixture")
+    monkeypatch.setattr(parser._extractor, "extract", broken)
+    query = ["(: $prf (Smart camera) $tv)"]
+    assert parser._post_filter_hook(["Is the camera smart?"], [], query, [], True) == ([], query)
+    assert parser.senf_telemetry()["canonical_fallback_count"] == 1
+    parser.strict_benchmark = True
+    with pytest.raises(RuntimeError, match="SENF.*post_filter"):
+        parser._post_filter_hook(["Is the camera smart?"], [], query, [], True)
+
+
+def test_biomedical_predicate_mapping_reaches_planner_and_checked_root(parser):
+    from core.answer_binding import answering_proofs
+    atom = "(: a (AssociatedWith crp disease) (STV 1 1))"
+    query = "(: $prf (LinkedTo $marker disease) $tv)"
+    parser._query_prior = (extract_senf("s", "CRP is associated with disease.", [atom]),)
+    plans = parser._plan_queries("Which marker is linked to disease?", [query], [], [atom])
+    plan = "(: $prf (AssociatedWith $marker disease) $tv)"
+    assert plan in plans
+    mapped = next(p for p in parser._candidate_plans if p.query == plan)
+    from dataclasses import asdict
+    mappings = [asdict(m) for weave in mapped.weaves for m in weave.predicate_maps]
+    assert answering_proofs(query, plan, [atom], mappings) == [atom]

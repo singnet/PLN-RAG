@@ -195,7 +195,9 @@ class CanonicalPLNParser(SemanticParser):
                     original_query=original_query,
                 )
             return ParseResult(statements=statements, queries=queries)
-        except Exception:
+        except Exception as exc:
+            if getattr(exc, "fail_closed", False):
+                raise
             if self._generation_backend is not None and getattr(
                 self._generation_backend, "fail_closed", False
             ):
