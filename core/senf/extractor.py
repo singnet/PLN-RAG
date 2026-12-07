@@ -29,6 +29,8 @@ from core.senf.types import (
 
 logger = logging.getLogger(__name__)
 
+QUANTIFIER_VALUES = frozenset({"mostly", "predominantly", "mainly", "largely", "primarily", "most"})
+
 
 class _MentionLimitExceeded(RuntimeError):
     pass
@@ -148,8 +150,15 @@ def _split_statement(statement: object) -> Optional[tuple[str, str]]:
 
 
 class SENFExtractor:
-    def __init__(self, max_mentions_per_sentence: Optional[int] = None, *, registry: Optional["RoleRegistry"] = None):
+    def __init__(
+        self,
+        max_mentions_per_sentence: Optional[int] = None,
+        *,
+        registry: Optional["RoleRegistry"] = None,
+        source_adapter: bool = False,
+    ):
         self._roles = registry.extend(_ROLE_REGISTRY) if registry else _ROLE_REGISTRY
+        self._source_adapter = source_adapter
         if max_mentions_per_sentence is not None and max_mentions_per_sentence < 0:
             raise ValueError("max_mentions_per_sentence must be nonnegative")
         self._max_mentions = max_mentions_per_sentence
@@ -236,6 +245,8 @@ class SENFExtractor:
                     entity.entity_id, persistence_type, status, branch_id, interval_id,
                 ))
         infer_frame_spans(senf)
+        if self._source_adapter:
+            annotate_from_source(senf, text)
         return senf
 
     @staticmethod
@@ -756,3 +767,57 @@ def extract_senf(
     max_mentions_per_sentence: Optional[int] = None,
 ) -> SENF:
     return SENFExtractor(max_mentions_per_sentence).extract(sentence_id, text, statements)
+
+
+def annotate_from_source(senf: SENF, text: str) -> None:
+    """Carry source hedges and population qualifiers onto the frames they anchor.
+
+    A frame is anchored to the unique source sentence that names all of its
+    grounded fillers. An unknown evidence unit is filled from that sentence.
+    A hedged sentence makes an unmarked fact or conclusion "possible"; a
+    qualifier whose scope names a filler ("mostly advanced cancer") is recorded
+    as a quantifier constraint on the frame.
+    """
+    from core.senf import source_adapter as adapter
+
+    units = adapter.unit_evidence(text)
+    if not units:
+        return
+    abbrevs = adapter.abbreviations(text)
+    symbols = {entity.entity_id: entity.canonical_symbol for entity in senf.entities}
+    for frame in senf.frames:
+        if frame.clause_role == "premise" or frame.context is None:
+            continue
+        grounded = []
+        for role in frame.roles:
+            if isinstance(role.filler, EntityRef) and role.filler.entity_id in symbols:
+                grounded.append(symbols[role.filler.entity_id])
+            elif isinstance(role.filler, KindRef):
+                grounded.append(role.filler.canonical_symbol)
+        if any(isinstance(role.filler, ValueRef) and role.filler.value_type == "variable"
+               for role in frame.roles):
+            continue
+        index = adapter.anchor_unit(grounded, units, abbrevs)
+        if index is None:
+            continue
+        unit = units[index]
+        if frame.context.source_unit_id is None:
+            owner = next((
+                item.source_unit_id for item in senf.source_units
+                if item.char_span.start <= unit.start < item.char_span.end
+            ), None)
+            if owner is not None:
+                frame.context = replace(frame.context, source_unit_id=owner)
+        if unit.hedge and frame.modality is None and frame.context.modality is None:
+            frame.modality = "possible"
+            frame.context = replace(frame.context, modality="possible")
+            senf.constraints.append(Constraint(
+                "modality", "possible", frame.frame_id, frame.context.source_unit_id,
+            ))
+        for symbol in grounded:
+            cue = adapter.qualifier_for(symbol, unit, abbrevs)
+            if cue in QUANTIFIER_VALUES:
+                senf.constraints.append(Constraint(
+                    "quantifier", cue, frame.frame_id, frame.context.source_unit_id,
+                ))
+                break

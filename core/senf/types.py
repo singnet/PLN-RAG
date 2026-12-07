@@ -1221,13 +1221,23 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
         for item in constraints:
             if (
                 not isinstance(item, dict)
-                or item.get("kind") not in ("modality", "time_ref", "location_ref")
+                or item.get("kind") not in ("modality", "time_ref", "location_ref", "quantifier")
                 or not isinstance(item.get("value"), str) or not item["value"]
                 or item.get("frame_id") not in frame_ids
                 or item.get("source_unit_id") not in valid_context_units
             ):
                 raise ValueError("malformed constraint")
             frame = frame_by_id[item["frame_id"]]
+            if item["kind"] == "quantifier":
+                # A source-scope qualifier has no frame field; it must agree with
+                # the frame's evidence unit and use the closed cue vocabulary.
+                if (item["value"] not in ("mostly", "predominantly", "mainly", "largely", "primarily", "most")
+                        or frame.context.source_unit_id != item["source_unit_id"]):
+                    raise ValueError("constraint disagrees with its frame")
+                parsed_constraints.append(Constraint(
+                    item["kind"], item["value"], item["frame_id"], item["source_unit_id"]
+                ))
+                continue
             if (
                 getattr(frame, item["kind"]) != item["value"]
                 or getattr(frame.context, item["kind"]) != item["value"]
@@ -1249,7 +1259,7 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
             for kind in ("modality", "time_ref", "location_ref")
             if (value := getattr(frame, kind)) is not None
         }
-        if constraint_keys != expected_constraints:
+        if {key for key in constraint_keys if key[0] != "quantifier"} != expected_constraints:
             raise ValueError("constraints do not match frame metadata")
         persistence = []
         for item in blob["entity_persistence"]:

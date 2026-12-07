@@ -142,6 +142,9 @@ class Settings(BaseSettings):
     senf_role_compat_weight: int = 2
     senf_distortion_weight: int = 0
     senf_lexical_predicates: bool = False
+    senf_relation_families: bool = False
+    senf_source_adapter: bool = False
+    senf_rule_guard: bool = False
     senf_identity_support_weight: int = 2
     senf_exemplar_coherence_weight: int = 2
     senf_conflict_weight: int = 3

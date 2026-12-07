@@ -228,16 +228,20 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         self._context_top_k = cfg.senf_context_top_k
         self._max_frames = cfg.senf_session_max_frames
         self._use_vector_context = cfg.senf_use_vector_context
-        self._baseline_extractor = SENFExtractor()
+        self._source_adapter = bool(cfg.senf_source_adapter)
+        self._rule_guard = bool(cfg.senf_rule_guard)
+        self._baseline_extractor = SENFExtractor(source_adapter=self._source_adapter)
         self._extractor = self._baseline_extractor
         self._registry_extractors = {}
         for path in cfg.senf_role_registry_history:
             registry, digest = load_registry(Path(path))
-            self._registry_extractors[digest] = SENFExtractor(registry=registry)
+            self._registry_extractors[digest] = SENFExtractor(
+                registry=registry, source_adapter=self._source_adapter
+            )
         self._registry_sha = None
         if cfg.senf_role_registry_path:
             registry, self._registry_sha = load_registry(Path(cfg.senf_role_registry_path))
-            self._extractor = SENFExtractor(registry=registry)
+            self._extractor = SENFExtractor(registry=registry, source_adapter=self._source_adapter)
             self._registry_extractors[self._registry_sha] = self._extractor
         self.role_expansion = None
         if cfg.senf_role_expansion_enabled:
@@ -292,7 +296,9 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 registry, actual = load_registry(path)
                 if actual != sha:
                     raise ValueError("Activated registry bytes differ from decision")
-                self._registry_extractors[sha] = SENFExtractor(registry=registry)
+                self._registry_extractors[sha] = SENFExtractor(
+                    registry=registry, source_adapter=self._source_adapter
+                )
             self._registry_sha = sha
             self._extractor = self._registry_extractors[sha]
 
@@ -380,7 +386,29 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         }
         if self._registry_sha:
             parse_result.metadata["senf_role_registry_sha256"] = self._registry_sha
+        if self._rule_guard:
+            parse_result.metadata.update(self._proof_warrants(accepted, text))
         return parse_result.metadata
+
+    @staticmethod
+    def _proof_warrants(accepted: List[str], text: str) -> dict:
+        """Per-atom provenance status read against the source sentences."""
+        from core.senf.source_adapter import rule_warrant
+        entries = []
+        for atom in accepted:
+            match = re.match(r"\(:\s+(\S+)\s", atom)
+            if not match:
+                continue
+            if "(Implication" in atom:
+                warrant = rule_warrant(atom, text)
+                warrant["id"] = match.group(1)
+            else:
+                warrant = {"id": match.group(1), "status": "fact"}
+            entries.append({"atom": atom, **warrant})
+        return {
+            "proof_atom_ids": [entry["id"] for entry in entries],
+            "proof_warrants": entries,
+        }
 
     def commit_ingest(self, parse_result: ParseResult) -> None:
         senf = parse_result.parser_state
@@ -410,6 +438,14 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             self._query_feature_batch = FeatureBatch.empty()
         else:
             self._pending_ingest = None
+
+        if not is_query and self._source_adapter and statements:
+            # Analysis-covariate ownership is read from the source sentence,
+            # because the generator often drops it.
+            from core.senf.source_adapter import adjustment_atoms
+            statements = self._dedupe_preserve_order(
+                list(statements) + adjustment_atoms(" ".join(texts))
+            )
 
         if not statements and not queries:
             return statements, queries
