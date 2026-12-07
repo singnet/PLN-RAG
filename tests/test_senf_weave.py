@@ -119,8 +119,8 @@ class TestPaperFeatures:
     @pytest.mark.parametrize(
         ("text", "expected"),
         [
-            ("A strategy game lasted for hours.", "chess_game"),
-            ("An exhausting game ended late.", "football_game"),
+            ("A strategy game match lasted for hours.", "chess_game"),
+            ("An exhausting game match ended late.", "football_game"),
         ],
     )
     def test_context_selects_a_game_exemplar(self, text, expected):
@@ -162,7 +162,13 @@ class TestPaperFeatures:
             abs=1e-4,
         )
 
-    def test_exact_role_mentions_are_preserved_in_entity_maps(self):
+    def test_spanless_symbol_cannot_borrow_a_sentence_for_its_exemplar(self):
+        source = senf_for("s1", "The football team won. Other results followed.",
+                          ["(: a (IsA match game) (STV 1 1))"])
+        assert source.mentions[0].source_unit_id is None
+        assert source.nearest_exemplar_for(source.mentions[0]) is None
+
+    def test_ambiguous_role_mentions_stay_unassigned_in_entity_maps(self):
         atom = "(: a (Beside camera camera) (STV 1 1))"
         source = senf_for("s1", "one camera beside another camera", [atom])
         query = senf_for("q1", "one camera beside another camera", [atom])
@@ -172,8 +178,8 @@ class TestPaperFeatures:
         )
 
         assert [(item.source_mention_id, item.target_mention_id) for item in result.entity_maps] == [
-            ("s1:m0", "q1:m0"),
-            ("s1:m1", "q1:m1"),
+            ("", ""),
+            ("", ""),
         ]
 
     def test_exact_match_ranks_ahead_of_role_permutation(self):

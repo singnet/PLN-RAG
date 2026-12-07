@@ -98,7 +98,7 @@ def _context_guard(senf: SENF, mention: Mention) -> ContextGuard:
     return ContextGuard(
         source_unit_ids=tuple(dict.fromkeys(
             [mention.source_unit_id]
-            + [context.source_unit_id for context in contexts]
+            + [context.source_unit_id for context in contexts if context.source_unit_id]
         )),
         sentence_ids=(mention.sentence_id,),
         speakers=values("speaker"),
@@ -121,6 +121,8 @@ def score_exemplars(
     senf.active_exemplars.clear()
 
     for mention in senf.mentions:
+        if mention.source_unit_id is None:
+            continue
         kinds_and_definitions = [
             (kind, definition)
             for kind in _mention_kinds(senf, mention, registry)

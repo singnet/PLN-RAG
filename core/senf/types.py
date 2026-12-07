@@ -42,7 +42,7 @@ class SourceUnit:
 
 @dataclass(frozen=True)
 class Context:
-    source_unit_id: str
+    source_unit_id: Optional[str]
     speaker: Optional[str] = None
     modality: Optional[str] = None
     time_ref: Optional[str] = None
@@ -82,7 +82,7 @@ class Constraint:
     kind: str
     value: str
     frame_id: str
-    source_unit_id: str
+    source_unit_id: Optional[str]
 
 
 @dataclass(frozen=True)
@@ -103,7 +103,7 @@ class Mention:
     char_span: Optional[SourceSpan] = None
     mention_type: MentionType = "common"
     head_lemma: str = ""
-    source_unit_id: str = ""
+    source_unit_id: Optional[str] = None
     definiteness: Definiteness = "unknown"
 
 
@@ -735,11 +735,12 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
         if len(source_unit_ids) != len(source_units):
             raise ValueError("duplicate source unit")
 
+        valid_context_units = source_unit_ids | ({None} if blob["senf_version"] >= 8 else set())
         mentions = []
         for item in blob["mentions"]:
             if not isinstance(item, dict) or item.get("entity_id") not in entity_ids:
                 raise ValueError("dangling mention")
-            for key in ("surface", "canonical_symbol", "sentence_id", "mention_id", "entity_id", "head_lemma", "source_unit_id"):
+            for key in ("surface", "canonical_symbol", "sentence_id", "mention_id", "entity_id", "head_lemma"):
                 if not isinstance(item.get(key), str):
                     raise ValueError("malformed mention")
             if (
@@ -756,7 +757,9 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
             definiteness = item.get("definiteness")
             if definiteness not in ("definite", "indefinite", "demonstrative", "pronoun", "unknown"):
                 raise ValueError("invalid definiteness")
-            if item["source_unit_id"] not in source_unit_ids:
+            if item["source_unit_id"] not in valid_context_units or (
+                item["source_unit_id"] is None and item.get("char_span") is not None
+            ):
                 raise ValueError("invalid mention source unit")
             span = _span_from_payload(item.get("char_span"))
             if blob["senf_version"] >= 8 and span is None and (
@@ -856,7 +859,8 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
             ):
                 raise ValueError("frame span lies outside clause")
             raw_context = item.get("context")
-            if not isinstance(raw_context, dict) or raw_context.get("source_unit_id") not in source_unit_ids:
+            if (not isinstance(raw_context, dict) or "source_unit_id" not in raw_context
+                    or raw_context["source_unit_id"] not in valid_context_units):
                 raise ValueError("invalid context")
             for key in ("speaker", "modality", "time_ref", "location_ref", "validity_interval_id"):
                 if raw_context.get(key) is not None and (
@@ -872,9 +876,10 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
             if context.branch_id not in branch_ids:
                 raise ValueError("frame references missing branch")
             context_unit = next(
-                unit for unit in source_units
-                if unit.source_unit_id == context.source_unit_id
+                (unit for unit in source_units if unit.source_unit_id == context.source_unit_id), None
             )
+            if context_unit is None and (frame_span is not None or clause_span is not None):
+                raise ValueError("unanchored frame has a span")
             if clause_span is not None and not (
                 context_unit.char_span.start <= clause_span.start
                 and clause_span.end <= context_unit.char_span.end
@@ -1021,7 +1026,7 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
                     ):
                         raise ValueError("frame ref crosses provenance")
                     frame_refs[frame.frame_id].append(child.frame_id)
-            if frame.context.source_unit_id not in source_unit_ids:
+            if frame.context.source_unit_id not in valid_context_units:
                 raise ValueError("frame context references missing source unit")
         if blob["senf_version"] >= 8 and (referenced_entities != entity_ids
                 or len(set(entity_symbols.values())) != len(entity_ids)):
@@ -1219,7 +1224,7 @@ def senf_from_payload(blob: object) -> Optional[SENF]:
                 or item.get("kind") not in ("modality", "time_ref", "location_ref")
                 or not isinstance(item.get("value"), str) or not item["value"]
                 or item.get("frame_id") not in frame_ids
-                or item.get("source_unit_id") not in source_unit_ids
+                or item.get("source_unit_id") not in valid_context_units
             ):
                 raise ValueError("malformed constraint")
             frame = frame_by_id[item["frame_id"]]

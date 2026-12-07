@@ -467,6 +467,8 @@ def _adjacent(antecedent_sentence: str, pronoun_sentence: str) -> bool:
 
 def _mentions_adjacent(antecedent: Mention, later: Mention) -> bool:
     if antecedent.sentence_id == later.sentence_id:
+        if not antecedent.source_unit_id or not later.source_unit_id:
+            return False
         left_index = _source_unit_index(antecedent.source_unit_id)
         right_index = _source_unit_index(later.source_unit_id)
         if left_index is None or right_index is None:
@@ -878,7 +880,7 @@ class IdentityResolver:
         ]
         guard = IdentityGuard(
             source_unit_ids=tuple(dict.fromkeys(
-                context.source_unit_id for context in context_values
+                context.source_unit_id for context in context_values if context.source_unit_id
             )) or tuple(dict.fromkeys(
                 value for value in (left.source_unit_id, right.source_unit_id) if value
             )),

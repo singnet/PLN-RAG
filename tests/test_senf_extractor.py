@@ -311,3 +311,17 @@ def test_empty_input_yields_empty_senf():
     senf = extract_senf("s1", "", [])
     assert senf.is_empty
     assert senf.senf_id == "senf:s1"
+
+def test_unknown_source_unit_round_trips_without_claiming_first_sentence():
+    senf = extract_senf("s", "Other facts. More text.", ["(: a (Tests person variable) (STV 1 1))"])
+    assert all(m.source_unit_id is None for m in senf.mentions)
+    assert senf.frames[0].context.source_unit_id is None
+    assert senf.frames[0].clause_span is None
+    assert senf_from_payload(senf_to_payload(senf)) == senf
+
+
+def test_defined_abbreviation_finds_expansion_and_later_occurrence():
+    text = "Fried Frailty Phenotype (FFP) was defined. Fried Frailty Phenotype was assessed."
+    senf = extract_senf("s", text, ["(: a (Assessed ffp) (STV 1 1))"])
+    assert [m.surface for m in senf.mentions] == ["Fried Frailty Phenotype (FFP)", "Fried Frailty Phenotype"]
+    assert senf.frames[0].roles[0].filler.mention_id is None

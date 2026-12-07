@@ -399,22 +399,15 @@ class SENFExtractor:
                 )
             roles.append(Role(names[index] if names else f"Arg{index}", filler, index))
 
-        if senf.representation_version >= 8:
-            # A unique co-filler can disambiguate an occurrence in its own unit.
-            anchored_units = {
-                mention.source_unit_id for role in roles if isinstance(role.filler, EntityRef)
-                for mention in senf.mentions
-                if mention.mention_id == role.filler.mention_id and mention.char_span is not None
-            }
-            if len(anchored_units) == 1:
-                for index, role in enumerate(roles):
-                    filler = role.filler
-                    if isinstance(filler, EntityRef) and filler.mention_id is None:
-                        matches = [m for m in senf.mentions if m.entity_id == filler.entity_id
-                                   and m.char_span is not None and m.source_unit_id in anchored_units]
-                        if len(matches) == 1:
-                            roles[index] = replace(role, filler=EntityRef(filler.entity_id, matches[0].mention_id))
         source_unit_id = self._frame_source_unit(roles, senf)
+        if senf.representation_version >= 8 and source_unit_id is not None:
+            for index, role in enumerate(roles):
+                filler = role.filler
+                if isinstance(filler, EntityRef) and filler.mention_id is None:
+                    matches = [m for m in senf.mentions if m.entity_id == filler.entity_id
+                               and m.char_span is not None and m.source_unit_id == source_unit_id]
+                    if len(matches) == 1:
+                        roles[index] = replace(role, filler=EntityRef(filler.entity_id, matches[0].mention_id))
 
         frame = SENFFrame(
             frame_id=f"{sentence_id}:f{len(senf.frames)}",
@@ -442,19 +435,35 @@ class SENFExtractor:
         return FrameRef(frame.frame_id)
 
     @staticmethod
-    def _frame_source_unit(roles: list[Role], senf: SENF) -> str:
+    def _frame_source_unit(roles: list[Role], senf: SENF) -> Optional[str]:
         mentions = {mention.mention_id: mention for mention in senf.mentions}
         frames = {frame.frame_id: frame for frame in senf.frames}
+        possible_units = []
         for role in roles:
-            if isinstance(role.filler, EntityRef):
-                mention = mentions.get(role.filler.mention_id)
-                if mention is not None:
-                    return mention.source_unit_id
-            if isinstance(role.filler, FrameRef):
-                child = frames.get(role.filler.frame_id)
-                if child and child.context:
-                    return child.context.source_unit_id
-        return senf.source_units[0].source_unit_id
+            filler = role.filler
+            units = set()
+            if isinstance(filler, EntityRef):
+                if senf.representation_version == 7:
+                    return mentions[filler.mention_id].source_unit_id
+                units.update(m.source_unit_id for m in senf.mentions
+                             if m.entity_id == filler.entity_id and m.char_span is not None)
+            elif isinstance(filler, FrameRef):
+                child = frames.get(filler.frame_id)
+                if child and child.context and child.context.source_unit_id is not None:
+                    units.add(child.context.source_unit_id)
+                    if senf.representation_version == 7:
+                        return child.context.source_unit_id
+            elif senf.representation_version >= 8:
+                literal = filler.canonical_symbol if isinstance(filler, KindRef) else filler.value
+                if isinstance(filler, KindRef) or filler.value_type == "number":
+                    units.update(unit.source_unit_id for unit in senf.source_units
+                                 if _literal_spans(literal, unit))
+            if units:
+                possible_units.append(units)
+        if senf.representation_version == 7:
+            return senf.source_units[0].source_unit_id
+        common = set.intersection(*possible_units) if possible_units else set()
+        return next(iter(common)) if len(common) == 1 else None
 
     @staticmethod
     def _apply_explicit_context(frame: SENFFrame, senf: SENF) -> None:
@@ -533,7 +542,12 @@ class SENFExtractor:
         # Atom arguments already inhabit the parser's canonical PLN symbol space.
         candidates = occurrences.get(symbol)
         if candidates is None:
-            source_occurrences = _find_surfaces(symbol, text) or [(symbol, None)]
+            lookup = _find_surfaces if senf.representation_version == 7 else _defined_surfaces
+            source_occurrences = lookup(symbol, text)
+            if senf.representation_version >= 8:
+                source_occurrences = [(surface, span) for surface, span in source_occurrences
+                                      if _source_unit_for_span(senf.source_units, span) is not None]
+            source_occurrences = source_occurrences or [(symbol, None)]
             if (
                 self._max_mentions is not None
                 and len(senf.mentions) + len(source_occurrences) > self._max_mentions
@@ -553,7 +567,9 @@ class SENFExtractor:
                     char_span=span,
                     mention_type=_infer_mention_type(symbol, surface, span),
                     head_lemma=symbol.rsplit("_", 1)[-1].lower(),
-                    source_unit_id=_source_unit_for_span(senf.source_units, span),
+                    source_unit_id=_source_unit_for_span(senf.source_units, span) or (
+                        senf.source_units[0].source_unit_id if senf.representation_version == 7 else None
+                    ),
                     definiteness=_infer_definiteness(symbol, text, span),
                 )
                 senf.mentions.append(mention)
@@ -583,6 +599,35 @@ def _find_surfaces(symbol: str, text: str) -> list[tuple[str, SourceSpan]]:
         (match.group(0), SourceSpan(match.start(), match.end()))
         for match in re.finditer(pattern, text, re.IGNORECASE)
     ]
+
+
+def _defined_surfaces(symbol: str, text: str) -> list[tuple[str, SourceSpan]]:
+    """Use only locally defined initialisms. Keep their definition as one mention."""
+    matches = set(span for _, span in _find_surfaces(symbol, text))
+    definitions = []
+    for short in re.finditer(r"\(([A-Z]{2,8})\)", text):
+        initials = short[1].lower()
+        words = list(re.finditer(r"[A-Za-z]+", text[:short.start()]))[-len(initials):]
+        if len(words) != len(initials) or "".join(w[0][0].lower() for w in words) != initials:
+            continue
+        long = text[words[0].start():words[-1].end()]
+        if not re.fullmatch(r"[A-Za-z]+(?:[ -]+[A-Za-z]+)*", long):
+            continue
+        if text[words[-1].end():short.start()].strip():
+            continue
+        definitions.append((initials, re.sub(r"[ -]+", "_", long.lower()),
+                            SourceSpan(words[0].start(), short.end())))
+    for short, long, definition in definitions:
+        if symbol.lower() not in (short, long):
+            continue
+        if len({name for abbr, name, _ in definitions if abbr == short}) != 1:
+            continue
+        alias = long if symbol.lower() == short else short
+        matches.update(span for _, span in _find_surfaces(alias, text))
+        matches.add(definition)
+    # A definition and its parenthesized abbreviation denote one occurrence.
+    return [(text[a:b], SourceSpan(a, b)) for a, b in sorted(matches)
+            if not any(x <= a and b <= y and (x, y) != (a, b) for x, y in matches)]
 
 
 def _infer_mention_type(
@@ -632,12 +677,20 @@ def _segment_source_units(sentence_id: str, text: str) -> list[SourceUnit]:
     ]
 
 
-def _source_unit_for_span(units: list[SourceUnit], span: Optional[SourceSpan]) -> str:
+def _source_unit_for_span(units: list[SourceUnit], span: Optional[SourceSpan]) -> Optional[str]:
     if span is not None:
         for unit in units:
             if unit.char_span[0] <= span[0] and span[1] <= unit.char_span[1]:
                 return unit.source_unit_id
-    return units[0].source_unit_id
+    return None
+
+
+def _literal_spans(value: str, unit: SourceUnit) -> list[SourceSpan]:
+    pattern = r"(?<!\w)" + re.escape(value.replace("_", " ")) + r"(?!\w)"
+    if _NUMERIC_RE.fullmatch(value):
+        pattern = r"(?<![.\-])" + pattern + r"(?!\.\d)"
+    return [SourceSpan(unit.char_span.start + m.start(), unit.char_span.start + m.end())
+            for m in re.finditer(pattern, unit.text, re.IGNORECASE)]
 
 
 def infer_frame_spans(senf: SENF) -> None:
@@ -666,13 +719,15 @@ def infer_frame_spans(senf: SENF) -> None:
                 span = child.frame_span if child is not None else None
             else:
                 value = filler.canonical_symbol if isinstance(filler, KindRef) else filler.value
-                pattern = re.compile(r"\b" + re.escape(value.replace("_", " ")) + r"\b", re.IGNORECASE)
-                matches = list(pattern.finditer(unit.text))
-                if len(matches) == 1:
-                    span = SourceSpan(
-                        unit.char_span.start + matches[0].start(),
-                        unit.char_span.start + matches[0].end(),
-                    )
+                if senf.representation_version >= 8:
+                    matches = _literal_spans(value, unit)
+                    span = matches[0] if len(matches) == 1 else None
+                else:
+                    pattern = re.compile(r"\b" + re.escape(value.replace("_", " ")) + r"\b", re.IGNORECASE)
+                    matches = list(pattern.finditer(unit.text))
+                    if len(matches) == 1:
+                        span = SourceSpan(unit.char_span.start + matches[0].start(),
+                                          unit.char_span.start + matches[0].end())
             if span is None or not (unit.char_span.start <= span.start <= span.end <= unit.char_span.end):
                 complete = False
                 break
