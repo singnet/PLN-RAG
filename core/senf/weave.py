@@ -5,6 +5,7 @@ from typing import Optional, Sequence
 
 from config import get_settings
 from core.senf.predicate_similarity import RETRIEVAL_THRESHOLD, similarity
+from core.senf.relation_families import same_family
 from core.senf.exemplars import exemplar_distance
 from core.senf.identity import IdentityEdge, IdentityGraph
 from core.senf.temporal import BranchingContextTree, TransportDecision, assess_transport
@@ -198,6 +199,8 @@ def _predicate_cost(query_head: str, source_head: str) -> Optional[float]:
         return None
     if pair in _SAFE_PREDICATE_ALIASES:
         return 0.25
+    if _family_match(query_head, source_head) or _family_match(query_head, source_head, extra_scope=True):
+        return 0.25
     if get_settings().senf_lexical_predicates:
         score = max(similarity(query_head, source_head),
                     similarity(query_head, source_head, extra_scope=True))
@@ -209,20 +212,35 @@ def _predicate_cost(query_head: str, source_head: str) -> Optional[float]:
 def licenses_projection(query_head: str, source_head: str) -> bool:
     """Overlapping verb senses can nominate a plan. Partial overlap cannot license a proof."""
     return (query_head == source_head or frozenset((query_head, source_head)) in _SAFE_PREDICATE_ALIASES
+            or _family_match(query_head, source_head)
             or (get_settings().senf_lexical_predicates and similarity(query_head, source_head) == 1.0))
+
+
+def _family_match(query_head: str, source_head: str, extra_scope: bool = False) -> bool:
+    """Frozen relation families; converses and hedged heads never match."""
+    if not get_settings().senf_relation_families:
+        return False
+    if frozenset((query_head, source_head)) in _INVERSE_PREDICATE_PAIRS:
+        return False
+    return same_family(query_head, source_head, extra_scope=extra_scope)
 
 
 def _role_pairs(query: SENFFrame, source: SENFFrame):
     """A directional retrieval mapping; retain any extra population in the source plan."""
     qr = sorted(query.roles, key=lambda r: r.position)
     sr = sorted(source.roles, key=lambda r: r.position)
+    q_head, s_head = query.predicate_head, source.predicate_head
     if len(qr) != len(sr):
-        if (not get_settings().senf_lexical_predicates or len(sr) != len(qr) + 1
-                or similarity(query.predicate_head, source.predicate_head, extra_scope=True) < RETRIEVAL_THRESHOLD):
+        scoped = len(sr) == len(qr) + 1 and (
+            _family_match(q_head, s_head, extra_scope=True)
+            or (get_settings().senf_lexical_predicates
+                and similarity(q_head, s_head, extra_scope=True) >= RETRIEVAL_THRESHOLD))
+        if not scoped:
             return None
-    elif (query.predicate_head != source.predicate_head
-          and frozenset((query.predicate_head, source.predicate_head)) not in _SAFE_PREDICATE_ALIASES
-          and similarity(query.predicate_head, source.predicate_head) < RETRIEVAL_THRESHOLD):
+    elif (q_head != s_head
+          and frozenset((q_head, s_head)) not in _SAFE_PREDICATE_ALIASES
+          and not _family_match(q_head, s_head)
+          and similarity(q_head, s_head) < RETRIEVAL_THRESHOLD):
         return None
     if query.predicate_head != source.predicate_head:
         named = [r for r in qr + sr if not r.name.startswith("Arg")]
@@ -520,7 +538,11 @@ def _pair_hypotheses(
         score = 0.3
         evidence.append("predicate_bridge")
         if frozenset((query_frame.predicate_head, source_frame.predicate_head)) not in _SAFE_PREDICATE_ALIASES:
-            evidence.append("wordnet_verb_overlap")
+            evidence.append(
+                "relation_family"
+                if _family_match(query_frame.predicate_head, source_frame.predicate_head)
+                else "wordnet_verb_overlap"
+            )
 
     structural = predicate_cost
     identity = conflict = 0.0

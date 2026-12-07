@@ -1,0 +1,26 @@
+# Relation families for cross-predicate SENF alignment.
+# Built from predicate heads emitted on development data only (Stress25 and the
+# three Stage 1 PubMed papers). Each family lists lemmas that express the same
+# relation with the same argument direction (subject = exposure/agent).
+# Antonyms and converses are never in one family. Hedged forms (May*, Can*)
+# are deliberately absent: they are not equivalent to the asserted relation.
+# family	lemmas
+association	associate	link	correlate	relate	association	correlation	relationship	relation
+reduction	reduce	lower	decrease	diminish	lessen	attenuate	mitigate
+increase	increase	raise	elevate	boost	augment
+improvement	improve	enhance	ameliorate
+causation	cause	induce	lead	result	trigger
+prediction	predict	forecast	prognosticate	predictor
+inhibition	inhibit	suppress	block
+influence	affect	influence	modulate	impact
+measurement	measure	assess	evaluate	quantify
+investigation	investigate	examine	study	analyze	analyse	explore
+indication	indicate	signal	marker	indicator
+comparison	compare
+requirement	require	need
+enrollment	enroll	enrol	recruit
+usage	use	employ	utilize	utilise	apply
+facilitation	facilitate	help	aid
+identification	identify	detect
+demonstration	show	demonstrate	reveal
+establishment	establish	confirm
