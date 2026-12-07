@@ -23,6 +23,7 @@ _SAFE_PREDICATE_ALIASES = frozenset({
     frozenset(("AtLocation", "LocatedIn")),
     frozenset(("LocatedAt", "LocatedIn")),
     frozenset(("IsA", "InstanceOf")),
+    frozenset(("LinkedTo", "AssociatedWith")),
 })
 
 _INVERSE_PREDICATE_PAIRS = frozenset({
@@ -55,6 +56,8 @@ class PredicateMap:
     source_id: str = ""
     source_frame_id: str = ""
     query_frame_id: str = ""
+    source_positions: tuple[int, ...] = ()
+    source_arity: int = 0
 
 
 @dataclass(frozen=True)
@@ -193,9 +196,31 @@ def _predicate_cost(query_head: str, source_head: str) -> Optional[float]:
     pair = frozenset((query_head, source_head))
     if pair in _INVERSE_PREDICATE_PAIRS:
         return None
-    if pair in _SAFE_PREDICATE_ALIASES:
+    if pair in _SAFE_PREDICATE_ALIASES or (query_head, source_head) == ("Reduces", "ReducesIn"):
         return 0.25
     return None
+
+
+def _role_pairs(query: SENFFrame, source: SENFFrame):
+    """A directional retrieval mapping; retain any extra population in the source plan."""
+    qr = sorted(query.roles, key=lambda r: r.position)
+    sr = sorted(source.roles, key=lambda r: r.position)
+    scoped = (query.predicate_head, source.predicate_head) == ("Reduces", "ReducesIn")
+    if scoped:
+        if (len(qr), len(sr)) != (2, 3):
+            return None
+    elif len(qr) != len(sr):
+        return None
+    relations = {query.predicate_head, source.predicate_head}
+    if relations == {"LinkedTo", "AssociatedWith"} and len(qr) != 2:
+        return None
+    if query.predicate_head != source.predicate_head:
+        by_name = {r.name: r for r in sr}
+        if all(not r.name.startswith("Arg") for r in qr + sr):
+            if not all(r.name in by_name for r in qr):
+                return None
+            return [(r, by_name[r.name]) for r in qr]
+    return list(zip(qr, sr))
 
 
 def _mention_for(senf: SENF, ref: EntityRef) -> Optional[Mention]:
@@ -269,14 +294,11 @@ def _frame_ref_cost(
     if query_frame is None or source_frame is None:
         return None
     predicate_cost = _predicate_cost(query_frame.predicate_head, source_frame.predicate_head)
-    if predicate_cost is None or len(query_frame.roles) != len(source_frame.roles):
+    if predicate_cost is None or (pairs := _role_pairs(query_frame, source_frame)) is None:
         return None
     cost = predicate_cost
     next_seen = seen | {key}
-    for query_role, source_role in zip(
-        sorted(query_frame.roles, key=lambda role: role.position),
-        sorted(source_frame.roles, key=lambda role: role.position),
-    ):
+    for query_role, source_role in pairs:
         filler_cost = _filler_cost(
             query_senf, source_senf, query_role, source_role, graph, next_seen
         )
@@ -478,7 +500,7 @@ def _pair_hypotheses(
         max(item.persistence_cost for item in transport_decisions),
     )
     predicate_cost = _predicate_cost(query_frame.predicate_head, source_frame.predicate_head)
-    if predicate_cost is None or len(query_frame.roles) != len(source_frame.roles):
+    if predicate_cost is None or (pairs := _role_pairs(query_frame, source_frame)) is None:
         return ()
     score, head_reason = _head_score(query_frame.predicate_head, source_frame.predicate_head)
     evidence = [head_reason] if head_reason else []
@@ -491,8 +513,8 @@ def _pair_hypotheses(
     base_entities: list[EntityMap] = []
     role_maps: list[tuple[str, str]] = []
     exemplar_choices: list[tuple[tuple[Optional[str], Optional[str], float], ...]] = []
-    query_roles = sorted(query_frame.roles, key=lambda role: role.position)
-    source_roles = sorted(source_frame.roles, key=lambda role: role.position)
+    query_roles = [qr for qr, _ in pairs]
+    source_roles = [sr for _, sr in pairs]
     entity_role_count = sum(isinstance(role.filler, EntityRef) for role in query_roles)
     query_symbols = {
         _entity_symbol(query_senf, role.filler.entity_id)
@@ -653,6 +675,8 @@ def _pair_hypotheses(
                 source_senf.senf_id,
                 source_frame.frame_id,
                 query_frame.frame_id,
+                tuple(r.position for r in source_roles),
+                len(source_frame.roles),
             ),),
             exemplar_maps,
             tuple(role_maps),

@@ -786,8 +786,8 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                         ):
                             replacements[role.position] = mapping.source_symbol
 
-                source_heads = [
-                    mapping.source_head for mapping in weave.predicate_maps
+                predicate_maps = [
+                    mapping for mapping in weave.predicate_maps
                     if mapping.source_head != mapping.query_head
                     and (not mapping.source_id or mapping.source_id == pair.source_id)
                     and (
@@ -797,17 +797,29 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                     )
                 ]
                 replacement_sets = [replacements] if replacements else [{}]
-                if replacements and source_heads:
+                if replacements and predicate_maps:
                     replacement_sets.append({})
-                heads = source_heads + [parsed["head"]]
+
                 for replacements in replacement_sets:
-                    for head in heads:
+                    for mapping in [*predicate_maps, None]:
                         changed = dict(parsed)
-                        changed["head"] = head
+                        changed["head"] = mapping.source_head if mapping else parsed["head"]
                         changed["args"] = [
                             replacements.get(index, arg)
                             for index, arg in enumerate(parsed["args"])
                         ]
+                        if mapping and mapping.source_positions:
+                            args = changed["args"]
+                            source_args = [None] * mapping.source_arity
+                            for pos, arg in zip(mapping.source_positions, args, strict=True):
+                                source_args[pos] = arg
+                            for pos, arg in enumerate(source_args):
+                                if arg is None:
+                                    var = f"$senf_scope_{pos}"
+                                    while var in args:
+                                        var += "_"
+                                    source_args[pos] = var
+                            changed["args"] = source_args
                         rendered = self._signature_to_query(changed)
                         if rendered != candidate:
                             variants.append(rendered)

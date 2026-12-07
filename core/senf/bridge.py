@@ -207,6 +207,13 @@ def executable_bridge_atoms(
         if source_args is None or query_args is None or len(source_args) != len(query_args):
             continue
 
+        # A retrieval projection or slot permutation is not a logical equivalence.
+        if pair.bindings:
+            continue  # A ground witness cannot introduce a free conclusion variable.
+        if any(m.source_frame_id == pair.source_frame_id and m.query_frame_id == pair.query_frame_id
+               and m.source_positions and m.source_positions != tuple(range(m.source_arity))
+               for m in weave.predicate_maps):
+            continue
         justified = True
         identity_cost = 0.0
         source_entity_ids = {

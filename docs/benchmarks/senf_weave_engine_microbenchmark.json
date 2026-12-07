@@ -30,7 +30,7 @@
     "command": "python scripts/benchmark_weave_engines.py --sizes 2,4 --sparsities 0.0,0.25,1.0 --sources 2 --repeats 3 --warmups 1 --top-k 3 --json-output docs/benchmarks/senf_weave_engine_microbenchmark.json --markdown-output docs/benchmarks/senf_weave_engine_microbenchmark.md",
     "dataset_sha256": "cdc65547b1c5aac76a6de1cb3c2c79ab7f0c67864f0e0a28fbd97c275ac55854",
     "generator_sha256": "337281e03e89939a3b77c2eb263d860e19f68575c93a9a76cdacc3ea39fcd9f6",
-    "git_revision": "0f0a11537fa9b4d026d36dfcdee4f7b5306450ac",
+    "git_revision": "9c7e34726b8ce98f5f7ca46b92c61d4182af3403",
     "settings": {
       "senf_feature_exact_only": true,
       "senf_feature_examples_path": "data/senf_feature_examples.json",
@@ -94,9 +94,9 @@
       "engines": [
         {
           "engine": "beam",
-          "result_hash": "84aa5e821c35934777648e9bfdac046a196caa72dc856ffc80ba07319b14868d",
+          "result_hash": "97613f78ea906d58223fcdc03927dea1ab88327bffbc77f3e8547b1a153790f5",
           "repeat_hashes_identical": true,
-          "source_order_hash": "84aa5e821c35934777648e9bfdac046a196caa72dc856ffc80ba07319b14868d",
+          "source_order_hash": "97613f78ea906d58223fcdc03927dea1ab88327bffbc77f3e8547b1a153790f5",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -116,20 +116,20 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              0.400866,
-              0.403751,
-              0.378813
+              0.419175,
+              0.433591,
+              0.435425
             ],
-            "median": 0.400866,
-            "min": 0.378813,
-            "max": 0.403751
+            "median": 0.433591,
+            "min": 0.419175,
+            "max": 0.435425
           }
         },
         {
           "engine": "hierarchical",
-          "result_hash": "c730d52bce276b16319d04faf4b6be26161ec5198ef05af23d67ae0f16ec8d95",
+          "result_hash": "6f96d3371df54dc9ba4f3d2a781b16c855f05ff3a2d2c3e336c3702d715c029c",
           "repeat_hashes_identical": true,
-          "source_order_hash": "c730d52bce276b16319d04faf4b6be26161ec5198ef05af23d67ae0f16ec8d95",
+          "source_order_hash": "6f96d3371df54dc9ba4f3d2a781b16c855f05ff3a2d2c3e336c3702d715c029c",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -161,13 +161,13 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              11.747491,
-              10.585522,
-              10.746927
+              12.512436,
+              11.504334,
+              11.501438
             ],
-            "median": 10.746927,
-            "min": 10.585522,
-            "max": 11.747491
+            "median": 11.504334,
+            "min": 11.501438,
+            "max": 12.512436
           }
         }
       ]
@@ -196,9 +196,9 @@
       "engines": [
         {
           "engine": "beam",
-          "result_hash": "fba15882e13b2cd675d89370151c4f28d0bc0f9ec83d1af6f335ae495059da9f",
+          "result_hash": "33478862d75bf072adeb9a75bef844823bc00836e0e608a1bafc7aeae9a8bf74",
           "repeat_hashes_identical": true,
-          "source_order_hash": "fba15882e13b2cd675d89370151c4f28d0bc0f9ec83d1af6f335ae495059da9f",
+          "source_order_hash": "33478862d75bf072adeb9a75bef844823bc00836e0e608a1bafc7aeae9a8bf74",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -218,20 +218,20 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              0.405364,
-              0.423137,
-              0.411405
+              0.458257,
+              0.469198,
+              0.464659
             ],
-            "median": 0.411405,
-            "min": 0.405364,
-            "max": 0.423137
+            "median": 0.464659,
+            "min": 0.458257,
+            "max": 0.469198
           }
         },
         {
           "engine": "hierarchical",
-          "result_hash": "05fb94d5665e25f6a2ba08d15e20e1216a1da3c4d3cfe2fca0fa1f5806a0ca7c",
+          "result_hash": "25c8d5137b7ad79b4a456df9b27fdf765a18e5ca007d2de701174837c9bd6136",
           "repeat_hashes_identical": true,
-          "source_order_hash": "05fb94d5665e25f6a2ba08d15e20e1216a1da3c4d3cfe2fca0fa1f5806a0ca7c",
+          "source_order_hash": "25c8d5137b7ad79b4a456df9b27fdf765a18e5ca007d2de701174837c9bd6136",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -263,13 +263,13 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              9.886486,
-              10.591834,
-              9.611648
+              11.262346,
+              14.062772,
+              8.660337
             ],
-            "median": 9.886486,
-            "min": 9.611648,
-            "max": 10.591834
+            "median": 11.262346,
+            "min": 8.660337,
+            "max": 14.062772
           }
         }
       ]
@@ -318,13 +318,13 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              0.132921,
-              0.145314,
-              0.136618
+              0.148234,
+              0.160026,
+              0.15158
             ],
-            "median": 0.136618,
-            "min": 0.132921,
-            "max": 0.145314
+            "median": 0.15158,
+            "min": 0.148234,
+            "max": 0.160026
           }
         },
         {
@@ -349,13 +349,13 @@
           ],
           "wall_time_ms": {
             "samples": [
-              0.084118,
-              0.09016,
-              0.084169
+              0.089445,
+              0.095346,
+              0.103642
             ],
-            "median": 0.084169,
-            "min": 0.084118,
-            "max": 0.09016
+            "median": 0.095346,
+            "min": 0.089445,
+            "max": 0.103642
           }
         }
       ]
@@ -384,9 +384,9 @@
       "engines": [
         {
           "engine": "beam",
-          "result_hash": "f1076b0a5f430a1c243b6df743491bc853217c14feb0caf6f539ad05c98cc8a3",
+          "result_hash": "587d60012f4d045209b497236a651e27a1e38bba4b192a3faafa1f03de4b01cb",
           "repeat_hashes_identical": true,
-          "source_order_hash": "f1076b0a5f430a1c243b6df743491bc853217c14feb0caf6f539ad05c98cc8a3",
+          "source_order_hash": "587d60012f4d045209b497236a651e27a1e38bba4b192a3faafa1f03de4b01cb",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -406,20 +406,20 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              1.392122,
-              1.426858,
-              1.429733
+              1.631205,
+              1.6339,
+              1.704281
             ],
-            "median": 1.426858,
-            "min": 1.392122,
-            "max": 1.429733
+            "median": 1.6339,
+            "min": 1.631205,
+            "max": 1.704281
           }
         },
         {
           "engine": "hierarchical",
-          "result_hash": "c599929fd77fd0735e44ce4b1584b4354d190ebab73beb9f9eb8ff8f11aa9ecf",
+          "result_hash": "64e9b18ff1c3a9e96df6babe1a245f1b80f8850bbbdb8219a8da37f62f955409",
           "repeat_hashes_identical": true,
-          "source_order_hash": "c599929fd77fd0735e44ce4b1584b4354d190ebab73beb9f9eb8ff8f11aa9ecf",
+          "source_order_hash": "64e9b18ff1c3a9e96df6babe1a245f1b80f8850bbbdb8219a8da37f62f955409",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -451,13 +451,13 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              21.635129,
-              21.888366,
-              22.088593
+              27.152847,
+              26.84026,
+              24.888141
             ],
-            "median": 21.888366,
-            "min": 21.635129,
-            "max": 22.088593
+            "median": 26.84026,
+            "min": 24.888141,
+            "max": 27.152847
           }
         }
       ]
@@ -486,9 +486,9 @@
       "engines": [
         {
           "engine": "beam",
-          "result_hash": "08ada730058f1f059466cc70eeefa8edffdc7895726aafc3e2ba9d595c59d2a8",
+          "result_hash": "105071e3dc0def7bea57838ef81192ac9a55d1e11cb927ed5f0a91883eb64789",
           "repeat_hashes_identical": true,
-          "source_order_hash": "08ada730058f1f059466cc70eeefa8edffdc7895726aafc3e2ba9d595c59d2a8",
+          "source_order_hash": "105071e3dc0def7bea57838ef81192ac9a55d1e11cb927ed5f0a91883eb64789",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -508,20 +508,20 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              0.890809,
-              0.879737,
-              0.896799
+              1.019844,
+              1.051573,
+              1.13067
             ],
-            "median": 0.890809,
-            "min": 0.879737,
-            "max": 0.896799
+            "median": 1.051573,
+            "min": 1.019844,
+            "max": 1.13067
           }
         },
         {
           "engine": "hierarchical",
-          "result_hash": "bb221dcd7a9de0de93c383304ec0d347158e622c3b2be0fd897ebb46e679d7f8",
+          "result_hash": "7f9d8128dc5fcad864ac57ae4924ad8f82b12db08685023cd74b2d9404644d8e",
           "repeat_hashes_identical": true,
-          "source_order_hash": "bb221dcd7a9de0de93c383304ec0d347158e622c3b2be0fd897ebb46e679d7f8",
+          "source_order_hash": "7f9d8128dc5fcad864ac57ae4924ad8f82b12db08685023cd74b2d9404644d8e",
           "source_order_deterministic": true,
           "result_count": 3,
           "pair_counts": [
@@ -553,13 +553,13 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              21.239073,
-              21.134356,
-              21.075374
+              23.535862,
+              24.663938,
+              26.235652
             ],
-            "median": 21.134356,
-            "min": 21.075374,
-            "max": 21.239073
+            "median": 24.663938,
+            "min": 23.535862,
+            "max": 26.235652
           }
         }
       ]
@@ -608,13 +608,13 @@
           "fallback_reasons": [],
           "wall_time_ms": {
             "samples": [
-              0.275599,
-              0.285929,
-              0.278845
+              0.316124,
+              0.321323,
+              0.31943
             ],
-            "median": 0.278845,
-            "min": 0.275599,
-            "max": 0.285929
+            "median": 0.31943,
+            "min": 0.316124,
+            "max": 0.321323
           }
         },
         {
@@ -639,13 +639,13 @@
           ],
           "wall_time_ms": {
             "samples": [
-              0.214304,
-              0.225946,
-              0.218061
+              0.246716,
+              0.250783,
+              0.246906
             ],
-            "median": 0.218061,
-            "min": 0.214304,
-            "max": 0.225946
+            "median": 0.246906,
+            "min": 0.246716,
+            "max": 0.250783
           }
         }
       ]
@@ -663,42 +663,42 @@
         "result_hash_equal": false,
         "pair_count_delta": 1,
         "fallback_changed": false,
-        "hierarchical_to_beam_median_wall_time_ratio": 26.809275
+        "hierarchical_to_beam_median_wall_time_ratio": 26.532686
       },
       {
         "case_id": "n2-s0.250-sources2",
         "result_hash_equal": false,
         "pair_count_delta": 1,
         "fallback_changed": false,
-        "hierarchical_to_beam_median_wall_time_ratio": 24.03103
+        "hierarchical_to_beam_median_wall_time_ratio": 24.237873
       },
       {
         "case_id": "n2-s1.000-sources2",
         "result_hash_equal": false,
         "pair_count_delta": 0,
         "fallback_changed": true,
-        "hierarchical_to_beam_median_wall_time_ratio": 0.61609
+        "hierarchical_to_beam_median_wall_time_ratio": 0.629014
       },
       {
         "case_id": "n4-s0.000-sources2",
         "result_hash_equal": false,
         "pair_count_delta": 1,
         "fallback_changed": false,
-        "hierarchical_to_beam_median_wall_time_ratio": 15.340255
+        "hierarchical_to_beam_median_wall_time_ratio": 16.427113
       },
       {
         "case_id": "n4-s0.250-sources2",
         "result_hash_equal": false,
         "pair_count_delta": 4,
         "fallback_changed": false,
-        "hierarchical_to_beam_median_wall_time_ratio": 23.724902
+        "hierarchical_to_beam_median_wall_time_ratio": 23.454328
       },
       {
         "case_id": "n4-s1.000-sources2",
         "result_hash_equal": false,
         "pair_count_delta": 0,
         "fallback_changed": true,
-        "hierarchical_to_beam_median_wall_time_ratio": 0.782015
+        "hierarchical_to_beam_median_wall_time_ratio": 0.772958
       }
     ]
   }
