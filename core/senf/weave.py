@@ -67,6 +67,7 @@ class FramePair:
     source_id: str = ""
     transport_cost: float = 0.0
     branch_probability: float = 1.0
+    bindings: tuple[tuple[str, str], ...] = ()
 
 
 @dataclass(frozen=True)
@@ -285,6 +286,20 @@ def _frame_ref_cost(
     return min(1.0, cost / max(1, len(query_frame.roles)))
 
 
+def _ground_value(senf: SENF, filler) -> Optional[str]:
+    if isinstance(filler, EntityRef):
+        return _entity_symbol(senf, filler.entity_id)
+    if isinstance(filler, KindRef):
+        return filler.canonical_symbol
+    if isinstance(filler, ValueRef) and filler.value_type == "number":
+        return filler.value
+    return None
+
+
+def _variable(filler) -> bool:
+    return isinstance(filler, ValueRef) and filler.value_type == "variable"
+
+
 def _filler_cost(
     query_senf: SENF,
     source_senf: SENF,
@@ -294,6 +309,8 @@ def _filler_cost(
     seen: Optional[set[tuple[str, str]]] = None,
 ) -> Optional[float]:
     query_filler, source_filler = query_role.filler, source_role.filler
+    if _variable(query_filler) and _ground_value(source_senf, source_filler) is not None:
+        return 0.0
     if type(query_filler) is not type(source_filler):
         return None
     if isinstance(query_filler, EntityRef) and isinstance(source_filler, EntityRef):
@@ -486,6 +503,31 @@ def _pair_hypotheses(
         for role in source_roles if isinstance(role.filler, EntityRef)
     }
 
+    bindings: dict[str, str] = {}
+    if any(_variable(role.filler) for role in query_roles):
+        # A wildcard supplies a local witness only from an asserted occurrence.
+        # A nested frame, rule template or incompatible anchor cannot fill it.
+        if (query_frame.clause_role != "fact" or source_frame.clause_role != "fact"
+                or query_frame.polarity != source_frame.polarity
+                or any(_strict_context_mismatch(query_frame, source_frame, key)
+                       for key in ("speaker", "modality", "time_ref", "location_ref"))
+                or any(isinstance(role.filler, FrameRef) and role.filler.frame_id == frame.frame_id
+                       for record, frame in ((source_senf, source_frame), (query_senf, query_frame))
+                       for parent in record.frames for role in parent.roles)):
+            return ()
+        for qr, sr in zip(query_roles, source_roles):
+            value = _ground_value(source_senf, sr.filler)
+            if value is None:
+                return ()
+            if _variable(qr.filler):
+                if bindings.setdefault(qr.filler.value, value) != value:
+                    return ()
+            elif _ground_value(query_senf, qr.filler) != value and not (
+                isinstance(qr.filler, EntityRef) and isinstance(sr.filler, EntityRef)
+                and graph and graph.same_entity(qr.filler.entity_id, sr.filler.entity_id)
+            ):
+                return ()
+
     for query_role, source_role in zip(query_roles, source_roles):
         filler_cost = _filler_cost(query_senf, source_senf, query_role, source_role, graph)
         if filler_cost is None:
@@ -559,6 +601,7 @@ def _pair_hypotheses(
         source_senf.senf_id,
         0.0,
         transport.branch_probability,
+        tuple(bindings.items()),
     )
 
     combinations = product(*exemplar_choices) if exemplar_choices else [()]
