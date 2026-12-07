@@ -9,7 +9,7 @@ Schema: `senf-components-report/v2`
 |---|---:|---:|---:|---:|---:|---:|
 | bridge_adapter | 1.000000 | 1.000000 | 1.000000 | 1 | 0 | 0 |
 | exemplar | 1.000000 | 1.000000 | 1.000000 | 3 | 0 | 0 |
-| id_minus | 0.230769 | 1.000000 | 0.375000 | 3 | 10 | 0 |
+| id_minus | 0.250000 | 1.000000 | 0.400000 | 3 | 9 | 0 |
 | id_plus | 0.833333 | 1.000000 | 0.909091 | 10 | 2 | 0 |
 | identity_merge | 1.000000 | 1.000000 | 1.000000 | 3 | 0 | 0 |
 | mapping_entity | 1.000000 | 1.000000 | 1.000000 | 6 | 0 | 0 |
@@ -55,7 +55,7 @@ Schema: `senf-components-report/v2`
 - Command: `python scripts/evaluate_senf_components.py --gold data/benchmarks/senf_components_v1.json --format markdown --output docs/benchmarks/senf_components_v1.md`
 - Dataset SHA-256: `94307583375462b9f680345a60cdf8026724c2232c5d8d83d82fc058e568df0d`
 - Generator SHA-256: `41ea89664672be961f3185db94465adedfdd1b5ea4ef82e7d0f94db2dbe902e8`
-- Git revision: `unknown`
+- Git revision: `0f0a11537fa9b4d026d36dfcdee4f7b5306450ac`
 - Determinism scope: two sequential runs in the same process
 
 ```json
@@ -67,7 +67,7 @@ Schema: `senf-components-report/v2`
       "pydantic": "2.13.5",
       "pydantic-settings": "2.15.0"
     },
-    "platform": "Linux-7.1.3-arch1-3-x86_64-with-glibc2.35",
+    "platform": "Linux-7.3.5-arch1-1-x86_64-with-glibc2.35",
     "processor": "x86_64",
     "python": "3.10.12"
   },

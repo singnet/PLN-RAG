@@ -42,7 +42,7 @@ def test_source_and_frame_spans_are_typed_and_conservative():
     assert exact.source_units[0].char_span == SourceSpan(0, 13)
     assert exact.frames[0].frame_span == SourceSpan(0, 12)
     assert exact.frames[0].clause_span == SourceSpan(0, 13)
-    assert inflected.frames[0].frame_span is None
+    assert inflected.frames[0].frame_span == SourceSpan(0, 15)
     assert inflected.frames[0].clause_span == SourceSpan(0, 16)
 
 
@@ -325,3 +325,27 @@ def test_defined_abbreviation_finds_expansion_and_later_occurrence():
     senf = extract_senf("s", text, ["(: a (Assessed ffp) (STV 1 1))"])
     assert [m.surface for m in senf.mentions] == ["Fried Frailty Phenotype (FFP)", "Fried Frailty Phenotype"]
     assert senf.frames[0].roles[0].filler.mention_id is None
+
+def test_frame_span_covers_fillers_even_without_literal_predicate_head():
+    senf = extract_senf("s", "Alice gave her camera away.", ["(: a (GivesAway alice camera) (STV 1 1))"])
+    frame = senf.frames[0]
+    assert frame.source_text[slice(*frame.frame_span)] == "Alice gave her camera"
+    missing = extract_senf("s", "Alice gave it away.", ["(: a (GivesAway alice camera) (STV 1 1))"])
+    assert missing.frames[0].frame_span is None
+
+
+def test_unique_common_unit_resolves_only_its_own_occurrences():
+    senf = extract_senf("s", "Sam rested. Sam greeted Pat. Pat slept.",
+                        ["(: a (Greeted sam pat) (STV 1 1))"])
+    frame = senf.frames[0]
+    assert frame.context.source_unit_id == "s:u1"
+    assert [senf.identity_mention(role.filler).surface for role in frame.roles] == ["Sam", "Pat"]
+    assert frame.source_text[slice(*frame.frame_span)] == "Sam greeted Pat"
+
+
+def test_number_does_not_anchor_on_a_decimal_fragment():
+    senf = extract_senf("s", "The value was 1.5. Another value was 5.",
+                        ["(: a (Measured 5) (STV 1 1))"])
+    frame = senf.frames[0]
+    assert frame.context.source_unit_id == "s:u1"
+    assert frame.source_text[slice(*frame.frame_span)] == "5"

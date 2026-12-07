@@ -742,6 +742,7 @@ def infer_frame_spans(senf: SENF) -> None:
                 unit.char_span.start + predicate.start(),
                 unit.char_span.start + predicate.end(),
             ))
+        if complete and component_spans and (senf.representation_version >= 8 or len(predicate_matches) == 1):
             frame.frame_span = SourceSpan(
                 min(span.start for span in component_spans),
                 max(span.end for span in component_spans),

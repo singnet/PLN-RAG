@@ -12,7 +12,7 @@ python scripts/benchmark_weave_engines.py --sizes 2,4 --sparsities 0.0,0.25,1.0 
 ## Environment
 
 - `python`: 3.10.12
-- `platform`: Linux-7.1.3-arch1-3-x86_64-with-glibc2.35
+- `platform`: Linux-7.3.5-arch1-1-x86_64-with-glibc2.35
 - `processor`: x86_64
 - `cpu_count`: 16
 
@@ -20,26 +20,26 @@ python scripts/benchmark_weave_engines.py --sizes 2,4 --sparsities 0.0,0.25,1.0 
 
 | Case | Engine | Hash | Order stable | Pairs | Candidates | Max residual | Fallback | Median ms | Work / cap | Matrix / cap |
 |---|---|---|---:|---:|---:|---:|---|---:|---:|---:|
-| n2-s0.000-sources2 | beam | `84aa5e821c35` | true | 5 | 0 | n/a | none | 0.456363 | 8 / 8192 | 36 / 65536 |
-| n2-s0.000-sources2 | hierarchical | `c730d52bce27` | true | 6 | 4 | 7.056085715717586e-08 | none | 16.283085 | 8 / 8192 | 36 / 65536 |
-| n2-s0.250-sources2 | beam | `fba15882e13b` | true | 4 | 0 | n/a | none | 0.380650 | 8 / 8192 | 25 / 65536 |
-| n2-s0.250-sources2 | hierarchical | `05fb94d5665e` | true | 5 | 3 | 9.678907963994732e-08 | none | 11.102605 | 8 / 8192 | 25 / 65536 |
-| n2-s1.000-sources2 | beam | `b88ab533cee5` | true | 0 | 0 | n/a | none | 0.139834 | 8 / 8192 | 4 / 65536 |
-| n2-s1.000-sources2 | hierarchical | `b6acc066768b` | true | 0 | 0 | n/a | no_hard_compatible_candidates | 0.088919 | 8 / 8192 | 4 / 65536 |
-| n4-s0.000-sources2 | beam | `f1076b0a5f43` | true | 11 | 0 | n/a | none | 1.560332 | 32 / 8192 | 144 / 65536 |
-| n4-s0.000-sources2 | hierarchical | `c599929fd77f` | true | 12 | 8 | 8.569811416059281e-08 | none | 24.397226 | 32 / 8192 | 144 / 65536 |
-| n4-s0.250-sources2 | beam | `08ada730058f` | true | 8 | 0 | n/a | none | 0.947182 | 32 / 8192 | 100 / 65536 |
-| n4-s0.250-sources2 | hierarchical | `bb221dcd7a9d` | true | 12 | 6 | 9.678907963994732e-08 | none | 22.947473 | 32 / 8192 | 100 / 65536 |
-| n4-s1.000-sources2 | beam | `b88ab533cee5` | true | 0 | 0 | n/a | none | 0.287454 | 32 / 8192 | 16 / 65536 |
-| n4-s1.000-sources2 | hierarchical | `b6acc066768b` | true | 0 | 0 | n/a | no_hard_compatible_candidates | 0.231097 | 32 / 8192 | 16 / 65536 |
+| n2-s0.000-sources2 | beam | `84aa5e821c35` | true | 5 | 0 | n/a | none | 0.400866 | 8 / 8192 | 36 / 65536 |
+| n2-s0.000-sources2 | hierarchical | `c730d52bce27` | true | 6 | 4 | 7.056085715717586e-08 | none | 10.746927 | 8 / 8192 | 36 / 65536 |
+| n2-s0.250-sources2 | beam | `fba15882e13b` | true | 4 | 0 | n/a | none | 0.411405 | 8 / 8192 | 25 / 65536 |
+| n2-s0.250-sources2 | hierarchical | `05fb94d5665e` | true | 5 | 3 | 9.678907963994732e-08 | none | 9.886486 | 8 / 8192 | 25 / 65536 |
+| n2-s1.000-sources2 | beam | `b88ab533cee5` | true | 0 | 0 | n/a | none | 0.136618 | 8 / 8192 | 4 / 65536 |
+| n2-s1.000-sources2 | hierarchical | `b6acc066768b` | true | 0 | 0 | n/a | no_hard_compatible_candidates | 0.084169 | 8 / 8192 | 4 / 65536 |
+| n4-s0.000-sources2 | beam | `f1076b0a5f43` | true | 11 | 0 | n/a | none | 1.426858 | 32 / 8192 | 144 / 65536 |
+| n4-s0.000-sources2 | hierarchical | `c599929fd77f` | true | 12 | 8 | 8.569811416059281e-08 | none | 21.888366 | 32 / 8192 | 144 / 65536 |
+| n4-s0.250-sources2 | beam | `08ada730058f` | true | 8 | 0 | n/a | none | 0.890809 | 32 / 8192 | 100 / 65536 |
+| n4-s0.250-sources2 | hierarchical | `bb221dcd7a9d` | true | 12 | 6 | 9.678907963994732e-08 | none | 21.134356 | 32 / 8192 | 100 / 65536 |
+| n4-s1.000-sources2 | beam | `b88ab533cee5` | true | 0 | 0 | n/a | none | 0.278845 | 32 / 8192 | 16 / 65536 |
+| n4-s1.000-sources2 | hierarchical | `b6acc066768b` | true | 0 | 0 | n/a | no_hard_compatible_candidates | 0.218061 | 32 / 8192 | 16 / 65536 |
 
 `Pairs` is the sum across returned top-k results. `Candidates` is hierarchical polish diagnostics; the beam engine does not expose an equivalent counter. Matrix values are conservative dense-cell upper bounds for the hierarchical Sinkhorn and assignment stages.
 
 ## Reproducibility
 
-- Dataset SHA-256: `f88f5c18bb7aee900a802acf795c1449877d9da64257ede641b61af025627fe4`
+- Dataset SHA-256: `cdc65547b1c5aac76a6de1cb3c2c79ab7f0c67864f0e0a28fbd97c275ac55854`
 - Generator SHA-256: `337281e03e89939a3b77c2eb263d860e19f68575c93a9a76cdacc3ea39fcd9f6`
-- Git revision: `unknown`
+- Git revision: `0f0a11537fa9b4d026d36dfcdee4f7b5306450ac`
 - Determinism scope: same-process repeats plus one fresh-process hash test in pytest
 
 ```json
