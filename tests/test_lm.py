@@ -83,7 +83,8 @@ class ComponentLMOwnershipTests(unittest.TestCase):
 
         fake_module = self._fake_nl2pln_module()
         settings = SimpleNamespace(
-            canonical_pln_nl2pln_module_path="data/canonical-test.json"
+            canonical_pln_nl2pln_module_path="data/canonical-test.json",
+            senf_source_adapter=False
         )
 
         with (
