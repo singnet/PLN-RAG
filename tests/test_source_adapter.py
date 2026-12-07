@@ -166,3 +166,19 @@ def test_adjustment_ends_at_outcome_verb_but_time_can_be_a_covariate():
             "assessed the association between BP parameters and 30-day and 1-year mortality.")
     assert pairs(text) == [(owner, "age"), (owner, "sex"), (owner, "sofa_score")]
     assert pairs(text.replace("SOFA score", "time since diagnosis"))[-1] == (owner, "time_since_diagnosis")
+
+
+def test_a_lone_noun_does_not_borrow_the_next_head():
+    found = pairs("Cox models were adjusted for age and body-mass index (model 1).")
+    assert [c for _, c in found] == ["age", "body_mass_index"]
+    found = pairs("The logistic model adjusted for sex and smoking status showed an effect.")
+    assert [c for _, c in found] == ["sex", "smoking_status"]
+    found = pairs("The Cox model adjusted for hospital and surgeon volume.")
+    assert [c for _, c in found] == ["hospital", "surgeon_volume"]
+
+
+def test_a_lone_adjective_still_shares_the_head_noun():
+    found = pairs("The Cox model adjusted for maternal and paternal age.")
+    assert [c for _, c in found] == ["maternal_age", "paternal_age"]
+    found = pairs("The Cox model adjusted for clinical and demographic factors.")
+    assert [c for _, c in found] == ["clinical_factor", "demographic_factor"]

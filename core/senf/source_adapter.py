@@ -169,6 +169,21 @@ def _ascii(text: str) -> str:
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
 
 
+# Adjectival endings that let a lone list item borrow the head noun of the
+# next one, minus common nouns that share those endings.
+_MODIFIER_SUFFIX = re.compile(r"(?:ic|al|ive|ary|ous|ar|ed)$", re.I)
+_NOUN_EXCEPTIONS = {
+    "hospital", "interval", "total", "individual", "animal", "arrival", "signal",
+    "capital", "rival", "clinic", "arsenic", "salary", "diary", "summary", "library",
+    "secretary", "vocabulary", "alcohol", "cigar", "sugar", "molar", "bar", "year",
+}
+
+
+def _is_modifier(word: str) -> bool:
+    return (" " not in word and _MODIFIER_SUFFIX.search(word) is not None
+            and word.lower() not in _NOUN_EXCEPTIONS)
+
+
 def _split_covariates(raw: str) -> list[str]:
     raw = _ascii(re.sub(r"\([^()]*\)", " ", raw))
     # The element introduced by the final "and" closes the list; a further
@@ -180,8 +195,10 @@ def _split_covariates(raw: str) -> list[str]:
         if cut >= 0:
             raw = raw[:final_and[-1].end() + cut]
     items = [i for i in re.split(r",\s*(?:and\s+)?|\s+and\s+|\s*&\s*", raw) if i.strip()]
-    # "demographic and health characteristics": a lone modifier shares the head noun.
-    if len(items) == 2 and len(items[0].split()) == 1 and len(items[1].split()) > 1:
+    # "demographic and health characteristics": a lone adjective shares the head
+    # noun. A lone noun is its own covariate ("age and body-mass index").
+    if (len(items) == 2 and len(items[1].split()) > 1
+            and _is_modifier(items[0].strip())):
         items[0] = items[0].strip() + " " + items[1].split()[-1]
     covariates: list[str] = []
     for item in items:
