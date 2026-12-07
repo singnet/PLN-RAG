@@ -783,6 +783,18 @@ class TestWeaveScoring:
         assert planned[0] == "(: $prf (HasProperty camera wide_lens) $tv)"
         assert "(: $prf (ImprovesOutcome tirzepatide) $tv)" in planned[1:]
 
+    def test_extra_fact_cannot_weave_against_itself(self, parser):
+        source = [CAMERA, "(: kind (IsA camera artifact) (STV 1 1))"]
+        question = "Does the camera have a wide lens?"
+        raw = "(: $prf (HasProperty camera wide_lens) $tv)"
+        hook(parser, "The camera is an artifact with a wide lens.", source)
+        statements, queries = hook(parser, question, [], [raw], is_query=True)
+        parser._plan_queries(question, queries, statements, source)
+        scores = parser.senf_telemetry()["candidate_score_breakdown"]
+        distractor = next(s for s in scores if "(IsA camera artifact)" in s["query"])
+        assert distractor["senf_components"] == {}
+        assert scores[0]["query"] == raw
+
     def test_candidate_plans_are_bounded_deduped_and_report_scores(self, parser):
         parser._candidate_limit = 2
         hook(parser, "The camera is at the lab.", [

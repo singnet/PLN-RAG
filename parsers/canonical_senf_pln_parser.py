@@ -497,17 +497,6 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
 
     _anchor_extra_candidates = True
 
-    def _score_query_candidate(
-        self,
-        query: dict,
-        facts: list[dict],
-        conclusions: list[dict],
-        is_yes_no: bool,
-    ) -> int | None:
-        return query_scoring.score_query_candidate(
-            query, facts, conclusions, is_yes_no, senf=self._senf_signals()
-        )
-
     def _plan_queries(
         self,
         question: str,
@@ -570,41 +559,34 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         variant_slots = self._candidate_limit - len(canonical_kept)
         generated: list[str] = []
         contexts: dict[str, tuple[SENF, object, tuple[WeaveResult, ...]]] = {}
-        work = 0
-        for candidate in canonical_kept:
-            if work >= self._candidate_work_limit or len(generated) >= variant_slots:
-                break
-            candidate_context = self._candidate_context(candidate, question)
-            contexts[candidate] = candidate_context
-            work += 1
-            for variant in self._candidate_variants(candidate, *candidate_context):
-                if variant != candidate and variant not in generated:
+        # Only question translations introduce a frame to weave. Derived plans
+        # can use that weave when their ordered rewrite follows its identity
+        # and predicate maps. A retrieved fallback cannot nominate itself.
+        for query in self._dedupe_preserve_order(planner_queries)[:self._candidate_work_limit]:
+            query_alignment = self._candidate_context(query, question)
+            contexts[query] = query_alignment
+            for variant in self._candidate_variants(query, *query_alignment):
+                if variant in contexts or (variant not in canonical_kept and len(generated) >= variant_slots):
+                    continue
+                contexts[variant] = query_alignment
+                self._query_contexts[variant] = self._query_contexts.get(query, self._query_context)
+                if variant not in canonical_kept:
                     generated.append(variant)
-                    self._query_contexts[variant] = self._query_contexts.get(
-                        candidate, self._query_context
-                    )
-                if len(generated) >= variant_slots:
-                    break
 
-        plans: list[_CandidatePlan] = []
-        for candidate in generated:
-            if work >= self._candidate_work_limit:
-                break
-            plans.append(self._build_candidate_plan(
-                candidate, question, facts, conclusions, is_yes_no
-            ))
-            work += 1
-        canonical_plans = [
-            self._build_candidate_plan(
-                candidate,
-                question,
-                facts,
-                conclusions,
-                is_yes_no,
-                candidate_context=contexts.get(candidate),
+        def make_plan(candidate: str) -> _CandidatePlan:
+            alignment = contexts.get(candidate)
+            if alignment is None:
+                # Keep canonical fallbacks executable without crediting them
+                # for agreement with unrelated source records.
+                question_frame, graph, _ = next(iter(contexts.values()))
+                alignment = (question_frame, graph, ())
+            return self._build_candidate_plan(
+                candidate, question, facts, conclusions, is_yes_no,
+                candidate_context=alignment,
             )
-            for candidate in canonical_kept
-        ]
+
+        plans = [make_plan(candidate) for candidate in generated]
+        canonical_plans = [make_plan(candidate) for candidate in canonical_kept]
         selected = canonical_plans
         if not self._emit_bridge_atoms:
             pool = canonical_plans + plans[:variant_slots]
@@ -876,7 +858,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 max_branch_depth=self._branch_max_depth,
             )
             adapters = tuple(self._dedupe_preserve_order(list(adapters) + theory))
-        signals = self._senf_signals(weave)
+        signals = self._senf_signals(weave) if weave and weave.aligned else None
         score = query_scoring.score_query_candidate_breakdown(
             parsed, facts, conclusions, is_yes_no, senf=signals
         ) if parsed else query_scoring.CandidateScore(unscored=True)
@@ -909,14 +891,17 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         exemplar_coherence: dict[str, float] = {}
         conflict_penalty: dict[str, float] = {}
         for mapping in selected.entity_maps:
-            identity_support[mapping.target_symbol] = max(
-                identity_support.get(mapping.target_symbol, 0.0),
-                1.0 - mapping.cost,
-            )
-            exemplar_coherence[mapping.target_symbol] = max(
-                exemplar_coherence.get(mapping.target_symbol, 0.0),
-                1.0 - selected.exemplar_cost,
-            )
+            # Literal equality is already visible to structural scoring.
+            # Identity and exemplar credit require an actual additional mapping.
+            if mapping.identity_supported and mapping.target_symbol != mapping.source_symbol:
+                identity_support[mapping.target_symbol] = max(
+                    identity_support.get(mapping.target_symbol, 0.0), 1.0 - mapping.cost,
+                )
+            if selected.exemplar_maps:
+                exemplar_coherence[mapping.target_symbol] = max(
+                    exemplar_coherence.get(mapping.target_symbol, 0.0),
+                    1.0 - selected.exemplar_cost,
+                )
             conflict_penalty[mapping.target_symbol] = max(
                 conflict_penalty.get(mapping.target_symbol, 0.0),
                 selected.conflict_cost,
