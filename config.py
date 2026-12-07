@@ -52,7 +52,7 @@ class Settings(BaseSettings):
     # Query execution
     query_fallback_enabled: bool = True
     query_execution_policy: Optional[
-        Literal["ranked_first_proof", "ranked_first_only", "original_only"]
+        Literal["ranked_answer_proof", "ranked_first_proof", "ranked_first_only", "original_only"]
     ] = None
 
     # Maximum number of query candidates to try before giving up.

@@ -610,6 +610,11 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         if self._telemetry is not None:
             self._telemetry.update({
                 "candidate_count": len(deduped),
+                "candidate_predicate_maps": {
+                    plan.query: [asdict(m) for w in plan.weaves if w.aligned
+                                 for m in w.predicate_maps if m.query_head != m.source_head]
+                    for plan in deduped
+                },
                 "candidate_score_breakdown": [
                     {"query": plan.query, **plan.score.as_dict()} for plan in deduped
                 ],

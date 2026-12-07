@@ -345,6 +345,19 @@ class PLNRAGService:
         attempted_queries: list[str] = []
         executed_diagnostics = parse_result.diagnostics
         retry_used = False
+        rejected_proofs = 0
+
+        def attempt(candidate, result, index):
+            nonlocal rejected_proofs
+            proofs = self._query_candidate(candidate, result, index)
+            if execution_policy == "ranked_answer_proof":
+                from core.answer_binding import answering_proofs
+                mappings = (result.diagnostics or {}).get("candidate_predicate_maps", {}).get(candidate, ())
+                kept = answering_proofs(original_query, candidate, proofs, mappings)
+                rejected_proofs += len(proofs) - len(kept)
+                return kept
+            return proofs
+
         for candidate, source_index in candidates:
             executed_query = candidate
             executed_candidate_index = source_index
@@ -352,7 +365,7 @@ class PLNRAGService:
             attempted_candidate_indices.append(source_index)
             attempted_queries.append(candidate)
             candidate_count_tried += 1
-            proof_traces = self._query_candidate(
+            proof_traces = attempt(
                 candidate, parse_result, source_index if source_index is not None else -1
             )
             if proof_traces:
@@ -363,7 +376,7 @@ class PLNRAGService:
         if (
             not proof_traces
             and (
-                execution_policy == "ranked_first_proof"
+                execution_policy in ("ranked_answer_proof", "ranked_first_proof")
                 or getattr(self, "_legacy_retry_first_candidate", False)
             )
             and hasattr(self._parser, "retry_parse_query")
@@ -396,7 +409,7 @@ class PLNRAGService:
                         attempted_queries.append(candidate)
                         candidate_count_tried += 1
                         executed_diagnostics = retry_result.diagnostics
-                        proof_traces = self._query_candidate(
+                        proof_traces = attempt(
                             candidate, retry_result, retry_index
                         )
                         if proof_traces:
@@ -410,6 +423,8 @@ class PLNRAGService:
         reasoning_seconds = time.perf_counter() - t2
 
         senf_diagnostics = dict(executed_diagnostics or {})
+        if execution_policy == "ranked_answer_proof":
+            senf_diagnostics["nonanswering_proofs_rejected"] = rejected_proofs
         temporal_plans = senf_diagnostics.get("candidate_temporal_plans")
         if (
             isinstance(temporal_plans, list)
@@ -435,7 +450,10 @@ class PLNRAGService:
 
         # 6. Generate natural language answer
         t4 = time.perf_counter()
-        if cfg.answer_generation_enabled:
+        if execution_policy == "ranked_answer_proof" and not proof_traces:
+            answer = "Not established." if cfg.answer_generation_enabled else ""
+            answer_generation_seconds = 0.0
+        elif cfg.answer_generation_enabled:
             answer = self._answer_gen.generate(query, proof_traces)
             answer_generation_seconds = time.perf_counter() - t4
         else:
