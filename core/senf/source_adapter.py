@@ -32,13 +32,13 @@ ADJUSTMENT_RE = re.compile(
 # A list ends at the first clause boundary that cannot belong to a covariate name.
 LIST_END_RE = re.compile(
     r"(?:,\s*(?:the|this|these|a|an|we|our|it|which|while|and the|was|were|persons?|participants?|patients?)\b"
-    r"|\s+(?:was|were|is|are|remained|showed|had|did|in a|in an|in one|to estimate|and weighted|,? respectively)\b"
+    r"|\s+(?:was|were|is|are|remained|showed|had|did|in a|in an|in one|(?:assessed|evaluated|examined|estimated|predicted) (?:the |whether |associations? |risk |mortality|survival)|to estimate|and weighted|,? respectively)\b"
     r"|\s*\((?:HR|OR|RR|aOR|aHR|95%|p\s*[=<])|[.;:])",
     re.I,
 )
 ANALYSIS_RE = re.compile(
     r"\b((?:(?:multivariable|multivariate|univariable|univariate|adjusted|unadjusted|crude|time-dependent|"
-    r"linear|logistic|cox|poisson|mixed|generalized|generalised|structural equation|proportional hazards?|"
+    r"piecewise|linear|logistic|cox|poisson|mixed|generalized|generalised|structural equation|proportional hazards?|"
     r"regression|hierarchical|conditional|competing[- ]risks?)\s+){0,4}"
     r"(?:model(?:l?ing)?s?|analys[ie]s|regressions?|hazards models?))\b",
     re.I,
@@ -156,6 +156,15 @@ def qualifier_for(symbol: str, unit: SourceUnitEvidence, abbrevs: dict[str, str]
     return None
 
 
+def source_qualifications(symbols, unit, abbrevs):
+    """Modality and population cue licensed by an anchored source sentence."""
+    carried = unit.hedge and any(unit.hedge in symbol.split("_") for symbol in symbols)
+    modality = "possible" if unit.hedge and not carried else None
+    quantifier = next((cue for symbol in symbols
+                       if (cue := qualifier_for(symbol, unit, abbrevs))), None)
+    return modality, quantifier
+
+
 def _ascii(text: str) -> str:
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
 
@@ -211,18 +220,51 @@ def _owner(text: str, units: list[tuple[int, int]], index: int, adjust_at: int) 
     return "adjusted_analysis"
 
 
+# A comparative risk and a dose-change estimate can coexist without either
+# analysis being named as a numbered model. Keep the source contrasts in the
+# owner itself so a standalone rehearsal sentence identifies the estimate.
+COMPOUND_ADJUSTMENT = re.compile(
+    r"\b([a-z][a-z-]*)- and ([a-z][a-z-]*)-adjusted (mortality risk|risk of death)"
+    r" compared (?:with|to) ([\w-]+)", re.I,
+)
+INCREMENT_RESULT = re.compile(
+    r"\b(mortality risk|risk of death) per (.{1,110}?) (?:was|were) observed"
+    r"(?: (from [^,;]{1,65}))?,\s*$", re.I,
+)
+
+
+def _adjustment_lists(text, spans, index):
+    start, end = spans[index]
+    sentence = text[start:end]
+    for match in COMPOUND_ADJUSTMENT.finditer(sentence):
+        # Require an explicit contrast subject in the same clause.
+        subject = re.search(r"(?:^|[.;:]\s+)([\w-]+(?: and [\w-]+)?) (?:was|were) associated",
+                            sentence[:match.start()], re.I)
+        if subject:
+            owner = f"{match[3]} analysis comparing {subject[1]} with {match[4]}"
+            yield canonical_symbol(owner, lemmatize=False), [match[1], match[2]]
+    for match in ADJUSTMENT_RE.finditer(sentence):
+        raw = LIST_END_RE.split(match["list"], maxsplit=1)[0]
+        increment = INCREMENT_RESULT.search(sentence[:match.start()])
+        if increment:
+            description = " ".join(increment.group(2).split("(")[0].split())
+            owner = canonical_symbol(
+                f"{increment[1]} analysis per {description} {increment[3] or ''}",
+                lemmatize=False,
+            )
+        else:
+            owner = _owner(text, spans, index, start + match.start())
+        yield owner, _split_covariates(raw)
+
+
 def adjustment_facts(text: str) -> list[AdjustmentFact]:
     spans = sentence_spans(text)
     facts: list[AdjustmentFact] = []
     seen: set[tuple[str, str]] = set()
     for index, (start, end) in enumerate(spans):
         sentence = text[start:end]
-        for match in ADJUSTMENT_RE.finditer(sentence):
-            raw = match.group("list")
-            stop = LIST_END_RE.search(raw)
-            raw = raw[:stop.start()] if stop else raw
-            owner = _owner(text, spans, index, start + match.start())
-            for covariate in _split_covariates(raw):
+        for owner, covariates in _adjustment_lists(text, spans, index):
+            for covariate in covariates:
                 symbol = canonical_symbol(re.sub(r"[\s\-/]+", "_", covariate))
                 if not symbol or symbol == owner or (owner, symbol) in seen:
                     continue

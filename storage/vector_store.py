@@ -129,6 +129,12 @@ class VectorStore:
         Returns (context_atoms, embedding_vector).
         context_atoms: flat list of PLN atom strings from top-k similar sentences.
         """
+        records, vector = self.retrieve_text_context(text, top_k)
+        context = [atom for record in records for atom in record["pln"]]
+        return context, vector
+
+    def retrieve_text_context(self, text: str, top_k: int) -> Tuple[List[dict], List[float]]:
+        """Retrieve atom batches with their original text, including canonical-only records."""
         vector = self.embed(text)
         self._ensure_collection(len(vector))
 
@@ -144,13 +150,13 @@ class VectorStore:
             )
             return [], vector
 
-        context: List[str] = []
+        records = []
         for item in resp.json().get("result", []):
-            pln = item.get("payload", {}).get("pln", [])
+            payload = item.get("payload", {})
+            pln = payload.get("pln", [])
             if isinstance(pln, list):
-                context.extend(pln)
-
-        return context, vector
+                records.append({"nl": payload.get("nl", ""), "pln": pln})
+        return records, vector
 
     @staticmethod
     def _senf_record(payload: dict) -> dict:

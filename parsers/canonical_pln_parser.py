@@ -63,6 +63,8 @@ class CanonicalPLNParser(SemanticParser):
     def __init__(self):
         cfg = get_settings()
 
+        self._source_adapter = cfg.senf_source_adapter
+
         from nl2pln import NL2PLNModule, pln_spec
 
         self._pln_spec = pln_spec
@@ -212,6 +214,10 @@ class CanonicalPLNParser(SemanticParser):
         rewrites are reflected in candidate ranking. Statements and queries must be rewritten
         together or symbols diverge and queries stop matching.
         """
+        if not is_query and getattr(self, "_source_adapter", False) and statements:
+            from core.senf.source_adapter import adjustment_atoms
+
+            statements = self._dedupe_preserve_order(statements + adjustment_atoms(" ".join(texts)))
         return statements, queries
 
     def _build_parser_inputs_batch(

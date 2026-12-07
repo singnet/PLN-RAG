@@ -439,13 +439,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         else:
             self._pending_ingest = None
 
-        if not is_query and self._source_adapter and statements:
-            # Analysis-covariate ownership is read from the source sentence,
-            # because the generator often drops it.
-            from core.senf.source_adapter import adjustment_atoms
-            statements = self._dedupe_preserve_order(
-                list(statements) + adjustment_atoms(" ".join(texts))
-            )
+        statements, queries = super()._post_filter_hook(texts, statements, queries, context, is_query)
 
         if not statements and not queries:
             return statements, queries

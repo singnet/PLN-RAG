@@ -147,3 +147,22 @@ def test_hedge_already_in_a_filler_does_not_mark_the_frame():
     text = "Tetranectin as a potential biomarker in heart failure."
     senf = _extract(text, ["(: f1 (IsA tetranectin potential_biomarker) (STV 1.0 1.0))"])
     assert senf.frames[0].modality is None
+
+
+def test_competing_group_and_change_analyses_preserve_the_exposure():
+    text = ("New-PH and Persistent-PH were associated with a 51% increase in age- and "
+            "sex-adjusted mortality risk compared with No-PH. A 21% increase in mortality "
+            "risk per 10 mm Hg increment increase in systolic PAP was observed from "
+            "pre-KT to post-KT, adjusted for age, sex, and baseline sPAP.")
+    group = "mortality_risk_analysis_comparing_new_ph_and_persistent_ph_with_no_ph"
+    trajectory = "mortality_risk_analysis_per_10_mm_hg_increment_increase_in_systolic_pap_from_pre_kt_to_post_kt"
+    assert pairs(text) == [(group, "age"), (group, "sex"), (trajectory, "age"),
+                           (trajectory, "sex"), (trajectory, "baseline_s_pap")]
+
+
+def test_adjustment_ends_at_outcome_verb_but_time_can_be_a_covariate():
+    owner = "piecewise_cox_proportional_hazard_model"
+    text = ("Piecewise Cox proportional hazards models adjusted for age, sex, and SOFA score "
+            "assessed the association between BP parameters and 30-day and 1-year mortality.")
+    assert pairs(text) == [(owner, "age"), (owner, "sex"), (owner, "sofa_score")]
+    assert pairs(text.replace("SOFA score", "time since diagnosis"))[-1] == (owner, "time_since_diagnosis")
