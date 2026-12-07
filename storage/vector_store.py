@@ -155,8 +155,9 @@ class VectorStore:
     @staticmethod
     def _senf_record(payload: dict) -> dict:
         record = {key: payload.get(key) for key in (SENF_PAYLOAD_KEY, "nl", "pln")}
-        if "senf_role_registry_sha256" in payload:
-            record["senf_role_registry_sha256"] = payload["senf_role_registry_sha256"]
+        for key in ("senf_role_registry_sha256", "proof_warrants"):
+            if key in payload:
+                record[key] = payload[key]
         return record
 
     def retrieve_senf_context(self, text: str, top_k: int) -> List[dict]:
@@ -189,6 +190,21 @@ class VectorStore:
             if isinstance(blob, dict):
                 records.append(self._senf_record(payload))
         return records
+
+    def lookup_proof_warrants(self, ids: List[str]) -> List[dict]:
+        if not ids:
+            return []
+        response = self._client.post(
+            f"{self._qdrant}/collections/{self._collection}/points/scroll",
+            json={"filter": {"must": [{"key": "proof_atom_ids", "match": {"any": ids}}]},
+                  "limit": 128, "with_payload": ["proof_warrants"], "with_vector": False},
+        )
+        response.raise_for_status()
+        result = response.json()["result"]
+        if result.get("next_page_offset") is not None:
+            return []  # Ambiguous or truncated provenance cannot license a rule.
+        return [entry for point in result["points"]
+                for entry in point["payload"]["proof_warrants"] if entry["id"] in ids]
 
     def retrieve_senf_branch_context(self, branch_id: str, limit: int) -> List[dict]:
         """Return exact branch records without embedding-based omission."""

@@ -71,6 +71,12 @@ class PLNRAGService:
     def _ingest_single(self, text: str, source=None) -> IngestItemResult:
         try:
             expansion = getattr(self._parser, "role_expansion", None) if get_settings().senf_role_expansion_enabled else None
+            def with_warrants(metadata, atoms, source_text):
+                if getattr(self, "_query_execution_policy", None) == "ranked_answer_proof":
+                    from core.rule_evidence import evidence_metadata
+                    return {**(metadata or {}), **evidence_metadata(atoms, source_text)}
+                return metadata
+
             stored_batches = []
             all_atoms: List[str] = []
             rejected: List[dict] = []
@@ -118,7 +124,7 @@ class PLNRAGService:
                             batch_text,
                             added,
                             vector,
-                            metadata=metadata,
+                            metadata=with_warrants(metadata, added, batch_text),
                         )
                         if prepared:
                             self._commit_parser_ingest(parse_result)
@@ -158,7 +164,7 @@ class PLNRAGService:
                             chunk,
                             added,
                             vector,
-                            metadata=metadata,
+                            metadata=with_warrants(metadata, added, chunk),
                         )
                         if prepared:
                             self._commit_parser_ingest(parse_result)
@@ -346,6 +352,7 @@ class PLNRAGService:
         executed_diagnostics = parse_result.diagnostics
         retry_used = False
         rejected_proofs = 0
+        rule_checks = []
 
         def attempt(candidate, result, index):
             nonlocal rejected_proofs
@@ -355,7 +362,10 @@ class PLNRAGService:
                 mappings = (result.diagnostics or {}).get("candidate_predicate_maps", {}).get(candidate, ())
                 kept = answering_proofs(original_query, candidate, proofs, mappings)
                 rejected_proofs += len(proofs) - len(kept)
-                return kept
+                from core.rule_evidence import inspect_proofs
+                accepted, checks = inspect_proofs(kept, self._vector_store.lookup_proof_warrants)
+                rule_checks.extend(checks)
+                return accepted
             return proofs
 
         for candidate, source_index in candidates:
@@ -424,6 +434,7 @@ class PLNRAGService:
 
         senf_diagnostics = dict(executed_diagnostics or {})
         if execution_policy == "ranked_answer_proof":
+            senf_diagnostics["derivation_checks"] = rule_checks
             senf_diagnostics["nonanswering_proofs_rejected"] = rejected_proofs
         temporal_plans = senf_diagnostics.get("candidate_temporal_plans")
         if (
