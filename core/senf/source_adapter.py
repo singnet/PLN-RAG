@@ -235,7 +235,7 @@ def adjustment_atoms(text: str) -> list[str]:
     atoms = []
     for fact in adjustment_facts(text):
         body = f"(AdjustedFor {fact.owner} {fact.covariate})"
-        name = "srcadj_" + hashlib.sha256((body + fact.sentence).encode()).hexdigest()[:20]
+        name = "srcadj_" + hashlib.sha256(body.encode()).hexdigest()[:20]
         atoms.append(f"(: {name} {body} (STV 1.0 1.0))")
     return atoms
 
