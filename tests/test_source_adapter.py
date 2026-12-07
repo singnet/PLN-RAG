@@ -141,3 +141,9 @@ def test_quantifier_outside_vocabulary_is_rejected():
     payload = senf_to_payload(_extract(text, atoms))
     payload["constraints"][0]["value"] = "always"
     assert senf_from_payload(payload) is None
+
+
+def test_hedge_already_in_a_filler_does_not_mark_the_frame():
+    text = "Tetranectin as a potential biomarker in heart failure."
+    senf = _extract(text, ["(: f1 (IsA tetranectin potential_biomarker) (STV 1.0 1.0))"])
+    assert senf.frames[0].modality is None

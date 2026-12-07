@@ -808,7 +808,11 @@ def annotate_from_source(senf: SENF, text: str) -> None:
             ), None)
             if owner is not None:
                 frame.context = replace(frame.context, source_unit_id=owner)
-        if unit.hedge and frame.modality is None and frame.context.modality is None:
+        # A hedge already lexicalised in a filler ("potential_biomarker") is
+        # carried by the atom itself and must not withhold it a second time.
+        cue_words = set(unit.hedge.split()) if unit.hedge else set()
+        carried = any(cue_words & set(symbol.split("_")) for symbol in grounded)
+        if unit.hedge and not carried and frame.modality is None and frame.context.modality is None:
             frame.modality = "possible"
             frame.context = replace(frame.context, modality="possible")
             senf.constraints.append(Constraint(
