@@ -346,10 +346,14 @@ class PLNRAGService:
         executed_diagnostics = parse_result.diagnostics
         retry_used = False
         rejected_proofs = 0
+        guard_blocked: list[dict] = []
+        rule_guard = bool(getattr(cfg, "senf_rule_guard", False))
 
         def attempt(candidate, result, index):
             nonlocal rejected_proofs
             proofs = self._query_candidate(candidate, result, index)
+            if rule_guard and proofs:
+                proofs = self._guard_hedged_generic_rules(proofs, guard_blocked)
             if execution_policy == "ranked_answer_proof":
                 from core.answer_binding import answering_proofs
                 mappings = (result.diagnostics or {}).get("candidate_predicate_maps", {}).get(candidate, ())
@@ -425,6 +429,8 @@ class PLNRAGService:
         senf_diagnostics = dict(executed_diagnostics or {})
         if execution_policy == "ranked_answer_proof":
             senf_diagnostics["nonanswering_proofs_rejected"] = rejected_proofs
+        if rule_guard:
+            senf_diagnostics["rule_guard_blocked"] = guard_blocked
         temporal_plans = senf_diagnostics.get("candidate_temporal_plans")
         if (
             isinstance(temporal_plans, list)
@@ -492,6 +498,38 @@ class PLNRAGService:
             answer_generation_seconds=round(answer_generation_seconds, 4),
             senf=senf_diagnostics or parse_result.diagnostics,
         )
+
+    def _guard_hedged_generic_rules(self, proofs: List[str], log: list) -> List[str]:
+        """Drop proofs that use a generic rule SENF anchored to a hedged sentence.
+
+        Only rules whose warrant says "blocked" are removed; unanchored or
+        conditional rules are admitted, so the guard cannot silently discard
+        supported derivations it has no source evidence about.
+        """
+        from core.rule_evidence import provenance_ids
+        from core.statement_validation import parse_expression
+
+        lookup = getattr(self._vector_store, "lookup_proof_warrants", None)
+        if not callable(lookup):
+            return proofs
+        kept = []
+        for proof in proofs:
+            try:
+                node = parse_expression(str(proof))
+            except ValueError:
+                kept.append(proof)
+                continue
+            if not isinstance(node, list) or len(node) < 2 or isinstance(node[1], str):
+                kept.append(proof)
+                continue
+            ids = sorted(provenance_ids(node[1]))
+            blocked = [entry for entry in lookup(ids) if entry.get("status") == "blocked"]
+            if blocked:
+                log.append({"proof": str(proof), "rules": sorted({e["id"] for e in blocked}),
+                            "cues": sorted({e.get("cue") or "" for e in blocked})})
+            else:
+                kept.append(proof)
+        return kept
 
     def _query_candidate(self, query: str, result, index: int) -> List[str]:
         common = result.trusted_transient_statements or []
