@@ -613,9 +613,30 @@ class CanonicalPLNParser(SemanticParser):
             ordered.extend(fallback)
             ordered.extend(self._build_heuristic_question_queries(question))
         ordered.extend(
-            self._derive_extra_candidates(ordered, facts, conclusions, question)
+            self._derive_extra_candidates(ordered, facts, conclusions, question, anchor_queries=queries)
         )
         return self._dedupe_preserve_order(ordered)
+
+    _anchor_extra_candidates = False
+
+    @staticmethod
+    def _query_argument_constants(query: str) -> list[str]:
+        from core.statement_validation import parse_expression
+
+        def arguments(node):
+            if isinstance(node, list):
+                for arg in node[1:]:
+                    yield from arguments(arg)
+            elif isinstance(node, str) and not node.startswith(("$", "?")):
+                yield node
+
+        try:
+            expr = parse_expression(query)
+        except ValueError:
+            return []
+        if isinstance(expr, list) and len(expr) == 4 and expr[0] == ":":
+            return list(arguments(expr[2]))
+        return []
 
     def _derive_extra_candidates(
         self,
@@ -623,6 +644,8 @@ class CanonicalPLNParser(SemanticParser):
         facts: list[dict],
         conclusions: list[dict],
         question: str,
+        *,
+        anchor_queries: List[str] | None = None,
     ) -> List[str]:
         parsed = [
             sig for sig in (self._parse_query_signature(q) for q in queries) if sig
@@ -632,8 +655,11 @@ class CanonicalPLNParser(SemanticParser):
             for symbol in self._question_symbols(question)
             if any(symbol in sig["args"] for sig in facts + conclusions)
         ]
+        if self._anchor_extra_candidates:
+            for query in queries if anchor_queries is None else anchor_queries:
+                constants.extend(self._query_argument_constants(query))
         return query_scoring.derive_extra_candidates(
-            parsed, facts, conclusions, constants
+            parsed, facts, conclusions, constants, require_anchor=self._anchor_extra_candidates
         )
 
     def _question_symbols(self, question: str) -> List[str]:

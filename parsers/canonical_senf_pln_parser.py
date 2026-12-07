@@ -495,6 +495,8 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
             logger.exception("SENF identity resolution failed; using canonical_pln output")
             return statements, queries
 
+    _anchor_extra_candidates = True
+
     def _score_query_candidate(
         self,
         query: dict,

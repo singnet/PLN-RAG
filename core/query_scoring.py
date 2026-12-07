@@ -234,6 +234,8 @@ def derive_extra_candidates(
     conclusions: list[dict],
     question_constants: list[str],
     limit: int = 4,
+    *,
+    require_anchor: bool = False,
 ) -> list[str]:
     covered = {(sig["head"], sig["arity"]) for sig in existing}
     out: list[str] = []
@@ -246,7 +248,7 @@ def derive_extra_candidates(
         if key in covered:
             continue
         grounded = _ground_with_constants(signature, question_constants)
-        if grounded is None:
+        if grounded is None or (require_anchor and not set(question_constants).intersection(grounded["args"])):
             continue
         covered.add(key)
         out.append(signature_to_query(grounded))

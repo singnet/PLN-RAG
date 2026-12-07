@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 import unittest
 
-from core.query_scoring import CandidateScore, senf_plan_order
+from core.query_scoring import CandidateScore, derive_extra_candidates, senf_plan_order
 
 
 class PlanOrderTests(unittest.TestCase):
@@ -20,6 +20,13 @@ class PlanOrderTests(unittest.TestCase):
         self.assertIsNone(nested.rejected)
         self.assertEqual(senf_plan_order([CandidateScore(), nested, CandidateScore(senf=3)], 1),
                          [2, 1, 0])
+
+    def test_only_ground_extras_with_question_anchors(self):
+        facts = [dict(head="Stored", args=[symbol], arity=1) for symbol in ("stranger", "bat")]
+        self.assertEqual(derive_extra_candidates([], facts, [], ["bat"], require_anchor=True),
+                         ["(: $prf (Stored bat) $tv)"])
+        self.assertEqual(derive_extra_candidates([], facts, [], [], require_anchor=True), [])
+        self.assertIn("stranger", derive_extra_candidates([], facts, [], ["bat"])[0])
 
     def test_recorded_control_candidates(self):
         default = Path(__file__).resolve().parents[2] / 'stage1_parser_comparison/stress'
