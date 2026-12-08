@@ -245,6 +245,9 @@ class SENFExtractor:
                     entity.entity_id, persistence_type, status, branch_id, interval_id,
                 ))
         infer_frame_spans(senf)
+        if any(f.predicate_head == "AnalysisAdjustment" and f.source_atom_id.startswith("own_") for f in senf.frames):
+            from core.senf.analysis_ownership import attach_evidence
+            attach_evidence(senf, text)
         if self._source_adapter:
             annotate_from_source(senf, text)
         return senf

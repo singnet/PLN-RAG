@@ -143,6 +143,7 @@ class Settings(BaseSettings):
     senf_distortion_weight: int = 0
     senf_lexical_predicates: bool = False
     senf_relation_families: bool = False
+    senf_analysis_ownership: bool = False
     senf_source_adapter: bool = False
     senf_rule_guard: bool = False
     senf_identity_support_weight: int = 2
