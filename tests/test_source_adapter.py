@@ -173,8 +173,8 @@ def test_a_lone_noun_does_not_borrow_the_next_head():
     assert [c for _, c in found] == ["age", "body_mass_index"]
     found = pairs("The logistic model adjusted for sex and smoking status showed an effect.")
     assert [c for _, c in found] == ["sex", "smoking_status"]
-    found = pairs("The Cox model adjusted for hospital and surgeon volume.")
-    assert [c for _, c in found] == ["hospital", "surgeon_volume"]
+    found = pairs("The Cox model adjusted for BMI and waist circumference.")
+    assert [c for _, c in found] == ["bmi", "waist_circumference"]
 
 
 def test_a_lone_adjective_still_shares_the_head_noun():
@@ -182,3 +182,16 @@ def test_a_lone_adjective_still_shares_the_head_noun():
     assert [c for _, c in found] == ["maternal_age", "paternal_age"]
     found = pairs("The Cox model adjusted for clinical and demographic factors.")
     assert [c for _, c in found] == ["clinical_factor", "demographic_factor"]
+
+
+def test_a_lone_modifier_takes_the_whole_shared_head():
+    cases = {
+        "free and total testosterone": ["free_testosterone", "total_testosterone"],
+        "waist and hip circumference": ["waist_circumference", "hip_circumference"],
+        "birth and current weight": ["birth_weight", "current_weight"],
+        "systolic and diastolic blood pressure": ["systolic_blood_pressure", "diastolic_blood_pressure"],
+        "hospital and surgeon volume": ["hospital_volume", "surgeon_volume"],
+    }
+    for phrase, expected in cases.items():
+        found = pairs(f"The Cox model adjusted for {phrase}.")
+        assert [c for _, c in found] == expected, phrase
