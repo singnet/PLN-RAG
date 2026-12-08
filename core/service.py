@@ -102,7 +102,7 @@ class PLNRAGService:
                     parse_result = self._parser.parse_batch(batch, context)
                     if get_settings().senf_analysis_ownership:
                         from core.senf.analysis_ownership import add_assignments
-                        add_assignments(batch_text, text, parse_result.statements)
+                        add_assignments(batch_text, source.document_id if source else text, parse_result.statements)
 
                     if not parse_result.statements:
                         self._prepare_parser_ingest(parse_result, [])

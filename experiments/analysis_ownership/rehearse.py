@@ -6,6 +6,7 @@ from types import SimpleNamespace
 sys.path[:0] = ['/app', '/pilot/stroke_learner']
 from core.senf import analysis_ownership as ownership
 from config import get_settings
+from api.models import IngestSource
 from core.service import PLNRAGService
 from core.statement_validation import parse_expression as parse, render_expression as fmt
 from parsers.canonical_pln_parser import CanonicalPLNParser
@@ -36,7 +37,7 @@ def run(arm, split, paper):
     out = E / 'pubmed' / split / paper
     out.mkdir(parents=True, exist_ok=True)
     try:
-        ing = srv._ingest_single(cap['source']).model_dump()
+        ing = srv._ingest_single(cap['source'], IngestSource(document_id=paper.removesuffix('-deleted'))).model_dump()
         assert not ing['error'] and next(draws, None) is None
         store = srv._vector_store
         retrieved, _ = store.retrieve_context(QUESTION, 64)
@@ -114,79 +115,6 @@ def run(arm, split, paper):
                 quantifier = quantifiers.get((id(r), f['frame_id']))
                 slot = dict(id=f['frame_id'], roles=f['roles'], source_unit=(f.get('context') or {}).get('source_unit_id'),
                             quantifier=quantifier)
-            ch.add_atom(a); rules.append(a)
-
-        def prove(body, kind, sentence, origins):
-            q = f'(: $prf {body} $tv)'
-            pr = [str(x) for x in (ch.query(q, timeout_sec=12) or [])]
-            proofs.append(dict(query=q, proofs=pr, pool=kind, sentence=sentence, origins=origins))
-
-        # Stabilize pool order using the common source order after retrieval.
-        for a in sorted(set(retrieved), key=ing['atoms'].index):
-            expr = parse(a)
-            if len(expr) != 4 or not isinstance(expr[2], list):
-                continue
-            _, sid, b, tv = expr
-            if b[0] == ownership.HEAD:
-                if len(b) != 4 or arm == 'C' or not sid.startswith("own_"):
-                    continue
-                key, owner, cov = b[1:]
-                origin = None
-                if arm == 'B':
-                    certs = [(r, f) for r, f in frames.get((sid, b[0]), [])
-                             if a in r['pln'] and ownership.frame_assignment(f, r['senf']) == (key, owner, cov)]
-                    if not certs:
-                        withheld.append(dict(atom=a,reason='missing source-warranted binding'))
-                        continue
-                    r,f = certs[0]
-                    key, owner, cov = ownership.frame_assignment(f, r['senf'])
-                    span=f['frame_span']
-                    origin = dict(id=f['frame_id'], roles=f['roles'], span=span,
-                                  quote=r['nl'][span['start']:span['end']],source_unit=f['context']['source_unit_id'])
-                ch.add_atom(a)
-                premises.append(dict(atom=a,body=[ownership.HEAD,key,owner,cov],frame=origin,quantifier=None))
-                continue
-            if len(b) != 3 or b[0] not in W['classification'] + W['adjustment']:
-                continue
-            h, x, y = map(literal, b)
-            if '$' in x + y:
-                continue
-            slot, quantifier = None, None
-            if arm in 'BC':
-                candidates = [(r, f) for r, f in frames.get((sid, h), [])
-                              if a in r['pln'] and f['polarity'] and f['clause_role'] == 'fact']
-                # The same proposition can be stated in several source batches. Several
-                # frames are one premise only when they decode alike and agree on
-                # modality and quantifier; any disagreement withholds the atom.
-                decoded = [decode_frame(f, r['senf']) for r, f in candidates]
-                views = {(f['modality'], quantifiers.get((id(r), f['frame_id']))) for _, f in candidates}
-                if not candidates or len(views) != 1:
-                    withheld.append(dict(atom=a, reason='missing or disagreeing positive frames')); continue
-                if any([head, *args] != [h, x, y] for head, args in decoded):
-                    withheld.append(dict(atom=a, reason='frame filler differs', decoded=decoded)); continue
-                r, f = candidates[0]
-                if f['modality']:
-                    withheld.append(dict(atom=a, reason='source sentence is hedged', modality=f['modality'])); continue
-                quantifier = quantifiers.get((id(r), f['frame_id']))
-                slot = dict(id=f['frame_id'], roles=f['roles'], source_unit=(f.get('context') or {}).get('source_unit_id'),
-                            quantifier=quantifier)
-            elif arm == 'C':
-                # Canonical has no frames. Read exactly the point's stored text and
-                # use the same source qualification functions as the SENF annotator.
-                views = set()
-                for record in text_records:
-                    if a not in record['pln']:
-                        continue
-                    text = record['nl']
-                    units = adapter.unit_evidence(text)
-                    abbrevs = adapter.abbreviations(text)
-                    i = adapter.anchor_unit([x, y], units, abbrevs)
-                    views.add(adapter.source_qualifications([x, y], units[i], abbrevs)
-                              if i is not None else (None, None))
-                if len(views) != 1 or next(iter(views))[0]:
-                    withheld.append(dict(atom=a, reason='hedged or inconsistent source evidence'))
-                    continue
-                _, quantifier = views.pop()
             ch.add_atom(a)
             premises.append(dict(atom=a, body=b, frame=slot, quantifier=quantifier))
         for h in W['adjustment']:
