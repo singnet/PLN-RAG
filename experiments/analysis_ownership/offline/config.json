@@ -1,0 +1,18 @@
+{
+  "audit_revision": "e300fba2168e10fe9cef58a13497f9fdbd6b611c",
+  "stage1j_capture_revision": "e052a78e45a8d2eaa978c0428f92ad95dae1898c",
+  "implementation": "9bbd035c70e4c70b0c7f4cd02adf40a0a0dee950",
+  "branch": "senf/ownership-selector-replay",
+  "image": "sha256:4ff0a1c4069ceaeb20460f7ca6981454c7ac59fda6e88ead5a8d7f40520f67aa",
+  "peTTA": "e1490899cefc67c128d5311ff4861f9997674957",
+  "chainer": "02a85c63be6a735f50f50e1084a717b3256b8406",
+  "selector": "per-document ordinary A and B adapter-off accepted and retrieved records, before and after --comparison-enabled",
+  "registry_stage1j_sha256": "00519500ed3e20ae508928d87b96035b1b032bd68fb7ef1c699fc39a5b33fec9",
+  "query": "normal PLNRAGService.reason; ranked_first_proof, five attempts, source lookup disabled, no ConceptNet, native beam, inherited roles for transfer/hearing/stroke and saved ownership registry for sPAP",
+  "query_inputs": "saved post-retrieval hits with their ordinary accepted facts; no vector recomputation, saved raw transfer forms, fixed logical PubMed probes",
+  "rehearsal_tokens": "historical pack.py SHA256 1f9f1365fbb5e240ca3894071bfc8b305c6c9aa94e09f6c3e41bd17317befdb9, source/stated then derived pools, 256 windows each, notebook seed 0, permutation seed 1000, up to 16 x 257 IDs",
+  "tokenizer_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "rehearsal_query_timeout_seconds": 12,
+  "provider_calls": 0,
+  "cost_usd": 0
+}

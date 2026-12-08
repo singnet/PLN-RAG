@@ -1,0 +1,9 @@
+{
+  "classification":["IsA","InstanceOf","StudyDesign","HasStudyDesign","StudyType","HasStudyType","AnalysisType"],
+  "adjustment":["AdjustedFor","AdjustsFor","AdjustedForCovariate"],
+  "taxonomy":{"frailty_questionnaire":"questionnaire","prospective_cohort_study":"cohort_study","retrospective_cohort_study":"cohort_study","cohort_study":"observational_study"},
+  "rules":["positive binary type h(x,y) and parent(y,z) imply BroaderType(x,z)","positive binary type h(x,y) and IsA(y,z) imply BroaderType(x,z)","positive binary adjustment h(x,y) implies UsesAdjustment(x)"],
+  "templates":{"classification":"{x} is classified as {y}.","adjustment":"{x} adjusted for {y}.","UsesAdjustment":"Adjustment was used in {x}.","BroaderType":"{x} belongs to the broader class {y}."},
+  "scoring":"Judge complete delivered sentences against the source. Credit a target once per paper if owner, variable or class, and relevant qualifiers are recoverable. Count true but less specific statements separately from fully recovered targets. Count incorrect, overstated or unsupported assertions. Score projections separately. Repeated exposures are not independent evidence.",
+  "auxiliary_question":"What kind of study does the paper report, and which analysis adjusted for age?"
+}
