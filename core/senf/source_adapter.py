@@ -19,6 +19,11 @@ HEDGE_RE = re.compile(
     r"likely|unlikely|unclear|appears? to|seems? to|whether|hypothesi[sz]e[sd]?)\b",
     re.I,
 )
+# "possible/potential confounders" names a class of covariates; it does not hedge the claim.
+ATTRIBUTIVE_RE = re.compile(
+    r"(?:\w+\s+)?(?:confound\w*|covariates?|(?:risk\s+)?factors?|variables?|predictors?|determinants?)\b",
+    re.I,
+)
 QUALIFIER_RE = re.compile(
     r"\b(mostly|predominantly|mainly|largely|primarily|the majority of|majority of)\s+"
     r"((?:[A-Za-z0-9][\w\-/]*\s+){0,3}[A-Za-z0-9][\w\-/]*)",
@@ -32,8 +37,9 @@ ADJUSTMENT_RE = re.compile(
 # A list ends at the first clause boundary that cannot belong to a covariate name.
 LIST_END_RE = re.compile(
     r"(?:,\s*(?:the|this|these|a|an|we|our|it|which|while|and the|was|were|persons?|participants?|patients?)\b"
-    r"|\s+(?:was|were|is|are|remained|showed|had|did|in a|in an|in one|(?:assessed|evaluated|examined|estimated|predicted) (?:the |whether |associations? |risk |mortality|survival)|to estimate|and weighted|,? respectively)\b"
-    r"|\s*\((?:HR|OR|RR|aOR|aHR|95%|p\s*[=<])|[.;:])",
+    r"|\s+(?:was|were|is|are|remained|showed|had|did|diminish(?:ed|es)|attenuated|eliminated|abolished|explained|"
+    r"(?:in|de)creased|reduced|changed|in a|in an|in one|(?:assessed|evaluated|examined|estimated|predicted) (?:the |whether |associations? |risk |mortality|survival)|to estimate|and weighted|,? respectively)\b"
+    r"|\s*\((?:HR|OR|RR|aOR|aHR|95%|p\s*[=<]|[^()]*[=<>])|\.(?!\d)|[;:])",
     re.I,
 )
 ANALYSIS_RE = re.compile(
@@ -84,7 +90,9 @@ def unit_evidence(text: str) -> list[SourceUnitEvidence]:
     units = []
     for start, end in sentence_spans(text):
         sentence = text[start:end]
-        hedge = HEDGE_RE.search(sentence)
+        hedge = next((m for m in HEDGE_RE.finditer(sentence)
+                      if not (m.group(1).lower().startswith(("possibl", "potential"))
+                              and ATTRIBUTIVE_RE.match(sentence, m.end() + 1))), None)
         qualifiers = tuple(
             (m.group(1).lower(), m.group(2)) for m in QUALIFIER_RE.finditer(sentence)
         )
@@ -211,6 +219,8 @@ def _split_covariates(raw: str) -> list[str]:
         cut = tail.find(",")
         if cut >= 0:
             raw = raw[:final_and[-1].end() + cut]
+    elif not re.search(r"&|\bor\b", raw):
+        raw = raw.split(",")[0]
     items = [i for i in re.split(r",\s*(?:and\s+)?|\s+and\s+|\s*&\s*", raw) if i.strip()]
     if (len(items) == 2 and len(items[0].split()) == 1 and len(items[1].split()) > 1
             and not _standalone(items[0].strip())):
@@ -265,6 +275,14 @@ INCREMENT_RESULT = re.compile(
 )
 
 
+def _questioned(sentence: str, at: int) -> bool:
+    """An adjustment cue inside "whether ..." or "if ..." reports a question, not an analysis."""
+    opener = None
+    for opener in re.finditer(r"\b(?:whether|if)\b", sentence[:at], re.I):
+        pass
+    return bool(opener) and "," not in sentence[opener.end():at]
+
+
 def _adjustment_lists(text, spans, index):
     start, end = spans[index]
     sentence = text[start:end]
@@ -276,6 +294,8 @@ def _adjustment_lists(text, spans, index):
             owner = f"{match[3]} analysis comparing {subject[1]} with {match[4]}"
             yield canonical_symbol(owner, lemmatize=False), [match[1], match[2]]
     for match in ADJUSTMENT_RE.finditer(sentence):
+        if _questioned(sentence, match.start()):
+            continue
         raw = LIST_END_RE.split(match["list"], maxsplit=1)[0]
         increment = INCREMENT_RESULT.search(sentence[:match.start()])
         if increment:
