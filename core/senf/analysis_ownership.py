@@ -11,7 +11,9 @@ ROLES = ("AnalysisID", "ReportingAnalysis", "Covariate")
 _DIRECT = re.compile(
     r"^(?:(?:methods|results):\s*)?(?:the )?"
     r"(?P<owner>model\s+[\divx]+|(?:linear|logistic|cox|poisson) regression model|we|this study)"
-    r"\s+(?:(?:was|is)\s+)?adjusted for\s+(?P<items>.+?)\.?$", re.I)
+    r"\s+(?:(?:was|is)\s+)?(?:(?:additionally|further|also)\s+)?adjusted for\s+(?P<items>.+?)\.?$", re.I)
+# A trailing statistic or sample size is not a covariate.
+_STATISTIC = re.compile(r"\s*\([^()]*[=<>%][^()]*\)")
 _ITEM = re.compile(r"[A-Za-z][\w-]*(?: [A-Za-z][\w-]*){0,4}$")
 _CLAUSE = re.compile(r"\b(that|which|who|was|were|and then|but|while|whereas|found|showed|had|"
                      r"reported|risk of|compared|observed|whether|did|might|may|could|not)\b", re.I)
@@ -42,6 +44,7 @@ class Assignment:
 
 
 def _items(s):
+    s = _STATISTIC.sub("", s)
     if _CLAUSE.search(s):
         return []
     items = re.split(r",\s*(?:and\s+)?|\s+and\s+", s.strip().rstrip("."), flags=re.I)
@@ -89,7 +92,9 @@ def assignments(text):
                 match = re.search(r",\s*adjusted for (.+?)(?:\s*\((?:HR|RR|OR|95%)[, =].*)?\.?$", value, re.I)
                 increment = INCREMENT_RESULT.search(value[:match.start()+1]) if match else None
                 if increment:
-                    owner = f"{increment[1]} analysis per {increment[2]} {increment[3] or ''}"
+                    # An abbreviation repeats its expansion in the owner ("pap spap").
+                    per = re.sub(r"\s*\([^()]*\)", "", increment[2])
+                    owner = f"{increment[1]} analysis per {per} {increment[3] or ''}"
                     members = _items(match[1])
             for member in dict.fromkeys(members):
                 yield Assignment(_symbol(owner), _symbol(member), offset, offset+len(value), value)
