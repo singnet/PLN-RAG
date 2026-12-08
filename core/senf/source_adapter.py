@@ -156,10 +156,24 @@ def qualifier_for(symbol: str, unit: SourceUnitEvidence, abbrevs: dict[str, str]
     return None
 
 
+def _hedges(symbols, unit, abbrevs) -> bool:
+    """"whether" opens an indirect question ("To determine whether X, a cohort study was
+    conducted"); it hedges only facts stated inside its own clause. Other cues hedge the sentence."""
+    if unit.hedge != "whether":
+        return True
+    for cue in re.finditer(r"\bwhether\b", unit.text, re.I):
+        left = max(unit.text.rfind(c, 0, cue.start()) for c in ",;:")
+        right = min([i for i in (unit.text.find(c, cue.end()) for c in ",;:") if i >= 0] or [len(unit.text)])
+        clause = unit.text[left + 1:right]
+        if all(symbol_occurs(symbol, clause, abbrevs) for symbol in symbols):
+            return True
+    return False
+
+
 def source_qualifications(symbols, unit, abbrevs):
     """Modality and population cue licensed by an anchored source sentence."""
     carried = unit.hedge and any(unit.hedge in symbol.split("_") for symbol in symbols)
-    modality = "possible" if unit.hedge and not carried else None
+    modality = "possible" if unit.hedge and not carried and _hedges(symbols, unit, abbrevs) else None
     quantifier = next((cue for symbol in symbols
                        if (cue := qualifier_for(symbol, unit, abbrevs))), None)
     return modality, quantifier

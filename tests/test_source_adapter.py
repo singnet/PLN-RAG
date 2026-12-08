@@ -195,3 +195,14 @@ def test_a_lone_modifier_takes_the_whole_shared_head():
     for phrase, expected in cases.items():
         found = pairs(f"The Cox model adjusted for {phrase}.")
         assert [c for _, c in found] == expected, phrase
+
+
+def test_whether_hedges_only_its_own_clause():
+    from core.senf.source_adapter import source_qualifications
+    text = ("To determine whether changing paternity affects the risk of preeclampsia, "
+            "a cohort study was conducted based on 140,147 women.")
+    unit = unit_evidence(text)[0]
+    assert source_qualifications(["study", "cohort_study"], unit, {})[0] is None
+    assert source_qualifications(["changing_paternity", "preeclampsia"], unit, {})[0] == "possible"
+    unit = unit_evidence("Studies evaluate whether digital tools improve glycemic control.")[0]
+    assert source_qualifications(["digital_tool", "glycemic_control"], unit, {})[0] == "possible"
