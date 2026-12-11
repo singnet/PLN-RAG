@@ -46,6 +46,9 @@ class Settings(BaseSettings):
     # Reasoning
     chaining_timeout: int = 30  # seconds before proof search is killed
     chaining_max_steps: int = 100
+    # Prolog stack limit of the query process; a proof search past it fails
+    # instead of using up the host's memory (upstream PeTTa default: 8 GB).
+    chaining_stack_limit_mb: int = 1024
 
     # Query execution
     query_fallback_enabled: bool = True
