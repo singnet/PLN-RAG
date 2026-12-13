@@ -173,3 +173,13 @@ def test_rejected_translation_cannot_retry_as_an_unrelated_fact(monkeypatch, leg
     assert r.queries == []
     assert r.diagnostics['stage7_rejection']
     assert next(draws) == [neighbor]
+
+
+def test_scoped_flat_hit_cannot_bypass_missing_context_record(monkeypatch):
+    p = parser(monkeypatch)
+    point = seed(p)
+    restored = parser(monkeypatch)
+    restored._generate = lambda *_: ParseResult(queries=[QUERY])
+    result = restored.parse_query('Is the latch ready on 2025-03-11?', point['pln'])
+    assert not result.queries
+    assert result.diagnostics['stage7_rejection'] == 'missing source records for scoped query'

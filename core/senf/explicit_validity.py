@@ -6,7 +6,7 @@ import re
 
 from core.senf.temporal import unwrap_contextual_query, wrap_contextual_statement
 from core.senf.types import Context
-from core.statement_validation import parse_expression, render_expression
+from core.statement_validation import is_valid_statement, parse_expression, render_expression
 
 DATE = r"\d{4}-\d{2}-\d{2}"
 RANGE = re.compile(rf" from ({DATE}) (through|to) ({DATE})(,? inclusive)?[.!]?$", re.I)
@@ -159,18 +159,22 @@ def validity_inputs(records, question):
     return output, log
 
 
-def dependent_query(records, queries, bounded_atoms):
+def dependent_query(records, queries, bounded_atoms, retrieved=()):
     """Follow rule heads from a scoped premise to the requested conclusion."""
     heads = set()
     rules = []
-    for record in records:
-        for atom in record.source_atoms:
-            inner = unwrap_contextual_query(atom)
-            body = parse_expression(inner.query)[2]
-            if inner.query != atom or atom in bounded_atoms:
-                heads.add(body[0])
-            if body[0] == 'Implication' and len(body) == 3:
-                rules.append((body[1][1:], body[2][1:]))
+    atoms = {atom for record in records for atom in record.source_atoms}
+    # A text hit can outlive its structured record. Use the raw hit only to
+    # identify the affected goal, never as source-authorized proof evidence.
+    if any("(InContext " in atom for atom in retrieved):
+        atoms.update(atom for atom in retrieved if atom not in atoms and is_valid_statement(atom)[0])
+    for atom in atoms:
+        inner = unwrap_contextual_query(atom)
+        body = parse_expression(inner.query)[2]
+        if inner.query != atom or atom in bounded_atoms:
+            heads.add(body[0])
+        if body[0] == 'Implication' and len(body) == 3:
+            rules.append((body[1][1:], body[2][1:]))
     previous = set()
     while heads != previous:
         previous = heads.copy()
