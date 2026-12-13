@@ -158,3 +158,18 @@ def test_unmarked_to_endpoint_is_ambiguous_but_middle_day_is_supported():
         records,evidence=validity_inputs([r],f'on 2025-03-{day}?')
         assert bool(records[0].source_atoms)==allowed
         assert evidence[0]['reason']==('within_bounds' if allowed else 'ambiguous_end_boundary')
+
+
+@pytest.mark.parametrize('legacy', [False, True])
+def test_rejected_translation_cannot_retry_as_an_unrelated_fact(monkeypatch, legacy):
+    p = parser(monkeypatch)
+    p._explicit_validity = not legacy
+    point = seed(p)
+    p._explicit_validity = True
+    neighbor = '(: $prf (Powered latch) $tv)'
+    draws = iter([[], [neighbor]])
+    p._generate = lambda *_: ParseResult(queries=next(draws))
+    r = p.parse_query('Is the latch ready on 2025-03-11?', point['pln'])
+    assert r.queries == []
+    assert r.diagnostics['stage7_rejection']
+    assert next(draws) == [neighbor]

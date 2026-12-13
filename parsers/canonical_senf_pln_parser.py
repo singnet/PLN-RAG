@@ -451,6 +451,12 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         if self._explicit_validity and not is_query:
             statements = scoped_atoms(_segment_source_units("ingest", " ".join(texts)), statements)
 
+        if self._explicit_validity and is_query and not queries:
+            question = " ".join(texts)
+            _, dated_evidence = validity_inputs(self._prior_senfs(question, is_query=True), question)
+            if dated_evidence or any("(InContext " in atom for atom in context):
+                self._telemetry = {"stage7_rejection": "missing translation for scoped evidence"}
+                return [], []
         if not statements and not queries:
             return statements, queries
 
@@ -554,6 +560,9 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
 
     _anchor_extra_candidates = True
 
+    def _retry_empty_query(self) -> bool:
+        return not (self._explicit_validity and (self._telemetry or {}).get("stage7_rejection"))
+
     def _plan_queries(
         self,
         question: str,
@@ -561,10 +570,6 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         statements: List[str],
         context: List[str],
     ) -> List[str]:
-        if self._explicit_validity and not queries and any("(InContext " in a for a in context):
-            self._telemetry = {**(self._telemetry or {}),
-                               "stage7_rejection": "missing translation for scoped evidence"}
-            return []
         if self._explicit_validity:
             filtered, evidence = validity_inputs(self._query_prior, question)
             self._scope_required = dependent_query(self._query_prior, queries, {e["atom"] for e in evidence})

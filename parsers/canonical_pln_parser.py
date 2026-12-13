@@ -155,7 +155,7 @@ class CanonicalPLNParser(SemanticParser):
                 question_text, queries, [] if is_query else statements, context
             )
 
-            if is_query and len(texts) == 1 and not queries:
+            if is_query and len(texts) == 1 and not queries and self._retry_empty_query():
                 fallback_result = self._generate([texts[0]], prepared_context)
                 statements = self._canonicalize_outputs(
                     self._dedupe_preserve_order(
@@ -199,6 +199,9 @@ class CanonicalPLNParser(SemanticParser):
             preview = texts[0] if texts else ""
             logger.exception("CanonicalPLN parse failed for preview %r", preview[:80])
             return ParseResult()
+
+    def _retry_empty_query(self) -> bool:
+        return True
 
     def _post_filter_hook(
         self,
