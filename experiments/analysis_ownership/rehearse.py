@@ -5,17 +5,13 @@ from types import SimpleNamespace
 
 sys.path[:0] = ['/app', '/pilot/stroke_learner']
 from core.senf import analysis_ownership as ownership
-from config import get_settings
-from api.models import IngestSource
-from core.service import PLNRAGService
 from core.statement_validation import parse_expression as parse, render_expression as fmt
-from parsers.canonical_pln_parser import CanonicalPLNParser
-from parsers.canonical_senf_pln_parser import CanonicalSENFPLNParser
-from pettachainer.pettachainer import PeTTaChainer
-from reason import decode_frame, literal
+from core.classification_scope import premise_decisions, project_bindings
+from experiments.analysis_ownership.frame import decode_frame, literal
 
 E = Path('/exp')
-W = json.loads((E / 'workload.json').read_text())
+DEFAULT_WORKLOAD = Path(__file__).with_name('offline') / 'workload.json'
+W = json.loads(((E / 'workload.json') if (E / 'workload.json').exists() else DEFAULT_WORKLOAD).read_text())
 QUESTION = W['auxiliary_question']
 
 
@@ -23,7 +19,20 @@ def pretty(v):
     return v.replace('_', ' ')
 
 
-def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, comparison_enabled=False):
+def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, comparison_enabled=False, *,
+                     qualifier_scope=False, classification_metadata=None, canonical_adapter=None,
+                     chainer_factory=None):
+    # Each invocation owns its proof context. A replay can inspect captured proof
+    # certificates by supplying an explicit backend; live rehearsal uses PeTTa.
+    if chainer_factory is None:
+        from pettachainer.pettachainer import PeTTaChainer
+        chainer_factory = PeTTaChainer
+    decisions = {}
+    if qualifier_scope and classification_metadata is None:
+        classification_metadata = project_bindings(paper, records)
+    if qualifier_scope:
+        retrieved = list(retrieved)
+        decisions = premise_decisions(paper, retrieved, W["classification"], text_records, classification_metadata)
     frames, quantifiers = {}, {}
     for r in records:
         for c in r['senf']['constraints']:
@@ -31,7 +40,7 @@ def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, c
                 quantifiers[id(r), c['frame_id']] = c['value']
         for f in r['senf']['frames']:
             frames.setdefault((f['source_atom_id'], f['predicate_head']), []).append((r, f))
-    ch = PeTTaChainer()
+    ch = chainer_factory()
     proofs, premises, projections, rules, withheld = [], [], [], [], []
 
     def rule(name, before, after):
@@ -74,7 +83,14 @@ def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, c
         if '$' in x + y:
             continue
         slot, quantifier = None, None
-        if arm in 'BC':
+        certified = False
+        if qualifier_scope and h in W['classification']:
+            decision = decisions.get(a, {"verdict":"abstain"})
+            certified = decision['verdict'] == 'admit'
+            if decision['verdict'] in ('withhold', 'abstain'):
+                withheld.append(dict(atom=a, reason=decision['verdict']))
+                continue
+        if not certified and arm in 'BC':
             candidates = [(r, f) for r, f in frames.get((sid, h), [])
                           if a in r['pln'] and f['polarity'] and f['clause_role'] == 'fact']
             # The same proposition can be stated in several source batches. Several
@@ -92,6 +108,19 @@ def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, c
             quantifier = quantifiers.get((id(r), f['frame_id']))
             slot = dict(id=f['frame_id'], roles=f['roles'], source_unit=(f.get('context') or {}).get('source_unit_id'),
                         quantifier=quantifier)
+        elif not certified and canonical_adapter is not None:
+            views = set()
+            for record in text_records:
+                if a in record['pln']:
+                    units = canonical_adapter.unit_evidence(record['nl'])
+                    abbreviations = canonical_adapter.abbreviations(record['nl'])
+                    i = canonical_adapter.anchor_unit([x, y], units, abbreviations)
+                    views.add(canonical_adapter.source_qualifications([x, y], units[i], abbreviations)
+                              if i is not None else (None, None))
+            if len(views) != 1 or next(iter(views))[0]:
+                withheld.append(dict(atom=a, reason='hedged or inconsistent source evidence'))
+                continue
+            _, quantifier = views.pop()
         ch.add_atom(a)
         premises.append(dict(atom=a, body=b, frame=slot, quantifier=quantifier))
     for h in W['adjustment']:
@@ -149,21 +178,36 @@ def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, c
     result = dict(paper=paper, split=split, arm=arm, ingest=ing, records=records, text_records=text_records,
                   selected_premises=premises, withheld=withheld, rules=rules, queries=proofs,
                   delivered=delivered)
+    if qualifier_scope:
+        admitted = {p["atom"] for p in premises}
+        exclusions = {p["atom"]: p["reason"] for p in withheld}
+        for atom, decision in decisions.items():
+            decision["premise_admitted"] = atom in admitted
+            decision["selector_outcome"] = exclusions.get(atom, "selected" if atom in admitted else "ineligible")
+        result["classification_decisions"] = list(decisions.values())
     return result
 
 
-def run(arm, split, paper, comparison_enabled=False):
+def run(arm, split, paper, comparison_enabled=False, qualifier_scope=False):
+    from config import get_settings
+    from api.models import IngestSource
+    from core.service import PLNRAGService
+    from parsers.canonical_pln_parser import CanonicalPLNParser
+    from parsers.canonical_senf_pln_parser import CanonicalSENFPLNParser
+
     source_path = Path('/root_ws') / json.loads((E / 'papers.json').read_text())[split][paper]
     cap = json.loads(source_path.read_text())
     cfg = get_settings()
-    assert not cfg.senf_source_adapter and cfg.senf_analysis_ownership == (arm != 'O')
+    assert (qualifier_scope or not cfg.senf_source_adapter) and cfg.senf_analysis_ownership == (arm != 'O')
+    from core.senf import source_adapter
     cfg.qdrant_collection = 'stage1g_' + uuid.uuid4().hex
     cfg.atomspace_path = tempfile.mkdtemp() + '/atoms.metta'
     parser = CanonicalPLNParser() if arm in 'AO' else CanonicalSENFPLNParser()
     srv = PLNRAGService(parser)
     draws = iter(cap['raw'])
     parser._generate = lambda *_: SimpleNamespace(**next(draws))
-    out = E / 'pubmed' / split / paper
+    destination = E / 'qualifier-scope' if qualifier_scope else E
+    out = destination / 'pubmed' / split / paper
     out.mkdir(parents=True, exist_ok=True)
     try:
         ing = srv._ingest_single(cap['source'], IngestSource(document_id=paper.removesuffix('-deleted'))).model_dump()
@@ -176,7 +220,9 @@ def run(arm, split, paper, comparison_enabled=False):
             assert parser._validated_recalled_senf(r), 'stored SENF record failed revalidation'
         text_records, _ = store.retrieve_text_context(QUESTION, 64)
         assert set(retrieved) == {a for r in text_records for a in r['pln']}
-        result = rehearse_records(arm, split, paper, ing, records, text_records, retrieved, comparison_enabled)
+        result = rehearse_records(arm, split, paper, ing, records, text_records, retrieved, comparison_enabled,
+                                  qualifier_scope=qualifier_scope,
+                                  canonical_adapter=source_adapter if cfg.senf_source_adapter and arm in 'AO' else None)
         if split == 'development' and arm == 'B':
             # Reuse a single provider translation across the evidence intervention.
             path = E / "question.json"
@@ -197,4 +243,5 @@ if __name__ == '__main__':
     for name in ("arm", "split", "paper"):
         cli.add_argument(name)
     cli.add_argument("--comparison-enabled", action="store_true")
+    cli.add_argument("--qualifier-scope", action="store_true")
     run(**vars(cli.parse_args()))
