@@ -10,6 +10,8 @@ from config import get_settings
 from core import query_scoring
 from core.parser import ParseResult
 from core.senf.bridge import executable_bridge_atoms
+from core.senf.explicit_validity import dependent_query, scoped_atoms, validity_inputs
+from core.senf.extractor import _segment_source_units
 from core.senf.exemplars import score_exemplars
 from core.senf.feature_binding import apply_feature_bindings, bind_features
 from core.senf.feature_provider import create_feature_provider, provide_features
@@ -276,6 +278,9 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         self._diagnostics_max_items = cfg.senf_diagnostics_max_items
         self._diagnostics_max_evidence = cfg.senf_diagnostics_max_evidence
         self._counterfactual_enabled = cfg.senf_counterfactual_enabled
+        self._explicit_validity = self._counterfactual_enabled and cfg.senf_explicit_validity_enabled
+        self._scope_required = False
+        self._validity_log = []
         self._branch_max_nodes = max(1, int(cfg.senf_branch_max_nodes))
         self._branch_max_depth = max(1, int(cfg.senf_branch_max_depth))
         self._branch_max_theory_statements = max(
@@ -441,6 +446,11 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
 
         statements, queries = super()._post_filter_hook(texts, statements, queries, context, is_query)
 
+        self._scope_required = False
+        self._validity_log = []
+        if self._explicit_validity and not is_query:
+            statements = scoped_atoms(_segment_source_units("ingest", " ".join(texts)), statements)
+
         if not statements and not queries:
             return statements, queries
 
@@ -551,6 +561,12 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         statements: List[str],
         context: List[str],
     ) -> List[str]:
+        if self._explicit_validity:
+            filtered, evidence = validity_inputs(self._query_prior, question)
+            self._scope_required = dependent_query(self._query_prior, queries, {e["atom"] for e in evidence})
+            if self._scope_required:
+                self._query_prior = filtered
+                self._validity_log = evidence
         contextual = [unwrap_contextual_query(query) for query in queries]
         stage7_query = self._counterfactual_enabled and any(
             item.context.branch_id != ACTUAL_BRANCH_ID
@@ -592,6 +608,9 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                         "query references unknown branch or validity interval"
                     )
                 return []
+        if self._scope_required:
+            # Keep only translated goals. Retrieved neighbors cannot answer a dated question.
+            canonical = self._dedupe_preserve_order(planner_queries)
         if not canonical:
             return canonical
 
@@ -612,7 +631,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         for query in self._dedupe_preserve_order(planner_queries)[:self._candidate_work_limit]:
             query_alignment = self._candidate_context(query, question)
             contexts[query] = query_alignment
-            for variant in self._candidate_variants(query, *query_alignment):
+            for variant in ([] if self._scope_required else self._candidate_variants(query, *query_alignment)):
                 if variant in contexts or (variant not in canonical_kept and len(generated) >= variant_slots):
                     continue
                 contexts[variant] = query_alignment
@@ -688,6 +707,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                             plan.query_context.validity_interval_id
                             if plan.query_context else None
                         ),
+                        **({"isolated": True, "validity_evidence": self._validity_log} if self._scope_required else {}),
                         "decisions": [asdict(item) for item in plan.temporal_decisions],
                     }
                     for plan in deduped
@@ -911,7 +931,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                     break
         query_context = self._query_contexts.get(candidate, self._query_context)
         if self._counterfactual_enabled and (
-            query_context.branch_id != ACTUAL_BRANCH_ID
+            self._scope_required or query_context.branch_id != ACTUAL_BRANCH_ID
             or query_context.validity_interval_id is not None
         ):
             theory, temporal_decisions = compile_branch_theory(
@@ -922,7 +942,7 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
                 max_branch_nodes=self._branch_max_nodes,
                 max_branch_depth=self._branch_max_depth,
             )
-            adapters = tuple(self._dedupe_preserve_order(list(adapters) + theory))
+            adapters = tuple(theory) if self._scope_required else tuple(self._dedupe_preserve_order(list(adapters) + theory))
         signals = self._senf_signals(weave) if weave and weave.aligned else None
         score = query_scoring.score_query_candidate_breakdown(
             parsed, facts, conclusions, is_yes_no, senf=signals

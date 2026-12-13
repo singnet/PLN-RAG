@@ -546,7 +546,8 @@ class PLNRAGService:
             else {}
         )
         contextual = isinstance(plan, dict) and (
-            plan.get("branch_id", "actual_root") != "actual_root"
+            plan.get("isolated") is True
+            or plan.get("branch_id", "actual_root") != "actual_root"
             or plan.get("validity_interval_id") is not None
         )
         if rejected:

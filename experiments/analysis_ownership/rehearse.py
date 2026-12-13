@@ -21,7 +21,7 @@ def pretty(v):
 
 def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, comparison_enabled=False, *,
                      qualifier_scope=False, classification_metadata=None, canonical_adapter=None,
-                     chainer_factory=None):
+                     chainer_factory=None, explicit_validity=False):
     # Each invocation owns its proof context. A replay can inspect captured proof
     # certificates by supplying an explicit backend; live rehearsal uses PeTTa.
     if chainer_factory is None:
@@ -40,6 +40,24 @@ def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, c
                 quantifiers[id(r), c['frame_id']] = c['value']
         for f in r['senf']['frames']:
             frames.setdefault((f['source_atom_id'], f['predicate_head']), []).append((r, f))
+    bounded = {}
+    if explicit_validity:
+        from core.senf.explicit_validity import attachments, supported_occurrences, unqualified_occurrence
+        from core.senf.extractor import _segment_source_units
+        independent = set()
+        for index, record in enumerate(text_records):
+            units = _segment_source_units(f'{paper}:{index}', record['nl'])
+            usable = set(supported_occurrences(units, record['pln']))
+            for atom in record['pln']:
+                if atom not in usable:
+                    bounded.setdefault(atom, []).append(f'{paper}:{index}')
+                evidence = attachments(units, atom)
+                if evidence:
+                    bounded.setdefault(atom, []).extend(hit.unit for hit in evidence)
+                if unqualified_occurrence(units, atom):
+                    independent.add(atom)
+        for atom in independent:
+            bounded.pop(atom, None)
     ch = chainer_factory()
     proofs, premises, projections, rules, withheld = [], [], [], [], []
 
@@ -78,6 +96,9 @@ def rehearse_records(arm, split, paper, ing, records, text_records, retrieved, c
             premises.append(dict(atom=a,body=[ownership.HEAD,key,owner,cov],frame=origin,quantifier=None))
             continue
         if len(b) != 3 or b[0] not in W['classification'] + W['adjustment']:
+            continue
+        if a in bounded:
+            withheld.append(dict(atom=a, reason='unrestricted renderer cannot express source context', source_units=bounded[a]))
             continue
         h, x, y = map(literal, b)
         if '$' in x + y:
@@ -222,6 +243,7 @@ def run(arm, split, paper, comparison_enabled=False, qualifier_scope=False):
         assert set(retrieved) == {a for r in text_records for a in r['pln']}
         result = rehearse_records(arm, split, paper, ing, records, text_records, retrieved, comparison_enabled,
                                   qualifier_scope=qualifier_scope,
+                                  explicit_validity=cfg.senf_explicit_validity_enabled,
                                   canonical_adapter=source_adapter if cfg.senf_source_adapter and arm in 'AO' else None)
         if split == 'development' and arm == 'B':
             # Reuse a single provider translation across the evidence intervention.

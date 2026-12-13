@@ -159,6 +159,7 @@ class Settings(BaseSettings):
     senf_diagnostics_max_evidence: int = Field(default=16, gt=0, le=64)
     # Stage 7 remains separately opt-in inside the experimental SENF parser.
     senf_counterfactual_enabled: bool = False
+    senf_explicit_validity_enabled: bool = False
     senf_branch_max_nodes: int = 64
     senf_branch_max_depth: int = 16
     senf_branch_max_theory_statements: int = 128
