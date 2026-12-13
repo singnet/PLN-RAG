@@ -561,9 +561,17 @@ class CanonicalSENFPLNParser(CanonicalPLNParser):
         statements: List[str],
         context: List[str],
     ) -> List[str]:
+        if self._explicit_validity and not queries and any("(InContext " in a for a in context):
+            self._telemetry = {**(self._telemetry or {}),
+                               "stage7_rejection": "missing translation for scoped evidence"}
+            return []
         if self._explicit_validity:
             filtered, evidence = validity_inputs(self._query_prior, question)
             self._scope_required = dependent_query(self._query_prior, queries, {e["atom"] for e in evidence})
+            if self._scope_required and len(set(queries)) > 1:
+                self._telemetry = {**(self._telemetry or {}),
+                                   "stage7_rejection": "ambiguous scoped query translations"}
+                return []
             if self._scope_required:
                 self._query_prior = filtered
                 self._validity_log = evidence

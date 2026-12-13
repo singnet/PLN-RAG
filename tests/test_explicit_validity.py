@@ -140,3 +140,21 @@ def test_branch_index_on_restart_and_later_actual_query(monkeypatch):
         theory,=r.candidate_trusted_transient_statements
         assert any('(Sealed latch)' in a for a in theory)==(branch=='proposed')
     assert 'semantic' in calls and 'proposed' in calls
+
+
+@pytest.mark.parametrize('translations', [[],[QUERY,'(: $prf (Powered latch) $tv)']])
+def test_missing_or_conflicting_translation_cannot_fall_back(monkeypatch,translations):
+    p=parser(monkeypatch)
+    point=seed(p)
+    p._generate=lambda *_: ParseResult(queries=list(translations))
+    result=p.parse_query('Is the latch ready on 2025-03-11?',point['pln'])
+    assert not result.queries
+    assert result.diagnostics['stage7_rejection']
+
+
+def test_unmarked_to_endpoint_is_ambiguous_but_middle_day_is_supported():
+    r=extract_senf('doc',SOURCE.replace('through','to').replace(' inclusive',''),[FACT])
+    for day,allowed in [('05',True),('10',False)]:
+        records,evidence=validity_inputs([r],f'on 2025-03-{day}?')
+        assert bool(records[0].source_atoms)==allowed
+        assert evidence[0]['reason']==('within_bounds' if allowed else 'ambiguous_end_boundary')

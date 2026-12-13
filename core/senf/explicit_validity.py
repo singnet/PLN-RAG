@@ -9,7 +9,7 @@ from core.senf.types import Context
 from core.statement_validation import parse_expression, render_expression
 
 DATE = r"\d{4}-\d{2}-\d{2}"
-RANGE = re.compile(rf" from ({DATE}) (?:through|to) ({DATE})(?:,? inclusive)?[.!]?$", re.I)
+RANGE = re.compile(rf" from ({DATE}) (through|to) ({DATE})(,? inclusive)?[.!]?$", re.I)
 DAY = re.compile(rf"\bon ({DATE})\b", re.I)
 
 
@@ -22,6 +22,7 @@ class Attachment:
     bounds_span: tuple[int, int]
     start: str
     end: str
+    inclusive_end_known: bool
 
     @property
     def interval(self):
@@ -66,8 +67,8 @@ def attachments(units, atom):
             continue
         pos = unit.char_span[0]
         found.append(Attachment(unit.source_unit_id, atom, unit.text,
-                                (pos, pos + r.start()), (pos + r.start(1), pos + r.end(2)),
-                                r[1], r[2]))
+                                (pos, pos + r.start()), (pos + r.start(1), pos + r.end(3)),
+                                r[1], r[3], r[2].lower() == "through" or bool(r[4])))
     return found
 
 
@@ -99,6 +100,8 @@ def scoped_atoms(units, atoms):
             out.append(atom)
         for hit in hits:
             if hit.valid():
+                # The stored bounds enclose every compatible reading. Authorization
+                # separately requires affirmative source evidence for an endpoint.
                 out.append(f'(: {hit.interval} (ValidityInterval {hit.interval} {hit.start} {hit.end}) (STV 1 1))')
                 out.append(wrap_contextual_statement(atom, Context(hit.unit, validity_interval_id=hit.interval)))
     return list(dict.fromkeys(out))
@@ -133,11 +136,23 @@ def validity_inputs(records, question):
                 compatible = not ctx.validity_interval_id or (
                     stored and (stored.start, stored.end) == (h.start, h.end)
                 )
-                allowed = bool(compatible and day and h.valid() and h.start <= day.isoformat() <= h.end)
+                if not compatible or not h.valid():
+                    reason = 'conflicting_or_invalid_bounds'
+                elif day is None:
+                    reason = 'missing_or_ambiguous_date'
+                elif not h.start <= day.isoformat() <= h.end:
+                    reason = 'outside_bounds'
+                elif day.isoformat() == h.end and not h.inclusive_end_known:
+                    reason = 'ambiguous_end_boundary'
+                elif stored and ((day.isoformat() == h.start and not stored.start_inclusive)
+                                 or (day.isoformat() == h.end and not stored.end_inclusive)):
+                    reason = 'excluded_stored_endpoint'
+                else:
+                    reason = 'within_bounds'
+                allowed = reason == 'within_bounds'
                 supported |= allowed
                 log.append(dict(**asdict(h), document_record=record.sentence_id, day=str(day) if day else None,
-                                allowed=allowed, stored_interval=ctx.validity_interval_id,
-                                reason='within_bounds' if allowed else 'unresolved_or_outside_bounds'))
+                                allowed=allowed, stored_interval=ctx.validity_interval_id, reason=reason))
             if supported:
                 kept.append(atom)
         output.append(replace(record, source_atoms=kept))

@@ -228,6 +228,8 @@ def run(arm, split, paper, comparison_enabled=False, qualifier_scope=False):
     draws = iter(cap['raw'])
     parser._generate = lambda *_: SimpleNamespace(**next(draws))
     destination = E / 'qualifier-scope' if qualifier_scope else E
+    if cfg.senf_explicit_validity_enabled:
+        destination = destination / 'explicit-validity'
     out = destination / 'pubmed' / split / paper
     out.mkdir(parents=True, exist_ok=True)
     try:
