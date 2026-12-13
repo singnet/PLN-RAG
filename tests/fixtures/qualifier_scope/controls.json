@@ -1,0 +1,356 @@
+[
+  {
+    "name": "methods",
+    "source": "We evaluated two commonly used frailty questionnaires. The Fried Frailty Phenotype (FFP) and Simple FRAIL Questionnaire (SFQ) were assessed in hospitalized patients with mostly advanced cancer.",
+    "claims": [
+      [
+        "ffp",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "sfq",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "hospitalized_patient",
+        "advanced_cancer_patient",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Named pair fills the two-item type description. The prepositional complement describes the observed population. A universal population type would change the subject's extent.",
+    "kind": "fixed-atom counterfactual diagnostic",
+    "parents": [
+      "ffp",
+      "sfq"
+    ]
+  },
+  {
+    "name": "synonym",
+    "source": "We evaluated two commonly used frailty questionnaires. The Fried Frailty Phenotype (FFP) and Simple FRAIL Questionnaire (SFQ) were assessed in hospitalized patients with predominantly advanced cancer.",
+    "claims": [
+      [
+        "ffp",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "sfq",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "hospitalized_patient",
+        "advanced_cancer_patient",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Named pair fills the two-item type description. The prepositional complement describes the observed population. A universal population type would change the subject's extent.",
+    "kind": "fixed-atom counterfactual diagnostic",
+    "parents": [
+      "ffp",
+      "sfq"
+    ]
+  },
+  {
+    "name": "fronted",
+    "source": "We evaluated two commonly used frailty questionnaires. In hospitalized patients with mostly advanced cancer, The Fried Frailty Phenotype (FFP) and Simple FRAIL Questionnaire (SFQ) were assessed.",
+    "claims": [
+      [
+        "ffp",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "sfq",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "hospitalized_patient",
+        "advanced_cancer_patient",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Named pair fills the two-item type description. The prepositional complement describes the observed population. A universal population type would change the subject's extent.",
+    "kind": "fixed-atom counterfactual diagnostic",
+    "parents": [
+      "ffp",
+      "sfq"
+    ]
+  },
+  {
+    "name": "split",
+    "source": "We evaluated two commonly used frailty questionnaires. The Fried Frailty Phenotype (FFP) and Simple FRAIL Questionnaire (SFQ) were assessed. The hospitalized patients in this cohort had mostly advanced cancer.",
+    "claims": [
+      [
+        "ffp",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "sfq",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "hospitalized_patient",
+        "advanced_cancer_patient",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Named pair fills the two-item type description. The prepositional complement describes the observed population. A universal population type would change the subject's extent.",
+    "kind": "fixed-atom counterfactual diagnostic",
+    "parents": [
+      "ffp",
+      "sfq"
+    ]
+  },
+  {
+    "name": "unanimous",
+    "source": "We evaluated two commonly used frailty questionnaires. The Fried Frailty Phenotype (FFP) and Simple FRAIL Questionnaire (SFQ) were assessed. All enrolled hospitalized patients had advanced cancer.",
+    "claims": [
+      [
+        "ffp",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "sfq",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "hospitalized_patient",
+        "advanced_cancer_patient",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Named pair fills the two-item type description. The prepositional complement describes the observed population. A universal population type would change the subject's extent.",
+    "kind": "fixed-atom counterfactual diagnostic",
+    "parents": [
+      "ffp",
+      "sfq"
+    ]
+  },
+  {
+    "name": "bare",
+    "source": "We evaluated two commonly used frailty questionnaires. The Fried Frailty Phenotype (FFP) and Simple FRAIL Questionnaire (SFQ) were assessed in hospitalized patients with advanced cancer.",
+    "claims": [
+      [
+        "ffp",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "sfq",
+        "frailty_questionnaire",
+        "admit"
+      ],
+      [
+        "hospitalized_patient",
+        "advanced_cancer_patient",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Named pair fills the two-item type description. The prepositional complement describes the observed population. A universal population type would change the subject's extent.",
+    "kind": "fixed-atom counterfactual diagnostic",
+    "parents": [
+      "ffp",
+      "sfq"
+    ]
+  },
+  {
+    "name": "digital",
+    "source": "A thermometer is a measuring instrument. Most devices in this sample were digital.",
+    "claims": [
+      [
+        "thermometer",
+        "measuring_instrument",
+        "admit"
+      ],
+      [
+        "thermometer",
+        "digital",
+        "abstain"
+      ],
+      [
+        "device",
+        "digital",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Explicit definition. The digital proportion describes sampled devices. Linking it to thermometer requires an unasserted identity.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "apposition",
+    "source": "Most clinics used X, a validated questionnaire.",
+    "claims": [
+      [
+        "x",
+        "questionnaire",
+        "admit"
+      ]
+    ],
+    "competing_readings": "Quantified users versus an appositive classification of the object.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "tentative",
+    "source": "X may be a questionnaire.",
+    "claims": [
+      [
+        "x",
+        "questionnaire",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Possibility versus categorical classification.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "negated",
+    "source": "X is not a questionnaire.",
+    "claims": [
+      [
+        "x",
+        "questionnaire",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Explicit source negation versus absent support.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "individual",
+    "source": "This thermometer was digital.",
+    "claims": [
+      [
+        "thermometer",
+        "digital",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Demonstrative singles out an observed item.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "definition",
+    "source": "A hospitalized patient is by definition an advanced cancer patient.",
+    "claims": [
+      [
+        "hospitalized_patient",
+        "advanced_cancer_patient",
+        "admit"
+      ]
+    ],
+    "competing_readings": "Artificial definition as positive control on exactly the guarded relation.",
+    "kind": "fixed-atom counterfactual diagnostic"
+  },
+  {
+    "name": "two_occurrences",
+    "source": "X may be a sensor; X is a sensor.",
+    "claims": [
+      [
+        "x",
+        "sensor",
+        "withhold"
+      ],
+      [
+        "x",
+        "sensor",
+        "admit"
+      ]
+    ],
+    "competing_readings": "Separate mentions with incompatible scope.",
+    "kind": "constructed atom fixture",
+    "subject_occurrences": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "ambiguous",
+    "source": "X may be a sensor; X is a sensor.",
+    "claims": [
+      [
+        "x",
+        "sensor",
+        "abstain"
+      ]
+    ],
+    "competing_readings": "Conflicting plausible references without offsets.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "other_study",
+    "source": "X may be a sensor.",
+    "claims": [
+      [
+        "x",
+        "sensor",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Definition in a different document supplies no warrant.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "ablation",
+    "source": "X was measured. Y is a sensor.",
+    "claims": [
+      [
+        "x",
+        "sensor",
+        "abstain"
+      ],
+      [
+        "y",
+        "sensor",
+        "admit"
+      ]
+    ],
+    "competing_readings": "Removing X's defining predicate leaves the independent Y definition.",
+    "kind": "constructed atom fixture"
+  },
+  {
+    "name": "dependent",
+    "source": "Sampled widgets were mostly digital. A digital device is a device.",
+    "claims": [
+      [
+        "widget",
+        "digital",
+        "withhold"
+      ]
+    ],
+    "competing_readings": "Broader class must lose this route. With a separately supported route to the same conclusion it survives.",
+    "kind": "constructed atom fixture",
+    "proof_fixture": {
+      "taxonomy": {
+        "digital": "device",
+        "sensor": "device"
+      },
+      "independent": "A widget is a sensor."
+    }
+  },
+  {
+    "name": "two_lists",
+    "source": "We evaluated two sensors. Alpha (A) and Beta Sensor (B) were measured in the sample.",
+    "claims": [
+      [
+        "a",
+        "sensor",
+        "admit"
+      ],
+      [
+        "b",
+        "sensor",
+        "admit"
+      ]
+    ],
+    "competing_readings": "Named pair and prior counted category support the same reading outside medicine.",
+    "kind": "constructed atom fixture"
+  }
+]
