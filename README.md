@@ -10,6 +10,22 @@ Current service assumptions:
 - one shared AtomSpace / knowledge base
 - no multi-user isolation or tenant separation
 
+## Using canonical PLN-RAG and SENF
+
+**This branch, `nsdt/senf-expansion-final`, runs both parsers.** Use it for
+side-by-side NSDT development. The service defaults to `canonical_pln`.
+For SENF, select `canonical_senf_pln`. Both use `POST /ingest` and `POST /reason`.
+The older `main` branch supports canonical and uses `POST /query`.
+
+| Parser | Docker Compose variable | Local Python variable |
+| --- | --- | --- |
+| Canonical | `PLNRAG_PARSER=canonical_pln` | `PARSER=canonical_pln` |
+| Canonical with SENF | `PLNRAG_PARSER=canonical_senf_pln` | `PARSER=canonical_senf_pln` |
+
+See the [NSDT handoff guide](docs/senf_handoff.md) for launch commands, isolated
+stores, opt-in context checks, the rehearsal path and verification limits.
+This is a development candidate. The production default remains canonical.
+
 ## Architecture
 
 ```
@@ -38,8 +54,8 @@ curl http://localhost:11434    # should return "Ollama is running"
 ## Quick start (Docker)
 
 ```bash
-cp .env.example .env
-# Fill in OPENAI_API_KEY
+test -f .env || cp .env.example .env
+# Set OPENAI_API_KEY and choose OPENAI_MODEL and OPENAI_BASE_URL for your provider
 # OLLAMA_URL can stay as localhost in .env; docker-compose overrides it for containers
 # PLNRAG_PARSER controls the parser inside Docker Compose
 
@@ -110,6 +126,9 @@ curl http://localhost:8000/ready
 
 Set `PARSER` in `.env` for local runs. For Docker Compose, use `PLNRAG_PARSER`
 to avoid accidental overrides from a shell-level `PARSER` variable.
+Choose one block below. Compose forwards settings listed in [docker-compose.yml](docker-compose.yml).
+The Docker build excludes `.env` files. If an older image relied on an embedded
+`.env`, pass any additional settings explicitly at runtime.
 
 ```bash
 # Use NL2PLN (DSPy-based, SIMBA/GEPA optimized)
@@ -121,6 +140,10 @@ NL2PLN_MODULE_PATH=data/simba_all.json
 PARSER=canonical_pln
 PLNRAG_PARSER=canonical_pln
 CANONICAL_PLN_NL2PLN_MODULE_PATH=data/simba_canonical_pln.json
+
+# Use the same canonical translation artifact with SENF
+PARSER=canonical_senf_pln
+PLNRAG_PARSER=canonical_senf_pln
 
 # Use Manhin's parser (format self-correction + FAISS predicate store)
 PARSER=manhin
@@ -137,8 +160,9 @@ Query fallback execution can be toggled independently at runtime:
 QUERY_FALLBACK_ENABLED=true
 ```
 
-When disabled, the service runs only the original generated query. When enabled,
-it may try later fallback candidates produced by the parser.
+With the policy unset, disabling fallback selects the first ranked candidate.
+Enabling fallback lets the service try later candidates until one returns a proof.
+See [query policies](docs/senf_handoff.md#question-answering) for answer binding.
 
 ## ConceptNet Background Knowledge
 
@@ -235,20 +259,23 @@ published to GitHub, swap the volume mount for a `git clone` in the Dockerfile.
 curl -fsSL https://ollama.com/install.sh | sh
 ollama pull nomic-embed-text
 
-# 2. Install SWI-Prolog 9.x
+# 2. Install SWI-Prolog (the Dockerfile pins 10.0.2 on Ubuntu 22.04)
 sudo add-apt-repository ppa:swi-prolog/stable
 sudo apt-get install swi-prolog
 
 # 3. Build janus_swi from source (NEVER use pip install janus-swi)
 git clone https://github.com/SWI-Prolog/packages-swipy
-cd packages-swipy && pip install .
+cd packages-swipy && git checkout 9cdad0186073f01afb2c011908f849bc0f52029f && pip install .
 cd ..
 
 # 4. Clone and install PeTTa + PeTTaChainer
 git clone https://github.com/trueagi-io/PeTTa.git
 git clone https://github.com/BekLG/PeTTaChainer.git
 
+git -C PeTTaChainer checkout 02a85c63be6a735f50f50e1084a717b3256b8406
 cd PeTTa
+pin=e1490899cefc67c128d5311ff4861f9997674957
+git checkout "$pin" || (git fetch origin "$pin" && git checkout FETCH_HEAD)
 sed -i "/'janus-swi'/d" setup.py   # remove the broken pip janus-swi dep
 pip install -e .
 cd ..
@@ -259,8 +286,8 @@ cd PeTTaChainer && pip install -e . && cd ..
 pip install -r requirements.txt
 
 # 6. Configure
-cp .env.example .env
-# Fill in OPENAI_API_KEY
+test -f .env || cp .env.example .env
+# Set the credentials, model and endpoint for your provider
 # OLLAMA_URL defaults to http://localhost:11434/api/embeddings — no change needed
 
 # 7. Run
@@ -291,7 +318,7 @@ If it does not match the installed SWI-Prolog, you will get:
 ```
 janus_swi.janus.PrologError: <exception str() failed>
 ```
-The fix is always: `git clone https://github.com/SWI-Prolog/packages-swipy && pip install .`
+Rebuild the pinned bridge against the installed SWI-Prolog as shown in [local development](#local-development-without-docker).
 
 **Ollama must be running on the host before starting the service.**
 The container reaches it via `host.docker.internal:11434`. If Ollama is not running,
