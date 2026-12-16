@@ -206,3 +206,32 @@ def test_whether_hedges_only_its_own_clause():
     assert source_qualifications(["changing_paternity", "preeclampsia"], unit, {})[0] == "possible"
     unit = unit_evidence("Studies evaluate whether digital tools improve glycemic control.")[0]
     assert source_qualifications(["digital_tool", "glycemic_control"], unit, {})[0] == "possible"
+
+
+def test_a_questioned_adjustment_is_not_an_analysis():
+    assert not adjustment_facts("Differences in study results were explained by whether individual "
+                                "studies adjusted for potential confounders.")
+    assert not adjustment_facts("We asked whether UI is associated with mortality and, if so, whether "
+                                "adjustment for demographics, health, and functional status diminishes it.")
+
+
+def test_adjustment_list_stops_at_a_result_verb_a_statistic_and_a_main_clause():
+    found = pairs("Adjustment for health and functional status diminished the association of UI "
+                  "and risk of death (mild to moderate UI, HR = 1.1).")
+    assert [c for _, c in found] == ["health_status", "functional_status"]
+    found = pairs("Vmax correlated with pressure, and insulin sensitivity adjusted for fat-free mass "
+                  "(r = -0.55, P = 0.002), in the model.")
+    assert [c for _, c in found] == ["fat_free_mass"]
+    found = pairs("After being adjusted for potential confounders, consuming neither filtered nor "
+                  "boiled water was independently associated with blastocystosis.")
+    assert [c for _, c in found] == ["potential_confounder"]
+
+
+def test_possible_confounders_name_a_class_and_do_not_hedge():
+    from core.senf.source_adapter import source_qualifications
+    text = "The SMRs were adjusted for age, gender, and other possible confounders in a Cox model."
+    unit = unit_evidence(text)[0]
+    assert unit.hedge is None
+    assert source_qualifications(["cox_model", "age"], unit, {})[0] is None
+    assert unit_evidence("This possibly reflects selection, and other factors.")[0].hedge == "possibly"
+    assert unit_evidence("Potential confounders may explain this.")[0].hedge == "may"

@@ -33,3 +33,11 @@ def test_semicolon_in_confidence_interval_does_not_change_owner():
             "age- and sex-adjusted mortality risk compared with Green.")
     pairs = [(a.owner,a.covariate) for a in assignments(text)]
     assert pairs == [("mortality_risk_analysis_comparing_red_and_blue_with_green", c) for c in ("age","sex")]
+
+
+def test_numbered_models_with_further_adjustment_and_trailing_statistics():
+    found = lambda t: [(a.owner, a.covariate) for a in assignments(t)]
+    assert found("Model 1 was adjusted for age; model 2 was further adjusted for smoking.") == [
+        ("model_1", "age"), ("model_2", "smoking")]
+    assert found("Model 3 additionally adjusted for BMI (n = 200).") == [("model_3", "bmi")]
+    assert found("Models were adjusted for age and sex.") == []
