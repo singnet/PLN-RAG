@@ -4,6 +4,101 @@ A REST API service for Probabilistic Logic Network (PLN) based retrieval-augment
 Ingests natural language text, converts it to PLN atoms via a pluggable semantic parser,
 stores facts in a PeTTaChainer atomspace, and answers questions via logical proof.
 
+## Choosing a branch and parser
+
+**For canonical PLN-RAG with the original API**, use `master` and `canonical_pln`.
+This version accepts questions at `POST /query`. Its parser factory has no SENF option.
+
+**For SENF, or to compare the two parsers on the same code**, use
+`nsdt/senf-expansion-final`. It accepts questions at `POST /reason`.
+Canonical remains the default. Select `canonical_senf_pln` to use SENF.
+The expansion is a development candidate for NSDT. Production validation is pending.
+
+Choose **one** example below. Switch branches first, then follow that branch’s
+prerequisites and provider setup before starting Compose. Check `git branch -a` for
+available branches. Save any local edits before switching.
+
+```bash
+# Original canonical API
+git switch master
+PLNRAG_PARSER=canonical_pln docker compose -p pln-master up --build
+
+# SENF on the expansion branch
+git switch nsdt/senf-expansion-final
+PLNRAG_PARSER=canonical_senf_pln docker compose -p pln-senf up --build
+
+# Canonical on the same expansion branch
+git switch nsdt/senf-expansion-final
+PLNRAG_PARSER=canonical_pln docker compose -p pln-canonical up --build
+```
+
+For Python outside Compose, set `PARSER` to the same parser name.
+The Compose project names keep the default store volumes separate. Stop one
+project before starting another because they bind the same ports. Follow the
+README in the checkout you run. See the
+[NSDT handoff guide](https://github.com/singnet/PLN-RAG/blob/nsdt/senf-expansion-final/docs/senf_handoff.md)
+for setup, experimental settings and verification limits.
+
+### Branch map
+
+These are the roles of the branches at the December 2026 handoff. Some are
+local research snapshots. Availability varies by clone. Check `git remote show origin`
+for the server's default branch.
+
+| Branch | Purpose |
+| --- | --- |
+| `master` | Default branch for the canonical service and existing `/query` clients. Includes the image publishing workflow. |
+| `main` | Parallel canonical baseline with the same `/query` API at the December 2026 handoff. |
+| `nsdt/senf-expansion-final` | Both parsers, shared source and ownership fixes, scoped rehearsal and optional Stage 7 checks. Start new parser comparisons here. |
+| `nsdt/senf-pubmed-final` | Earlier PubMed pilot runtime for reproducing the pilot configuration. |
+| `senf-full-transweave` | Earlier full SENF implementation with identity, alignment and context reasoning. |
+| `senf/stage7-context-portable` | Portable context and qualifier work before the later adapter fixes were combined. |
+| `senf/adapter-fixes` | Source list boundaries and attribution to numbered analysis models. Integrated into the expansion branch. |
+| `nsdt/senf-pilot-evidence` | Archived pilot programs, reports and judgments. |
+| `nsdt/senf-readout-frozen` | Frozen adjustment results and the associated generation hint. |
+| `nsdt/senf-adjustment-membership` | Alternative prompt for source-linked adjustment membership and scope. |
+
+<details>
+<summary>Earlier development branches and isolated experiments</summary>
+
+| Branch | Purpose |
+| --- | --- |
+| `baseline/canonical-pln-freeze` | Canonical checkpoint before the branch guide. |
+| `stabilize/integration-ready-pipeline` | Service and container stabilization. |
+| `feature/openrouter-support` | Provider configuration and query output settings. |
+| `coref-experiment` | Coreference experiments and evidence. |
+| `experiment/query-intent-ranking` | Experimental query ranking and adaptive benchmark runs. |
+| `review/pr3` | Local LangExtract integration review. |
+| `review/pr4` | Local review of the canonical SENF parser. |
+| `review/pr4-stress25` | Stress25 review of the parser integration. |
+| `senf-experiments` | Early SENF query execution comparisons. |
+| `integrate/parser-baseline` | Stabilized parser baseline combined with early SENF. |
+| `nsdt/senf-pubmed` | Ordered comparison roles in the first PubMed pilot. |
+| `nsdt/senf-count-provenance` | Count roles and source citations. |
+| `nsdt/senf-analysis-extraction` | Typed counts and analysis-specific generation cues. |
+| `senf/registry-proposals` | Versioned role discovery, validation and activation. |
+| `senf/stage1-fixes` | Candidate ordering, grounding and source spans. |
+| `senf/stage1-second-pass` | Proof relevance, conditional premises and regression checks. |
+| `senf/stage1-third-pass` | Predicate proposals using role and verb evidence. |
+| `senf/stage1-claude-fixes` | Later extraction and source attribution repairs. |
+| `senf/contextual-exemplars` | Contextual examples and identity tests. |
+| `senf/shadow-answer` | Delivered-answer audit and identity ablation. |
+| `senf/event-proof-check` | Checks transfers against the source event. |
+| `senf/receiver-plan` | Plans recipient questions for a specific item. |
+| `senf/source-order` | Tests explicit order between two reported handoffs. |
+| `senf/qualified-hazard-ratio` | Adjustment and unit evidence for parallel estimates. |
+| `senf/hr-analysis-witness` | Ties each hazard ratio to its analysis and source sentence. |
+| `senf/shared-head-fix` | Limits the scope of hedges in coordinated clauses. |
+| `senf/rehearsal-owner-window` | Rehearsal ownership and window tests. |
+| `senf/analysis-ownership` | Document-local analysis attribution and premise deduplication. |
+| `senf/ownership-selector-replay` | Comparison selector and saved panel replay. |
+| `senf/qualifier-scope` | Scope checks before classification premises enter rehearsal. |
+| `senf/stage7-context-replay` | Original context replay used with a separate experiment harness. |
+
+An experiment listed here may have its own dependencies or remain outside
+the combined branch. Use the experiment's pinned revision for replication.
+</details>
+
 ## Architecture
 
 ```
