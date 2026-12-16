@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     openai_model: str = "openai/gpt-4o-mini"
     openai_base_url: Optional[str] = None
 
-    # Options: "nl2pln" | "canonical_pln" | "manhin" | "langextract" | "canonical_langextract"
+    # Options: "nl2pln" | "canonical_pln" | "canonical_senf_pln" | "manhin" | "langextract" | "canonical_langextract"
     parser: str = "canonical_pln"
     nl2pln_module_path: str = "data/simba_all.json"
     canonical_pln_nl2pln_module_path: str = "data/simba_canonical_pln.json"
