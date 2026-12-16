@@ -1,8 +1,9 @@
 """Exercise real parser selection and settings without loading a model."""
-from pathlib import Path
+import os
 import sys
+from pathlib import Path
 from types import SimpleNamespace
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 import pytest
 
@@ -18,11 +19,15 @@ FLAGS = ("SENF_SOURCE_ADAPTER", "SENF_ANALYSIS_OWNERSHIP",
 
 def test_compose_and_example_keep_experiments_off():
     compose = [line.strip() for line in (ROOT / "docker-compose.yml").read_text().splitlines()]
-    example = (ROOT / ".env.example").read_text().splitlines()
+    with patch.dict(os.environ, clear=True):
+        example = config.Settings(_env_file=ROOT / ".env.example")
+    assert example.parser == "canonical_pln"
+    assert example.query_execution_policy is None
+    assert not example.senf_role_registry_path
     assert "- PARSER=${PLNRAG_PARSER:-canonical_pln}" in compose
     for name in FLAGS:
         assert f"- {name}=${{{name}:-false}}" in compose
-        assert f"{name}=false" in example
+        assert getattr(example, name.lower()) is False
 
 
 @pytest.mark.parametrize("name,enabled,stage7", [
