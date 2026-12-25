@@ -66,21 +66,21 @@ def run_query(handler, atoms: List[str], query: str, steps: int, timeout_sec: fl
     )
     worker.start()
     child_conn.close()
-    worker.join(timeout_sec if timeout_sec and timeout_sec > 0 else None)
-
-    if worker.is_alive():
-        worker.terminate()
-        worker.join()
-        parent_conn.close()
-        raise TimeoutError(f"PeTTa query timed out after {timeout_sec} seconds")
-
     try:
-        if not parent_conn.poll():
-            raise RuntimeError(f"PeTTa query worker exited without a result (exit code {worker.exitcode})")
-        status, payload = parent_conn.recv()
+        # Read before joining: a child with an answer larger than the pipe
+        # buffer only exits once the answer has been read.
+        if not parent_conn.poll(timeout_sec if timeout_sec and timeout_sec > 0 else None):
+            raise TimeoutError(f"PeTTa query timed out after {timeout_sec} seconds")
+        try:
+            status, payload = parent_conn.recv()
+        except EOFError:
+            worker.join()
+            raise RuntimeError(f"PeTTa query worker exited without a result (exit code {worker.exitcode})") from None
         if status == "ok":
             return [payload] if isinstance(payload, str) else payload
         err_type, err_msg, _tb = payload
         raise RuntimeError(f"PeTTa query worker failed [{err_type}]: {err_msg}")
     finally:
         parent_conn.close()
+        worker.terminate()
+        worker.join()
