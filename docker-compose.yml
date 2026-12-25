@@ -24,6 +24,7 @@ services:
       - FAISS_PATH=/app/data/faiss
       - CHAINING_TIMEOUT=${CHAINING_TIMEOUT:-180}
       - CHAINING_MAX_STEPS=${CHAINING_MAX_STEPS:-100}
+      - CHAINING_STACK_LIMIT_MB=${CHAINING_STACK_LIMIT_MB:-1024}
       - QUERY_FALLBACK_ENABLED=${QUERY_FALLBACK_ENABLED:-true}
       - QUERY_CANDIDATE_MAX_TRIES=${QUERY_CANDIDATE_MAX_TRIES:-5}
       - CONCEPTNET_ENABLED=${CONCEPTNET_ENABLED:-false}
@@ -60,6 +61,9 @@ services:
       - "6333:6333"
     volumes:
       - qdrant_data:/qdrant/storage
+    # One collection can hold over 1000 open files, the usual default limit is 1024.
+    ulimits:
+      nofile: {soft: 65536, hard: 65536}
     restart: unless-stopped
 
 volumes:

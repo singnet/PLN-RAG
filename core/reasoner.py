@@ -6,6 +6,9 @@ from config import get_settings
 from core.symbol_normalization import canonical_symbol
 
 from pettachainer.pettachainer import PeTTaChainer
+from pettachainer.pln_validator import check_stmt
+
+from core.pln_query_worker import run_query
 
 
 class Reasoner:
@@ -24,8 +27,14 @@ class Reasoner:
         cfg = get_settings()
         self._atomspace_path = cfg.atomspace_path
         self._query_timeout = cfg.chaining_timeout
+        self._query_steps = cfg.chaining_max_steps
+        self._query_stack_limit = cfg.chaining_stack_limit_mb * 1024 * 1024
         self._lock = threading.Lock()
         self._handler = PeTTaChainer()
+        # Validated statements. They are compiled only in the query process:
+        # compiling them here too would hold a second, unused copy of the
+        # knowledge base (about 150 MB per 1000 statements).
+        self._atoms: List[str] = []
         self._background_files: set[str] = set()
         self._load_from_disk()
 
@@ -45,9 +54,14 @@ class Reasoner:
                 atom = line.strip()
                 if atom:
                     try:
-                        self._handler.add_atom(atom)
+                        self._add_atom(atom)
                     except Exception as e:
                         print(f"[Reasoner] Warning: skipping atom '{atom}': {e}")
+
+    def _add_atom(self, atom: str) -> None:
+        evaluated = self._handler._evaluate(atom)
+        self._handler._validate("statement", atom, evaluated, check_stmt)
+        self._atoms.append(evaluated)
 
     def load_background_file(self, path: str):
         normalized = os.path.abspath(path)
@@ -83,7 +97,7 @@ class Reasoner:
                     if not clean:
                         continue
                     try:
-                        self._handler.add_atom(clean)
+                        self._add_atom(clean)
                         f.write(clean + "\n")
                         added.append(clean)
                     except Exception as e:
@@ -102,7 +116,14 @@ class Reasoner:
         if exact:
             return exact
         try:
-            result = self._handler.query(pln_query, timeout_sec=self._query_timeout)
+            result = run_query(
+                self._handler,
+                list(self._atoms),
+                pln_query,
+                steps=self._query_steps,
+                timeout_sec=self._query_timeout,
+                stack_limit=self._query_stack_limit,
+            )
             return result if result else []
         except Exception as e:
             print(f"[Reasoner] Query failed for '{pln_query}': {e}")
@@ -193,6 +214,7 @@ class Reasoner:
         """Clear the in-memory atomspace and wipe the persistence file."""
         with self._lock:
             self._handler = PeTTaChainer()
+            self._atoms = []
             self._background_files = set()
             if os.path.exists(self._atomspace_path):
                 os.remove(self._atomspace_path)
